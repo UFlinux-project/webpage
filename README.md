@@ -58,7 +58,7 @@ Ubuntu uses a Google Fonts stylesheet link with display=swap, which Cloudflare F
 
 After deployment, inspect the custom-domain network requests to verify Cloudflare rewrites font delivery to same-origin URLs. Do not infer activation from a local preview. Documentation: https://developers.cloudflare.com/speed/optimization/content/fonts/
 
-Assets keep their original filenames without content hashes or cache-busting parameters. Browsers may cache assets but must revalidate them before reuse. The language selector matches the documentation site: a native English/Čeština menu with translation and caret icons. It keeps the equivalent page or wizard step and provides a link fallback without JavaScript.
+Assets keep their original filenames without content hashes or cache-busting parameters. Browsers may cache assets but must revalidate them before reuse. The language menu is the one used by the package browser and the documentation site: a `details` element listing English and Čeština with translation and caret icons, so it needs no script at all. It keeps the equivalent page or wizard step and opens without JavaScript.
 
 The build writes the minified stylesheet to `dist/assets/style.css`. Every document links to this stylesheet in the head, and HTMX keeps the loaded copy during navigation. The Ubuntu stylesheet loads with print media and switches to screen after loading, with display=swap. JavaScript-disabled browsers keep the system-font fallback and all navigation still works. Verify Cloudflare Fonts rewriting on the deployed custom domain.
 
@@ -66,6 +66,6 @@ The release status dot is green only when the build successfully fetches release
 
 Open Graph metadata is rendered into every HTML document, including per-page title, description and canonical URL, English/Czech locale alternatives, image type/dimensions/alt text, and matching Twitter cards. The local 1200×630 JPEG preview is derived from Dark Ivy and inherits its CC BY-SA 3.0 license (see Credits). Regenerate it with scripts/prepare-assets.py; production builds do not need Pillow.
 
-Interface icons use Font Awesome Free 7.3.1 from cdnjs (core, solid and regular styles only), pinned with SRI. Stylesheets load asynchronously; icon space is reserved and text labels remain usable without icon fonts. UFlinux branding and the native language selector uses language names.
+Interface icons use Font Awesome Free 7.3.1 from cdnjs (core, solid and regular styles only), pinned with SRI. Stylesheets load asynchronously; icon space is reserved and text labels remain usable without icon fonts. UFlinux branding and the language menu uses language names.
 
 Icon layout regression: with Playwright available to Node and `dist/` served locally, run `node tests/icon-layout.cjs`. It delays Font Awesome CSS and fonts separately, then compares icon and surrounding element positions on English/Czech, mobile/desktop, downloads and wizard pages. Set `SITE_URL` or `TEST_CHROMIUM` to override the server or browser. The icon containers reserve both width and height in inline CSS before any CDN resource arrives.

@@ -21,7 +21,7 @@ const { chromium } = require("playwright");
           await request.continue();
         });
         const measure = () => page.evaluate(() => Array.from(document.querySelectorAll(
-          ".site-icon,.button,.option,.download-row,.language-select,.header,.release-pill"
+          ".site-icon,.button,.option,.download-row,.language-switcher,.header,.release-pill"
         ), element => {
           const box = element.getBoundingClientRect();
           return [box.x, box.y, box.width, box.height];
