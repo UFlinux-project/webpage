@@ -92,6 +92,17 @@ class SiteTests(unittest.TestCase):
                          {'uflinux-1.2.3-x86_64.iso','uflinux-1.2.3-rpi-aarch64.img.zst','custom.iso'})
         raw['prerelease']=True
         with self.assertRaises(ValueError): normalize(raw)
+    def test_pc_images_are_offered_with_checksums(self):
+        catalog=json.loads((ROOT/'tests/release-fixture.json').read_text())
+        for prefix in ('','cs/'):
+            chooser=(ROOT/f'dist/{prefix}downloads/choose/pc/x86_64/index.html').read_text()
+            for key in ('x86_64','pc-xfs','pc-f2fs'):
+                self.assertIn(f'/downloads/image/{key}/',chooser)
+                image=next(a for a in catalog['assets'] if a['key']==key)
+                checksum=next(a for a in catalog['assets'] if a['name']==(image['name']+'.sha256' if key!='x86_64' else 'SHA256SUMS'))
+                result=(ROOT/f'dist/{prefix}downloads/image/{key}/index.html').read_text()
+                self.assertIn(image['url'],result)
+                self.assertIn(checksum['url'],result)
     def test_catalog_deterministic_and_rejects_foreign_urls(self):
         raw={'tag_name':'v1','published_at':'date','html_url':'url','assets':[{'name':'file','size':1,'browser_download_url':'https://evil.example/file'}]}
         with self.assertRaises(ValueError): normalize(raw)
