@@ -12,15 +12,17 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n >= 2 && n <= 4 ? 1 : 2);\n"
 
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
-msgstr ""
+msgstr "64-bit Arm (ARM64), napríklad Cortex-A53, A55, A72 a A76."
 
 msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
+"64-bit počítače Intel a AMD, napríklad Intel Core 2 Duo, Core i3/i5/i7/i9, "
+"AMD Athlon 64 a Ryzen."
 
 msgid "A LITTLE GUIDANCE"
-msgstr ""
+msgstr "TROCHU NÁVRATU"
 
 msgid "A familiar rhythm"
 msgstr ""
@@ -32,18 +34,20 @@ msgid "A focused desktop with the tools you reach for every day."
 msgstr ""
 
 msgid "A good first boot."
-msgstr ""
+msgstr "Dobrý prvý spustenie."
 
 msgid "A minimal Alpine Linux desktop"
-msgstr ""
+msgstr "Minimálna deska Alpine Linux"
 
 msgid ""
 "A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
 " underneath."
 msgstr ""
+"Minimálna deska Alpine Linux. Na povrchu známa. Pod povrchom osviežujúco "
+"jednoduchá."
 
 msgid "A small system. Room for your ideas."
-msgstr ""
+msgstr "Malý systém. Prostor pre vaše nápady."
 
 msgid ""
 "A taskbar, an application menu, and window controls that get out of your "
@@ -51,25 +55,25 @@ msgid ""
 msgstr ""
 
 msgid "All images"
-msgstr ""
+msgstr "Všetky obrázky"
 
 msgid "Another board / I’m not sure"
-msgstr ""
+msgstr "Ďalší základný systém / nie som si istý"
 
 msgid "Appearance"
 msgstr "Vzhľad"
 
 msgid "Architecture help"
-msgstr ""
+msgstr "Pomoc s architektúrou"
 
 msgid "Artwork & licenses"
-msgstr ""
+msgstr "Grafika a licencie"
 
 msgid "Artwork and licenses"
-msgstr ""
+msgstr "Grafika a licencie"
 
 msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr ""
+msgstr "Atribúcie grafiky a licencie pre webovú stránku UFlinux."
 
 msgid "Available now"
 msgstr ""
@@ -79,21 +83,27 @@ msgid ""
 "images must be decompressed from Zstandard first. Confirm the exact device "
 "and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
+"Zálohujte cieľový disk. Napsanie obrazu nahradí jeho obsah. Diskové obrazy "
+"musia byť najprv rozbalené pomocou Zstandardu. Potvrďte presný zariadenie a "
+"postupujte podľa príručky vydania; podpisy Secure Boot nie sú poskytované."
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
 "compatible firmware. Review the release documentation and verify the "
 "checksum before use."
 msgstr ""
+"Obrazy zariadenia obsahujú bootové súbory špecifické pre zariadenie. "
+"Generické ISO vyžadujú kompatibilný firmware. Prečítajte dokumentáciu "
+"vydania a overte checksum pred použitím."
 
 msgid "Browse all images"
-msgstr ""
+msgstr "Prehliadajte všetky obrazy"
 
 msgid "Browse downloads"
-msgstr ""
+msgstr "Prehliadajte stiahnutia"
 
 msgid "Built in the open."
-msgstr ""
+msgstr "Vytvorené v otvorenom prostredí."
 
 msgid ""
 "Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
@@ -101,43 +111,45 @@ msgid ""
 msgstr ""
 
 msgid "Built on shared work."
-msgstr ""
+msgstr "Vytvorené na spoločnej práci."
 
 msgid "CPU architecture examples"
-msgstr ""
+msgstr "Príklady architektúr CPU"
 
 msgid "CREDITS"
-msgstr ""
+msgstr "CREDITS"
 
 msgid "Check firmware requirements first"
-msgstr ""
+msgstr "Najprv skontrolovať požiadavky na firmvér"
 
 msgid "Check the target architecture."
-msgstr ""
+msgstr "Skontrolujte cieľovú architektúru."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
 "device."
 msgstr ""
+"Vyberte opatrne. Overte svoje stiahnutie. Dodržiavajte dokumentáciu pre váš "
+"zariadenie."
 
 msgid "Choose the hardware you will run UFlinux on."
-msgstr ""
+msgstr "Vyberte hardvér, na ktorom budete spúšťať UFlinux"
 
 msgid "Choose the right image"
-msgstr ""
+msgstr "Vyberte správny obrázok"
 
 msgid "Choose your image"
-msgstr ""
+msgstr "Vyberte svoj obrázok"
 
 msgid "DOWNLOAD UFLINUX"
-msgstr ""
+msgstr "STIAHNIŤ UFLINUX"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Dark"
 msgstr "Tmavá"
 
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
-msgstr ""
+msgstr "Tapeta Dark Ivy: tmavé listy s kvapkami vody"
 
 msgid "Different hardware.<br>Same quiet confidence."
 msgstr ""
@@ -148,10 +160,10 @@ msgid ""
 msgstr ""
 
 msgid "Documentation"
-msgstr ""
+msgstr "Dokumentácia"
 
 msgid "Download"
-msgstr ""
+msgstr "Stiahnuť"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
@@ -163,15 +175,17 @@ msgid ""
 "Download UFlinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
+"Stiahnite si UFlinux ISO a diskové obrázky. Vyberte podľa architektúry a "
+"zariadenia, s odkazmi na checksum a príručkou na výber obrazu."
 
 msgid "Downloads"
-msgstr ""
+msgstr "Sťahovania"
 
 msgid "Everything in its place."
 msgstr ""
 
 msgid "Experimental"
-msgstr ""
+msgstr "Experimentálne"
 
 msgid ""
 "Experimental technology preview. Physical hardware and display support are "
@@ -179,13 +193,13 @@ msgid ""
 msgstr ""
 
 msgid "Find my image"
-msgstr ""
+msgstr "Nájdi moju obrázok"
 
 msgid "Find the right image, or go straight to the complete list."
-msgstr ""
+msgstr "Nájdi správny obrázok alebo prejdite priamo na úplný zoznam."
 
 msgid "Find your image"
-msgstr ""
+msgstr "Nájdi svoj obrázok"
 
 msgid ""
 "Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
@@ -193,96 +207,108 @@ msgid ""
 msgstr ""
 
 msgid "GET STARTED"
-msgstr ""
+msgstr "ZAČNITE"
 
 msgid "Generic ISO · compatible firmware required"
-msgstr ""
+msgstr "Potrebný generický ISO · kompatibilný firmware"
 
 msgid "Get started"
-msgstr ""
+msgstr "Začniť"
 
 msgid "Getting started"
-msgstr ""
+msgstr "Začiatok"
 
 msgid "Hard drives and SSDs"
-msgstr ""
+msgstr "Pevné disky a SSD"
 
 msgid "How to check your architecture"
-msgstr ""
+msgstr "Ako skontrolovať svoju architektúru"
 
 msgid "How would you like to start?"
-msgstr ""
+msgstr "Ako by ste chceli začať?"
 
 msgid "IMAGE SELECTOR"
-msgstr ""
+msgstr "VYBERÁČA OBRAZU"
 
 msgid ""
 "ISO installation and board-image first boot follow different procedures. "
 "Read the documentation for partition requirements, login details, account "
 "setup and updates."
 msgstr ""
+"Instalácia ISO a prvé spustenie obrazu zariadenia sa vykonávajú podľa "
+"odlišných postupov. Prečítajte dokumentáciu o požiadavkách na časti, údajoch"
+" pri prihlásení, nastavení účtu a aktualizáciách."
 
 msgid "Install and make it yours"
-msgstr ""
+msgstr "Nainštalujte a urobte si ich svojimi"
 
 msgid "Installed PC, board & VM images"
-msgstr ""
+msgstr "Nainštalované obrázky PC, zariadenia a VM"
 
 msgid "Installed disk · F2FS"
-msgstr ""
+msgstr "Nainštalovaný disk · F2FS"
 
 msgid "Installed disk · XFS"
-msgstr ""
+msgstr "Nainštalovaný disk · XFS"
 
 msgid "Installed virtual disk"
-msgstr ""
+msgstr "Nainštalovaný virtuálny disk"
 
 msgid "I’m not sure"
-msgstr ""
+msgstr "Nie som si istý"
 
 msgid ""
 "Leaf and stem merged into one continuous vector silhouette; original "
 "circular badge retained."
 msgstr ""
+"List a stopka spojené do jednej neprerušenej vektorovej siluety; pôvodný "
+"kruhový odznak zachovaný."
 
 msgid "Less noise.<br>More Linux."
-msgstr ""
+msgstr "Menej šumu.<br>Viac Linuxu."
 
 msgid "Live / installer ISOs"
-msgstr ""
+msgstr "ISO súbory pre živé / inštalátory"
 
 msgid "Live desktop / installer"
-msgstr ""
+msgstr "Živý desktop / inštalátor"
 
 msgid "Made to feel at home."
-msgstr ""
+msgstr "Vyrobené tak, aby ste sa cítili ako doma."
 
 msgid "Main navigation"
-msgstr ""
+msgstr "Hlavná navigácia"
 
 msgid "Match the guest configuration, not the browser"
-msgstr ""
+msgstr "Zodpovedať konfigurácii hostiteľa, nie prehliadača"
 
 msgid "Most modern PCs and laptops"
-msgstr ""
+msgstr "Väčšina moderných PC a laptopov"
 
 msgid "Not sure where to start?"
-msgstr ""
+msgstr "Nie ste si istí, kde začať?"
 
 msgid "Older releases"
-msgstr ""
+msgstr "Staršie verzie"
 
 msgid ""
 "On Linux, <code>uname -m</code> reports the architecture of the running "
 "kernel. For Arm boards, check the boot firmware and use a board-specific "
 "image when available."
 msgstr ""
+"Na Linuxe <code>uname -m</code> uvádza architektúru běžiaceho jádra. Pre "
+"zariadenia Arm sa skontrolujte bootovací firmware a použite obraz špecifický"
+" pre dané zariadenie, ak je k dispozícii."
 
 msgid ""
 "On Linux, run uname -m. On Windows, open Settings → System → About → System "
 "type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
 "enough. If uncertain, check the project hardware guide before downloading."
 msgstr ""
+"Na Linuxe spustite uname -m. Na Windowse otvorte Nastavenia → Systém → O "
+"systéme → Typ systému. Zariadenia ARM a RISC-V potrebujú kompatibilný "
+"firmware; kompatibilná CPU nie je dostatočná. Ak nie ste istí, skontrolujte "
+"návod na hardvér projektu pred stiahnutím."
 
 msgid ""
 "Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
@@ -291,16 +317,16 @@ msgid ""
 msgstr ""
 
 msgid "Original source"
-msgstr ""
+msgstr "Originálny zdroj"
 
 msgid "Other hardware / I’m not sure"
-msgstr ""
+msgstr "Iný hardvér / nie som si istý"
 
 msgid "Overview"
 msgstr "Prehľad"
 
 msgid "PC or laptop"
-msgstr ""
+msgstr "PC alebo notebook"
 
 msgid ""
 "PCs, virtual machines, and selected single-board computers. Let us help you "
@@ -308,28 +334,28 @@ msgid ""
 msgstr ""
 
 msgid "Prepare your media"
-msgstr ""
+msgstr "Priprav svoje média"
 
 msgid "Read documentation"
-msgstr ""
+msgstr "Prečítaj dokumentáciu"
 
 msgid "Read the setup guide"
-msgstr ""
+msgstr "Prečítajte príručku nastavenia"
 
 msgid "Ready for the everyday"
 msgstr ""
 
 msgid "Recommended image"
-msgstr ""
+msgstr "Odporúčaný obrázok"
 
 msgid "Release information from GitHub"
-msgstr ""
+msgstr "Informácie o verzii z GitHubu"
 
 msgid "Release notes"
-msgstr ""
+msgstr "Poznámky k verzii"
 
 msgid "Report an issue"
-msgstr ""
+msgstr "Podajte oznámenie o probléme"
 
 msgid ""
 "Resized and converted to WebP for this site; derivatives retain the same "
@@ -337,83 +363,88 @@ msgid ""
 msgstr ""
 
 msgid "Saved release information"
-msgstr ""
+msgstr "Uložené informácie o verzii"
 
 msgid "Select language"
-msgstr ""
+msgstr "Vyberte jazyk"
 
 msgid "Simple by design."
 msgstr ""
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "Jednodielny počítač s doskou"
 
 msgid "Skip to content"
-msgstr ""
+msgstr "Prejsť na obsah"
 
 msgid "Small at the core"
 msgstr ""
 
 msgid "Source and attribution"
-msgstr ""
+msgstr "Zdroj a atribúcie"
 
 msgid "Start again"
-msgstr ""
+msgstr "Začať znovu"
 
 msgid "Store"
-msgstr ""
+msgstr "Obchod"
 
 msgid "THE DESKTOP, RECONSIDERED"
 msgstr ""
 
 msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
+msgstr "Ďakujem ľuďom za projekt a jeho výtvarné práce."
 
 msgid "This image matches your selected device and architecture."
-msgstr ""
+msgstr "Tento obrázok zodpovedá vášmu vybranému zariadeniu a architektúre."
 
 msgid "UFlinux contributors"
-msgstr ""
+msgstr "UFlinux prispievatelia"
 
 msgid "USB drives and SD cards"
-msgstr ""
+msgstr "USB diskové jednotky a SD karty"
 
 msgid "Unavailable in this release"
-msgstr ""
+msgstr "Nedostupné v tomto vydaní"
 
 msgid ""
 "Use a live ISO for a compatible computer or an installer VM. Use the "
 "dedicated installed disk image for a listed board or a UEFI VM."
 msgstr ""
+"Použite živú ISO pre kompatibilný počítač alebo inštalačnú virtuálnu masinu."
+" Použite špeciálny obraz disku na inštaláciu pre uvedený zariadenie alebo "
+"UEFI virtuálnu masinu."
 
 msgid "Verification & installation guide"
-msgstr ""
+msgstr "Príručka overovania a inštalácie"
 
 msgid "Verify before writing"
-msgstr ""
+msgstr "Overite pred napísaním"
 
 msgid ""
 "Verify your UFlinux download and follow the installation instructions for "
 "your device and release."
 msgstr ""
+"Overite svoje stiahnutie UFlinux a postupujte podľa pokynov na inštaláciu "
+"pre váš zariadenie a verziu."
 
 msgid "Virtual machine"
-msgstr ""
+msgstr "Virtuálna mašina"
 
 msgid "Where will you run it?"
-msgstr ""
+msgstr "Kde ju budete spúšťať?"
 
 msgid "Which board do you have?"
-msgstr ""
+msgstr "Aké zariadenie máte?"
 
 msgid "Which guest architecture?"
-msgstr ""
+msgstr "Aká architektúra hostiteľa?"
 
 msgid "Which processor does it use?"
-msgstr ""
+msgstr "Aký procesor používa?"
 
 msgid "YOUR MATCH"
-msgstr ""
+msgstr "VAŠE VYTVORENIE"
 
 msgid "YOUR NEXT BOOT"
 msgstr ""
@@ -422,13 +453,13 @@ msgid "Your choice"
 msgstr ""
 
 msgid "Your hardware. Your Linux."
-msgstr ""
+msgstr "Vaše hardvérové zariadenie. Vaša Linux."
 
 msgid "Your system"
 msgstr ""
 
 msgid "← Back"
-msgstr ""
+msgstr "← Návrat"
 
 msgid "Remote Desktop"
 msgstr "Vzdialená pracovná plocha"
@@ -450,3 +481,662 @@ msgstr "Hľadať jazyky"
 
 msgid "{count} languages"
 msgstr "{count} jazyky"
+
+
+msgid "A desktop for everyday work"
+msgstr "Deska pre každodennú prácu"
+
+msgid "All features"
+msgstr "Všetky funkcie"
+
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC a APK"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Startovacia ponuka a pripevnené aplikácie na paneli úloh."
+
+msgid "Start menu and taskbar"
+msgstr "Startovacia ponuka a panel úloh"
+
+msgid "Start with fewer distractions"
+msgstr "Začať s menším množstvom rušivých faktorov"
+
+msgid "System Information guide"
+msgstr "Príručka Systémová informácie"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "Systémová informácie ukazuje prehľad aktuálneho počítača."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "Nahrávať snímku obrazovky bez opustenia pracovného plochy"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "Dialóg Pripojenie k serveru s poliami adresy a prihlasovania"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "Kontextová ponuka Súbory s akciami pre vybranú súborovú šablonu"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr ""
+"Ponuka Siete ukazuje kontrolné prvky pripojenia a skratku do Nastavení."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "Vyberač Pila tiling s vyznačenou pozíciou okna"
+
+msgid "Read the Files guide"
+msgstr "Prečítajte príručku Files"
+
+msgid "Read the Remote Desktop guide"
+msgstr "Prečítajte príručku Remote Desktop"
+
+msgid "Read the Software centre guide"
+msgstr "Prečítajte príručku Software centre"
+
+msgid "Read the browser guide"
+msgstr "Prečítajte príručku pre prehľadávač"
+
+msgid "Read the desktop guide"
+msgstr "Prečítajte príručku pre plochu"
+
+msgid "Read the installation guide"
+msgstr "Prečítajte príručku inštalácie"
+
+msgid "Read the screen capture guide"
+msgstr "Prečítajte príručku snímkov obrazovky"
+
+msgid "Ready for browsing and email"
+msgstr "Pripravené na prehľadávanie a e-mail"
+
+msgid "Record a walkthrough"
+msgstr "Natočte průvodcovské video"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or"
+" pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr ""
+"Natočte zobrazenie alebo vybranú oblasť, potom použite časovač horizontálnej"
+" lišty na zastavenie alebo pauzovanie. Nastavenia ukazujú, či je backend "
+"nahrávania dostupný, a umožňujú vám vybrať audio a kvalitu."
+
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
+msgstr ""
+"Experimentálny obraz. Plánujete použiť sériový konzolový terminál na "
+"SpacemiT K1."
+
+msgid ""
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
+msgstr ""
+"Experimentálny obraz. Aktuálna bootová sústava Dragon Q6A stále potrebuje "
+"fyzické overenie."
+
+msgid "Explore UFLinux Files"
+msgstr "Prehliadajte UFLinux súbory"
+
+msgid "Explore UFLinux Software"
+msgstr "Prehliadajte UFLinux softvér"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "Prehliadajte UFLinux webový prehľadač"
+
+msgid "Explore UFLinux features"
+msgstr "Prehliadajte UFLinux funkcie"
+
+msgid "Explore features"
+msgstr "Prehliadajte funkcie"
+
+msgid "Features"
+msgstr "Funkcie"
+
+msgid "Files puts folders, drives, and search within reach."
+msgstr ""
+"Súbory umožňujú pridávať složky, úložné jednotky a vyhľadávanie v dosahu."
+
+msgid "Find and install an app"
+msgstr "Nájdite a nainštalujte aplikáciu"
+
+msgid "Browse published packages"
+msgstr "Prehliadajte publikované balíky"
+
+msgid "Browse the web Store"
+msgstr "Prehliadajte webový obchod"
+
+msgid ""
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
+msgstr ""
+"Prehliadajte s Firefox ESR, uBlock Origin a nastaveniami súkromnosti "
+"nastavenými od výrobcu."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Prehliadajte s kartami, rozdelenými panelmi alebo Millerovými sloupkami. "
+"Otvorte lokálne diskové jednotky a pripojte sa k sieťovému spoločnému súboru"
+" z Files."
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Zachytiť obrazovku, okno alebo oblasť z pracovného plánu a nahrať video na "
+"hardvore s podporovaným kodekom."
+
+msgid "Change settings from the taskbar"
+msgstr "Zmeniť nastavenia z panela úloh"
+
+msgid "Check recording requirements"
+msgstr "Skontrolovať požiadavky na nahrávanie"
+
+msgid "Keep source and destination side by side"
+msgstr "Zachovať zdroj a cieľ po bok"
+
+msgid "Keep two windows in view"
+msgstr "Zachovať dve okna v zornom poli"
+
+msgid "Learn about browser extensions"
+msgstr "Naučte sa o rozšípeniach prehlávok"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
+"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"Hľadajte prednastavené obrázky pre PC, UEFI virtuálne stroje a Raspberry Pi "
+"3–5 v súborehoch pre vydanie. Obrázky desaťstiek Dragon Q6A a SpacemiT K1 sú"
+" experimentálne. Skontrolujte návod na zariadenie a dostupné zdroje pre váš "
+"vydanie."
+
+msgid "Release downloads"
+msgstr "Stiahnutie verzií"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "Konfigurácia Remote Desktop v UFLinux Nastaveniach"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr ""
+"Remote Desktop je vypnutý pri novom inštalovaní a môže sa zapnúť v "
+"Nastaveniach."
+
+msgid "Review the configuration"
+msgstr "Prezrite konfiguráciu"
+
+msgid "Screenshots and screen recording"
+msgstr "Snímky obrazovky a nahrávanie obrazovky"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"Vyhľadávanie v Start, pripevnite aplikácie, ktoré najčastejšie používate, a "
+"prejdite po tlačidle panela úloh, aby ste si predstavili jeho okna. Hodiny "
+"otvoria kalendár a centrá oznámení."
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"Pozrite, ako UFLinux vychádza z Alpine Linuxu, spravuje softvér a "
+"prispôsobuje nastavenia pamäte a napájania vášmu počítaču."
+
+msgid "See supported devices"
+msgstr "Pozrite podporované zariadenia"
+
+msgid "Check versions and download sizes"
+msgstr "Skontrolujte verzie a veľkosti stiahnutia"
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Vyberte obrazovku, okno alebo oblasť v prehliadke. Nastavte oneskorenie, ak "
+"potrebujete najprv otvoriť ponuku. Nástroj môže ukladať do súboru a "
+"kopírovať snímku obrazovky do štítku."
+
+msgid "Choose a source on the app page"
+msgstr "Vyberte zdroj na stránke aplikácie"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"Vyberte obrázok pre PC, virtuálnu masinu alebo jednu z uvedených desať"
+
+msgid "Choose screenshot options"
+msgstr "Vyberte možnosti snímky obrazovky"
+
+msgid "Choose who can connect"
+msgstr "Vyberte, kto môže pripojiť"
+
+msgid "Choose your hardware to see available images."
+msgstr "Vyberte svoj hardvér, aby ste videli dostupné obrázky."
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"Prezrite si UFLinux pracovnú plochu, aplikácie, snímky obrazovky, Remote "
+"Desktop, možnosti hardvéru a základňu Alpine Linux."
+
+msgid "See the desktop"
+msgstr "Prezrite si pracovnú plochu"
+
+msgid "See what the machine is doing"
+msgstr "Prezrite, čo má stroj robiť"
+
+msgid "See where an app comes from"
+msgstr "Prezrite, odkiaľ pochádza aplikácia"
+
+msgid "Select the server type before entering the address."
+msgstr "Vyberte typ servera pred zadanim adresy."
+
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
+" gaps between windows."
+msgstr ""
+"Pripevnite okno k rozloženiu presunutím ho na vrch displeja alebo stlačením "
+"Super+Z. Vyberte prednastavené rozloženie alebo navrhnite vlastné "
+"rozloženie, potom upravte medzery medzi oknami."
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"Software si uchová posledný katalog, ktorý stiahol z každej zdroje. Ak "
+"repozitár nemôže obnoviť sa, môžete stále prehliadať jeho vyrovnané zoznamy "
+"a vidieť stav obnovenia."
+
+msgid "Start a private session"
+msgstr "Začať súkromnú reláciu"
+
+msgid "Find and preview open apps"
+msgstr "Nájdi a skontroluj predstavenie otvorených aplikácií"
+
+msgid ""
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
+msgstr ""
+"Nájdi aplikácie a súbory z panela úloh, usporiadať okna vedľa seba a dostať "
+"sa na Wi-Fi alebo zvuk bez opustenia práce."
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr ""
+"Nájdi aplikácie, spravuj okna a meni každodenné nastavenia z známeho panela "
+"úloh na ploche Pila Wayland."
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr ""
+"Nájdi aplikácie, vyber APK alebo Flatpak zdroj, ak je k dispozícii, a pozri,"
+" čo sa zmení pred aktualizovaním."
+
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
+msgstr ""
+"Nájdi podrobnosti o procesore, grafike a úložnom priestore v Systémových "
+"informáciách. Použi Mission Center, aby si v reálnom čase videla, ktoré "
+"aplikácie používajú CPU alebo pamäť."
+
+msgid "Get to know your computer"
+msgstr "Poznejte svoj počítač"
+
+msgid "PCs, virtual machines, and boards"
+msgstr "PC, virtuálne stroje a základné desky"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without"
+" losing sight of its parent."
+msgstr ""
+"Spáruj dve kartičky pomocou F3 na triedenie fotografií, presúvanie stiahnutí"
+" alebo kopírovanie súborov do disku v jednej obrazove. Používaj Millerov "
+"kolóny na sledovanie hierarchie súborových priečok bez straty zmyslu ich "
+"rodiča."
+
+msgid "Pick a prebuilt image"
+msgstr "Vyber si hotový obraz"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "Pila predstavuje polohu obrazovky predtým, ako ju umiestníš."
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Predstav si vybraný súbor pomocou Space, označ súbory, ktoré často "
+"navštevujete, a označ jednotlivé súbory hviezdičkou. Prehliadaj archívy ZIP,"
+" TAR a 7z ako priečky a extrahuj ich z Súborov."
+
+msgid "Preview and organize files"
+msgstr "Predstav si a organizuj súbory"
+
+msgid "Preview files and work inside archives"
+msgstr "Predstav si súbory a pracuj v archívoch"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Print Screen otvára prehľadnú plošinu zachytávania obrazu."
+
+msgid "Read about memory compression"
+msgstr "Prečítaj sa o kompresii pamäte"
+
+msgid "Read about updates and packages"
+msgstr "Prečítaj sa o aktualizáciách a balíkoch"
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"V nastaveniach vyberte, ktorí používatelia alebo skupiny môžu prihlasovať. "
+"Nastavte limity relácie, zapnite alebo vypnite klient prehliadača a vyberte "
+"kodeky pre vašu konfiguráciu."
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"Nainštalované systémy využívajú komprimovanú swapovú pamäť na základe "
+"dostupnej RAM. Podporované stroje ponúkajú profily výkonu pre tichšie "
+"fungovanie, vyvážené používanie alebo výkon."
+
+msgid "Apps and software"
+msgstr "Aplikácie a softvér"
+
+msgid "Architecture and boot coverage"
+msgstr "Architektúra a pokrytie bootu"
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Bootujte kompatibilné ISO, aby ste skúšali desktop, predtým než si vyberiete"
+" disk. Instalátor vám umožňuje nastaviť jazyk, klávesnicu, účet a prípadné "
+"skupiny softvéru pred prehľadaním zmen."
+
+msgid "Browse and find files"
+msgstr "Prehliadajte a nájdite súbory"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Prehliadajte uložené zoznamy, keď je zdroj offline"
+
+msgid "Compare device images"
+msgstr "Porovnajte obrázky zariadení"
+
+msgid "Connect drives and shares"
+msgstr "Pripojte disky a spoločné súbory"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Pripojte sa k SMB, NFS, SFTP, WebDAV alebo FTP spoločným súborom a znova "
+"pripojte sa z prehľadu siete. USB disky sa objavia v bočnom paneli s "
+"ovládacími prvkami odmontovania a vyjazdenia."
+
+msgid "Connect to a session"
+msgstr "Pripojte sa k relácii"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Pripojte sa k vašej UFLinux mašine z klienta RDP alebo prehľadávača. Každý "
+"prihlásený používateľ dostane súkromnú reláciu pracovného stanovišta."
+
+msgid ""
+"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
+msgstr ""
+"Objavte UFlinux, minimalistické pracovné stanovište Alpine Linux. Stiahnite "
+"si obrázky pre PC, virtuálne stroje a vybrané zariadenia."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"Objavte softvér v UFLinux. Dostupnosť katalógu závisí od vašich zdrojov a "
+"architektúry."
+
+msgid ""
+"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
+msgstr ""
+"Stiahnite si SHA256SUMS pre ISO, alebo .sha256 sidecar pre obrázky diskov z "
+"tej istej verzie. Skontrolujte položku pre vaše stiahnutie a overte jej "
+"potvrdenie artefaktu na GitHubu."
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"Otvorte sieťové rozhranie, Bluetooth, zvuk alebo napájanie z panela. "
+"Usporiadajte monitory a upravte ich rozlíšenie v Nastaveniach. Vzhľad ovláda"
+" tóny tmavého a svetlého režimu a umožňuje vám vybrať pozadie."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Otvorte Informácie o systéme, aby ste skontrolovali procesor, grafiku, "
+"úložisko a operačný systém. Mission Center zobrazuje aktuálny používanie "
+"zdrojov a probíhajúce procesy."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context"
+" menu."
+msgstr ""
+"Otvorte súbor v inej kartičke, inej paneli alebo termináli z jeho "
+"kontextového menu."
+
+msgid "Open a shared folder from Files"
+msgstr "Otvorte spoločný súbor z súborov"
+
+msgid "Organize files in one window"
+msgstr "Organizujte súbory v jednej obrazove."
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop"
+" apps."
+msgstr ""
+"Organizujte súbory, inštalujte a aktualizujte softvér a skúmajte desktopové "
+"aplikácie UFLinux."
+
+msgid "Manage memory and power"
+msgstr "Spravovať pamäť a napájanie"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr ""
+"Spravovať prehliadky s aktuálnymi a dostupnými verziami spolu s veľkosťami "
+"stiahnutia."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"Spravovať nainštalované softvér a dostupné aktualizácie. Skontrolovať verzie"
+" a veľkosti, aktualizovať jednotlivo alebo spoločne a sledovať postup v "
+"úlohách."
+
+msgid "Manage updates"
+msgstr "Spravovať aktualizácie"
+
+msgid "Match video formats to your hardware"
+msgstr "Zodpovedať video formáty vašej hardvérovej konfigurácii"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager"
+" with split views, previews, and archive tools."
+msgstr ""
+"Pohybovať sa medzi lokálne súbory, USB disky a sieťové sdílenia v správcovi "
+"súborov s rozdelenými pohľadmi, náhľadmi a nástrojmi na archiváciu."
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"Ponuky pre rovnakú aplikáciu môžu sa objavovať spolu na jednej stránke. "
+"Prejdite do repozitára alebo do vzdialeného Flatpak, vyberte ponuku, ktorú "
+"chcete, a udržiavajte preferovaný zdroj pre túto aplikáciu."
+
+msgid "Window tiling and displays"
+msgstr "Rozdelenie okien a displeje"
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin je zahrnutý. Režim HTTPS-only skúša bezpečný pripojenie najprv"
+" a vyzve vás pred otvorením stránky, ktorá podporuje iba HTTP."
+
+msgid "The system underneath"
+msgstr "Systém pod povrchom"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr ""
+"Obrázok obrazovky sa zobrazuje aj v snímkach obrazoviek plochy UFLinux. "
+"Deriváty obrazu obrazovky si zachovávajú rovnaké licenciu."
+
+msgid "This release has no image for your selection."
+msgstr "Toto vydanie nemá obrázok pre vašu voľbu."
+
+msgid "Try UFLinux"
+msgstr "Skús UFLinux"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr ""
+"Skús živú plochu, nainštaluj ju na PC alebo začni s prednainštalovaným "
+"obrazom pre virtuálnu masinu alebo uvedený základňový systém."
+
+msgid "Try the live desktop on a PC"
+msgstr "Skús živú plochu na PC"
+
+msgid "UFLinux Files"
+msgstr "UFLinux Súbory"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr ""
+"UFLinux Súbory s súborom Home, bočnou lištou a kontrolkami pre zobrazenie"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux Overlay snímky obrazoviek s kontrolkami pre obrazovku, okno a oblasť"
+
+msgid "UFLinux Software"
+msgstr "UFLinux Softvér"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into"
+" one catalog. Select an available source on an app page and check for "
+"updates under Manage."
+msgstr ""
+"UFLinux Softvér spája nastavené repozitáre APK a Flatpak dálkové prístupy do"
+" jedného katalógu. Vyberte dostupný zdroj na stránke aplikácie a "
+"skontrolujte aktualizácie v časti Spravovať."
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use"
+" a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"Služba Remote Desktop spúšťa samostatnú Pila reláciu pre každého "
+"používateľa. Použite nativný RDP klient alebo doplnkový browserový klient na"
+" jej otvorenie z iného zariadenia."
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "Nastavenie Start a panel úloh na ploche UFLinux"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "Webový prehľadávka UFLinux v jeho výchozkom tmavom vzhľade"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr ""
+"Webový prehľadávka UFLinux používa kompaktnú panelku nástrojov a "
+"horizontálne záložky."
+
+msgid "The UFLinux desktop"
+msgstr "Plocha UFLinux"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "Grafické uvítacie obrazovky inštalačného programu UFLinux"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "Panel úloh UFLinux s otvoreným menu sieťových príkazov"
+
+msgid ""
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine"
+" can decode in hardware."
+msgstr ""
+"Filtre kodekov obmedzujú video formáty oznámené na webových stránkach na "
+"základe dostupnej hardvérovej dekódovacej schopnosti. Podporované stránky "
+"môžu vybrať formát, ktorý počítač dokáže dekódovať v hardvéri."
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device"
+" images have separate validation coverage."
+msgstr ""
+"Aktuálna matrica vývoja skúša ISO x86_64 v BIOS a UEFI a používa "
+"architektúre špecifické testy bootovania a inštalácie pre ostatné ISO. "
+"Obrázky zariadení majú samostatnú pokrytie validácie."
+
+msgid ""
+"The graphical installer guides you through setup from the live session."
+msgstr ""
+"Grafický inštalačný program vás vedie cez nastavenie od živého relácie."
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr ""
+"UFLinux Software, ktorý zobrazuje stránku Discover a kategórie aplikácií"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr "UFLinux Software, ktorý zobrazuje dva príklady aktualizácií aplikácií"
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr "UFLinux Systémová informácie, ktoré zobrazujú prehľad hardvéru"
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux Webový prehliadač"
+
+msgid ""
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux Páry webových prehliadačov Firefox ESR s uBlock Origin a režimom "
+"HTTPS-Only. Hylki sa zaoberá e-mailom, zatiaľ čo Text Editor, Papers a Loupe"
+" pokrývajú text, PDFy a obrázky."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
+" project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux používa Alpine Linux, služby OpenRC a APK pre základný systém. "
+"Projekt publikuje podpísané systémové a aplikačné balíky, pričom grafické "
+"aktualizácie sú dostupné prostredníctvom UFLinux Software."
+
+msgid "Use quick settings"
+msgstr "Použite rýchle nastavenia"

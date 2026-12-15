@@ -12,15 +12,17 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
-msgstr ""
+msgstr "64-bit Arm (ARM64), hala nola Cortex-A53, A55, A72 eta A76."
 
 msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
+"64-bit Intel eta AMD ordenagailuak, hala nola Intel Core 2 Duo, Core "
+"i3/i5/i7/i9, AMD Athlon 64 eta Ryzen."
 
 msgid "A LITTLE GUIDANCE"
-msgstr ""
+msgstr "GIDA BAKARRA"
 
 msgid "A familiar rhythm"
 msgstr ""
@@ -32,68 +34,76 @@ msgid "A focused desktop with the tools you reach for every day."
 msgstr ""
 
 msgid "A good first boot."
-msgstr ""
+msgstr "Lehen abiarazte ona."
 
 msgid "A minimal Alpine Linux desktop"
-msgstr ""
+msgstr "Minimala den Alpine Linux pantaila"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
-"underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
+" underneath."
 msgstr ""
+"Minimala den Alpine Linux pantaila. Gainazaletan ezaguna. Azpikoan "
+"berritzaileki sinplea."
 
 msgid "A small system. Room for your ideas."
-msgstr ""
+msgstr "Sistema txikia. Zure ideiek lekua."
 
 msgid ""
-"A taskbar, an application menu, and window controls that get out of your way."
-" Powered by the Pila Wayland compositor."
+"A taskbar, an application menu, and window controls that get out of your "
+"way. Powered by the Pila Wayland compositor."
 msgstr ""
 
 msgid "All images"
-msgstr ""
+msgstr "Irudi guztiak"
 
 msgid "Another board / I’m not sure"
-msgstr ""
+msgstr "Beste plaka bat / Ziur ez naiz"
 
 msgid "Appearance"
 msgstr "Itxura"
 
 msgid "Architecture help"
-msgstr ""
+msgstr "Arkitektura laguntza"
 
 msgid "Artwork & licenses"
-msgstr ""
+msgstr "Artwork eta lizentziak"
 
 msgid "Artwork and licenses"
-msgstr ""
+msgstr "Artwork eta lizentziak"
 
 msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr ""
+msgstr "Artworkaren atribuzioa eta UFlinux webgunearentzako lizentziak."
 
 msgid "Available now"
 msgstr ""
 
 msgid ""
-"Back up the target drive. Writing an image replaces its contents. Disk images"
-" must be decompressed from Zstandard first. Confirm the exact device and "
-"follow the release guide; Secure Boot signatures are not supplied."
+"Back up the target drive. Writing an image replaces its contents. Disk "
+"images must be decompressed from Zstandard first. Confirm the exact device "
+"and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
+"Target diskoa backupatu. Irudi bat idaztea haren edukia ordezten du. Disko-"
+"irudiek lehenik Zstandard bidez deskonprimatu behar dira. Gailu zehatza "
+"baieztatu eta argitalpen-gida jarraitu; Secure Boot sinadurak ez da ematen."
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
-"compatible firmware. Review the release documentation and verify the checksum"
-" before use."
+"compatible firmware. Review the release documentation and verify the "
+"checksum before use."
 msgstr ""
+"Plakako irudiek gailuaren araberako boot-fitxategiak dituzte. ISO generikoek"
+" firmware bateragarria behar dute. Argitalpen-dokumentazioa berrikusi eta "
+"kontsumitzea baino lehen checksuma egiaztatu."
 
 msgid "Browse all images"
-msgstr ""
+msgstr "Irudien guztia ikusi"
 
 msgid "Browse downloads"
-msgstr ""
+msgstr "Deskargenak ikusi"
 
 msgid "Built in the open."
-msgstr ""
+msgstr "Ezarria da irekita."
 
 msgid ""
 "Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
@@ -101,43 +111,45 @@ msgid ""
 msgstr ""
 
 msgid "Built on shared work."
-msgstr ""
+msgstr "Lankidetzan egindako lanean oinarrituta eraiki da."
 
 msgid "CPU architecture examples"
-msgstr ""
+msgstr "CPU arkitektura-adibideak"
 
 msgid "CREDITS"
-msgstr ""
+msgstr "CREDITS"
 
 msgid "Check firmware requirements first"
-msgstr ""
+msgstr "Lehenik firmware-eskakizunak egiaztatu"
 
 msgid "Check the target architecture."
-msgstr ""
+msgstr "Egiaztatu helburuko arkitektura."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
 "device."
 msgstr ""
+"Aukeratu arretaz. Berrezarri deskargatzea. Jarraitu dokumentazioa zure "
+"gailuarentzat."
 
 msgid "Choose the hardware you will run UFlinux on."
-msgstr ""
+msgstr "Aukeratu UFlinux exekutatuko duzun hardwarea."
 
 msgid "Choose the right image"
-msgstr ""
+msgstr "Aukeratu irudia egokia"
 
 msgid "Choose your image"
-msgstr ""
+msgstr "Aukeratu zure irudia"
 
 msgid "DOWNLOAD UFLINUX"
-msgstr ""
+msgstr "UFLINUX DESKARGATU"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Dark"
 msgstr "Iluna"
 
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
-msgstr ""
+msgstr "Dark Ivy horma-irudiak: hosto ilunek uraren tantaekin"
 
 msgid "Different hardware.<br>Same quiet confidence."
 msgstr ""
@@ -148,10 +160,10 @@ msgid ""
 msgstr ""
 
 msgid "Documentation"
-msgstr ""
+msgstr "Dokumentazioa"
 
 msgid "Download"
-msgstr ""
+msgstr "Deskargatu"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
@@ -160,18 +172,21 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, with"
-" checksum links and an image selection wizard."
+"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"with checksum links and an image selection wizard."
 msgstr ""
+"Deskargatu UFlinux ISOa eta disk-irudiak. Aukeratu arkitekturaren eta "
+"gailuaren arabera, checksum loturak eta irudien hautaketa zerbitzari "
+"batekin."
 
 msgid "Downloads"
-msgstr ""
+msgstr "Deskargak"
 
 msgid "Everything in its place."
 msgstr ""
 
 msgid "Experimental"
-msgstr ""
+msgstr "Esperimentala"
 
 msgid ""
 "Experimental technology preview. Physical hardware and display support are "
@@ -179,110 +194,122 @@ msgid ""
 msgstr ""
 
 msgid "Find my image"
-msgstr ""
+msgstr "Nire irudi bat aurkitu"
 
 msgid "Find the right image, or go straight to the complete list."
-msgstr ""
+msgstr "Irudi egokia aurkitu, edo zuzenean zerrenda osoera jo."
 
 msgid "Find your image"
-msgstr ""
+msgstr "Zure irudi bat aurkitu"
 
 msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A "
-"consistent dark theme ties it all together."
+"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
+" consistent dark theme ties it all together."
 msgstr ""
 
 msgid "GET STARTED"
-msgstr ""
+msgstr "HASIETAN SARTU"
 
 msgid "Generic ISO · compatible firmware required"
-msgstr ""
+msgstr "ISO generiko · firmware bateragarria behar da"
 
 msgid "Get started"
-msgstr ""
+msgstr "Hasi"
 
 msgid "Getting started"
-msgstr ""
+msgstr "Hasiera"
 
 msgid "Hard drives and SSDs"
-msgstr ""
+msgstr "Hard diskak eta SSDak"
 
 msgid "How to check your architecture"
-msgstr ""
+msgstr "Zure arkitekturaa nola egiaztatu"
 
 msgid "How would you like to start?"
-msgstr ""
+msgstr "Nola hasi nahiko zenuke?"
 
 msgid "IMAGE SELECTOR"
-msgstr ""
+msgstr "IRUDI-HAUTAGAILUA"
 
 msgid ""
-"ISO installation and board-image first boot follow different procedures. Read"
-" the documentation for partition requirements, login details, account setup "
-"and updates."
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
 msgstr ""
+"ISO instalazioa eta plaka-irudien lehen abiaraztea prozedura desberdinetan "
+"egiten dira. Dokumentazioa irakurri partizio-eskakizunak, sartzeko "
+"xehetasunak, kontu-ezarpena eta eguneraketak jakin nahi badituzu."
 
 msgid "Install and make it yours"
-msgstr ""
+msgstr "Instalatu eta zurea bihurtu"
 
 msgid "Installed PC, board & VM images"
-msgstr ""
+msgstr "Instalatutako PC, plaka- eta VM irudiak"
 
 msgid "Installed disk · F2FS"
-msgstr ""
+msgstr "Instalatutako diskoa · F2FS"
 
 msgid "Installed disk · XFS"
-msgstr ""
+msgstr "Instalatutako diskoa · XFS"
 
 msgid "Installed virtual disk"
-msgstr ""
+msgstr "Instalatutako disko birtuala"
 
 msgid "I’m not sure"
-msgstr ""
+msgstr "Ziur ez naiz"
 
 msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original circular"
-" badge retained."
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
 msgstr ""
+"Leaf eta stem batetik bat bihurtu, silueta vektorial kontinuan; jatorrizko "
+"sari zirkularra gorde da."
 
 msgid "Less noise.<br>More Linux."
-msgstr ""
+msgstr "Soinu gutxiago.<br>Linux gehiago."
 
 msgid "Live / installer ISOs"
-msgstr ""
+msgstr "ISO live / instalatzaileak"
 
 msgid "Live desktop / installer"
-msgstr ""
+msgstr "Desktop live / instalatzailea"
 
 msgid "Made to feel at home."
-msgstr ""
+msgstr "Etxean bezala sentitzeko egina."
 
 msgid "Main navigation"
-msgstr ""
+msgstr "Navigazio nagusia"
 
 msgid "Match the guest configuration, not the browser"
-msgstr ""
+msgstr "Bisitariaren konfigurazioa egokitu, ez webgunera"
 
 msgid "Most modern PCs and laptops"
-msgstr ""
+msgstr "Gaur egungo ordenagailu pertsonal gehienek eta eramangarriek"
 
 msgid "Not sure where to start?"
-msgstr ""
+msgstr "Ziur ez zaude non hasi?"
 
 msgid "Older releases"
-msgstr ""
+msgstr "Berrikuntza zaharragoak"
 
 msgid ""
 "On Linux, <code>uname -m</code> reports the architecture of the running "
 "kernel. For Arm boards, check the boot firmware and use a board-specific "
 "image when available."
 msgstr ""
+"Linuxean, <code>uname -m</code> abiarazitako kernelaren arkitektura "
+"jakinarazten du. Arm plaketetarako, egiaztatu boot firmwarea eta, "
+"eskuragarri badago, plaka-ezarpen berezi bat erabili."
 
 msgid ""
 "On Linux, run uname -m. On Windows, open Settings → System → About → System "
 "type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
 "enough. If uncertain, check the project hardware guide before downloading."
 msgstr ""
+"Linuxean, exekutatu uname -m. Windowsean, ireki Ezarpen → Sistema → "
+"Informazioa → Sistemaren mota. ARM eta RISC-V plaketek firmware bateragarria"
+" behar dute; CPU bat egokiak ez da nahikoa. Ziur ez bazaude, deskargatu "
+"aurretik proiektuaren hardware gida aztertu."
 
 msgid ""
 "Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
@@ -291,16 +318,16 @@ msgid ""
 msgstr ""
 
 msgid "Original source"
-msgstr ""
+msgstr "Iturri jatorria"
 
 msgid "Other hardware / I’m not sure"
-msgstr ""
+msgstr "Beste hardwarea / Ziur ez naiz"
 
 msgid "Overview"
 msgstr "Aurkezpen orokorra"
 
 msgid "PC or laptop"
-msgstr ""
+msgstr "PC edo eramangarria"
 
 msgid ""
 "PCs, virtual machines, and selected single-board computers. Let us help you "
@@ -308,28 +335,28 @@ msgid ""
 msgstr ""
 
 msgid "Prepare your media"
-msgstr ""
+msgstr "Zure medioak prestatu"
 
 msgid "Read documentation"
-msgstr ""
+msgstr "Irakurri dokumentazioa"
 
 msgid "Read the setup guide"
-msgstr ""
+msgstr "Irakurri setup gida"
 
 msgid "Ready for the everyday"
 msgstr ""
 
 msgid "Recommended image"
-msgstr ""
+msgstr "Irudi gomendatua"
 
 msgid "Release information from GitHub"
-msgstr ""
+msgstr "GitHubetik argitalpenaren informazioa"
 
 msgid "Release notes"
-msgstr ""
+msgstr "Argitalpen-oharrak"
 
 msgid "Report an issue"
-msgstr ""
+msgstr "Arazo bat jakinarazi"
 
 msgid ""
 "Resized and converted to WebP for this site; derivatives retain the same "
@@ -337,83 +364,90 @@ msgid ""
 msgstr ""
 
 msgid "Saved release information"
-msgstr ""
+msgstr "Argitalpenaren informazioa gordeta"
 
 msgid "Select language"
-msgstr ""
+msgstr "Hautatu hizkuntza"
 
 msgid "Simple by design."
 msgstr ""
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "Single-board ordenagailua"
 
 msgid "Skip to content"
-msgstr ""
+msgstr "Ihesi, edukira"
 
 msgid "Small at the core"
 msgstr ""
 
 msgid "Source and attribution"
-msgstr ""
+msgstr "Iturria eta atribuzioa"
 
 msgid "Start again"
-msgstr ""
+msgstr "Berriro hasi"
 
 msgid "Store"
-msgstr ""
+msgstr "Denda"
 
 msgid "THE DESKTOP, RECONSIDERED"
 msgstr ""
 
 msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
+msgstr "Eskerrak proiektuaren eta haren arte-lanaren atzean dauden pertsonei."
 
 msgid "This image matches your selected device and architecture."
 msgstr ""
+"Irudi hau zure hautatutako gailua eta arkitektura bat dagoela egiaztatzen "
+"du."
 
 msgid "UFlinux contributors"
-msgstr ""
+msgstr "UFlinux ekarleak"
 
 msgid "USB drives and SD cards"
-msgstr ""
+msgstr "USB gailuak eta SD txartelak"
 
 msgid "Unavailable in this release"
-msgstr ""
+msgstr "Ez dago erabilgarri honetan argitaratutako bertsioan"
 
 msgid ""
 "Use a live ISO for a compatible computer or an installer VM. Use the "
 "dedicated installed disk image for a listed board or a UEFI VM."
 msgstr ""
+"ISO bizia erabili kompatiboko ordenagailurako edo instalatzaile VM "
+"batentzat. Instalatu den disko-irudi berezia erabili zerrendatutako plaka "
+"baterako edo UEFI VM baterako."
 
 msgid "Verification & installation guide"
-msgstr ""
+msgstr "Berrikuspena eta instalazioaren gida"
 
 msgid "Verify before writing"
-msgstr ""
+msgstr "Idazte aurretik egiaztatu"
 
 msgid ""
 "Verify your UFlinux download and follow the installation instructions for "
 "your device and release."
 msgstr ""
+"UFlinux deskargatua egiaztatu eta zure gailuaren eta bertsioaren instalazio "
+"argibideak jarraitu"
 
 msgid "Virtual machine"
-msgstr ""
+msgstr "Makina birtuala"
 
 msgid "Where will you run it?"
-msgstr ""
+msgstr "Non exekutatuko duzu?"
 
 msgid "Which board do you have?"
-msgstr ""
+msgstr "Zein plaka duzu?"
 
 msgid "Which guest architecture?"
-msgstr ""
+msgstr "Zein arkitektura bisitari?"
 
 msgid "Which processor does it use?"
-msgstr ""
+msgstr "Zein prozesadorea erabiltzen du?"
 
 msgid "YOUR MATCH"
-msgstr ""
+msgstr "ZURE ESKAINTZA"
 
 msgid "YOUR NEXT BOOT"
 msgstr ""
@@ -422,13 +456,692 @@ msgid "Your choice"
 msgstr ""
 
 msgid "Your hardware. Your Linux."
-msgstr ""
+msgstr "Zure hardwarea. Zure Linuxa."
 
 msgid "Your system"
 msgstr ""
 
 msgid "← Back"
-msgstr ""
+msgstr "← Atzera"
 
 msgid "Remote Desktop"
 msgstr "Urruneko mahaigaina"
+
+msgid "1 language"
+msgstr "1 hizkuntza"
+
+msgid "Back to the page"
+msgstr "Itzuli orrira"
+
+msgid "Current language"
+msgstr "Uneko hizkuntza"
+
+msgid "No languages found."
+msgstr "Ez da hizkuntzarik aurkitu."
+
+msgid "Search languages"
+msgstr "Bilatu hizkuntzak"
+
+msgid "{count} languages"
+msgstr "{count} hizkuntza"
+
+
+msgid "A desktop for everyday work"
+msgstr "Eguneroko lanerako pantaila"
+
+msgid "All features"
+msgstr "Ezaugarri guztiak"
+
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC eta APK"
+
+msgid "Read the Files guide"
+msgstr "Irakurri Files gida"
+
+msgid "Read the Remote Desktop guide"
+msgstr "Irakurri Remote Desktop gida"
+
+msgid "Read the Software centre guide"
+msgstr "Irakurri Software centre gida"
+
+msgid "Read the browser guide"
+msgstr "Irakurri browser gida"
+
+msgid "Read the desktop guide"
+msgstr "Irakurri desktop gida"
+
+msgid "Read the installation guide"
+msgstr "Irakurri instalazio gida"
+
+msgid "Read the screen capture guide"
+msgstr "Irakurri screen capture gida"
+
+msgid "Ready for browsing and email"
+msgstr "Presta zaitez behatzeko eta posta elektronikorako"
+
+msgid "Record a walkthrough"
+msgstr "Grabatu bideak azterketa bat"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or"
+" pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr ""
+"Grabatu pantaila edo hautatutako eremua, eta ondoren taskbararen "
+"denboragailua erabili gelditzeko edo eteteko. Ezarpenetan grabatzearen "
+"atzeko zatiak eskuragarri dauden ala ez erakusten da, eta audioa eta "
+"kalitatea aukeratzeko aukera ematen du."
+
+msgid "Browse published packages"
+msgstr "Argitaratutako paketeak ikusi"
+
+msgid "Browse the web Store"
+msgstr "Web Storea ikusi"
+
+msgid ""
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
+msgstr ""
+"Firefox ESR fundazioarekin, uBlock Originrekin eta aurrez konfiguratutako "
+"privatsitate-aukeraketekin ikusi."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Tabak, panelet splitak edo Miller kolumnak erabiliz ikusi. Drive lokaleak "
+"ireki eta Filesetik sare parte batera konektatu."
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Pantaila, leiho edo eremu bat ataz-geruzatik harpa eta lagina grabatu "
+"hardware batean, encoder onartu batekin."
+
+msgid "Change settings from the taskbar"
+msgstr "Ezarpenak taula-lasterketatik aldatu"
+
+msgid "Check recording requirements"
+msgstr "Grabazio-eskakizunak egiaztatu"
+
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
+msgstr ""
+"Esperimentalko irudia. SpacemiT K1ean konsole serieko bat erabiltzeko plana "
+"duzu."
+
+msgid ""
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
+msgstr ""
+"Esperimentalko irudia. Dragon Q6Aren lehenengo abiarazte-kateak oraindik "
+"baliozkotasun fisikoa behar du."
+
+msgid "Explore UFLinux Files"
+msgstr "Ikertu UFLinux fitxak"
+
+msgid "Explore UFLinux Software"
+msgstr "Ikertu UFLinux softwarea"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "Ikertu UFLinux web-braillea"
+
+msgid "Explore UFLinux features"
+msgstr "Ikertu UFLinux ezaugarriak"
+
+msgid "Explore features"
+msgstr "Ezaugarriak ikertu"
+
+msgid "Features"
+msgstr "Ezaugarriak"
+
+msgid "Files puts folders, drives, and search within reach."
+msgstr "Fitxek karpetak, diskoak eta bilaketa eskuragarri jar dezake."
+
+msgid "Find and install an app"
+msgstr "Aplikazio bat aurkitu eta instalatu"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Hasierako menua eta taularen barran finkatutako aplikazioak."
+
+msgid "Start menu and taskbar"
+msgstr "Hasierako menua eta taula"
+
+msgid "Start with fewer distractions"
+msgstr "Distrakzio gutxiagorekin hasi"
+
+msgid "System Information guide"
+msgstr "Sistema-informazioaren gida"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "Sistema-informazioak makinaren egungo ikuspegia erakusten du."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "Screenshot bat atera, ordenagailuaren pantailatik atera gabe"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "Serborean konektatzeko elkarrizketa, helbide- eta sartzeko eremuekin"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "Fitxategien testuinguruko menua, hautatutako karpetarako ekintzekin"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr ""
+"Sarearen menua konexio-kontrolak eta Ezarpenetarako atzera-eskailera "
+"erakusten ditu."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "Pila tiling aukeratzailea, leiho-posizio batekin gorrituta"
+
+msgid "Release downloads"
+msgstr "Deskargaak argitaratzea"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "Remote Desktop konfigurazioa UFLinux Ezarpenetan"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr ""
+"Remote Desktop desaktibatuta dago instalazio berrian eta Ezarpenetan "
+"aktibatu daiteke."
+
+msgid "Review the configuration"
+msgstr "Konfigurazioa berrikusi"
+
+msgid "Screenshots and screen recording"
+msgstr "Saretakak eta pantaila-erregistroak"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"Startetik bilatu, erabiltzen dituzun aplikazioak markatu jarri, eta zeregin-"
+"barraren botoiaren gainean sakatu zure leihoak aurrebista egiteko. Orduak "
+"kalendaria eta jakinarazpen-zentroa irekitzen ditu."
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"Ikusi UFLinux Alpine Linux-en oinarrituta nola eraikitzen den, softwarea "
+"kudeatzen duen eta memoria- eta potentzia-ezarpenak zure makinara egokitzen "
+"dituen."
+
+msgid "See supported devices"
+msgstr "Ikusi babestutako gailuak"
+
+msgid "Keep source and destination side by side"
+msgstr "Iturria eta helburua albo batera mantendu"
+
+msgid "Keep two windows in view"
+msgstr "Bi leiho ikusgai mantendu"
+
+msgid "Learn about browser extensions"
+msgstr "Behatzaile-aurkezpenak ezagutu"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
+"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"PCetarako, UEFI makina birtualetarako eta Raspberry Pi 3–5etarako aurrez "
+"eginak diren irudiak deskargenetan bilatu. Dragon Q6A-klaseko eta SpacemiT "
+"K1 plaka-irudiak esperimentalekotzat hartzen dira. Zure irteerarako gailu-"
+"gida eta eskuragarri dauden baliabideak egiaztatu."
+
+msgid "Check versions and download sizes"
+msgstr "Egiaztatu bertsioak eta deskargatze-tamainak"
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Aukeratu Overlayean Screen, Window edo Area. Atzerapen bat ezarri, lehenik "
+"menu bat ireki behar baduzu. Tresna karpeta batera gorde dezake eta irudi-"
+"screenshota clipboardera kopiatu."
+
+msgid "Choose a source on the app page"
+msgstr "Aukeratu iturria aplikazioaren orrian"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"Aukeratu irudia PCarentzako, makina birtualarentzako edo zerrendatutako "
+"plaketako batentzako."
+
+msgid "Choose screenshot options"
+msgstr "Aukeratu irudi-screenshotaren aukerak"
+
+msgid "Choose who can connect"
+msgstr "Aukeratu zein pertsonek konekta dezaketen"
+
+msgid "Choose your hardware to see available images."
+msgstr "Aukeratu zure hardwarea, eskuragarri dauden irudiak ikusteko."
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"Ikusi UFLinux desktopa, aplikazioak, pantaila-zutitzea, Remote Desktop, "
+"hardware aukerak eta Alpine Linux fundazioa."
+
+msgid "See the desktop"
+msgstr "Ikusi desktopa"
+
+msgid "See what the machine is doing"
+msgstr "Ikusi makina zer egiten ari den"
+
+msgid "See where an app comes from"
+msgstr "Ikusi aplikazio bat nondik datorren"
+
+msgid "Select the server type before entering the address."
+msgstr "Hautatu zerbitzari mota helbidea sartu aurretik."
+
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
+" gaps between windows."
+msgstr ""
+"Leiho bat diseinu batera itsatsi, pantailaren goialdera eraman edo Super+Z "
+"sakatuz. Aukeratu aurrez ezarritako diseinua edo zure diseinu propioa sortu,"
+" eta ondoren doitzi leihoen arteko tarteak."
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"Softwareak elkarrizketan duen azken katalogoa erreserbatzen du, hainbat "
+"iturritatik deskargatu duena. Repositorio bat berritu ezin badu, oraindik "
+"ere haren cacheko zerrendak irakurtu eta berritze egoera ikus dezakezu."
+
+msgid "Start a private session"
+msgstr "Hasi sesio pribatua"
+
+msgid "PCs, virtual machines, and boards"
+msgstr "PCak, makinak birtualak eta plakak"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without"
+" losing sight of its parent."
+msgstr ""
+"Bi tabak F3 batekin parekatu fotoak ordenatzeko, deskargak mugitzeko edo "
+"fitxategiak leiho bakarreko disko batera kopiatzeko. Miller kolumnak erabili"
+" folder hierarkia bat jarraitzeko, haren aitaren ikuspegia galdu gabe."
+
+msgid "Pick a prebuilt image"
+msgstr "Aurrez eraikitako irudi bat aukeratu"
+
+msgid "Pila previews the window position before you drop it."
+msgstr ""
+"Pila fitxategiaren posizioa leihoa erortu aurretik aurrebista egiten du."
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Fitxategi hautatua Space batekin aurrebista egin, maiz bisitatzen dituzun "
+"folderrak bookmarketan sartu eta fitxategi banaka estelatu. ZIP, TAR eta 7z "
+"arkuak folder gisa irakurri eta Filesetatik ateratu."
+
+msgid "Preview and organize files"
+msgstr "Fitxategiak aurrebista egin eta antolatu"
+
+msgid "Preview files and work inside archives"
+msgstr "Fitxategiak aurrebista egin eta arkuetan lan egin"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Print Screen kapturaren gainazala irekitzen du."
+
+msgid "Read about memory compression"
+msgstr "Irakurri memoria konpresioari buruz"
+
+msgid "Read about updates and packages"
+msgstr "Irakurri eguneraketek eta paketeekin zer ikus"
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"Ezarpenetan, hautatu zein erabiltzaileek edo taldeek sar daitezen. Sesio-"
+"mugak ezarri, web-braillekia piztu edo itzali, eta zure ezarpenerako codecak"
+" hautatu."
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"Instalatutako sistemek RAM erabilgarriaren arabera konprimitutako swap "
+"erabiltzen dute. Babestutako makinek potentzia-profilak eskaintzen dituzte "
+"funtzionamendu isilagoa, erabilera orekatua edo errendimendua lortzeko."
+
+msgid "Find and preview open apps"
+msgstr "Aurkitu eta aurrebista egin irekitutako aplikazioak"
+
+msgid ""
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
+msgstr ""
+"Aurkitzeko aplikazioak eta fitxategiak taularen barruan, leihoak alboz "
+"antolatu, eta Wi-Fi edo soinuraino joa, zure lana utzi gabe."
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr ""
+"Aurkitzeko aplikazioak, leihoak kudeatzeko, eta eguneroko ezarpenak "
+"aldatzeko Pila Wayland ordenagailu pantailako ezagutzen duzun taulatik."
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr ""
+"Aurkitzeko aplikazioak, APK bat edo Flatpak iturri bat hautatzeko, "
+"eskuragarria bada, eta eguneratu aurretik zer aldatuko den ikusteko."
+
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
+msgstr ""
+"Prozesadorearen, grafikoen eta biltegiratzearen xehetasunak System "
+"Informationean aurkitu. Mission Center erabiliz ikusi zein aplikaziok CPUa "
+"edo memoria erabiltzen duten denbora errealean."
+
+msgid "Get to know your computer"
+msgstr "Zure ordenagailua ezagutu"
+
+msgid "Apps and software"
+msgstr "Aplikazioak eta softwarea"
+
+msgid "Architecture and boot coverage"
+msgstr "Arkitektura eta boot-ko kudeaketa"
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"ISO bateragarri bat bootatu, diskoa aukeratu aurretik desktopa probatzeko. "
+"Instalatzaileak hizkuntza, teklatua, kontua eta opzionalki software-taldeak "
+"ezar ditzakezula ahalbidetzen du aldaketak berrikusi aurretik."
+
+msgid "Browse and find files"
+msgstr "Ikusi eta fitxategiak aurkitu"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Cachean gorde diren zerrendak ikusi, iturria offline dagoenean"
+
+msgid "Compare device images"
+msgstr "Gailu-irudiak alderatu"
+
+msgid "Connect drives and shares"
+msgstr "Driveak eta partaidetzak konektatu"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"SMB, NFS, SFTP, WebDAV edo FTP partaidetetara konektatu, eta sare-bideko "
+"ikuspegitik berriro konektatu. USB driveak eskuinaldeko panelan agertzen "
+"dira desmontatzeko eta ateratzeko kontrolak dituzten bitartean."
+
+msgid "Connect to a session"
+msgstr "Sesiorera konektatu"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Zure UFLinux makinara RDP client edo webbaseratiko batekin konektatu. "
+"Saioarekin sartutako erabiltzaile bakoitzak desktop-sesioko pribatua lortzen"
+" du."
+
+msgid ""
+"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
+msgstr ""
+"UFlinux deskubratu, Alpine Linux desktop minimoa. Irudiak deskargatu "
+"PCetarako, makina birtualetarako eta hautatutako plaketarako."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"UFLinux Softwarean deskubratu. Katalogoaren eskuragarritasuna zure "
+"iturrietan eta arkitekturan oinarritzen da."
+
+msgid ""
+"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
+msgstr ""
+"ISOetarako SHA256SUMS deskargatu, edo disko-irudietarako .sha256 sidecarra, "
+"berdin-berdina argitan. Deskargaren atalera joan eta haren GitHub "
+"artefaktuaren atestazioa egiaztatu."
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"Ireki Network, Bluetooth, Soinua edo Energia paneletik. Antolatu monitorrak "
+"eta doitu haien eskalak Ezarpenetan. Itxurak iluneko eta argiaren estiloak "
+"kontrolatzen ditu eta atzeko planoko bat aukeratzeko aukera ematen du."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Ireki Sistema Informazioa prozesadorea, grafika, biltegiratzea eta sistema "
+"eragilea ikusteko. Mission Centerek baliabideen erabilera aktiboa eta "
+"exekutatzen ari diren prozesuak erakusten ditu."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context"
+" menu."
+msgstr ""
+"Ireki karpeta beste tabretan, beste panelean edo terminal bat haren menu "
+"kontekstuan."
+
+msgid "Open a shared folder from Files"
+msgstr "Ireki partekatutako karpeta Filesetik"
+
+msgid "Organize files in one window"
+msgstr "Antolatu fitxategiak leiho bakar batean"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop"
+" apps."
+msgstr ""
+"Antolatu fitxategiak, instalatu eta eguneratu softwarea, eta esploratu "
+"UFLinux ordenagailuaren aplikazioak."
+
+msgid "Manage memory and power"
+msgstr "Memoria eta potentzia kudeatu"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr ""
+"Egungo eta eskuragarri dauden bertsioak, bai eta deskargatze-tamainak ere, "
+"kudeatu."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"Instalatutako softwarea eta eskuragarri dauden eguneraketak kudeatu. "
+"Berrikusi bertsioak eta tamainak, eguneratu modu independentean edo batera, "
+"eta jarraitu aurrerapena Tasketan."
+
+msgid "Manage updates"
+msgstr "Eguneraketak kudeatu"
+
+msgid "Match video formats to your hardware"
+msgstr "Bideo-formatuak zure hardwarearekin bat etorri"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager"
+" with split views, previews, and archive tools."
+msgstr ""
+"Koadernatzaile batean, ikuspegi banatuak, aurrebistaak eta artxibatze-"
+"tresnak dituena, tokiko karpeten, USB gailuen eta sareko partekatzeen artean"
+" mugitu."
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"App bereko eskaintzak orrialde bakarrean elkarrekin ager daitezke. Ikusi "
+"hargailua edo Flatpak urruna, hautatu nahi duzun eskaintza, eta gorde iturri"
+" hobetsia app horretarako."
+
+msgid "Window tiling and displays"
+msgstr "Leihoen apainketa eta pantailak"
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin barne hartuta. HTTPS-Beste modu bakarra lehenik konexio "
+"segurua probatzen du eta HTTP soilik babesten duen webgune bat irekitzea "
+"baino lehen zuri eskatzen dio."
+
+msgid "The system underneath"
+msgstr "Azpiko sistema"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr ""
+"Horma-irudia ere UFLinux pantaila-argazketetan agertzen da. Horma-irudietako"
+" eratorriek berdinako lizentzia dutenak dira."
+
+msgid "This release has no image for your selection."
+msgstr "Argitalpen honek ez du zure hautagaiarentzako irudirik."
+
+msgid "Try UFLinux"
+msgstr "Probatu UFLinux"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr ""
+"Probatu pantaila bizia, instalatu PC batean, edo hasi makina birtualerako "
+"edo zerrendatutako plaka baterako aurrez egina duen irudi batekin."
+
+msgid "Try the live desktop on a PC"
+msgstr "Probatu pantaila bizia PC batean"
+
+msgid "UFLinux Files"
+msgstr "UFLinux Fitxak"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr ""
+"UFLinux Fitxak, Home karpeta, eskuinaldeko zutabea eta ikusteko kontrolak "
+"dituztenak"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux Pantaila-argazki gainazala, pantaila-, leiho- eta eremu-kontrolak "
+"dituena"
+
+msgid "UFLinux Software"
+msgstr "UFLinux Softwarea"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into"
+" one catalog. Select an available source on an app page and check for "
+"updates under Manage."
+msgstr ""
+"UFLinux Softwareak konfiguratutako APK biltegiratze-eremuak eta Flatpak "
+"urruneko terminalak katalogo bakarrean biltzen ditu. Aplikazio-orrian "
+"eskuragarri dagoen iturria hautatu eta eguneraketak egiaztatu Manage "
+"atalean."
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use"
+" a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"Remote Desktop zerbitzua erabiltzaile bakoitzarentzat bereizitako Pila sesio"
+" bat abiarazten du. RDP client natiboa edo aukerako webgune clienta erabil "
+"dezakezu beste gailu batetik irekitzeko."
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "UFLinux ordenagailuaren hasierako menua eta zeregin-barra"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "UFLinux Web-brauzlea, bere lehenetsitako itzalkorrean"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr ""
+"UFLinux Web-brauzleak barra-barra trinkoa eta tabak horizontalekoak "
+"erabiltzen ditu."
+
+msgid "The UFLinux desktop"
+msgstr "UFLinux ordenagailua"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "UFLinux instalatzaile grafikoaren onarpen pantaila"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "UFLinux zeregin-barra, sare-menua irekita"
+
+msgid ""
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine"
+" can decode in hardware."
+msgstr ""
+"Kodetzaile-filtroak webguneetara iragartzen diren bideo-formatuak mugatzen "
+"ditu eskuragarri dagoen hardware-dekodagailuaren arabera. Babestutako "
+"webguneek formatua aukera dezakete makina hardware bidez dekod dezakeena."
+
+msgid ""
+"The graphical installer guides you through setup from the live session."
+msgstr ""
+"Instalatzaile grafikoak zuzenketa-prozesuan gidatuko zaitu live sesiotik "
+"hasita."
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr ""
+"UFLinux Discover orria eta aplikazio-kategorietakoa erakusten duen softwarea"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr "UFLinux bi adibide aplikazio-updateak erakusten dituen softwarea"
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr "UFLinux Hardware-berrikuspena erakusten duen sistema-informazioa"
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux Web Browsera"
+
+msgid ""
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux Web Browserrak Firefox ESR-a uBlock Originarekin eta HTTPS-Only "
+"modrarekin konbinatzen ditu. Hylkiek posta elektronikoa kudeatzen du, Text "
+"Editor, Papers eta Loupeek, berriz, testua, PDFak eta irudiak hartzen "
+"dituzte."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
+" project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux Alpine Linux, OpenRC zerbitzuak eta APK erabiltzen ditu oinarrizko "
+"sistemaarentzat. Proiektuak sinatu diren sistema- eta aplikazio-paketeak "
+"argitaratzen ditu, eta grafiko-updateak UFLinux Softwarearen bidez "
+"eskuragarri daude."
+
+msgid "Use quick settings"
+msgstr "Ezarpen azkarrak erabili"

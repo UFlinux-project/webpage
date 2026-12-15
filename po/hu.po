@@ -12,15 +12,17 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
-msgstr ""
+msgstr "64 bites Arm (ARM64), például Cortex-A53, A55, A72 és A76."
 
 msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
+"64 bites Intel- és AMD-pc-k, például Intel Core 2 Duo, Core i3/i5/i7/i9, AMD"
+" Athlon 64 és Ryzen."
 
 msgid "A LITTLE GUIDANCE"
-msgstr ""
+msgstr "EGY KIS VÉGRENDELÉS"
 
 msgid "A familiar rhythm"
 msgstr ""
@@ -32,68 +34,78 @@ msgid "A focused desktop with the tools you reach for every day."
 msgstr ""
 
 msgid "A good first boot."
-msgstr ""
+msgstr "Jó első indítás."
 
 msgid "A minimal Alpine Linux desktop"
-msgstr ""
+msgstr "Minimalista Alpine Linux-asztal"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
-"underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
+" underneath."
 msgstr ""
+"Minimalista Alpine Linux-asztal. Felületén ismerős. Alattal számomra "
+"frissítően egyszerű."
 
 msgid "A small system. Room for your ideas."
-msgstr ""
+msgstr "Kis rendszer. Szabad hely a gondolataidhoz."
 
 msgid ""
-"A taskbar, an application menu, and window controls that get out of your way."
-" Powered by the Pila Wayland compositor."
+"A taskbar, an application menu, and window controls that get out of your "
+"way. Powered by the Pila Wayland compositor."
 msgstr ""
 
 msgid "All images"
-msgstr ""
+msgstr "Minden kép"
 
 msgid "Another board / I’m not sure"
-msgstr ""
+msgstr "Egy másik alaplap / Nem vagyok biztos"
 
 msgid "Appearance"
 msgstr "Megjelenés"
 
 msgid "Architecture help"
-msgstr ""
+msgstr "Architektúra-támogatás"
 
 msgid "Artwork & licenses"
-msgstr ""
+msgstr "Művészeti alkotások és licencek"
 
 msgid "Artwork and licenses"
-msgstr ""
+msgstr "Művészeti alkotások és licencek"
 
 msgid "Artwork attribution and licenses for the UFlinux website."
 msgstr ""
+"A művészeti alkotások attribúciója és licencjei a UFlinux weboldal számára."
 
 msgid "Available now"
 msgstr ""
 
 msgid ""
-"Back up the target drive. Writing an image replaces its contents. Disk images"
-" must be decompressed from Zstandard first. Confirm the exact device and "
-"follow the release guide; Secure Boot signatures are not supplied."
+"Back up the target drive. Writing an image replaces its contents. Disk "
+"images must be decompressed from Zstandard first. Confirm the exact device "
+"and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
+"Mentse a céllemezről. Az kép létrehozása felváltja annak tartalmát. A "
+"lemezképeknek először Zstandardból kell dekompressálódnia. Ellenőrizze a "
+"pontos eszközt, és kövesse a kiadási útmutatót; Secure Boot-signaturák nem "
+"vannak biztosítva."
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
-"compatible firmware. Review the release documentation and verify the checksum"
-" before use."
+"compatible firmware. Review the release documentation and verify the "
+"checksum before use."
 msgstr ""
+"A bővítőlemezek tartalmaznak eszközspecifikus indítófájlokat. Általános "
+"ISO-k kompatibilis firmware-t igényelnek. Ellenőrizze a kiadási "
+"dokumentációt, és ellenőrizze a checksum-et használat előtt."
 
 msgid "Browse all images"
-msgstr ""
+msgstr "Keresd meg minden képet"
 
 msgid "Browse downloads"
-msgstr ""
+msgstr "Keresd letöltéseket"
 
 msgid "Built in the open."
-msgstr ""
+msgstr "Beépítve az openban."
 
 msgid ""
 "Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
@@ -101,43 +113,44 @@ msgid ""
 msgstr ""
 
 msgid "Built on shared work."
-msgstr ""
+msgstr "Fejlesztve közös munkára."
 
 msgid "CPU architecture examples"
-msgstr ""
+msgstr "CPU-archetikai példák"
 
 msgid "CREDITS"
-msgstr ""
+msgstr "CREDITS"
 
 msgid "Check firmware requirements first"
-msgstr ""
+msgstr "Ellenőrizd először a firmware követelményeit"
 
 msgid "Check the target architecture."
-msgstr ""
+msgstr "Ellenőrizze a célarchitektúrát."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
 "device."
 msgstr ""
+"Válassza óvatosan. Ellenőrizze letöltését. Kövesse a eszköz dokumentációját."
 
 msgid "Choose the hardware you will run UFlinux on."
-msgstr ""
+msgstr "Válassza ki azt a hardvert, amelyen futtatja a UFlinux-ot."
 
 msgid "Choose the right image"
-msgstr ""
+msgstr "Válassza ki a megfelelő képet"
 
 msgid "Choose your image"
-msgstr ""
+msgstr "Válassza ki a képét"
 
 msgid "DOWNLOAD UFLINUX"
-msgstr ""
+msgstr "LETÖLTÉS UFLINUX"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Dark"
 msgstr "Sötét"
 
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
-msgstr ""
+msgstr "Dark Ivy papírkép: sötét levelek vízcseppekkel"
 
 msgid "Different hardware.<br>Same quiet confidence."
 msgstr ""
@@ -148,10 +161,10 @@ msgid ""
 msgstr ""
 
 msgid "Documentation"
-msgstr ""
+msgstr "Dokumentáció"
 
 msgid "Download"
-msgstr ""
+msgstr "Letöltés"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
@@ -160,18 +173,20 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, with"
-" checksum links and an image selection wizard."
+"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"with checksum links and an image selection wizard."
 msgstr ""
+"Töltse le UFlinux az ISO- és lemezképeket. Válasszon architektúra és eszköz "
+"szerint, checksum-hivatkozásokkal és kép-választó varázslóval."
 
 msgid "Downloads"
-msgstr ""
+msgstr "Letöltések"
 
 msgid "Everything in its place."
 msgstr ""
 
 msgid "Experimental"
-msgstr ""
+msgstr "Kísérleti"
 
 msgid ""
 "Experimental technology preview. Physical hardware and display support are "
@@ -179,110 +194,122 @@ msgid ""
 msgstr ""
 
 msgid "Find my image"
-msgstr ""
+msgstr "Keresd a képet"
 
 msgid "Find the right image, or go straight to the complete list."
-msgstr ""
+msgstr "Keresd a megfelelő képet, vagy közvetlenül a teljes listához menve."
 
 msgid "Find your image"
-msgstr ""
+msgstr "Keresd a képedet"
 
 msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A "
-"consistent dark theme ties it all together."
+"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
+" consistent dark theme ties it all together."
 msgstr ""
 
 msgid "GET STARTED"
-msgstr ""
+msgstr "KEZDELJ EL"
 
 msgid "Generic ISO · compatible firmware required"
-msgstr ""
+msgstr "Genériás ISO · kompatibilis firmware szükséges"
 
 msgid "Get started"
-msgstr ""
+msgstr "Kezdd el"
 
 msgid "Getting started"
-msgstr ""
+msgstr "Kezdetek"
 
 msgid "Hard drives and SSDs"
-msgstr ""
+msgstr "Hardverek és SSD-k"
 
 msgid "How to check your architecture"
-msgstr ""
+msgstr "Hogyan ellenőrizd architektúrádat"
 
 msgid "How would you like to start?"
-msgstr ""
+msgstr "Hogyan szeretnéd kezdeni?"
 
 msgid "IMAGE SELECTOR"
-msgstr ""
+msgstr "KÉPIZÁR"
 
 msgid ""
-"ISO installation and board-image first boot follow different procedures. Read"
-" the documentation for partition requirements, login details, account setup "
-"and updates."
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
 msgstr ""
+"Az ISO-feltelepítés és a board-image első bekapcsolása különböző eljárásokat"
+" követ. Olvass meg a dokumentációt a partíciókövetelményekről, "
+"bejelentkezési adatokról, fiókbeállításokról és frissítésekről."
 
 msgid "Install and make it yours"
-msgstr ""
+msgstr "Telepítsd és adj magadnak"
 
 msgid "Installed PC, board & VM images"
-msgstr ""
+msgstr "Telepített PC, board- és VM-képek"
 
 msgid "Installed disk · F2FS"
-msgstr ""
+msgstr "Telepített lemez · F2FS"
 
 msgid "Installed disk · XFS"
-msgstr ""
+msgstr "Telepített lemez · XFS"
 
 msgid "Installed virtual disk"
-msgstr ""
+msgstr "Telepített virtuális lemez"
 
 msgid "I’m not sure"
-msgstr ""
+msgstr "Nem vagyok biztos"
 
 msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original circular"
-" badge retained."
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
 msgstr ""
+"A levély és a törzs egyesítve egy folyamatos vektor-szimmetriába; az eredeti"
+" körívjel megmaradt."
 
 msgid "Less noise.<br>More Linux."
-msgstr ""
+msgstr "Kevesebb zaj.<br>Több Linux."
 
 msgid "Live / installer ISOs"
-msgstr ""
+msgstr "Live / telepítő ISO-k"
 
 msgid "Live desktop / installer"
-msgstr ""
+msgstr "Live asztal / telepítő"
 
 msgid "Made to feel at home."
-msgstr ""
+msgstr "Így érzed, mintha otthon lennél."
 
 msgid "Main navigation"
-msgstr ""
+msgstr "Fő navigáció"
 
 msgid "Match the guest configuration, not the browser"
-msgstr ""
+msgstr "A vendégkonfigurációt illessze össze, nem a böngészőt"
 
 msgid "Most modern PCs and laptops"
-msgstr ""
+msgstr "A legtöbb modern PC és laptop"
 
 msgid "Not sure where to start?"
-msgstr ""
+msgstr "Nem biztos, hogy hol kezdje?"
 
 msgid "Older releases"
-msgstr ""
+msgstr "Idősebb kiadások"
 
 msgid ""
 "On Linux, <code>uname -m</code> reports the architecture of the running "
 "kernel. For Arm boards, check the boot firmware and use a board-specific "
 "image when available."
 msgstr ""
+"Linuxon a <code>uname -m</code> kimenete jelzi a futó kernel "
+"architektúráját. Az Arm-keretek esetében ellenőrizze a bekapcsolási "
+"firmwaret, és használja a keretre specifikus képet, ha elérhető."
 
 msgid ""
 "On Linux, run uname -m. On Windows, open Settings → System → About → System "
 "type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
 "enough. If uncertain, check the project hardware guide before downloading."
 msgstr ""
+"Linuxon futtasd le uname -m-t. Windowson nyisd meg Beállítások → Szoftver → "
+"További információ → Szoftver típusa. ARM- és RISC-V-keretek kompatibilis "
+"firmwaret igényelnek; egy illeszkedő CPU nem elég. Ha kérdőjeleid vannak, "
+"letöltés előtt ellenőrizd a projekt hardver útmutatóját."
 
 msgid ""
 "Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
@@ -291,17 +318,17 @@ msgid ""
 msgstr ""
 
 msgid "Original source"
-msgstr ""
+msgstr "Eredeti forrás"
 
 msgid "Other hardware / I’m not sure"
-msgstr ""
+msgstr "Egyéb hardver / Nem vagyok biztos"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Overview"
 msgstr "Áttekintés"
 
 msgid "PC or laptop"
-msgstr ""
+msgstr "PC vagy laptop"
 
 msgid ""
 "PCs, virtual machines, and selected single-board computers. Let us help you "
@@ -309,28 +336,28 @@ msgid ""
 msgstr ""
 
 msgid "Prepare your media"
-msgstr ""
+msgstr "Készítsd el a médiumodat"
 
 msgid "Read documentation"
-msgstr ""
+msgstr "Olvass dokumentációt"
 
 msgid "Read the setup guide"
-msgstr ""
+msgstr "Olvassa el a beállítások útmutatóját"
 
 msgid "Ready for the everyday"
 msgstr ""
 
 msgid "Recommended image"
-msgstr ""
+msgstr "Javasolt kép"
 
 msgid "Release information from GitHub"
-msgstr ""
+msgstr "Kiadási információk a GitHub-ról"
 
 msgid "Release notes"
-msgstr ""
+msgstr "Kiadási megjegyzések"
 
 msgid "Report an issue"
-msgstr ""
+msgstr "Jelentettünk problémát"
 
 msgid ""
 "Resized and converted to WebP for this site; derivatives retain the same "
@@ -338,10 +365,10 @@ msgid ""
 msgstr ""
 
 msgid "Saved release information"
-msgstr ""
+msgstr "Mentett kiadási információk"
 
 msgid "Select language"
-msgstr ""
+msgstr "Válaszd ki a nyelvet"
 
 msgid "Simple by design."
 msgstr ""
@@ -350,71 +377,76 @@ msgid "Single-board computer"
 msgstr "Egyetlen áramköri lapon elhelyezett számítógép"
 
 msgid "Skip to content"
-msgstr ""
+msgstr "Térj a tartalomra"
 
 msgid "Small at the core"
 msgstr ""
 
 msgid "Source and attribution"
-msgstr ""
+msgstr "Forrás és elismerés"
 
 msgid "Start again"
-msgstr ""
+msgstr "Indíts újra"
 
 msgid "Store"
-msgstr ""
+msgstr "Áruház"
 
 msgid "THE DESKTOP, RECONSIDERED"
 msgstr ""
 
 msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
+msgstr "Köszönet a projekt és annak grafikai munkája mögötti embereknek."
 
 msgid "This image matches your selected device and architecture."
-msgstr ""
+msgstr "Ez az kép megfelel a választott eszköz és architektúrádnak."
 
 msgid "UFlinux contributors"
-msgstr ""
+msgstr "UFlinux hozzájárulók"
 
 msgid "USB drives and SD cards"
-msgstr ""
+msgstr "USB-meghajtók és SD-kártyák"
 
 msgid "Unavailable in this release"
-msgstr ""
+msgstr "Nem elérhető e kiadásban"
 
 msgid ""
 "Use a live ISO for a compatible computer or an installer VM. Use the "
 "dedicated installed disk image for a listed board or a UEFI VM."
 msgstr ""
+"Kompatibilis számítógéphez vagy telepítő VM-hez használjon élő ISO-t. A "
+"felsorolt vezérlőhöz vagy a UEFI VM-hez használja a külön készült telepített"
+" diszkíveket."
 
 msgid "Verification & installation guide"
-msgstr ""
+msgstr "Ellenőrzési és telepítési útmutató"
 
 msgid "Verify before writing"
-msgstr ""
+msgstr "Ellenőrizze előtt írás"
 
 msgid ""
 "Verify your UFlinux download and follow the installation instructions for "
 "your device and release."
 msgstr ""
+"Ellenőrizze a UFlinux letöltését, és kövesse a telepítési utasításokat a "
+"saját eszközéhez és kiadásához."
 
 msgid "Virtual machine"
-msgstr ""
+msgstr "Virtuális gép"
 
 msgid "Where will you run it?"
-msgstr ""
+msgstr "Hol futtatod?"
 
 msgid "Which board do you have?"
-msgstr ""
+msgstr "Melyik boardot használod?"
 
 msgid "Which guest architecture?"
-msgstr ""
+msgstr "Mely guest architektúra?"
 
 msgid "Which processor does it use?"
-msgstr ""
+msgstr "Mely processzort használ?"
 
 msgid "YOUR MATCH"
-msgstr ""
+msgstr "A TE VÁLASZ"
 
 msgid "YOUR NEXT BOOT"
 msgstr ""
@@ -423,13 +455,701 @@ msgid "Your choice"
 msgstr ""
 
 msgid "Your hardware. Your Linux."
-msgstr ""
+msgstr "A te hardver. A te Linux."
 
 msgid "Your system"
 msgstr ""
 
 msgid "← Back"
-msgstr ""
+msgstr "← Vissza"
 
 msgid "Remote Desktop"
 msgstr "Távoli asztal"
+
+msgid "1 language"
+msgstr "1 nyelv"
+
+msgid "Back to the page"
+msgstr "Vissza az oldalra"
+
+msgid "Current language"
+msgstr "Jelenlegi nyelv"
+
+msgid "No languages found."
+msgstr "Nem található nyelv."
+
+msgid "Search languages"
+msgstr "Nyelvek keresése"
+
+msgid "{count} languages"
+msgstr "{count} nyelv"
+
+
+msgid "Features"
+msgstr "Főbb jellemzők"
+
+
+msgid "A desktop for everyday work"
+msgstr "Egy asztali rendszer mindennapi munkához"
+
+msgid "All features"
+msgstr "Minden funkció"
+
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC és APK"
+
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
+msgstr "Kísérleti kép. Tervezz egy soros konzol használatát a SpacemiT K1-on."
+
+msgid ""
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
+msgstr ""
+"Kísérleti kép. A jelenlegi Dragon Q6A indítási lánc továbbra is fizikai "
+"validálást igényel."
+
+msgid "Explore features"
+msgstr "Futtasd fel a funkciókat"
+
+msgid "Files puts folders, drives, and search within reach."
+msgstr ""
+"A Files lehetőséget biztosít mappák, meghajtók és keresés elérhetőségére."
+
+msgid "Find and install an app"
+msgstr "Keresd meg és telepítsd egy alkalmazást"
+
+msgid "Find and preview open apps"
+msgstr "Keresd meg és próbantudd meg az aktív alkalmazásokat"
+
+msgid "Browse published packages"
+msgstr "Keresd megjelent paketeket"
+
+msgid "Browse the web Store"
+msgstr "Keresd az webboltot"
+
+msgid ""
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
+msgstr ""
+"Keresd Firefox ESR alapokkal, uBlock Origin-nal és kiépített privát "
+"szabályokkal."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Keresd tabokkal, osztott panelekkel vagy Miller sorokkal. Nyisd meg helyi "
+"meghajtókat, és csatlakozz a Files-ből származó hálózati közös területre."
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Vésted a képernyőt, ablakot vagy területet a asztalról, és videófelvételt "
+"rögzítsz hardveren támogatott encoderrel."
+
+msgid "Change settings from the taskbar"
+msgstr "Változtasd a beállításokat a munkacsípon"
+
+msgid "Check recording requirements"
+msgstr "Ellenőrizd a felvételhez szükséges feltételeket"
+
+msgid "Read the Files guide"
+msgstr "Olvassa el a Files útmutatót"
+
+msgid "Read the Remote Desktop guide"
+msgstr "Olvassa el a Remote Desktop útmutatót"
+
+msgid "Read the Software centre guide"
+msgstr "Olvassa el a Software centre útmutatót"
+
+msgid "Read the browser guide"
+msgstr "Olvassa el a böngésző útmutatót"
+
+msgid "Read the desktop guide"
+msgstr "Olvassa el a asztali számítógép útmutatót"
+
+msgid "Read the installation guide"
+msgstr "Olvassa el az installációs útmutatót"
+
+msgid "Read the screen capture guide"
+msgstr "Olvassa el a képernyőfelvétel útmutatót"
+
+msgid "Ready for browsing and email"
+msgstr "Kész a böngészésre és e-mail küldésre"
+
+msgid "Record a walkthrough"
+msgstr "Rögzítse az útmutatót"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or"
+" pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr ""
+"Rögzítse a megjelenítést vagy egy kiválasztott területet, majd használja a "
+"feladatkeret időzítőjét a leállításra vagy leállításra. A beállítások "
+"megjelenítik, hogy elérhető-e a rögzítési backend, és lehetőséget adnak hang"
+" és minőség kiválasztására."
+
+msgid "Keep source and destination side by side"
+msgstr "Tartsd a forrási és céloldalt szemben egymás mellett"
+
+msgid "Keep two windows in view"
+msgstr "Tartsd két ablakot láthatóan"
+
+msgid "Learn about browser extensions"
+msgstr "Tudj meg a böngészőkiterjesztésekről"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
+"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"Keressen előre készített képeket PC-khez, UEFI virtuális gépekhez és a "
+"Raspberry Pi 3–5-hez a kiadás letöltéseiben. A Dragon Q6A-kategóriás és a "
+"SpacemiT K1-os vezetéklabképletek kísérleti jellegűek. Ellenőrizd az eszköz "
+"útmutatót és a rendelkezésre álló anyagokat a saját kiadásodhoz."
+
+msgid "Manage memory and power"
+msgstr "Kezeld a memóriát és az energiát"
+
+msgid "Release downloads"
+msgstr "Kiadási letöltések"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "Távdektop-beállítások a UFLinux Beállításokban"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr ""
+"A távdektop kikapcsolva van egy új telepítésen, és be lehet kapcsolni az "
+"Beállításokban."
+
+msgid "Review the configuration"
+msgstr "Ellenőrizzük a beállításokat"
+
+msgid "Screenshots and screen recording"
+msgstr "Képernyőképek és képernyőfelvétel"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"Keresés a Startből, a legtöbbet használt alkalmazások rögzítése, valamint a "
+"feladatpanel gomb fölé billentésünk, hogy előnézhessük annak ablakait. A "
+"kijelző megnyitja a naptárt és a figyelési központot."
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"Lásd, hogyan építi a UFLinux ki az Alpine Linuxra, kezeli a szoftvereket, és"
+" igazítja a memória- és teljesítménybeállításokat a gépedhez."
+
+msgid "See supported devices"
+msgstr "Lásd támogatott eszközöket"
+
+msgid "Check versions and download sizes"
+msgstr "Ellenőrizze az verziókat és letöltési méreteket"
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Válassza ki a felülvilágban a Képernyőt, A Fenntartót vagy Az Északot. "
+"Hozzon létre késleltetést, ha először menüt kell nyitnia. A eszköz "
+"lefoglalhat egy mappát, és a képvágást a kijelölőmezőbe másolhatja."
+
+msgid "Choose a source on the app page"
+msgstr "Válassza ki a forrást az alkalmazásoldalon"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"Válassza ki egy képet a PC-hez, egy virtuális géphez vagy a felsorolt chipek"
+" egyikéhez."
+
+msgid "Choose screenshot options"
+msgstr "Válassza ki a képvágási lehetőségeket"
+
+msgid "Choose who can connect"
+msgstr "Válassza ki, kivel lehet csatlakozni"
+
+msgid "Choose your hardware to see available images."
+msgstr ""
+"Válassza ki a hardveredet, hogy láthassa a rendelkezésre álló képeket."
+
+msgid ""
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
+msgstr ""
+"Keress appokat és fájlokat a munkalapon, rendezd a ablakokat egymás mellett,"
+" és jutas Wi-Fi-hoz vagy hangra anélkül, hogy elhagynád a munkádat."
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr ""
+"Keress appokat, kezeld az ablakokat, és változtasd a mindennapi "
+"beállításokat egy ismerős munkalapon a Pila Wayland asztali számítógépén."
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr ""
+"Keress appokat, válaszd ki egy APK-t vagy Flatpak forrást, ha elérhető, és "
+"nézd meg, mi változik az update előtt."
+
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
+msgstr ""
+"Keresd a processzor, grafika és tárhely adatokat a System Information-ben. "
+"Használd a Mission Center-t annak megtekintésére, hogy mely appok használják"
+" a CPU-t vagy a memóriát valós időben."
+
+msgid "Get to know your computer"
+msgstr "Ismerd meg a számítógépedet"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Kezdőmenü és rögzített alkalmazások a munkalapon."
+
+msgid "Start menu and taskbar"
+msgstr "Kezdőmenü és munkalap"
+
+msgid "Start with fewer distractions"
+msgstr "Kezdj kevesebb zavarással"
+
+msgid "System Information guide"
+msgstr "Rendszerműszeri információk útmutatója"
+
+msgid "System Information shows an overview of the current machine."
+msgstr ""
+"A rendszerműszeri információk áttekintést nyújtanak a jelenlegi gépről."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "Készíts képernyőfelvételt anélkül, hogy elhagynád a asztalt"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr ""
+"A „Csatlakozás a szerverhez” dialógus az cím- és bejelentkezésmezőkkel"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr ""
+"A „Filek” kontextusmenü a kiválasztott mappa esetére megadott "
+"tevékenységekkel"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr ""
+"A „Net” menü kapcsolatirányításokat és egy beállításokhoz vezető "
+"gyorsbillentyűt mutat"
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "A Pila felosztásválasztó a kiemelt ablakhelyzetkel"
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use"
+" a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"A Remote Desktop szolgáltatás külön Pila session-t indít minden felhasználó "
+"számára. Használj egy helyi RDP-klienst vagy az opcionális böngészőklienst "
+"ahhoz, hogy más eszközről megnyissd."
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"Lásd a UFLinux-as asztali felületet, alkalmazásokat, képernyőfelvételt, "
+"távoli asztali munkaterületet, hardverlehetőségeket és az Alpine Linux "
+"alapítványt."
+
+msgid "See the desktop"
+msgstr "Lásd az asztali felületet"
+
+msgid "See what the machine is doing"
+msgstr "Lásd, mit tesz a gép"
+
+msgid "See where an app comes from"
+msgstr "Lásd, honnan származnak az alkalmazások"
+
+msgid "Select the server type before entering the address."
+msgstr "Válaszd ki a server típusát az azonosító beírása előtt."
+
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
+" gaps between windows."
+msgstr ""
+"Húzd egy ablakot egy elrendezéshez a kijelző felső részébe húzásával vagy "
+"Super+Z gomb megnyomásával. Válaszd ki egy előre beállított elrendezést, "
+"vagy tervezd meg saját elrendezésedet, majd állítsd ki az ablakok közötti "
+"réseket."
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"A szoftver tartja a legutóbbi katalógust, amit minden forrásból letöltött. "
+"Ha egy tároló nem frissíthető, még mindig böngészhetsz benne a cache-ben "
+"tárolt listákat, és láthatod a frissítési állapotot."
+
+msgid "Start a private session"
+msgstr "Indíts egy privát session-t"
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"A Beállításokban válaszd ki, hogy mely felhasználók vagy csoportok férhetnek"
+" bejelentkezésre. Szabj meg a session-korlátokat, kapcsold be vagy "
+"kikapcsold a böngészőklienst, és válaszd ki a beállításodhoz illő kodekeket."
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"A telepített rendszerek a rendelkezésre álló RAM alapján komprimált swapot "
+"használnak. A támogatott gépek energiaprofilokat kínálnak halkabb "
+"működéshez, egyensúlyos használathoz vagy teljesítményhez."
+
+msgid "PCs, virtual machines, and boards"
+msgstr "PC-k, virtuális gépek és vezérlők"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without"
+" losing sight of its parent."
+msgstr ""
+"F3-vel párosítsd két tabt, hogy rendezd fényképeket, mozgass el "
+"letöltéseket, vagy másold fájlokat egy tárgylemezre egy ablakban. Használj "
+"Miller oszlopokat ahhoz, hogy kövedd egy könyvtár hierarchiáját anélkül, "
+"hogy elvesztenéd a rokon könyvtárat."
+
+msgid "Pick a prebuilt image"
+msgstr "Válaszd ki egy előre készített képet"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "Pila az ablak helyzetét előnézetként mutatja, mielőtt lefoglalod azt."
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Használj Space-t a kiválasztott fájl előnézetéhez, jegyezd meg gyakran "
+"látogatott könyvtárakat, és jelöld ki egyes fájlokat. Keresd át ZIP-, TAR- "
+"és 7zarchívumokat könyvtárként, és kiszedd őket a Fájlokból."
+
+msgid "Preview and organize files"
+msgstr "Előnézd és rendezd meg a fájlokat"
+
+msgid "Preview files and work inside archives"
+msgstr "Előnézd a fájlokat, és dolgozz archívumokban"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Print Screen nyitja az rögzítési felületet."
+
+msgid "Read about memory compression"
+msgstr "Olvass információkat a memória kompresszióról"
+
+msgid "Read about updates and packages"
+msgstr "Olvass információkat az újratöltekezésekről és csomagokról"
+
+msgid "Compare device images"
+msgstr "Összehasonlítsa a eszközképeket"
+
+msgid "Connect drives and shares"
+msgstr "Kapcsolja össze a tárolókat és közös mappákat"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Kapcsolódjon SMB, NFS, SFTP, WebDAV vagy FTP közös mappákhoz, majd újra "
+"kapcsolódjon a Networks nézetből. A USB-tárolók a szeletben jelennek meg, és"
+" tartalmaznak lecsatolási és kiszedési vezérlőket."
+
+msgid "Connect to a session"
+msgstr "Kapcsolódjon egy sessionhez"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Kapcsolódjon a UFLinux géjéhez egy RDP-kliens vagy böngésző segítségével. "
+"Minden bejelentkezett felhasználó egy privát asztali sessiont kap."
+
+msgid ""
+"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
+msgstr ""
+"Fedezze fel a UFlinux-et, egy minimalista Alpine Linux asztali rendszert. "
+"Letöltse a képeket PC-khez, virtuális gépekhez és kiválasztott chipekhez."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"Fedezze fel a UFLinux Softwareben. A katalógus elérhetősége attól függ, hogy"
+" milyen forrásokból és architektúrából származik."
+
+msgid ""
+"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
+msgstr ""
+"Letöltse a SHA256SUMS-et ISO-khoz, vagy a .sha256 sidecartot tárolóképekhez "
+"ugyanazon kiadásból. Ellenőrizze az adatot a letöltéséhez, és ellenőrizze "
+"annak GitHub artifact hitelesítését."
+
+msgid "Apps and software"
+msgstr "Apps és szoftverek"
+
+msgid "Architecture and boot coverage"
+msgstr "Architektúra és indítási kiterjedés"
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Indítson egy kompatibilis ISO-t a asztali környezet próbájára, mielőtt "
+"lemezt választana. Az telepítő lehetővé teszi a nyelv, billentyűzet, fiók és"
+" opcionális szoftvercsoportok beállítását az átalakulások áttekintése előtt."
+
+msgid "Browse and find files"
+msgstr "Keresd és találd meg fájlokat"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Keresd a cache-ben tárolt listázásokat, ha a forrás offline van"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr ""
+"Kezelje a jelenlegi és elérhető verziókat, valamint a letöltési méreteket."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"Kezelje az telepített szoftvereket és elérhető frissítéseket. Ellenőrizze a "
+"verziókat és méreteket, frissítsen egyedileg vagy együtt, és kövesse a "
+"feladatokban történő előrehaladást."
+
+msgid "Manage updates"
+msgstr "Kezelje a frissítéseket"
+
+msgid "Match video formats to your hardware"
+msgstr "Illessze a videóformátumokat a hardveréhez"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager"
+" with split views, previews, and archive tools."
+msgstr ""
+"Távolítson át lokális mappák, USB-meghajtók és hálózati csoportosítások "
+"között fájlkezelőben, split nézetekkel, előnézetekkel és archiváló "
+"eszközökkel."
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"Ugyanazon alkalmazásra vonatkozó ajánlatok egyetlen oldalon együtt is "
+"megjelenhetnek. Lásd a tárolót vagy a Flatpak távoli részt, válassza ki azt "
+"az ajánlatot, amelyet szeretne, és tartson fenn egy preferált forrást az "
+"adott alkalmazáshoz."
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"Nyisd meg a Network-et, Bluetooth-et, Hangot vagy Energiát a panelből. "
+"Rendezd el a monitorokat, és állítsd be azok skáláját Beállításokban. Az "
+"esztétikai beállítások szabályozzák a sötét és világos stílusokat, és "
+"lehetővé teszik egy háttér kiválasztását."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Nyisd meg a Szoftverinformációkat a processzor, grafika, tárhely és működési"
+" rendszer ellenőrzéséhez. A Mission Center aktuális erőforrás-felhasználást "
+"és futó folyamatokat mutatja."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context"
+" menu."
+msgstr ""
+"Nyisd meg egy mappát egy másik tabban, a másik panelemben vagy terminálon a "
+"kontextusmenüjéből."
+
+msgid "Open a shared folder from Files"
+msgstr "Nyisd meg egy közös mappát a Files-ból."
+
+msgid "Organize files in one window"
+msgstr "Szervezd meg a fájlokat egy ablakban."
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop"
+" apps."
+msgstr ""
+"Szervezd meg a fájlokat, telepítsd és frissítsd a szoftvereket, és fedezd "
+"fel a UFLinux asztali alkalmazásait."
+
+msgid "Window tiling and displays"
+msgstr "Fenyőlapozás és kijelzők"
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"Az uBlock Origin beletartozik. HTTPS-csak mód elsőként teszteli a "
+"biztonságos kapcsolatot, és felkér téged egy oldal megnyitása előtt, amely "
+"csak HTTP-t támogatja."
+
+msgid "This release has no image for your selection."
+msgstr "Ez a kiadás nem tartalmaz képet a választásodhoz."
+
+msgid "Try UFLinux"
+msgstr "Próbáld ki UFLinux"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr ""
+"Próbáld ki a futó asztalt, telepítsd egy PC-re, vagy kezdj el egy előre "
+"készített képvel virtuális géphez vagy felsorolt vezérlőpanelhez."
+
+msgid "Try the live desktop on a PC"
+msgstr "Próbáld ki a futó asztalt egy PC-n"
+
+msgid "UFLinux Files"
+msgstr "UFLinux Filek"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr "UFLinux Filek a Home mappával, oldalsávval és nézetvezérlőkkel"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux Képernyőfelvételi felülvilágítás képpel, ablakkal és területtel "
+"vezérlőkkel"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into"
+" one catalog. Select an available source on an app page and check for "
+"updates under Manage."
+msgstr ""
+"UFLinux A software egy konfigurált APK-repositoriumokat és Flatpak távoli "
+"eszközöket egy katalógusba von létre. Válaszd ki egy elérhető forrást az "
+"alkalmazásoldalon, és ellenőrizd a frissítéseket a Manage menüben."
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr ""
+"UFLinux Software, amely a Discover oldalt és alkalmazásosztályokat mutatja"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr "UFLinux Software, amely két példaalkalmazásfrissítést mutat"
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "A Start menü és a feladatoszlop a UFLinux asztalon"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "A UFLinux webböngésző visszaállított sötét megjelenésben"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr ""
+"A UFLinux webböngésző kompakt eszköztárat és vízszintes tabeleket használ."
+
+msgid "The UFLinux desktop"
+msgstr "A UFLinux asztal"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "A UFLinux grafikus telepítő bemutatóképernyője"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "A UFLinux feladatoszlop, a Netzkapcsolat menüje nyitva"
+
+msgid ""
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine"
+" can decode in hardware."
+msgstr ""
+"A codec-filtrálás korlátozza a weboldalaknak ajánlott videoformátokat a "
+"rendelkezésre álló hardveres decodálás alapján. Támogatott weboldalak "
+"kiválaszthatják olyan formátumot, amelyet a gép hardveresen tud decodálni."
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device"
+" images have separate validation coverage."
+msgstr ""
+"A jelenlegi build-matrica ellenőrzi a x86_64 ISO-kat a BIOS és UEFI "
+"eszközökön, és az egyéb ISO-khoz architektúrára specifikus indítási és "
+"telepítési teszteket használ. A eszközképekre vonatkozó validációs "
+"kiterjedés külön van meghatározva."
+
+msgid ""
+"The graphical installer guides you through setup from the live session."
+msgstr "A grafikus telepítő a beállításokhoz a live sessionből vezet minket."
+
+msgid "The system underneath"
+msgstr "Az alap rendszer"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr ""
+"A hátteret a UFLinux asztal screenshotsában is megfigyelhetjük. A hátterek "
+"derivátumai ugyanazt a licencet tartják fenn."
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr "UFLinux rendszerinformáció, amely a hardver áttekintését mutatja"
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux webböngésző"
+
+msgid ""
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux webböngésző párosítja a Firefox ESR-t az uBlock Origin-nal és a "
+"HTTPS-csak módban. A Hylki kezeli az e-maileket, míg a Text Editor, Papers "
+"és Loupe a szöveget, PDF-ket és képeket fedik le."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
+" project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux alaprendszerként Alpine Linux-et, OpenRC-szolgáltatásokat és APK-t "
+"használ. A projekt aláírt rendszer- és alkalmazáscsomagokat publikál; "
+"grafikus frissítések a UFLinux Software révén érhetők el."
+
+msgid "Use quick settings"
+msgstr "Használja a gyorsbeállításokat"
+
+
+msgid "Explore UFLinux Files"
+msgstr "Fedezze fel UFLinux a fájlokat"
+
+msgid "Explore UFLinux Software"
+msgstr "Fedezze fel UFLinux a szoftvereket"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "Fedezze fel UFLinux a webböngészőt"
+
+msgid "Explore UFLinux features"
+msgstr "Fedezze fel UFLinux a funkciókat"
+
+msgid "UFLinux Software"
+msgstr "UFLinux Szoftver"

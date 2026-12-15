@@ -12,15 +12,17 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
 
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
-msgstr ""
+msgstr "64-bitni Arm (ARM64), kao što su Korteks-A53, A55, A72 i A76."
 
 msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
+"64-bitni PC-ovi Intela i AMD-a, kao što su Intel Kor 2 Duo, Kor i3/i5/i7/i9,"
+" AMD Atlon 64 i Rajzen."
 
 msgid "A LITTLE GUIDANCE"
-msgstr ""
+msgstr "MALO UPUTSTVA"
 
 msgid "A familiar rhythm"
 msgstr ""
@@ -32,18 +34,20 @@ msgid "A focused desktop with the tools you reach for every day."
 msgstr ""
 
 msgid "A good first boot."
-msgstr ""
+msgstr "Dobar prvi pokretanje."
 
 msgid "A minimal Alpine Linux desktop"
-msgstr ""
+msgstr "Minimalni desktop Alpajn Linuks"
 
 msgid ""
 "A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
 " underneath."
 msgstr ""
+"Minimalni desktop Alpajn Linuks. Poznat na prvi pogled. Osvežavajuće "
+"jednostavan iznutra."
 
 msgid "A small system. Room for your ideas."
-msgstr ""
+msgstr "Mali sistem. Prostor za tvoje ideje."
 
 msgid ""
 "A taskbar, an application menu, and window controls that get out of your "
@@ -51,25 +55,25 @@ msgid ""
 msgstr ""
 
 msgid "All images"
-msgstr ""
+msgstr "Sve slike"
 
 msgid "Another board / I’m not sure"
-msgstr ""
+msgstr "Druga ploča / Nisam siguran"
 
 msgid "Appearance"
 msgstr "Izgled"
 
 msgid "Architecture help"
-msgstr ""
+msgstr "Pomoć o arhitekturi"
 
 msgid "Artwork & licenses"
-msgstr ""
+msgstr "Grafički materijal i licence"
 
 msgid "Artwork and licenses"
-msgstr ""
+msgstr "Grafički materijal i licence"
 
 msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr ""
+msgstr "Atribucija grafičkog materijala i licence za UFlinux veb-sajt."
 
 msgid "Available now"
 msgstr ""
@@ -79,21 +83,28 @@ msgid ""
 "images must be decompressed from Zstandard first. Confirm the exact device "
 "and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
+"Napravite rezervnu kopiju ciljnog diska. Pisanje imidža zamenjuje njegov "
+"sadržaj. Imidževi diskova moraju se prvo dekompresovati iz Zstandard-a. "
+"Potvrdite tačan uređaj i sledite vodič za izdanje; potpisi Secure Boot ne se"
+" obezbeđuju."
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
 "compatible firmware. Review the release documentation and verify the "
 "checksum before use."
 msgstr ""
+"Imidževi ploča sadrže fajlove za butovanje specifične za uređaj. Generički "
+"ISO-ovi zahtevaju kompatibilni firmver. Proverite dokumentaciju izdanja i "
+"verifikujte čeksum pre upotrebe."
 
 msgid "Browse all images"
-msgstr ""
+msgstr "Pregledajte sve imidževe"
 
 msgid "Browse downloads"
-msgstr ""
+msgstr "Pregledaj preuzimanja"
 
 msgid "Built in the open."
-msgstr ""
+msgstr "Izgrađeno otvoreno."
 
 msgid ""
 "Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
@@ -101,43 +112,45 @@ msgid ""
 msgstr ""
 
 msgid "Built on shared work."
-msgstr ""
+msgstr "Izgrađeno na zajedničkom radu."
 
 msgid "CPU architecture examples"
-msgstr ""
+msgstr "Primeri arhitekture CPU-a"
 
 msgid "CREDITS"
-msgstr ""
+msgstr "CREDITS"
 
 msgid "Check firmware requirements first"
-msgstr ""
+msgstr "Prvo proveri zahteve za firmver"
 
 msgid "Check the target architecture."
-msgstr ""
+msgstr "Proverite ciljnu arhitekturu."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
 "device."
 msgstr ""
+"Izaberite pažljivo. Potvrdite svoje preuzimanje. Pratite dokumentaciju za "
+"vaš uređaj."
 
 msgid "Choose the hardware you will run UFlinux on."
-msgstr ""
+msgstr "Izaberite hardver na kome ćete pokrenti UFlinux."
 
 msgid "Choose the right image"
-msgstr ""
+msgstr "Izaberite odgovarajuću sliku"
 
 msgid "Choose your image"
-msgstr ""
+msgstr "Izaberite svoju sliku"
 
 msgid "DOWNLOAD UFLINUX"
-msgstr ""
+msgstr "PREUZMI UFLINUX"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Dark"
 msgstr "Tamna"
 
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
-msgstr ""
+msgstr "Tamni tapet „Dark Ivy“: tamna lišća sa kapljicama vode"
 
 msgid "Different hardware.<br>Same quiet confidence."
 msgstr ""
@@ -163,6 +176,8 @@ msgid ""
 "Download UFlinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
+"Preuzmi UFlinux ISO i slike diska. Izaberi prema arhitekturi i uređaju, sa "
+"linkovima za čeksum i magičarom za izbor slike."
 
 msgid "Downloads"
 msgstr "Preuzimanja"
@@ -171,7 +186,7 @@ msgid "Everything in its place."
 msgstr ""
 
 msgid "Experimental"
-msgstr ""
+msgstr "Eksperimentalno"
 
 msgid ""
 "Experimental technology preview. Physical hardware and display support are "
@@ -179,13 +194,13 @@ msgid ""
 msgstr ""
 
 msgid "Find my image"
-msgstr ""
+msgstr "Pronađi moju sliku"
 
 msgid "Find the right image, or go straight to the complete list."
-msgstr ""
+msgstr "Pronađi odgovarajuću sliku, ili odmah pređi na kompletan spisak."
 
 msgid "Find your image"
-msgstr ""
+msgstr "Pronađi svoju sliku"
 
 msgid ""
 "Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
@@ -193,96 +208,108 @@ msgid ""
 msgstr ""
 
 msgid "GET STARTED"
-msgstr ""
+msgstr "POČNI"
 
 msgid "Generic ISO · compatible firmware required"
-msgstr ""
+msgstr "Jednostavni ISO · potreban je kompatibilan firmver"
 
 msgid "Get started"
-msgstr ""
+msgstr "Počni"
 
 msgid "Getting started"
 msgstr "Prvi koraci"
 
 msgid "Hard drives and SSDs"
-msgstr ""
+msgstr "Hard diskovi i SSD-ovi"
 
 msgid "How to check your architecture"
-msgstr ""
+msgstr "Kako da proverite svoju arhitekturu"
 
 msgid "How would you like to start?"
-msgstr ""
+msgstr "Kako biste želeli da počnete?"
 
 msgid "IMAGE SELECTOR"
-msgstr ""
+msgstr "IZBOR IMIDŽA"
 
 msgid ""
 "ISO installation and board-image first boot follow different procedures. "
 "Read the documentation for partition requirements, login details, account "
 "setup and updates."
 msgstr ""
+"Instalacija ISO-a i prvi pokretanje sa imidžem matične ploče slede različite"
+" procedure. Pročitajte dokumentaciju o zahtevima za particije, detaljima za "
+"prijavljivanje, podešavanju naloga i ažuriranjima."
 
 msgid "Install and make it yours"
-msgstr ""
+msgstr "Instalirajte i učinite svojim"
 
 msgid "Installed PC, board & VM images"
-msgstr ""
+msgstr "Instalirani imidževi računara, matične ploče i VM-a"
 
 msgid "Installed disk · F2FS"
-msgstr ""
+msgstr "Instaliran disk · F2FS"
 
 msgid "Installed disk · XFS"
-msgstr ""
+msgstr "Instaliran disk · HFS"
 
 msgid "Installed virtual disk"
-msgstr ""
+msgstr "Instaliran virtuelni disk"
 
 msgid "I’m not sure"
-msgstr ""
+msgstr "Nisam siguran"
 
 msgid ""
 "Leaf and stem merged into one continuous vector silhouette; original "
 "circular badge retained."
 msgstr ""
+"List i stabljika spojeni u jednu neprekidnu vektorsku siluetu; originalna "
+"kružna oznaka zadržana."
 
 msgid "Less noise.<br>More Linux."
-msgstr ""
+msgstr "Manje buke.<br>Više Linuksa."
 
 msgid "Live / installer ISOs"
-msgstr ""
+msgstr "ISO-ovi za živi sistem / instalator"
 
 msgid "Live desktop / installer"
-msgstr ""
+msgstr "Živi radni sto / instalator"
 
 msgid "Made to feel at home."
-msgstr ""
+msgstr "Napravljeno da se osećaš kao kod kuće."
 
 msgid "Main navigation"
-msgstr ""
+msgstr "Glavno navigaciono stablo"
 
 msgid "Match the guest configuration, not the browser"
-msgstr ""
+msgstr "Podesi konfiguraciju gosta, a ne pregledač"
 
 msgid "Most modern PCs and laptops"
-msgstr ""
+msgstr "Većina najsavremenijih računara i laptopova"
 
 msgid "Not sure where to start?"
-msgstr ""
+msgstr "Nisi siguran odakle da počneš?"
 
 msgid "Older releases"
-msgstr ""
+msgstr "Starije izdanja"
 
 msgid ""
 "On Linux, <code>uname -m</code> reports the architecture of the running "
 "kernel. For Arm boards, check the boot firmware and use a board-specific "
 "image when available."
 msgstr ""
+"Na Linuksu, <code>uname -m</code> prikazuje arhitekturu pokrenutog jezgra. "
+"Za Arm ploče, proveri firmver za pokretanje i koristi imidž specifičan za "
+"ploču kada je dostupan."
 
 msgid ""
 "On Linux, run uname -m. On Windows, open Settings → System → About → System "
 "type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
 "enough. If uncertain, check the project hardware guide before downloading."
 msgstr ""
+"Na Linuksu pokrenite uname -m. Na Vindousu otvorite Podešavanja → Sistem → O"
+" sistemu → Tip sistema. Ploče sa ARM i RISC-V zahtevaju kompatibilni "
+"firmver; odgovarajući procesor nije dovoljan. Ako niste sigurni, proverite "
+"vodič za hardver projekta pre preuzimanja."
 
 msgid ""
 "Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
@@ -291,16 +318,16 @@ msgid ""
 msgstr ""
 
 msgid "Original source"
-msgstr ""
+msgstr "Originalni izvor"
 
 msgid "Other hardware / I’m not sure"
-msgstr ""
+msgstr "Drugi hardver / Nisam siguran"
 
 msgid "Overview"
 msgstr "Pregled"
 
 msgid "PC or laptop"
-msgstr ""
+msgstr "Računar ili laptop"
 
 msgid ""
 "PCs, virtual machines, and selected single-board computers. Let us help you "
@@ -308,25 +335,25 @@ msgid ""
 msgstr ""
 
 msgid "Prepare your media"
-msgstr ""
+msgstr "Pripremi svoj medijski sadržaj"
 
 msgid "Read documentation"
-msgstr ""
+msgstr "Pročitaj dokumentaciju"
 
 msgid "Read the setup guide"
-msgstr ""
+msgstr "Pročitajte vodič za podešavanje"
 
 msgid "Ready for the everyday"
 msgstr ""
 
 msgid "Recommended image"
-msgstr ""
+msgstr "Preporučena slika"
 
 msgid "Release information from GitHub"
-msgstr ""
+msgstr "Informacije o izdanju sa GitHub-a"
 
 msgid "Release notes"
-msgstr ""
+msgstr "Beleške o izdanju"
 
 msgid "Report an issue"
 msgstr "Prijavite problem"
@@ -337,7 +364,7 @@ msgid ""
 msgstr ""
 
 msgid "Saved release information"
-msgstr ""
+msgstr "Sačuvane informacije o izdanju"
 
 msgid "Select language"
 msgstr "Izaberite jezik"
@@ -346,74 +373,78 @@ msgid "Simple by design."
 msgstr ""
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "Kompjuter na jednoj ploči"
 
 msgid "Skip to content"
-msgstr ""
+msgstr "Pređi na sadržaj"
 
 msgid "Small at the core"
 msgstr ""
 
 msgid "Source and attribution"
-msgstr ""
+msgstr "Izvor i atribucija"
 
 msgid "Start again"
-msgstr ""
+msgstr "Ponovo pokreni"
 
 msgid "Store"
-msgstr ""
+msgstr "Prodavnica"
 
 msgid "THE DESKTOP, RECONSIDERED"
 msgstr ""
 
 msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
+msgstr "Hvala ljudima koji stoje iza projekta i njegovog grafičkog dizajna."
 
 msgid "This image matches your selected device and architecture."
-msgstr ""
+msgstr "Ovaj imidž odgovara vašem izabranom uređaju i arhitekturi."
 
 msgid "UFlinux contributors"
-msgstr ""
+msgstr "UFlinux doprinosioci"
 
 msgid "USB drives and SD cards"
-msgstr ""
+msgstr "USB uređaji i SD kartice"
 
 msgid "Unavailable in this release"
-msgstr ""
+msgstr "Nije dostupno u ovoj verziji"
 
 msgid ""
 "Use a live ISO for a compatible computer or an installer VM. Use the "
 "dedicated installed disk image for a listed board or a UEFI VM."
 msgstr ""
+"Koristite live ISO za kompatibilan računar ili VM instalatora. Koristite "
+"namensku instaliranu sliku diska za navedenu ploču ili UEFI VM."
 
 msgid "Verification & installation guide"
-msgstr ""
+msgstr "Vodič za verifikaciju i instalaciju"
 
 msgid "Verify before writing"
-msgstr ""
+msgstr "Potvrdite pre pisanja"
 
 msgid ""
 "Verify your UFlinux download and follow the installation instructions for "
 "your device and release."
 msgstr ""
+"Potvrdite svoje UFlinux preuzimanje i pratite uputstva za instalaciju za vaš"
+" uređaj i verziju."
 
 msgid "Virtual machine"
-msgstr ""
+msgstr "Virtuelna mašina"
 
 msgid "Where will you run it?"
-msgstr ""
+msgstr "Gde ćeš ga pokrenti?"
 
 msgid "Which board do you have?"
-msgstr ""
+msgstr "Koju ploču imaš?"
 
 msgid "Which guest architecture?"
-msgstr ""
+msgstr "Koju gost arhitekturu?"
 
 msgid "Which processor does it use?"
-msgstr ""
+msgstr "Koji procesor koristi?"
 
 msgid "YOUR MATCH"
-msgstr ""
+msgstr "TVOJ MAČ"
 
 msgid "YOUR NEXT BOOT"
 msgstr ""
@@ -422,13 +453,687 @@ msgid "Your choice"
 msgstr ""
 
 msgid "Your hardware. Your Linux."
-msgstr ""
+msgstr "Tvoj hardver. Tvoj Linuks."
 
 msgid "Your system"
 msgstr ""
 
 msgid "← Back"
-msgstr ""
+msgstr "← Nazad"
 
 msgid "Remote Desktop"
 msgstr "Udaljena radna površina"
+
+msgid "1 language"
+msgstr "1 jezik"
+
+msgid "Back to the page"
+msgstr "Nazad na stranicu"
+
+msgid "Current language"
+msgstr "Trenutni jezik"
+
+msgid "No languages found."
+msgstr "Nijedan jezik nije pronađen."
+
+msgid "Search languages"
+msgstr "Pretraži jezike"
+
+msgid "{count} languages"
+msgstr "Jezici ({count})"
+
+
+msgid "A desktop for everyday work"
+msgstr "Desktop za svakodnevni rad"
+
+msgid "All features"
+msgstr "Sve funkcije"
+
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpajn Linuks, OpenRC i APK"
+
+msgid "Apps and software"
+msgstr "Aplikacije i softver"
+
+msgid "Architecture and boot coverage"
+msgstr "Arhitektura i pokrivenost butovanja"
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Butujte kompatibilni ISO da biste isprobali radni sto pre nego što izaberete"
+" disk. Instalator vam omogućava da podesite jezik, tastaturu, nalog i "
+"opcione grupe softvera pre nego što razmotrite promene."
+
+msgid "Browse and find files"
+msgstr "Pregledajte i pronađite fajlove"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Pregledajte kešovane liste kada je izvor van mreže"
+
+msgid "Browse published packages"
+msgstr "Pregledaj objavljene pakete"
+
+msgid "Browse the web Store"
+msgstr "Pregledaj veb prodavnicu"
+
+msgid ""
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
+msgstr ""
+"Pregledaj sa Firefox ESR osnovom, uBlock Origin-om i podešavanjima "
+"privatnosti konfigurisanim odmah po izlasku iz kutije."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Pregledaj sa karticama, podeljenim panovima ili Miller kolonama. Otvori "
+"lokalne diskove i poveži se na mrežnu zajedničku resursu iz Fajlova."
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Zabeleži ekran, prozor ili region sa radnog stola i snimi video na hardveru "
+"sa podržanim enkoderom."
+
+msgid "Change settings from the taskbar"
+msgstr "Promeni podešavanja sa trake zadataka"
+
+msgid "Check recording requirements"
+msgstr "Proveri zahteve za snimanje"
+
+msgid "Check versions and download sizes"
+msgstr "Proverite verzije i veličine preuzimanja"
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Izaberite Ekran, Prozor ili Oblast u preklopnom prikazu. Podesite kašnjenje "
+"ako prvo treba da otvorite meni. Alat može da sačuva u folder i kopira "
+"snimak ekrana u beležnicu."
+
+msgid "Choose a source on the app page"
+msgstr "Izaberite izvor na stranici aplikacije"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"Izaberite sliku za računar, virtuelnu mašinu ili jednu od navedenih ploča."
+
+msgid "Choose screenshot options"
+msgstr "Izaberite opcije snimka ekrana"
+
+msgid "Choose who can connect"
+msgstr "Izaberite ko može da se poveže"
+
+msgid "Choose your hardware to see available images."
+msgstr "Izaberite svoj hardver da biste videli dostupne slike."
+
+msgid "Compare device images"
+msgstr "Uporedi slike uređaja"
+
+msgid "Connect drives and shares"
+msgstr "Poveži drajvove i zajedničke resurse"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Poveži se na SMB, NFS, SFTP, WebDAV ili FTP zajedničke resurse i ponovo se "
+"poveži iz prikaza mreže. USB drajvovi se pojavljuju u bočnoj traci sa "
+"kontrolama za odmontiranje i izvađanje."
+
+msgid "Connect to a session"
+msgstr "Poveži se na sesiju"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Poveži se na svoj UFLinux računar iz RDP klijenta ili pregledača. Svaki "
+"prijavljeni korisnik dobija privatnu desktop sesiju."
+
+msgid ""
+"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
+msgstr ""
+"Otkrij UFlinux, minimalistički desktop Alpine Linux-a. Preuzmi slike za "
+"računare, virtuelne mašine i odabrane ploče."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"Otkrij u UFLinux softveru. Dostupnost kataloga zavisi od tvojih izvora i "
+"arhitekture."
+
+msgid ""
+"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
+msgstr ""
+"Preuzmi SHA256SUMS za ISO-ove, ili .sha256 sidecar za disk slike, iz istog "
+"izdanja. Proveri zapis za svoj preuzimak i verifikuj njegovu atestaciju "
+"GitHub artefakta."
+
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
+msgstr ""
+"Eksperimentalna slika. Planira se upotreba serijske konzole na SpacemiT K1."
+
+msgid ""
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
+msgstr ""
+"Eksperimentalna slika. Trenutni lanac pokretanja Dragon Q6A još uvek zahteva"
+" fizičku validaciju."
+
+msgid "Explore UFLinux Files"
+msgstr "Istraži UFLinux datoteke"
+
+msgid "Explore UFLinux Software"
+msgstr "Istraži UFLinux softver"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "Istraži UFLinux veb pregledač"
+
+msgid "Explore UFLinux features"
+msgstr "Istraži UFLinux funkcije"
+
+msgid "Explore features"
+msgstr "Istraži funkcije"
+
+msgid "Features"
+msgstr "Funkcije"
+
+msgid "Files puts folders, drives, and search within reach."
+msgstr "Datoteke stavljaju foldere, drajvove i pretragu na dohvat ruke."
+
+msgid "Find and install an app"
+msgstr "Pronađi i instaliraj aplikaciju"
+
+msgid "Find and preview open apps"
+msgstr "Pronađi i pregledaj otvorene aplikacije"
+
+msgid ""
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
+msgstr ""
+"Pronađi aplikacije i datoteke sa trake zadataka, poređaj prozore jedan pored"
+" drugog i pređi na Wi-Fi ili zvuk bez napuštanja posla."
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr ""
+"Pronađi aplikacije, upravljaj prozorima i menjaj svakodnevna podešavanja sa "
+"poznate trake zadataka na radnoj površini Pila Wayland."
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr ""
+"Pronađi aplikacije, izaberi APK ili Flatpak izvor ako je dostupan, i "
+"pogledaj šta će se promeniti pre nego što ažuriraš."
+
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
+msgstr ""
+"Pronađi detalje o procesoru, grafici i skladištu u Informacijama o sistemu. "
+"Koristi Centar misija da vidiš koje aplikacije koriste CPU ili memoriju u "
+"realnom vremenu."
+
+msgid "Get to know your computer"
+msgstr "Upoznaj svoj računar"
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"U podešavanjima izaberite koji korisnici ili grupe mogu da se prijave. "
+"Podesite ograničenja sesije, uključite ili isključite klijent pregledača i "
+"izaberite kodeke za vašu konfiguraciju."
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"Instalirani sistemi koriste komprimovani svap na osnovu dostupne RAM-"
+"memorije. Podržane mašine nude profile napajanja za tišiji rad, uravnoteženu"
+" upotrebu ili performanse."
+
+msgid "Keep source and destination side by side"
+msgstr "Drži izvor i odredište jedan pored drugog"
+
+msgid "Keep two windows in view"
+msgstr "Drži dva prozora u vidokrugu"
+
+msgid "Learn about browser extensions"
+msgstr "Nauči o proširenjima pregledača"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
+"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"Potraži unapred izgrađene imidževe za računare, UEFI virtuelne mašine i "
+"Raspberry Pi 3–5 u preuzimanjima verzije. Imidževi ploča Dragon Q6A-klase i "
+"SpacemiT K1 su eksperimentalni. Proveri vodič za uređaj i dostupne resurse "
+"za tvoju verziju."
+
+msgid "Manage memory and power"
+msgstr "Upravljanje memorijom i napajanjem"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr ""
+"Upravljaj programima – trenutnim i dostupnim verzijama zajedno sa veličinama"
+" preuzimanja."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"Upravljaj programima – instaliranim softverom i dostupnim ažuriranjima. "
+"Proveri verzije i veličine, ažuriraj pojedinačno ili zajedno, i prati "
+"napredak u zadacima."
+
+msgid "Manage updates"
+msgstr "Upravljaj ažuriranjima"
+
+msgid "Match video formats to your hardware"
+msgstr "Podesi formate videa u skladu sa tvojom hardverskom konfiguracijom"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager"
+" with split views, previews, and archive tools."
+msgstr ""
+"Kreći se između lokalnih foldera, USB uređaja i mrežnih deljenih resursa u "
+"menadžeru datoteka sa podeljenim prikazima, unaprednim prikazima i alatima "
+"za arhiviranje."
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"Ponude za isti aplikacijski program mogu se pojaviti zajedno na jednoj "
+"stranici. Pogledaj repozitorijum ili Flatpak udaljeni izvor, izaberi ponudu "
+"koju želiš i zadrži omiljeni izvor za taj aplikacijski program."
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"Otvorite Mrežu, Bluetooth, Zvuk ili Napajanje sa panela. Poređajte monitore "
+"i podesite njihovu skalu u Podešavanjima. Izgled kontroliše tamne i svetle "
+"stilove i omogućava vam da izaberete pozadinu."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Otvorite Informacije o sistemu da biste pregledali procesor, grafiku, "
+"skladište i operativni sistem. Misioni centar prikazuje stvarnu upotrebu "
+"resursa i pokrenute procese."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context"
+" menu."
+msgstr ""
+"Otvorite folder na drugoj kartici, u drugom panelu ili iz njegovog "
+"kontekstnog menija u terminalu."
+
+msgid "Open a shared folder from Files"
+msgstr "Otvorite deljeni folder iz Datoteka"
+
+msgid "Organize files in one window"
+msgstr "Organizujte datoteke u jednom prozoru"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop"
+" apps."
+msgstr ""
+"Organizujte datoteke, instalirajte i ažurirajte softver i istražite UFLinux "
+"aplikacije na radnoj površini."
+
+msgid "PCs, virtual machines, and boards"
+msgstr "PC-ovi, virtuelne mašine i ploče"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without"
+" losing sight of its parent."
+msgstr ""
+"Upari dva taba pomoću F3 da bi sortirao fotografije, premestio preuzimanja "
+"ili kopirao datoteke na disk u jednom prozoru. Koristi Milerove kolone da bi"
+" pratio hijerarhiju foldera ne gubeći iz vida njegov roditeljski folder."
+
+msgid "Pick a prebuilt image"
+msgstr "Izaberi unapred izgrađenu sliku"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "Pila prikazuje položaj prozora pre nego što ga ostaviš."
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Prikazuj u pregledu izabranu datoteku pomoću tastera za razmak, označavaj "
+"kao omiljene foldere koje često posećuješ i označavaj pojedinačne datoteke "
+"zvezdicom. Pregledaj arhive ZIP, TAR i 7z kao foldere i izvlači ih iz "
+"Datoteka."
+
+msgid "Preview and organize files"
+msgstr "Prikazuj u pregledu i organizuj datoteke"
+
+msgid "Preview files and work inside archives"
+msgstr "Prikazuj u pregledu datoteke i radi unutar arhiva"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Print skrin otvara preklopni prikaz snimka."
+
+msgid "Read about memory compression"
+msgstr "Pročitaj o kompresiji memorije"
+
+msgid "Read about updates and packages"
+msgstr "Pročitaj o ažuriranjima i paketima"
+
+msgid "Read the Files guide"
+msgstr "Pročitajte vodič za datoteke"
+
+msgid "Read the Remote Desktop guide"
+msgstr "Pročitajte vodič za udaljeni radni sto"
+
+msgid "Read the Software centre guide"
+msgstr "Pročitajte vodič za centar softvera"
+
+msgid "Read the browser guide"
+msgstr "Pročitajte vodič za pregledač"
+
+msgid "Read the desktop guide"
+msgstr "Pročitajte vodič za radni sto"
+
+msgid "Read the installation guide"
+msgstr "Pročitajte vodič za instalaciju"
+
+msgid "Read the screen capture guide"
+msgstr "Pročitajte vodič za snimanje ekrana"
+
+msgid "Ready for browsing and email"
+msgstr "Spremno za pregledanje i imejl"
+
+msgid "Record a walkthrough"
+msgstr "Snimite vodič kroz proces"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or"
+" pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr ""
+"Snimite ekran ili izabrani deo, a zatim koristite tajmer na traci zadataka "
+"da zaustavite ili pauzirate. Podešavanja prikazuju da li je bekend za "
+"snimanje dostupan i omogućavaju vam da izaberete zvuk i kvalitet."
+
+msgid "Release downloads"
+msgstr "Objava preuzimanja"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "Konfiguracija Udaljenog radnog stola u UFLinux Podešavanjima"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr ""
+"Udaljeni radni sto je isključen prilikom nove instalacije i može se "
+"aktivirati u Podešavanjima."
+
+msgid "Review the configuration"
+msgstr "Pregledajte konfiguraciju"
+
+msgid "Screenshots and screen recording"
+msgstr "Snimci ekrana i snimanje ekrana"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"Pretražujte iz početnog ekrana, zakačite aplikacije koje najviše koristite, "
+"a prevucite kursor preko dugmeta na traci zadataka da biste unapred videli "
+"njegova prozora. Sat otvara kalendar i centar obaveštenja."
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"Pogledajte kako UFLinux gradi na Alpine Linux-u, upravlja softverom i "
+"prilagođava podešavanja memorije i napajanja vašem računaru."
+
+msgid "See supported devices"
+msgstr "Pogledajte podržane uređaje"
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"Pogledajte UFLinux radni sto, aplikacije, snimanje ekrana, Udaljeni radni "
+"sto, opcije hardvera i temelj Alpine Linux-a."
+
+msgid "See the desktop"
+msgstr "Pogledaj radnu površinu"
+
+msgid "See what the machine is doing"
+msgstr "Pogledaj šta mašina radi"
+
+msgid "See where an app comes from"
+msgstr "Pogledaj odakle dolazi aplikacija"
+
+msgid "Select the server type before entering the address."
+msgstr "Izaberi tip servera pre nego što uneseš adresu."
+
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
+" gaps between windows."
+msgstr ""
+"Pričvrsti prozor za raspored tako što ćeš ga povući na vrh ekrana ili "
+"pritisnuti Super+Z. Izaberi unapred podešen raspored ili sam osmisli svoj, a"
+" zatim podesi razmake između prozora."
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"Softver čuva poslednji katalog koji je preuzeo sa svakog izvora. Ako "
+"repozitorijum ne može da se osveži, i dalje možeš da pregledaš njegove "
+"keširane listinge i vidiš status osvežavanja."
+
+msgid "Start a private session"
+msgstr "Pokreni privatnu sesiju"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Start meni i pričvršćene aplikacije na traci zadataka."
+
+msgid "Start menu and taskbar"
+msgstr "Meni „Start“ i traka zadataka"
+
+msgid "Start with fewer distractions"
+msgstr "Počnite sa manje ometanja"
+
+msgid "System Information guide"
+msgstr "Vodič za informacije o sistemu"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "Informacije o sistemu prikazuju pregled trenutnog računara."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "Napravite snimak ekrana bez napuštanja radne površine"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "Dijalog „Poveži sa serverom“ sa poljima za adresu i prijavu"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "Kontekstni meni „Datoteke“ sa radnjama za izabrani folder"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr "Meni „Mreža“ prikazuje kontrole veze i prečicu do Podešavanja."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "Izbornik pločastog rasporeda Pila sa istaknutom pozicijom prozora"
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use"
+" a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"Servis Udaljene radne površine pokreće zasebnu sesiju Pila za svakog "
+"korisnika. Koristite nativni klijent RDP-a ili opcioni brauzerski klijent da"
+" biste ga otvorili sa drugog uređaja."
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "Meni „Start“ i traka zadataka na UFLinux radnoj površini"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "UFLinux Veb pregledač u svom podrazumevanom tamnom izgledu"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr ""
+"UFLinux Veb pregledač koristi kompaktnu traku alata i horizontalne kartice."
+
+msgid "The UFLinux desktop"
+msgstr "UFLinux radna površina"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "UFLinux ekran dobrodošlice grafičkog instalatora"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "UFLinux traka zadataka sa otvorenim menijem Mreža"
+
+msgid ""
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine"
+" can decode in hardware."
+msgstr ""
+"Filter kodeka ograničava video formate koji se reklamiraju sajtovima na "
+"osnovu dostupnog hardverskog dekodiranja. Podržani sajtovi mogu da izaberu "
+"format koji uređaj može da dekodira hardverski."
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device"
+" images have separate validation coverage."
+msgstr ""
+"Trenutna matrica izdanja proverava x86_64 ISO-ove u BIOS i UEFI, a za ostale"
+" ISO-ove koristi testove pokretanja i instalacije specifične za arhitekturu."
+" Imidževi uređaja imaju zaseban obim validacije."
+
+msgid ""
+"The graphical installer guides you through setup from the live session."
+msgstr "Grafički instalator vas vodi kroz podešavanje iz liv sesije."
+
+msgid "The system underneath"
+msgstr "Sistem ispod"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr ""
+"Pozadina se takođe pojavljuje na snimcima ekrana UFLinux radne površine. "
+"Derivati pozadine zadržavaju istu licencu."
+
+msgid "This release has no image for your selection."
+msgstr "Ova verzija nema sliku za vaš izbor."
+
+msgid "Try UFLinux"
+msgstr "Probajte UFLinux"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr ""
+"Probajte lajv desktop, instalirajte na računar ili počnite sa unapred "
+"izgrađenom slikom za virtuelnu mašinu ili navedenu matičnu ploču."
+
+msgid "Try the live desktop on a PC"
+msgstr "Probajte lajv desktop na računaru"
+
+msgid "UFLinux Files"
+msgstr "UFLinux Datoteke"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr ""
+"UFLinux Datoteke sa folderom „Dom“, bočnom trakom i kontrolama prikaza"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux Preklopni prikaz snimka ekrana sa kontrolama ekrana, prozora i "
+"oblasti"
+
+msgid "UFLinux Software"
+msgstr "UFLinux Softver"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into"
+" one catalog. Select an available source on an app page and check for "
+"updates under Manage."
+msgstr ""
+"UFLinux Softver ujedinjuje konfigurisane repozitorijume APK-a i Flatpak "
+"udaljene sisteme u jedan katalog. Izaberite dostupan izvor na stranici "
+"aplikacije i proverite ažuriranja pod „Upravljanje“."
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr ""
+"UFLinux Softver koji prikazuje stranicu „Otkrij“ i kategorije aplikacija"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr "UFLinux Softver koji prikazuje dva primera ažuriranja aplikacija"
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr "UFLinux Informacije o sistemu koje prikazuju pregled hardvera"
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux Veb pregledač"
+
+msgid ""
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux Veb pregledač spaja Firefox ESR sa uBlock Origin-om i HTTPS-Only "
+"režimom. Hylki se bavi imejlom, dok Text Editor, Papers i Loupe obrađuju "
+"tekst, PDF-ove i slike."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
+" project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux koristi Alpine Linux, OpenRC servise i APK za osnovni sistem. "
+"Projekat objavljuje potpisane pakete sistema i aplikacija, pri čemu su "
+"grafička ažuriranja dostupna preko UFLinux softvera."
+
+msgid "Use quick settings"
+msgstr "Koristite brza podešavanja"
+
+msgid "Window tiling and displays"
+msgstr "Postavljanje prozora u tepih i displeji"
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin je uključen. HTTPS-Režim samo sa bezbednim vezama prvo "
+"pokušava bezbednu vezu i upituje te pre nego što otvori sajt koji podržava "
+"samo HTTP."

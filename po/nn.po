@@ -12,15 +12,17 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
-msgstr ""
+msgstr "64-bit Arm (ARM64), til dømes Cortex-A53, A55, A72 og A76."
 
 msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
+"64-bit Intel- og AMD-PC-ar, til dømes Intel Core 2 Duo, Core i3/i5/i7/i9, "
+"AMD Athlon 64 og Ryzen."
 
 msgid "A LITTLE GUIDANCE"
-msgstr ""
+msgstr "EIT LITE RETNINGSLYS"
 
 msgid "A familiar rhythm"
 msgstr ""
@@ -32,68 +34,77 @@ msgid "A focused desktop with the tools you reach for every day."
 msgstr ""
 
 msgid "A good first boot."
-msgstr ""
+msgstr "Ei god fyrste oppstart."
 
 msgid "A minimal Alpine Linux desktop"
-msgstr ""
+msgstr "Eit minimalt Alpine Linux-skrivebord"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
-"underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
+" underneath."
 msgstr ""
+"Eit minimalt Alpine Linux-skrivebord. Kjent på overflata. Oppfriskande "
+"enkelt under."
 
 msgid "A small system. Room for your ideas."
-msgstr ""
+msgstr "Eit lite system. Plass til idéane dine."
 
 msgid ""
-"A taskbar, an application menu, and window controls that get out of your way."
-" Powered by the Pila Wayland compositor."
+"A taskbar, an application menu, and window controls that get out of your "
+"way. Powered by the Pila Wayland compositor."
 msgstr ""
 
 msgid "All images"
-msgstr ""
+msgstr "Alle bilete"
 
 msgid "Another board / I’m not sure"
-msgstr ""
+msgstr "Eit anna bord / Eg er ikkje sikker"
 
 msgid "Appearance"
 msgstr "Utsjånad"
 
 msgid "Architecture help"
-msgstr ""
+msgstr "Hjelp om arkitektur"
 
 msgid "Artwork & licenses"
-msgstr ""
+msgstr "Grafikk & lisensar"
 
 msgid "Artwork and licenses"
-msgstr ""
+msgstr "Grafikk og lisensar"
 
 msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr ""
+msgstr "Tilskriving av grafikk og lisensar for UFlinux nettstaden."
 
 msgid "Available now"
 msgstr ""
 
 msgid ""
-"Back up the target drive. Writing an image replaces its contents. Disk images"
-" must be decompressed from Zstandard first. Confirm the exact device and "
-"follow the release guide; Secure Boot signatures are not supplied."
+"Back up the target drive. Writing an image replaces its contents. Disk "
+"images must be decompressed from Zstandard first. Confirm the exact device "
+"and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
+"Lag ein backup av måldrivet. Når ein skriv ei image, erstattar dette "
+"innhaldet i drivet. Diskimagear må først dekomprimerast frå Zstandard. "
+"Bekreft den nøyaktige eininga og følg utgivingsguiden; Secure Boot-"
+"signaturar vert ikkje leverte."
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
-"compatible firmware. Review the release documentation and verify the checksum"
-" before use."
+"compatible firmware. Review the release documentation and verify the "
+"checksum before use."
 msgstr ""
+"Board-imagear inneheld einingsspesifikke oppstartsfiler. Generiske ISO-ar "
+"krev kompatibel firmware. Gå gjennom utgivingsdokumentasjonen og verifiser "
+"checksummen før bruk."
 
 msgid "Browse all images"
-msgstr ""
+msgstr "Bla gjennom alle imagear"
 
 msgid "Browse downloads"
-msgstr ""
+msgstr "Bla gjennom nedlastingar"
 
 msgid "Built in the open."
-msgstr ""
+msgstr "Bygd inn i det opne."
 
 msgid ""
 "Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
@@ -101,43 +112,44 @@ msgid ""
 msgstr ""
 
 msgid "Built on shared work."
-msgstr ""
+msgstr "Bygd på delt arbeid."
 
 msgid "CPU architecture examples"
-msgstr ""
+msgstr "Døme på CPU-arkitektur"
 
 msgid "CREDITS"
-msgstr ""
+msgstr "CREDITS"
 
 msgid "Check firmware requirements first"
-msgstr ""
+msgstr "Kontroller først krava til firmware"
 
 msgid "Check the target architecture."
-msgstr ""
+msgstr "Kontroller målarkitekturen."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
 "device."
 msgstr ""
+"Vel nøye. Verifiser nedlastinga di. Følg dokumentasjonen for enheta di."
 
 msgid "Choose the hardware you will run UFlinux on."
-msgstr ""
+msgstr "Vel hardwaren du vil køyre UFlinux på."
 
 msgid "Choose the right image"
-msgstr ""
+msgstr "Vel rett bilete"
 
 msgid "Choose your image"
-msgstr ""
+msgstr "Vel biletet ditt"
 
 msgid "DOWNLOAD UFLINUX"
-msgstr ""
+msgstr "LAST NED UFLINUX"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Dark"
 msgstr "Mørk"
 
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
-msgstr ""
+msgstr "Mørk Ivy-veggpapir: mørke blad med vattdropar"
 
 msgid "Different hardware.<br>Same quiet confidence."
 msgstr ""
@@ -148,10 +160,10 @@ msgid ""
 msgstr ""
 
 msgid "Documentation"
-msgstr ""
+msgstr "Dokumentasjon"
 
 msgid "Download"
-msgstr ""
+msgstr "Last ned"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
@@ -160,18 +172,20 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, with"
-" checksum links and an image selection wizard."
+"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"with checksum links and an image selection wizard."
 msgstr ""
+"Last ned UFlinux ISO- og diskimagear. Vel etter arkitektur og eining, med "
+"checksum-lenker og ein veiviser for val av image."
 
 msgid "Downloads"
-msgstr ""
+msgstr "Nedlastingar"
 
 msgid "Everything in its place."
 msgstr ""
 
 msgid "Experimental"
-msgstr ""
+msgstr "Eksperimentell"
 
 msgid ""
 "Experimental technology preview. Physical hardware and display support are "
@@ -179,110 +193,122 @@ msgid ""
 msgstr ""
 
 msgid "Find my image"
-msgstr ""
+msgstr "Finn bilete mitt"
 
 msgid "Find the right image, or go straight to the complete list."
-msgstr ""
+msgstr "Finn rette bilete, eller gå direkte til heile lista."
 
 msgid "Find your image"
-msgstr ""
+msgstr "Finn bilete ditt"
 
 msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A "
-"consistent dark theme ties it all together."
+"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
+" consistent dark theme ties it all together."
 msgstr ""
 
 msgid "GET STARTED"
-msgstr ""
+msgstr "BYRJA"
 
 msgid "Generic ISO · compatible firmware required"
-msgstr ""
+msgstr "Generisk ISO · kompatibel firmware krevst"
 
 msgid "Get started"
-msgstr ""
+msgstr "Byrja"
 
 msgid "Getting started"
-msgstr ""
+msgstr "Byrje"
 
 msgid "Hard drives and SSDs"
-msgstr ""
+msgstr "Faste diskar og SSD-ar"
 
 msgid "How to check your architecture"
-msgstr ""
+msgstr "Korleis du kontrollerer arkitekturen din"
 
 msgid "How would you like to start?"
-msgstr ""
+msgstr "Korleis ønskjer du å byrje?"
 
 msgid "IMAGE SELECTOR"
-msgstr ""
+msgstr "BILETEVALGAR"
 
 msgid ""
-"ISO installation and board-image first boot follow different procedures. Read"
-" the documentation for partition requirements, login details, account setup "
-"and updates."
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
 msgstr ""
+"ISO-installasjon og fyrste oppstart med board-image følgjer ulike "
+"prosedyrar. Les dokumentasjonen for partisjonskrav, innloggingsopplysningar,"
+" kontooppsett og oppdateringar."
 
 msgid "Install and make it yours"
-msgstr ""
+msgstr "Installer og gjør det ditt"
 
 msgid "Installed PC, board & VM images"
-msgstr ""
+msgstr "Installerte PC-, board- og VM-bilete"
 
 msgid "Installed disk · F2FS"
-msgstr ""
+msgstr "Installert disk · F2FS"
 
 msgid "Installed disk · XFS"
-msgstr ""
+msgstr "Installert disk · XFS"
 
 msgid "Installed virtual disk"
-msgstr ""
+msgstr "Installert virtuell disk"
 
 msgid "I’m not sure"
-msgstr ""
+msgstr "Eg er ikkje sikker"
 
 msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original circular"
-" badge retained."
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
 msgstr ""
+"Blad og stengel samanføyd til éin samanhengande vektorkontur; original "
+"sirkulær merke er halden."
 
 msgid "Less noise.<br>More Linux."
-msgstr ""
+msgstr "Mindre støy.<br>Meir Linux."
 
 msgid "Live / installer ISOs"
-msgstr ""
+msgstr "Live-/installasjons-ISO-ar"
 
 msgid "Live desktop / installer"
-msgstr ""
+msgstr "Live-skjerm / installasjon"
 
 msgid "Made to feel at home."
-msgstr ""
+msgstr "Lagt til rette for at ein skal kjenne seg heime."
 
 msgid "Main navigation"
-msgstr ""
+msgstr "Hovudnavigasjon"
 
 msgid "Match the guest configuration, not the browser"
-msgstr ""
+msgstr "Match gjestekonfigurasjonen, ikkje nettlesaren"
 
 msgid "Most modern PCs and laptops"
-msgstr ""
+msgstr "Dei fleste moderne PC-ar og bærbarar"
 
 msgid "Not sure where to start?"
-msgstr ""
+msgstr "Viss du ikkje veit kvar du skal byrje?"
 
 msgid "Older releases"
-msgstr ""
+msgstr "Eldre utgåver"
 
 msgid ""
 "On Linux, <code>uname -m</code> reports the architecture of the running "
 "kernel. For Arm boards, check the boot firmware and use a board-specific "
 "image when available."
 msgstr ""
+"På Linux rapporterer <code>uname -m</code> arkitekturen til kjernen som "
+"køyrer. For Arm-plater bør du sjekke oppstartsfirmwaren og bruke eit "
+"platespesifikt bilde når det er tilgjengeleg."
 
 msgid ""
 "On Linux, run uname -m. On Windows, open Settings → System → About → System "
 "type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
 "enough. If uncertain, check the project hardware guide before downloading."
 msgstr ""
+"På Linux køyrer du uname -m. På Windows opnar du Innstillingar → System → Om"
+" → Systemtype. ARM- og RISC-V-kort treng kompatibel firmware; ein "
+"samsvarande CPU er ikkje nok. Viss du er usikker, sjekk hardwareguiden til "
+"prosjektet før du lastar ned."
 
 msgid ""
 "Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
@@ -291,16 +317,16 @@ msgid ""
 msgstr ""
 
 msgid "Original source"
-msgstr ""
+msgstr "Opphavleg kjelde"
 
 msgid "Other hardware / I’m not sure"
-msgstr ""
+msgstr "Annan hardware / Eg er ikkje sikker"
 
 msgid "Overview"
 msgstr "Oversikt"
 
 msgid "PC or laptop"
-msgstr ""
+msgstr "PC eller bærbar"
 
 msgid ""
 "PCs, virtual machines, and selected single-board computers. Let us help you "
@@ -308,28 +334,28 @@ msgid ""
 msgstr ""
 
 msgid "Prepare your media"
-msgstr ""
+msgstr "Forbered mediaa di"
 
 msgid "Read documentation"
-msgstr ""
+msgstr "Les dokumentasjon"
 
 msgid "Read the setup guide"
-msgstr ""
+msgstr "Les oppsettrettleiinga"
 
 msgid "Ready for the everyday"
 msgstr ""
 
 msgid "Recommended image"
-msgstr ""
+msgstr "Anbefalt bilete"
 
 msgid "Release information from GitHub"
-msgstr ""
+msgstr "Gje ut informasjon frå GitHub"
 
 msgid "Release notes"
-msgstr ""
+msgstr "Utgåveskjema"
 
 msgid "Report an issue"
-msgstr ""
+msgstr "Rapportér eit problem"
 
 msgid ""
 "Resized and converted to WebP for this site; derivatives retain the same "
@@ -337,83 +363,88 @@ msgid ""
 msgstr ""
 
 msgid "Saved release information"
-msgstr ""
+msgstr "Lagra utgåvesinformasjon"
 
 msgid "Select language"
-msgstr ""
+msgstr "Velg språk"
 
 msgid "Simple by design."
 msgstr ""
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "Einbrett-komputer"
 
 msgid "Skip to content"
-msgstr ""
+msgstr "Hopp til innhald"
 
 msgid "Small at the core"
 msgstr ""
 
 msgid "Source and attribution"
-msgstr ""
+msgstr "Kjelde og tilskriving"
 
 msgid "Start again"
-msgstr ""
+msgstr "Byrja på nytt"
 
 msgid "Store"
-msgstr ""
+msgstr "Butikk"
 
 msgid "THE DESKTOP, RECONSIDERED"
 msgstr ""
 
 msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
+msgstr "Takk til folkene bak prosjektet og kunstverka det inneheld."
 
 msgid "This image matches your selected device and architecture."
-msgstr ""
+msgstr "Denne biletet samsvarar med utstyret og arkitekturen du har valt."
 
 msgid "UFlinux contributors"
-msgstr ""
+msgstr "UFlinux bidragsytarar"
 
 msgid "USB drives and SD cards"
-msgstr ""
+msgstr "USB-stasjonar og SD-kort"
 
 msgid "Unavailable in this release"
-msgstr ""
+msgstr "Ikke tilgjengeleg i denne utgåva"
 
 msgid ""
 "Use a live ISO for a compatible computer or an installer VM. Use the "
 "dedicated installed disk image for a listed board or a UEFI VM."
 msgstr ""
+"Bruk ein live-ISO for ein kompatibel datamaskin eller ein installerings-VM. "
+"Bruk den dedikerte installerte diskbiletet for eit oppført bord eller ein "
+"UEFI VM."
 
 msgid "Verification & installation guide"
-msgstr ""
+msgstr "Verifiserings- og installasjonsguide"
 
 msgid "Verify before writing"
-msgstr ""
+msgstr "Verifiser før du skriv"
 
 msgid ""
 "Verify your UFlinux download and follow the installation instructions for "
 "your device and release."
 msgstr ""
+"Verifiser UFlinux nedlastinga di og følg installasjonsinstruksjonane for "
+"enheta di og utgåva di."
 
 msgid "Virtual machine"
-msgstr ""
+msgstr "Virtuell maskin"
 
 msgid "Where will you run it?"
-msgstr ""
+msgstr "Kvar skal du køyre det?"
 
 msgid "Which board do you have?"
-msgstr ""
+msgstr "Kva plattform har du?"
 
 msgid "Which guest architecture?"
-msgstr ""
+msgstr "Kva gjestarkitektur?"
 
 msgid "Which processor does it use?"
-msgstr ""
+msgstr "Kva prosessor nyttar det?"
 
 msgid "YOUR MATCH"
-msgstr ""
+msgstr "DIN MATCH"
 
 msgid "YOUR NEXT BOOT"
 msgstr ""
@@ -422,13 +453,687 @@ msgid "Your choice"
 msgstr ""
 
 msgid "Your hardware. Your Linux."
-msgstr ""
+msgstr "Hardvara di. Linuxet ditt."
 
 msgid "Your system"
 msgstr ""
 
 msgid "← Back"
-msgstr ""
+msgstr "← Tilbake"
 
 msgid "Remote Desktop"
 msgstr "Fjernskrivebord"
+
+msgid "1 language"
+msgstr "1 språk"
+
+msgid "Back to the page"
+msgstr "Tilbake til sida"
+
+msgid "Current language"
+msgstr "Noverande språk"
+
+msgid "No languages found."
+msgstr "Ingen språk funne."
+
+msgid "Search languages"
+msgstr "Søk i språk"
+
+msgid "{count} languages"
+msgstr "{count} språk"
+
+
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
+msgstr ""
+"Eksperimentell image. Planlegg å bruke ein seriell konsoll på SpacemiT K1."
+
+msgid ""
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
+msgstr ""
+"Eksperimentell image. Den noverande Dragon Q6A-bootkjeda treng framleis "
+"fysisk validering."
+
+msgid "Explore UFLinux Files"
+msgstr "Utforsk UFLinux Filar"
+
+msgid "Explore UFLinux Software"
+msgstr "Utforsk UFLinux Programvare"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "Utforsk UFLinux Vevlesar"
+
+msgid "Explore UFLinux features"
+msgstr "Utforsk UFLinux funksjonar"
+
+msgid "Explore features"
+msgstr "Utforsk funksjonar"
+
+msgid "Features"
+msgstr "Funksjonar"
+
+msgid "Files puts folders, drives, and search within reach."
+msgstr "Filar gjer mapper, stasjonar og søk tilgjengelege."
+
+msgid "Find and install an app"
+msgstr "Finn og installer ei app"
+
+msgid "A desktop for everyday work"
+msgstr "Eit skrivebord for kvardagsarbeid"
+
+msgid "All features"
+msgstr "Alle funksjonar"
+
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC og APK"
+
+msgid "Check versions and download sizes"
+msgstr "Kontroller versjonar og nedlastingsstorleikar"
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Vel Skjerm, Vindauge eller Område i overlayen. Set ein forseinking dersom du"
+" treng å opne eit meny først. Verktøyet kan speie til ein mappe og kopiere "
+"skjermbiletet til klippbordet."
+
+msgid "Choose a source on the app page"
+msgstr "Vel ei kjelde på app-sida"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"Vel eit bilete for ein PC, ein virtuell maskin eller eitt av dei oppførte "
+"borda."
+
+msgid "Choose screenshot options"
+msgstr "Vel val for skjermbilete"
+
+msgid "Choose who can connect"
+msgstr "Vel kven som kan kople seg til"
+
+msgid "Choose your hardware to see available images."
+msgstr "Vel hardwaren din for å sjå tilgjengelege bilete."
+
+msgid "Browse published packages"
+msgstr "Bla gjennom publiserte pakkar"
+
+msgid "Browse the web Store"
+msgstr "Bla gjennom nettbutikken"
+
+msgid ""
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
+msgstr ""
+"Bla gjennom med ein Firefox ESR-grunnmur, uBlock Origin og "
+"personverninnstillingar konfigurerte ut frå boksen."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Bla gjennom med tabbar, delte panelet eller Miller-kolonner. Opne lokale "
+"stasjonar og koplar til eit nettverksdelingspunkt frå Filar."
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Ta opp skjerm, vindauge eller område frå skrivebordet og ta opp video på "
+"maskinvare med ein støtta kodek."
+
+msgid "Change settings from the taskbar"
+msgstr "Endre innstillingar frå oppgåveskjermen"
+
+msgid "Check recording requirements"
+msgstr "Kontroller krava til opptak"
+
+msgid "Keep source and destination side by side"
+msgstr "Ha kjelde og mål side om side"
+
+msgid "Keep two windows in view"
+msgstr "Ha to vindauge i synsfeltet"
+
+msgid "Learn about browser extensions"
+msgstr "Lær om nettlesarutvidingar"
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"I Innstillingar vel du kva brukarar eller grupper som kan logge seg inn. Set"
+" grenser for sesjonar, slå på eller av nettlesarklienten, og vel kodekar for"
+" oppsettet ditt."
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"Installerte system brukar komprimert swap basert på tilgjengeleg RAM. Støtta"
+" maskinar tilbyr straumprofilar for rolegare drift, balansert bruk eller "
+"yting."
+
+msgid "Find and preview open apps"
+msgstr "Finn og få førehandsvising av opne appar"
+
+msgid ""
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
+msgstr ""
+"Finn appar og filar frå oppgåveskjermen, ordna vindauge side om side, og kom"
+" til Wi-Fi eller lyd utan å forlate arbeidet ditt."
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr ""
+"Finn appar, administrer vindauge og endre daglege innstillingar frå ein "
+"kjend oppgåveskjerm på Pila Wayland-skjermen."
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr ""
+"Finn appar, vel ein APK eller Flatpak-kjelde der det er tilgjengeleg, og sjå"
+" kva som vil endre seg før du oppdaterer."
+
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
+msgstr ""
+"Finn detaljar om prosessor, grafikk og lagring i Systeminformasjon. Bruk "
+"Mission Center til å sjå kva appar som brukar CPU eller minne i sanntid."
+
+msgid "Get to know your computer"
+msgstr "Lær datamaskina di å kjenne"
+
+msgid "PCs, virtual machines, and boards"
+msgstr "PC-ar, virtuelle maskinar og kort"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without"
+" losing sight of its parent."
+msgstr ""
+"Par to fanar med F3 for å sortere bilete, flytte nedlastingar eller kopiere "
+"filar til eit stasjon i eitt vindauge. Bruk Miller-søyler for å følgje ein "
+"mappehierarki utan å miste oversynet over overordna mappe."
+
+msgid "Pick a prebuilt image"
+msgstr "Vel ein førehandsbygd bilde"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "Pila viser førehandsvisinga av vindaugeposisjonen før du slepp det."
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Få førehandsvising av ein vald fil med mellomromstasten, lagre mapper du "
+"ofte besøkjer som favorittar, og merk enkelte filar med stjerne. Bla gjennom"
+" ZIP-, TAR- og 7z-arkiv som mapper og ekstraher dei frå Filar."
+
+msgid "Preview and organize files"
+msgstr "Få førehandsvising og organisér filar"
+
+msgid "Preview files and work inside archives"
+msgstr "Få førehandsvising av filar og arbeid inni arkiv"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Print Screen opnar fangstlaget."
+
+msgid "Read about memory compression"
+msgstr "Les om minnekompresjon"
+
+msgid "Read about updates and packages"
+msgstr "Les om oppdateringar og pakkar"
+
+msgid "Apps and software"
+msgstr "Appar og programvare"
+
+msgid "Architecture and boot coverage"
+msgstr "Arkitektur og oppstartdekning"
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Start ein kompatibel ISO for å prøve skrivebordet før du vel ein disk. "
+"Installeraren gjer det mogleg å setje språk, tastatur, konto og valfrie "
+"programvaregrupper før du går gjennom endringane."
+
+msgid "Browse and find files"
+msgstr "Bla gjennom og finn filer"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Bla gjennom cachede oppførslar når ei kjelde er offline"
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"Opnar nettverk, Bluetooth, lyd eller straum frå panelet. Plasser monitorane "
+"og juster skalaen deira i Innstillingar. Utseende styrer mørke- og lyse "
+"stilar og gjer at du kan velje bakgrunn."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Opnar Systeminformasjon for å undersøkje prosessoren, grafikkortet, lagringa"
+" og operativsystemet. Mission Center viser sanntidsressursbruk og køyrande "
+"prosessar."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context"
+" menu."
+msgstr ""
+"Opnar ein mappe i ein annan tabell, den andre panelet, eller ein terminal "
+"frå kontekstmenyen til han."
+
+msgid "Open a shared folder from Files"
+msgstr "Opnar ein delt mappe frå Filar"
+
+msgid "Organize files in one window"
+msgstr "Organiser filar i eitt vindauge"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop"
+" apps."
+msgstr ""
+"Organiser filar, installer og oppdater programvare, og utforsk UFLinux "
+"skrivebordsappane."
+
+msgid "Compare device images"
+msgstr "Samanlikn maskinbilete"
+
+msgid "Connect drives and shares"
+msgstr "Kopla til stasjonar og delar"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Kopla til SMB-, NFS-, SFTP-, WebDAV- eller FTP-delar og kopla deg på nytt "
+"frå nettverksvisningen. USB-stasjonar viser seg i sidemenyen med kontrollar "
+"for å demontera og kaste ut."
+
+msgid "Connect to a session"
+msgstr "Kopla til ein sesjon"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Kopla til UFLinux-maskina di frå ein RDP-klient eller nettlesar. Kvar "
+"innlogga brukar får ein privat skrivebordssesjon."
+
+msgid ""
+"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
+msgstr ""
+"Oppdag UFlinux, eit minimalt Alpine Linux-skrivebord. Last ned bilete for "
+"PC-ar, virtuelle maskinar og utvalde plater."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"Oppdag i UFLinux Software. Tilgjengelegheita i katalogen avheng av kjeldene "
+"dine og arkitekturen din."
+
+msgid ""
+"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
+msgstr ""
+"Last ned SHA256SUMS for ISO-ar, eller .sha256-sidecar-en for diskbilete, frå"
+" same utgåve. Sjekk oppføringa for nedlastinga di og verifiser GitHub-"
+"artefaktattestasjonen hennar."
+
+msgid "Manage memory and power"
+msgstr "Styring av minne og straum"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr ""
+"Styring av program som viser gjeldande og tilgjengelege versjonar saman med "
+"nedlastingsstorleikar."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"Styring av program som viser installert programvare og tilgjengelege "
+"oppdateringar. Gå gjennom versjonar og storleikar, oppdater individuelt "
+"eller saman, og følg framgangen i oppgåver."
+
+msgid "Manage updates"
+msgstr "Styring av oppdateringar"
+
+msgid "Match video formats to your hardware"
+msgstr "Match videoformatar til maskinvaren din"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager"
+" with split views, previews, and archive tools."
+msgstr ""
+"Flytt mellom lokale mapper, USB-stasjonar og nettverksdelingar i ein "
+"filmanager med delte visningar, førehandsvisingar og arkivverktøy."
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"Tilbod for same app kan dukke opp saman på éi side. Sjå repositoryet eller "
+"Flatpak fjernressursen, vel tilbodet du vil ha, og lagre ein føretrekt "
+"kjelde for den appen."
+
+msgid "Read the Files guide"
+msgstr "Les rettleiinga for filar"
+
+msgid "Read the Remote Desktop guide"
+msgstr "Les rettleiinga for fjernskjerm"
+
+msgid "Read the Software centre guide"
+msgstr "Les rettleiinga for programvarecenteret"
+
+msgid "Read the browser guide"
+msgstr "Les rettleiinga for nettlesaren"
+
+msgid "Read the desktop guide"
+msgstr "Les rettleiinga for skrivebordet"
+
+msgid "Read the installation guide"
+msgstr "Les installasjonsrettleiinga"
+
+msgid "Read the screen capture guide"
+msgstr "Les rettleiinga for skjermbilete"
+
+msgid "Ready for browsing and email"
+msgstr "Klart til nettlesing og e-post"
+
+msgid "Record a walkthrough"
+msgstr "Ta opp ein gjennomgang"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or"
+" pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr ""
+"Ta opp skjermen eller eit valt område, og bruk deretter tidsregulatoren i "
+"oppgåveskjermen for å stoppe eller pause. Innstillingar viser om "
+"opptaksbackendet er tilgjengeleg, og gjer det mogleg å velje lyd og "
+"kvalitet."
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Startmenyen og festa appar på oppgåveskjermen."
+
+msgid "Start menu and taskbar"
+msgstr "Startmenyen og oppgåveskjermen"
+
+msgid "Start with fewer distractions"
+msgstr "Byrja med færre forstyrringar"
+
+msgid "System Information guide"
+msgstr "Rettleiing for systeminformasjon"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "Systeminformasjonen viser eit oversyn over den aktuelle maskina."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "Ta ein skjermdump utan å forlate skrivebordet"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "Dialogen «Kopla til server» med adresse- og innloggingsfelt"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "Kontekstmenuet «Filar» med handlingar for ein vald mappe"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr ""
+"Menyen «Nettverk» viser tilkoplingskontrollar og ein gjenveg til "
+"Innstillingar."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "Veljar for Pila-tilelegging med ein markert vindusposisjon"
+
+msgid "Window tiling and displays"
+msgstr "Vindusflisering og skjermar"
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin er inkludert. HTTPS-Berre-modus prøver først ein sikker "
+"tilkopling og spør deg før han opnar ei side som berre støttar HTTP."
+
+msgid "Release downloads"
+msgstr "Gje ut nedlastingar"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "Konfigurasjon av fjernskjerm i UFLinux Innstillingar"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr ""
+"Fjernskjerm er slått av ved ein ny installasjon og kan aktiverast i "
+"Innstillingar."
+
+msgid "Review the configuration"
+msgstr "Gjennomgå konfigurasjonen"
+
+msgid "Screenshots and screen recording"
+msgstr "Skjermbilete og skjermopptak"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"Søk frå Start, pinne appane du brukar mest, og flytt musepeika over ein "
+"knapp i oppgåveskjermen for å få førehandsvising av vindauge hans. Klokka "
+"opnar eit kalender- og meldingscenter."
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"Sjå korleis UFLinux byggjer på Alpine Linux, administrerer programvare og "
+"tilpassar minne- og strauminnstillingar til maskina di."
+
+msgid "See supported devices"
+msgstr "Sjå støtta einingar"
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"Sjå skrivebordet UFLinux, appane, skjermbilete, fjernskrivebord, "
+"hardwarealternativ og Alpine Linux-grunnlaget."
+
+msgid "See the desktop"
+msgstr "Sjå skrivebordet"
+
+msgid "See what the machine is doing"
+msgstr "Sjå kva maskinen gjer"
+
+msgid "See where an app comes from"
+msgstr "Sjå kvar ei app kjem frå"
+
+msgid "Select the server type before entering the address."
+msgstr "Velg servertypen før du legg inn adressa."
+
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
+" gaps between windows."
+msgstr ""
+"Fest eit vindauge til eit oppsett ved å dra det til toppen av skjermen eller"
+" trykk Super+Z. Vel ein førehandsinnstilt oppsett eller lag ein eigen "
+"oppsett, og juster deretter avstandane mellom vindauge."
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"Programvara held den siste katalogen ho lasta ned frå kvar kjelde. Viss eit "
+"repository ikkje kan fornyast, kan du likevel bla gjennom dei cachede lista "
+"i det og sjå fornyingsstatusen."
+
+msgid "Start a private session"
+msgstr "Start ein privat sesjon"
+
+msgid "The system underneath"
+msgstr "Systemet nedanfor"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr ""
+"Veggpapiret kjem òg fram i skjermdumpar av UFLinux skrivebordet. Avleiingar "
+"av veggpapir held den same lisensen."
+
+msgid "This release has no image for your selection."
+msgstr "Denne utgåva har ikkje noko bilete for valet ditt."
+
+msgid "Try UFLinux"
+msgstr "Prøv UFLinux"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr ""
+"Prøv eit live-skrivebord, installer på ein PC, eller byrja med eit "
+"førehandsbygd bilete for ein virtuell maskin eller eit oppført bord."
+
+msgid "Try the live desktop on a PC"
+msgstr "Prøv live-skrivebordet på ein PC"
+
+msgid "UFLinux Files"
+msgstr "UFLinux Filar"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr "UFLinux Filar med Home-mappa, sidestonga og visingskontrollane"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux Skjermbilete-overlay med kontrollar for skjerm, vindauge og område"
+
+msgid "UFLinux Software"
+msgstr "UFLinux Programvare"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into"
+" one catalog. Select an available source on an app page and check for "
+"updates under Manage."
+msgstr ""
+"UFLinux Programvaren samlar konfigurerte APK-repositorium og Flatpak "
+"fjernstyringar i ein katalog. Vel ein tilgjengeleg kjelde på ei app-side og "
+"sjekk for oppdateringar under Administrer."
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use"
+" a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"Remote Desktop-tenesta startar ein separat Pila-sesjon for kvar brukar. Bruk"
+" ein innbygd RDP-klient eller den valfridige nettlesarklienten til å opne "
+"han frå eit anna device."
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "Startmenyen og oppgåveskjermen på UFLinux skrivebordet"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "UFLinux nettlesaren i standardmørk utsegn"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr ""
+"UFLinux nettlesaren nyttar ein kompakt verktøylinje og horisontale faner."
+
+msgid "The UFLinux desktop"
+msgstr "UFLinux skrivebordet"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "UFLinux velkomstskjermen til den grafiske installatoren"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "UFLinux oppgåveskjermen med nettverksmenyen open"
+
+msgid ""
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine"
+" can decode in hardware."
+msgstr ""
+"Kodekfilteret avgrensar videoformata som vert annonsert til nettstadar, "
+"basert på tilgjengeleg maskinvaredekoding. Støtta nettstadar kan velje eit "
+"format som maskinen kan dekode i maskinvare."
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device"
+" images have separate validation coverage."
+msgstr ""
+"Den noverande byggmatrisen kontrollerer x86_64 ISO-ar i BIOS og UEFI, og "
+"nyttar arkitekturspesifikke oppstarts- og installasjonstestar for dei andre "
+"ISO-ane. Device-imagane har separat valideringsdekning."
+
+msgid ""
+"The graphical installer guides you through setup from the live session."
+msgstr ""
+"Den grafiske installatoren leier deg gjennom oppsettet frå live-sesjonen."
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr ""
+"UFLinux Programvare som viser Discover-sida og applikasjonskategoriane"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr "UFLinux Programvare som viser to døme på applikasjonsoppdateringar"
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr "UFLinux Systeminformasjon som viser oversikta over hardware"
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux Vevlesar"
+
+msgid ""
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux Vevlesaren parar Firefox ESR med uBlock Origin og HTTPS-Only-modus. "
+"Hylki handterer e-post, medan Text Editor, Papers og Loupe dekkjer tekst, "
+"PDF-ar og bilete."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
+" project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux nyttar Alpine Linux, OpenRC-tenester og APK for grunnlagssystemet. "
+"Prosjektet publiserer signerte system- og applikasjonspakkar, med grafiske "
+"oppdateringar tilgjengelege gjennom UFLinux Programvare."
+
+msgid "Use quick settings"
+msgstr "Bruk raske innstillingar"
+
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
+"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"Sjekk nedlastingane for utgåva etter førehandsbygde bilete for PC-ar, UEFI "
+"virtuelle maskinar og Raspberry Pi 3–5. Bileta for Dragon Q6A-klasse og "
+"SpacemiT K1-kort er eksperimentelle. Sjekk enhetsguiden og tilgjengelege "
+"ressursar for utgåva di."

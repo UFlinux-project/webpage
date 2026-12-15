@@ -12,15 +12,17 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
-msgstr ""
+msgstr "64-বিট Arm (ARM64), যেমন Cortex-A53, A55, A72 এবং A76।"
 
 msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
+"64-বিট Intel এবং AMD PC, যেমন Intel Core 2 Duo, Core i3/i5/i7/i9, AMD Athlon"
+" 64 এবং Ryzen।"
 
 msgid "A LITTLE GUIDANCE"
-msgstr ""
+msgstr "সামান্য নির্দেশনা"
 
 msgid "A familiar rhythm"
 msgstr ""
@@ -32,18 +34,19 @@ msgid "A focused desktop with the tools you reach for every day."
 msgstr ""
 
 msgid "A good first boot."
-msgstr ""
+msgstr "একটি ভালো প্রথম বুট।"
 
 msgid "A minimal Alpine Linux desktop"
-msgstr ""
+msgstr "একটি ন্যূনতম Alpine Linux ডেস্কটপ"
 
 msgid ""
 "A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
 " underneath."
 msgstr ""
+"একটি ন্যূনতম Alpine Linux ডেস্কটপ। উপরিভাগে পরিচিত। ভেতরে সতেজভাবে সরল।"
 
 msgid "A small system. Room for your ideas."
-msgstr ""
+msgstr "একটি ছোট সিস্টেম। আপনার ধারণার জন্য জায়গা।"
 
 msgid ""
 "A taskbar, an application menu, and window controls that get out of your "
@@ -51,25 +54,25 @@ msgid ""
 msgstr ""
 
 msgid "All images"
-msgstr ""
+msgstr "সমস্ত ছবি"
 
 msgid "Another board / I’m not sure"
-msgstr ""
+msgstr "আরেকটি বোর্ড / আমি নিশ্চিত নই"
 
 msgid "Appearance"
 msgstr ""
 
 msgid "Architecture help"
-msgstr ""
+msgstr "আর্কিটেকচার সহায়তা"
 
 msgid "Artwork & licenses"
-msgstr ""
+msgstr "আর্টওয়ার্ক ও লাইসেন্স"
 
 msgid "Artwork and licenses"
-msgstr ""
+msgstr "আর্টওয়ার্ক এবং লাইসেন্স"
 
 msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr ""
+msgstr "UFlinux ওয়েবসাইটের জন্য আর্টওয়ার্ক ক্রেডিট এবং লাইসেন্স।"
 
 msgid "Available now"
 msgstr ""
@@ -79,21 +82,28 @@ msgid ""
 "images must be decompressed from Zstandard first. Confirm the exact device "
 "and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
+"টার্গেট ড্রাইভের ব্যাকআপ নিন। একটি ইমেজ লেখা এর বিষয়বস্তু প্রতিস্থাপন করে। "
+"ডিস্ক ইমেজগুলোকে প্রথমে Zstandard থেকে ডিকম্প্রেস করতে হবে। সঠিক ডিভাইস "
+"নিশ্চিত করুন এবং রিলিজ গাইড অনুসরণ করুন; সিকিউর বুট সিগনেচার সরবরাহ করা হয় "
+"না।"
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
 "compatible firmware. Review the release documentation and verify the "
 "checksum before use."
 msgstr ""
+"বোর্ড ইমেজগুলোতে ডিভাইস-নির্দিষ্ট বুট ফাইল থাকে। জেনেরিক ISO-এর জন্য "
+"সামঞ্জস্যপূর্ণ ফার্মওয়্যার প্রয়োজন। ব্যবহারের আগে রিলিজ ডকুমেন্টেশন "
+"পর্যালোচনা করুন এবং চেকসাম যাচাই করুন।"
 
 msgid "Browse all images"
-msgstr ""
+msgstr "সমস্ত ছবি ব্রাউজ করুন"
 
 msgid "Browse downloads"
-msgstr ""
+msgstr "ডাউনলোডস ব্রাউজ করুন"
 
 msgid "Built in the open."
-msgstr ""
+msgstr "ওপেনের মধ্যেই নির্মিত।"
 
 msgid ""
 "Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
@@ -101,42 +111,44 @@ msgid ""
 msgstr ""
 
 msgid "Built on shared work."
-msgstr ""
+msgstr "শেয়ার্ড কাজের উপর ভিত্তি করে নির্মিত।"
 
 msgid "CPU architecture examples"
-msgstr ""
+msgstr "সিপিইউ আর্কিটেকচারের উদাহরণ"
 
 msgid "CREDITS"
-msgstr ""
+msgstr "CREDITS"
 
 msgid "Check firmware requirements first"
-msgstr ""
+msgstr "প্রথমে ফার্মওয়্যারের প্রয়োজনীয়তা যাচাই করুন"
 
 msgid "Check the target architecture."
-msgstr ""
+msgstr "টার্গেট আর্কিটেকচার যাচাই করুন।"
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
 "device."
 msgstr ""
+"সতর্কভাবে নির্বাচন করুন। আপনার ডাউনলোড যাচাই করুন। আপনার ডিভাইসের জন্য "
+"ডকুমেন্টেশন অনুসরণ করুন।"
 
 msgid "Choose the hardware you will run UFlinux on."
-msgstr ""
+msgstr "যে হার্ডওয়্যারে UFlinux চালাবেন তা নি"
 
 msgid "Choose the right image"
-msgstr ""
+msgstr "সঠিক ছবি নির্বাচন করুন"
 
 msgid "Choose your image"
-msgstr ""
+msgstr "আপনার"
 
 msgid "DOWNLOAD UFLINUX"
-msgstr ""
+msgstr "UFLINUX ডাউনলোড করুন"
 
 msgid "Dark"
 msgstr ""
 
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
-msgstr ""
+msgstr "Dark Ivy ওয়ালপেপার: জলের ফোঁটাসহ গাঢ় পাতা"
 
 msgid "Different hardware.<br>Same quiet confidence."
 msgstr ""
@@ -147,10 +159,10 @@ msgid ""
 msgstr ""
 
 msgid "Documentation"
-msgstr ""
+msgstr "ডকুমেন্টেশন"
 
 msgid "Download"
-msgstr ""
+msgstr "ডাউনলোড"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
@@ -162,15 +174,17 @@ msgid ""
 "Download UFlinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
+"UFlinux ISO এবং ডিস্ক ইমেজ ডাউনলোড করুন। আর্কিটেকচার ও ডিভাইস অনুযায়ী "
+"নির্বাচন করুন, চেকসাম লিঙ্ক এবং একটি ইমেজ নির্বাচন উইজার্ডসহ।"
 
 msgid "Downloads"
-msgstr ""
+msgstr "ডাউনলোড"
 
 msgid "Everything in its place."
 msgstr ""
 
 msgid "Experimental"
-msgstr ""
+msgstr "পরীক্ষামূলক"
 
 msgid ""
 "Experimental technology preview. Physical hardware and display support are "
@@ -178,13 +192,13 @@ msgid ""
 msgstr ""
 
 msgid "Find my image"
-msgstr ""
+msgstr "আমার ছবি খুঁজুন"
 
 msgid "Find the right image, or go straight to the complete list."
-msgstr ""
+msgstr "সঠিক ছবিটি খুঁজুন, অথবা সরাসরি সম্পূর্ণ তালিকায় যান।"
 
 msgid "Find your image"
-msgstr ""
+msgstr "আপনার ছবি"
 
 msgid ""
 "Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
@@ -195,22 +209,22 @@ msgid "GET STARTED"
 msgstr ""
 
 msgid "Generic ISO · compatible firmware required"
-msgstr ""
+msgstr "জেনেরিক ISO · সামঞ্জস্যপূর্ণ ফার্মওয়্যার প্রয়োজন"
 
 msgid "Get started"
-msgstr ""
+msgstr "শুরু করুন"
 
 msgid "Getting started"
-msgstr ""
+msgstr "শুরু করা"
 
 msgid "Hard drives and SSDs"
-msgstr ""
+msgstr "হার্ড ড্রাইভ এবং SSD"
 
 msgid "How to check your architecture"
-msgstr ""
+msgstr "আপনার আর্কিটেকচার কীভাবে যাচাই করবেন"
 
 msgid "How would you like to start?"
-msgstr ""
+msgstr "আপনি কীভাবে শুরু করতে চান?"
 
 msgid "IMAGE SELECTOR"
 msgstr ""
@@ -220,68 +234,80 @@ msgid ""
 "Read the documentation for partition requirements, login details, account "
 "setup and updates."
 msgstr ""
+"ISO ইনস্টলেশন এবং board-image দিয়ে প্রথম বুটের জন্য ভিন্ন পদ্ধতি অনুসরণ "
+"করতে হয়। পার্টিশন প্রয়োজনীয়তা, লগইন বিবরণ, অ্যাকাউন্ট সেটআপ এবং আপডেটের "
+"জন্য ডকুমেন্টেশন পড়ুন।"
 
 msgid "Install and make it yours"
-msgstr ""
+msgstr "ইনস্টল করুন এবং এটিকে আপনার করে নিন"
 
 msgid "Installed PC, board & VM images"
-msgstr ""
+msgstr "ইনস্টল করা PC, board & VM ইমেজ"
 
 msgid "Installed disk · F2FS"
-msgstr ""
+msgstr "ইনস্টল করা ডিস্ক · F2FS"
 
 msgid "Installed disk · XFS"
-msgstr ""
+msgstr "ইনস্টল করা ডিস্ক · XFS"
 
 msgid "Installed virtual disk"
-msgstr ""
+msgstr "ইনস্টল করা ভার্চুয়াল ডিস্ক"
 
 msgid "I’m not sure"
-msgstr ""
+msgstr "আমি নিশ্চিত নই"
 
 msgid ""
 "Leaf and stem merged into one continuous vector silhouette; original "
 "circular badge retained."
 msgstr ""
+"পাতা ও কাণ্ড একটি অবিচ্ছিন্ন ভেক্টর সিলুয়েটে একীভূত; মূল বৃত্তাকার ব্যাজ "
+"সংরক্ষিত।"
 
 msgid "Less noise.<br>More Linux."
-msgstr ""
+msgstr "কম নয়েজ।<br>আরও লিনাক্স।"
 
 msgid "Live / installer ISOs"
-msgstr ""
+msgstr "লাইভ / ইনস্টলার ISO"
 
 msgid "Live desktop / installer"
-msgstr ""
+msgstr "লাইভ ডেস্কটপ / ইনস্টলার"
 
 msgid "Made to feel at home."
-msgstr ""
+msgstr "নিজের বাড়িতে থাকার মত"
 
 msgid "Main navigation"
-msgstr ""
+msgstr "প্রধান নেভিগেশন"
 
 msgid "Match the guest configuration, not the browser"
-msgstr ""
+msgstr "ব্রাউজার নয়, অতিথি কনফিগারেশন মিলিয়ে নিন"
 
 msgid "Most modern PCs and laptops"
-msgstr ""
+msgstr "বেশিরভাগ আধুনিক পিসি ও ল্যাপটপ"
 
 msgid "Not sure where to start?"
-msgstr ""
+msgstr "কোথা থেকে শুরু করবেন তা নিশ্চিত নন?"
 
 msgid "Older releases"
-msgstr ""
+msgstr "পুরোনো রিলিজ"
 
 msgid ""
 "On Linux, <code>uname -m</code> reports the architecture of the running "
 "kernel. For Arm boards, check the boot firmware and use a board-specific "
 "image when available."
 msgstr ""
+"Linux-এ, <code>uname -m</code> চলমান কার্নেলের আর্কিটেকচার জানায়। Arm "
+"বোর্ডের জন্য, বুট ফার্মওয়্যার পরীক্ষা করুন এবং উপলব্ধ থাকলে বোর্ড-নির্দিষ্ট"
+" ইমেজ ব্যবহার করুন।"
 
 msgid ""
 "On Linux, run uname -m. On Windows, open Settings → System → About → System "
 "type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
 "enough. If uncertain, check the project hardware guide before downloading."
 msgstr ""
+"লিনাক্সে, uname -m চালান। উইন্ডোজে, Settings → System → About → System type "
+"খুলুন। ARM এবং RISC-V বোর্ডের জন্য সামঞ্জস্যপূর্ণ ফার্মওয়্যার প্রয়োজন; "
+"মিলে যাওয়া CPU দিয়ে চলবে না। যদি নিশ্চিত না হন, ডাউনলোড করার আগে প্রকল্পের"
+" হার্ডওয়্যার গাইড দেখুন।"
 
 msgid ""
 "Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
@@ -290,16 +316,16 @@ msgid ""
 msgstr ""
 
 msgid "Original source"
-msgstr ""
+msgstr "মূল সোর্স"
 
 msgid "Other hardware / I’m not sure"
-msgstr ""
+msgstr "অন্যান্য হার্ডওয়্যার / আমি নিশ্চিত নই"
 
 msgid "Overview"
-msgstr ""
+msgstr "সারসংক্ষেপ"
 
 msgid "PC or laptop"
-msgstr ""
+msgstr "PC বা ল্যাপটপ"
 
 msgid ""
 "PCs, virtual machines, and selected single-board computers. Let us help you "
@@ -307,28 +333,28 @@ msgid ""
 msgstr ""
 
 msgid "Prepare your media"
-msgstr ""
+msgstr "আপনার মিডিয়া প্রস্তুত করুন"
 
 msgid "Read documentation"
-msgstr ""
+msgstr "ডকুমেন্টেশন পড়ুন"
 
 msgid "Read the setup guide"
-msgstr ""
+msgstr "সেটআপ গাইড পড়ুন"
 
 msgid "Ready for the everyday"
 msgstr ""
 
 msgid "Recommended image"
-msgstr ""
+msgstr "সুপারিশকৃত ছবি"
 
 msgid "Release information from GitHub"
-msgstr ""
+msgstr "GitHub থেকে রিলিজ তথ্য রিলিজ করুন"
 
 msgid "Release notes"
-msgstr ""
+msgstr "রিলিজ নোটস"
 
 msgid "Report an issue"
-msgstr ""
+msgstr "একটি সমস্যা রিপোর্ট করুন"
 
 msgid ""
 "Resized and converted to WebP for this site; derivatives retain the same "
@@ -336,83 +362,87 @@ msgid ""
 msgstr ""
 
 msgid "Saved release information"
-msgstr ""
+msgstr "সংরক্ষিত রিলিজ তথ্য"
 
 msgid "Select language"
-msgstr ""
+msgstr "ভাষা নির্বাচন করুন"
 
 msgid "Simple by design."
 msgstr ""
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "সিঙ্গেল-বোর্ড কম্পিউটার"
 
 msgid "Skip to content"
-msgstr ""
+msgstr "কনটেন্টে যান"
 
 msgid "Small at the core"
 msgstr ""
 
 msgid "Source and attribution"
-msgstr ""
+msgstr "সোর্স ও কৃতিত্ব স্বীকৃতি"
 
 msgid "Start again"
-msgstr ""
+msgstr "আবার শুরু করুন"
 
 msgid "Store"
-msgstr ""
+msgstr "স্টোর"
 
 msgid "THE DESKTOP, RECONSIDERED"
 msgstr ""
 
 msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
+msgstr "প্রকল্প এবং এর আর্টওয়ার্কের পেছনের মানুষদের ধন্যবাদ।"
 
 msgid "This image matches your selected device and architecture."
-msgstr ""
+msgstr "এই ছবিটি আপনার নির্বাচিত ডিভাইস ও আর্কিটেকচারের সাথে মিলে যায়।"
 
 msgid "UFlinux contributors"
-msgstr ""
+msgstr "UFlinux অবদানকারীরা"
 
 msgid "USB drives and SD cards"
-msgstr ""
+msgstr "USB ড্রাইভ এবং SD কার্ড"
 
 msgid "Unavailable in this release"
-msgstr ""
+msgstr "এই রিলিজে উপলব্ধ নয়"
 
 msgid ""
 "Use a live ISO for a compatible computer or an installer VM. Use the "
 "dedicated installed disk image for a listed board or a UEFI VM."
 msgstr ""
+"সামঞ্জস্যপূর্ণ কম্পিউটার বা ইনস্টলার VM-এর জন্য লাইভ ISO ব্যবহার করুন। "
+"তালিকাভুক্ত বোর্ড বা UEFI VM-এর জন্য নির্ধারিত ইনস্ট"
 
 msgid "Verification & installation guide"
-msgstr ""
+msgstr "যাচাই ও ইনস্টলেশন নির্দেশিকা"
 
 msgid "Verify before writing"
-msgstr ""
+msgstr "লেখার আগে যাচাই করুন"
 
 msgid ""
 "Verify your UFlinux download and follow the installation instructions for "
 "your device and release."
 msgstr ""
+"আপনার UFlinux ডাউনলোড যাচাই করুন এবং আপনার ডিভাইস ও রিলিজের জন্য ইনস্টলেশন "
+"নির্দেশাবলী অনুসরণ করুন।"
 
 msgid "Virtual machine"
-msgstr ""
+msgstr "ভার্চুয়াল মেশিন"
 
 msgid "Where will you run it?"
-msgstr ""
+msgstr "আপনি এটি কোথায় চালাবেন?"
 
 msgid "Which board do you have?"
-msgstr ""
+msgstr "আপনার কোন বোর্ড আছে?"
 
 msgid "Which guest architecture?"
-msgstr ""
+msgstr "কোন গেস্ট আর্কিটেকচার?"
 
 msgid "Which processor does it use?"
-msgstr ""
+msgstr "এটি কোন প্রসেসর ব্যবহার করে?"
 
 msgid "YOUR MATCH"
-msgstr ""
+msgstr "আপনার ম্যাচ"
 
 msgid "YOUR NEXT BOOT"
 msgstr ""
@@ -421,13 +451,13 @@ msgid "Your choice"
 msgstr ""
 
 msgid "Your hardware. Your Linux."
-msgstr ""
+msgstr "আপনার হার্ডওয়্যার। আপনার লিনাক্স।"
 
 msgid "Your system"
 msgstr ""
 
 msgid "← Back"
-msgstr ""
+msgstr "← পূর্ববর্তী"
 
 msgid "1 language"
 msgstr "1টি ভাষা"
@@ -446,3 +476,634 @@ msgstr "ভাষা খুঁজুন"
 
 msgid "{count} languages"
 msgstr "{count}টি ভাষা"
+
+msgid "Remote Desktop"
+msgstr "রিমোট ডেস্কটপ"
+
+
+msgid "A desktop for everyday work"
+msgstr "দৈনন্দিন কাজের জন্য একটি ডেস্কটপ"
+
+msgid "All features"
+msgstr "সমস্ত বৈশিষ্ট্য"
+
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC, এবং APK"
+
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
+msgstr ""
+"পরীক্ষামূলক ইমেজ। SpacemiT K1-এ একটি সিরিয়াল কনসোল ব্যবহার করার পরিকল্পনা "
+"করুন।"
+
+msgid ""
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
+msgstr ""
+"পরীক্ষামূলক ইমেজ। বর্তমান Dragon Q6A বুট চেইনের এখনও ফিজিক্যাল ভ্যালিডেশন "
+"প্রয়োজন।"
+
+msgid "Explore UFLinux Files"
+msgstr "UFLinux ফাইল অন্বেষণ করুন"
+
+msgid "Explore UFLinux Software"
+msgstr "UFLinux সফটওয়্যার অন্বেষণ করুন"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "UFLinux ওয়েব ব্রাউজার অন্বেষণ করুন"
+
+msgid "Explore UFLinux features"
+msgstr "UFLinux ফিচার অন্বেষণ করুন"
+
+msgid "Explore features"
+msgstr "ফিচার অন্বেষণ করুন"
+
+msgid "Features"
+msgstr "ফিচার"
+
+msgid "Files puts folders, drives, and search within reach."
+msgstr "Files ফোল্ডার, ড্"
+
+msgid "Browse published packages"
+msgstr "প্রকাশিত প্যাকেজস ব্রাউজ করুন"
+
+msgid "Browse the web Store"
+msgstr "ওয়েব স্টোর ব্রাউজ করুন"
+
+msgid ""
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
+msgstr ""
+"ফায়ারফক্স ইএসআর ফাউন্ডেশন, ইউব্লক অরিজিন এবং বাক্স থেকেই কনফিগার করা "
+"প্রাইভেসি সেটিংস দিয়ে ব্রাউজ করুন।"
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"ট্যাব, স্প্লিট প্যান বা মিলার কলাম দিয়ে ব্রাউজ করুন। লোকাল ড্রাইভ খুলুন এবং"
+" ফাইলস থেকে নেটওয়ার্ক শেয়ারে সংযুক্ত হোন।"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"ডেস্কটপ থেকে স্ক্রিন, উইন্ডো বা অঞ্চল ক্যাপচার করুন এবং সমর্থিত এনকোডারযুক্ত"
+" হার্ডওয়্যারে ভিডিও র"
+
+msgid "Keep source and destination side by side"
+msgstr "সোর্স ও ডেস্টিনেশন পাশাপাশি রাখুন"
+
+msgid "Keep two windows in view"
+msgstr "দুটি উইন্ডো ভিউতে রাখুন"
+
+msgid "Learn about browser extensions"
+msgstr "ব্রাউজার এক্সটেনশন সম্পর্কে জানুন"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
+"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"রিলিজ ডাউনলোডসে PC, UEFI ভার্চুয়াল মেশিন এবং Raspberry Pi 3–5-এর জন্য "
+"প্রিবিল্ট ইমেজ খুঁজুন। Dragon Q6A-ক্লাস ও SpacemiT K1 বোর্ড ইমেজগুলো "
+"পরীক্ষামূলক। আপনার রিলিজের জন্য ডিভাইস গাইড ও উপলব্ধ অ্যাসেটগুলো দেখুন।"
+
+msgid "Check versions and download sizes"
+msgstr "সংস্করণ ও ডাউনলোড আকার যাচাই করুন"
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"ওভারলে-তে স্ক্রিন, উইন্ডো অথবা এরিয়া নির্বাচন করুন। প্রথমে মেনু খুলতে হলে "
+"ডিলে সেট করুন। টুলটি একটি ফোল্ডারে সংরক্ষণ করতে পারে এবং স্ক্রিনশটটি "
+"ক্লিপবোর্ডে কপি করতে পারে।"
+
+msgid "Choose a source on the app page"
+msgstr "অ্যাপ পৃষ্ঠায় একটি সোর্স নির্বাচন করুন"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"পিসি, ভার্চুয়াল মেশিন অথবা তালিকাভুক্ত বোর্ডগুলোর একটির জন্য একটি ইমেজ "
+"নির্বাচন করুন।"
+
+msgid "Choose screenshot options"
+msgstr "স্ক্রিনশট অপশন নির্বাচন করুন"
+
+msgid "PCs, virtual machines, and boards"
+msgstr "পিসি, ভার্চুয়াল মেশিন এবং বোর্ড"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without"
+" losing sight of its parent."
+msgstr ""
+"একটি উইন্ডোতে ছবি সাজানো, ডাউনলোড সরানো অথবা ফাইল একটি ড্রাইভে কপি করার জন্য"
+" F3 দিয়ে দুটি ট্যাব জোড়া করুন। একটি ফোল্ডারের প্যারেন্ট হারানো ছাড়াই তার "
+"হায়ারার্কি অনুসরণ করতে মিলার কলাম ব্যবহার করুন।"
+
+msgid "Pick a prebuilt image"
+msgstr "একটি প্রিবিল্ট ইমেজ বেছে নিন"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "আপনি উইন্ডোটি ড্রপ করার আগে Pila এর অবস্থানের প্রিভিউ দেয়।"
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Space চাপে নির্বাচিত ফাইলের প্রিভিউ দেখুন, যেসব ফোল্ডারে আপনি প্রায়ই যান "
+"সেগুলো বুকমার্ক করুন, এবং পৃথক ফাইলগুলোতে স্টার দিন। ZIP, TAR এবং 7z "
+"আর্কাইভগুলোকে ফোল্ডার হিসেবে ব্রাউজ করুন এবং Files থেকে সেগুলো এক্সট্র্যাক্ট"
+" করুন।"
+
+msgid "Preview and organize files"
+msgstr "ফাইলগ"
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"Settings-এ, কোন ব্যবহারকারী বা গ্রুপগুলো লগইন করতে পারবে তা নির্বাচন করুন। "
+"সেশন সীমা নির্ধারণ করুন, ব্রাউজার ক্লায়েন্ট চালু বা বন্ধ করুন, এবং আপনার "
+"সেটআপের জন্য কোডেক নির্বাচন করুন।"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr "ইনস্টল করা সিস্টেমগুলো উপলব্ধ RAM-এর ভ"
+
+msgid "Find and preview open apps"
+msgstr "খুলা অ্যাপ খুঁজুন এবং প্রিভিউ করুন"
+
+msgid ""
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
+msgstr ""
+"টাস্কবার থেকে অ্যাপ ও ফাইল খুঁজুন, উইন্ডোগুলো পাশাপাশি সাজান, এবং আপনার কাজ "
+"ছেড়ে না গিয়েই Wi-Fi বা শব্দে যান।"
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr ""
+"অ্যাপ খুঁজুন, উইন্ডো পরিচালনা করুন, এবং Pila Wayland ডেস্কটপের পরিচিত "
+"টাস্কবার থেকে দৈনন্দিন সেটিংস পরিবর্তন করুন।"
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr ""
+"অ্যাপ খুঁজুন, উপলব্ধ হলে একটি APK বা Flatpak সোর্স বেছে নিন, এবং আপডেট করার "
+"আগে কী কী পরিবর্তিত হবে তা দেখুন।"
+
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
+msgstr ""
+"সিস্টেম ইনফরমেশনে প্রসেসর, গ্রাফিক্স এবং স্টোরেজের বিবরণ খুঁজুন। কোন "
+"অ্যাপগুলো রিয়েল টাইমে CPU বা মেমরি ব্যবহার করছে তা দেখতে Mission Center "
+"ব্যবহার করুন।"
+
+msgid "Compare device images"
+msgstr "ডিভাইসের ইমেজ তুলনা করুন"
+
+msgid "Connect drives and shares"
+msgstr "ড্রাইভ ও শেয়ার সংযুক্ত করুন"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"SMB, NFS, SFTP, WebDAV অথবা FTP শেয়ারে সংযুক্ত হন এবং Network ভিউ থেকে "
+"পুনরায় সংযোগ করুন। USB ড্রাইভগুলো সাইডবারে unmount ও eject নিয়ন্ত্রণসহ "
+"দেখা যায়।"
+
+msgid "Connect to a session"
+msgstr "একটি সেশনে সংযুক্ত হন"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"RDP ক্লায়েন্ট বা ব্রাউজার থেকে আপনার UFLinux মেশিনে সংযুক্ত হন। প্রত্যেক "
+"সাইন-ইন করা ব্যবহারকারী একটি ব্যক্তিগত ডেস্কটপ সেশন পান।"
+
+msgid ""
+"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
+msgstr ""
+"UFlinux আবিষ্কার করুন, একটি মিনিমাল Alpine Linux ডেস্কটপ। PC, ভার্চুয়াল "
+"মেশিন এবং নির্বাচিত বোর্ডের জন্য ইমেজ ডাউনলোড করুন।"
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"UFLinux Software-এ আবিষ্কার করুন। ক্যাটালগের প্রাপ্যতা আপনার সোর্স ও "
+"আর্কিটেকচারের উপর নির্ভর করে।"
+
+msgid ""
+"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
+msgstr "একই রিলিজ থেকে ISO-গুলোর জন্য SHA256SUMS, অথবা ডিস্"
+
+msgid "Apps and software"
+msgstr "অ্যাপ এবং সফটওয়্যার"
+
+msgid "Architecture and boot coverage"
+msgstr "আর্কিটেকচার এবং বুট কভারেজ"
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"ডিস্ক নির্বাচন করার আগে ডেস্কটপ পরীক্ষা করার জন্য একটি সামঞ্জস্যপূর্ণ ISO "
+"বুট করুন। ইনস্ট"
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"প্যানেল থেকে Network, Bluetooth, Sound, অথবা Power খুলুন। Settings-এ "
+"মনিটরগুলো সাজান এবং সেগুলোর স্কেল সমন্বয় করুন। Appearance ডার্ক ও লাইট "
+"স্টাইল নিয়ন্ত্রণ করে এবং আপনাকে ব্যাকগ্রাউন্ড বেছে নিতে দেয়।"
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"প্রসেসর, গ্রাফিক্স, স্টোরেজ এবং অপারেটিং সিস্টেম পরীক্ষা করতে System "
+"Information খুলুন। Mission Center লাইভ রিসোর্স ব্যবহার এবং চলমান প্রসেসগুলো "
+"দেখায়।"
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context"
+" menu."
+msgstr ""
+"অন্য ট্যাবে, অন্য প্যানে, অথবা এর কনটেক্সট মেনু থেকে টার্মিনালে একটি ফোল্ডার"
+" খুলুন।"
+
+msgid "Open a shared folder from Files"
+msgstr "Files থেকে একটি শেয়ার্ড ফোল্ডার খুলুন"
+
+msgid "Organize files in one window"
+msgstr "একটি উইন্ডোতে ফাইলগুলো সাজান"
+
+msgid "Manage memory and power"
+msgstr "মেমরি ও পাওয়ার পরিচালনা করুন"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr ""
+"ডাউনলোড আকারের পাশাপাশি শোগুলোর বর্তমান ও উপলব্ধ সংস্করণ পরিচালনা করুন।"
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"শোগুলোর ইনস্টল করা সফটওয়্যার ও উপলব্ধ আপডেট পরিচালনা করুন। সংস্করণ ও আকার "
+"পর্যালোচনা করুন, আলাদাভাবে বা একসাথে আপডেট করুন, এবং টাস্কগুলোতে অগ্রগতি "
+"অনুসরণ করুন।"
+
+msgid "Manage updates"
+msgstr "আপডেট পরিচালনা করুন"
+
+msgid "Match video formats to your hardware"
+msgstr "ভিডিও ফরম্যাট আপনার হার্ডওয়্যারের সাথে মিলিয়ে নিন"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager"
+" with split views, previews, and archive tools."
+msgstr ""
+"স্প্লিট ভিউ, প্রিভিউ ও আর্কাইভ টুলসসহ একটি ফাইল ম্যানেজারে স্থানীয় ফোল্ডার,"
+" ইউএসবি ড্রাইভ ও নেটওয়ার্ক শেয়ারের মধ্যে চলাচল করুন।"
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"একই অ্যাপের জন্য অফারগুলো একই পৃষ্ঠায় একসাথে দেখা যেতে পারে। রিপোজিটরি বা "
+"Flatpak রিমোট দেখুন, আপনার পছন্দের"
+
+msgid "Read the Files guide"
+msgstr "ফাইলস গাইড পড়ুন"
+
+msgid "Read the Remote Desktop guide"
+msgstr "রিমোট ডেস্কটপ গাইড পড়ুন"
+
+msgid "Read the Software centre guide"
+msgstr "সফটওয়্যার সেন্টার গাইড পড়ুন"
+
+msgid "Read the browser guide"
+msgstr "ব্রাউজার গাইড পড়ুন"
+
+msgid "Read the desktop guide"
+msgstr "ডেস্কটপ গাইড পড়ুন"
+
+msgid "Read the installation guide"
+msgstr "ইনস্টলেশন গাইড পড়ুন"
+
+msgid "Read the screen capture guide"
+msgstr "স্ক্রিন ক্যাপচার গাইড পড়ুন"
+
+msgid "Ready for browsing and email"
+msgstr "ব্রাউজিং ও ইমেইলের জন্য প্রস্তুত"
+
+msgid "Record a walkthrough"
+msgstr "একটি ওয়াকথ্রু রেকর্ড করুন"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or"
+" pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr ""
+"ডিসপ্লে বা নির্বাচিত অঞ্চল রেকর্ড করুন, তারপর টাস্কবার টাইমার ব্যবহার করে "
+"থামান বা পজ করুন। সেটিংস দেখায় রেকর্ডিং ব্যাকএন্ড উপলব্ধ কি না এবং আপনাকে "
+"অডি"
+
+msgid "Release downloads"
+msgstr "ডাউনলোড রিলিজ করুন"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "UFLinux সেটিংস-এ রিমোট ডেস্কটপ কনফিগারেশন"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr "নতুন ইনস্টলে রিমোট ডেস্কটপ বন্ধ থাকে এবং সেটিংস-এ এটি চালু করা যায়।"
+
+msgid "Review the configuration"
+msgstr "কনফিগারেশন পর্যালোচনা করুন"
+
+msgid "Screenshots and screen recording"
+msgstr "স্ক্রিনশট এবং স্ক্রিন রেকর্ডিং"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"স্টার্ট থেকে অনুসন্ধান করুন, আপনি সবচেয়ে বেশি ব্যবহার করা অ্যাপগুলো পিন "
+"করুন, এবং একটি টাস্কবার বাটনের ওপর মাউস নিয়ে যান যাতে এর উইন্ডোগুলো প্রিভিউ"
+" করতে পারেন। ঘড়িটি একটি ক্যালেন্ডার এবং নোটিফিকেশন সেন্টার খোলে।"
+
+msgid "Window tiling and displays"
+msgstr "উইন্ডো টাইলিং ও ডিসপ্লে"
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin অন্তর্ভুক্ত রয়েছে। HTTPS-শুধুমাত্র মোড প্রথমে একটি নিরাপদ "
+"সংযোগ চেষ্টা করে এবং শুধুমাত্র HTTP সমর্থনকারী একটি সা"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "স্টার্ট মেনু এবং টাস্কবারে পিন করা অ্যাপস।"
+
+msgid "Start menu and taskbar"
+msgstr "স্টার্ট মেনু এবং টাস্কবার"
+
+msgid "Start with fewer distractions"
+msgstr "কম বিঘ্ন নিয়ে শুরু করুন"
+
+msgid "System Information guide"
+msgstr "সিস্টেম তথ্য গাইড"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "সিস্টেম তথ্য বর্তমান মেশিনের একটি সংক্ষিপ্ত বিবরণ দেখায়।"
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "ডেস্কটপ ছেড়ে না গিয়ে স্ক্রিনশট নিন"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "ঠিকানা ও লগইন ফিল্ডসহ সার্ভারে সংযোগ করুন ডায়ালগ"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "নির্বাচিত ফোল্ডারের জন্য অ্যাকশনসহ ফাইলস কনটেক্সট মেনু"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr "নেটওয়ার্ক মেনু সংযোগ নিয়ন্ত্রণ এবং সেটিংসে শর্টকাট দেখায়।"
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "হাইলাইট করা উইন্ডো অবস্থানসহ পিলা"
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"UFLinux ডেস্কটপ, অ্যাপস, স্ক্রিন ক্যাপচার, রিমোট ডেস্কটপ, হার্ডওয়্যার অপশন "
+"এবং Alpine Linux ফাউন্ডেশন দেখুন।"
+
+msgid "See the desktop"
+msgstr "ডেস্কটপ দেখুন"
+
+msgid "See what the machine is doing"
+msgstr "মেশিনটি কী করছে তা দেখুন"
+
+msgid "See where an app comes from"
+msgstr "একটি অ্যাপ কোথা থেকে আসে তা দেখুন"
+
+msgid "Select the server type before entering the address."
+msgstr "ঠিকানা লেখার আগে সার্ভারের ধরন নির্বাচন করুন।"
+
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
+" gaps between windows."
+msgstr ""
+"একটি উইন্ডোকে ডিসপ্লের উপরে টেনে নিয়ে গিয়ে অথবা Super+Z চাপুন এবং এটিকে "
+"একটি লেআউটে ফিট করুন। একটি প্রিসেট বেছে নিন অথবা নিজের লেআউট ডিজাইন করুন, "
+"তারপর উইন্ডোগুলোর মধ্যকার ফাঁক সমন্বয় করুন।"
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"সফটওয়্যার প্রতিটি সোর্স থেকে ডাউনলোড করা শেষ ক্যাটালগটি সংরক্ষণ করে। যদি "
+"কোনো রিপোজিটরি রিফ্রেশ করতে না"
+
+msgid "The system underneath"
+msgstr "নিচের সিস্টেম"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr ""
+"ওয়ালপেপারটি UFLinux ডেস্কটপের স্ক্রিনশটেও দেখা যায়। ওয়ালপেপারের "
+"ডেরিভেটিভগুলো একই লাইসেন্স বজায় রাখে।"
+
+msgid "This release has no image for your selection."
+msgstr "এই রিলিজে আপনার নির্বাচনের জন্য কোনো ছবি নেই।"
+
+msgid "Try UFLinux"
+msgstr "UFLinux চেষ্টা করুন"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr ""
+"লাইভ ডেস্কটপ চেষ্টা করুন, একটি PC-তে ইনস্টল করুন, অথবা ভার্চুয়াল মেশিন বা "
+"তালিকাভুক্ত বোর্ডের জন্য প্রিবিল্ট ইমেজ দিয়ে শুরু করুন।"
+
+msgid "Try the live desktop on a PC"
+msgstr "PC-তে লাইভ ডেস্কটপ চেষ্টা করুন"
+
+msgid "UFLinux Files"
+msgstr "UFLinux ফাইলসমূহ"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr ""
+"UFLinux ফাইলসমূহ, যেগুলোতে হোম ফোল্ডার, সাইডবার এবং ভিউ নিয়ন্ত্রণ রয়েছে"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux স্ক্রিন ক্যাপচার ওভারলে, যেখানে স্ক্রিন, উইন্ডো এবং এরিয়া "
+"নিয়ন্ত্রণ রয়েছে"
+
+msgid "UFLinux Software"
+msgstr "UFLinux সফটওয়্যার"
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use"
+" a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"রিমোট ডেস্কটপ সার্ভিস প্রতিটি ব্যবহারকারীর জন্য আলাদা একটি পিলা সেশন চালু "
+"করে। অন্য একটি ডিভাইস থেকে এটি খোলার জন্য নেটিভ আরডিপি ক্লায়েন্ট অথবা "
+"ঐচ্ছিক ব্রাউজার ক্লায়েন্ট ব্যবহার করুন।"
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "UFLinux ডেস্কটপের স্টার্ট মেনু এবং টাস্কবার"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "UFLinux ওয়েব ব্রাউজার এর ডিফল্ট ডার্ক রূপে"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr ""
+"UFLinux ওয়েব ব্রাউজার একটি কমপ্যাক্ট টুলবার এবং অনুভূমিক ট্যাব ব্যবহার করে।"
+
+msgid "The UFLinux desktop"
+msgstr "UFLinux ডেস্কটপ"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "UFLinux গ্রাফিক্যাল ইনস্টলার ওয়েলকাম স্ক্রিন"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "নেটওয়ার্ক মেনু খোলা অবস্থায় UFLinux টাস্কবার"
+
+msgid ""
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine"
+" can decode in hardware."
+msgstr ""
+"কোডেক ফিল্টার উপলব্ধ হার্ডওয়্যার ডিকোডিংয়ের ভিত্তিতে সাইটগুলোর জন্য "
+"বিজ্ঞাপিত ভিডিও ফরম্যাটগুলো সীমিত করে। সমর্থিত সাইটগুলো এমন একটি ফরম্যাট "
+"বেছে নিতে পারে যা মেশিনটি হার্ডওয়্যারে ডিকোড করতে পারে।"
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr "UFLinux ডিসকভার পৃষ্ঠা এবং অ্যাপ্লিকেশন বিভাগসমূহ দেখানো সফটওয়্যার"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr "UFLinux দুটি উদাহরণ অ্যাপ্লিকেশন আপডেট দেখানো সফটওয়্যার"
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr "UFLinux হার্ডওয়্যার সংক্ষিপ্ত বিবরণ দেখানো সিস্টেম তথ্য"
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux ওয়েব ব্রাউজার"
+
+msgid ""
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux ওয়েব ব্রাউজার Firefox ESR-কে uBlock Origin এবং HTTPS-Only Mode-এর "
+"সাথে জোড়া করে। Hylki ইমেইল পরিচালনা করে, আর Text Editor, Papers এবং Loupe "
+"টেক্সট, PDF এবং ছবি পরিচালনা করে।"
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
+" project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux বেস সিস্টেমের জন্য Alpine Linux, OpenRC সার্ভিস এবং APK ব্যবহার করে।"
+" প্রকল্পটি স্বাক্ষরিত সিস্টেম ও অ্যাপ্লিকেশন প্যাকেজ প্রকাশ করে, এবং UFLinux"
+" সফটওয়্যারের মাধ্যমে গ্রাফিক্যাল আপডেট পাওয়া যায়।"
+
+
+msgid "Browse and find files"
+msgstr "ব্রাউজ করে ফাইল খুঁজুন"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "কোনো সোর্স অফলাইন থাকলে ক্যাশেড তালিকা ব্রাউজ করুন"
+
+msgid "Change settings from the taskbar"
+msgstr "টাস্কবার থেকে সেটিংস পরিবর্তন করুন"
+
+msgid "Check recording requirements"
+msgstr "রেকর্ডিংয়ের প্রয়োজনীয়তা যাচাই করুন"
+
+msgid "Choose who can connect"
+msgstr "কে সংযোগ করতে পারবে তা নির্বাচন করুন"
+
+msgid "Choose your hardware to see available images."
+msgstr "উপলব্ধ ছবিগুলো দেখতে আপনার হার্ডওয়্যার নির্বাচন করুন।"
+
+msgid "Get to know your computer"
+msgstr "আপনার কম্পিউটার সম্পর্কে জেনে নিন"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop"
+" apps."
+msgstr ""
+"ফাইল সাজান, সফটওয়্যার ইনস্টল ও আপডেট করুন, এবং UFLinux ডেস্কটপ অ্যাপগুলো "
+"ঘুরে দেখুন।"
+
+msgid "Preview files and work inside archives"
+msgstr "ফাইল প্রিভিউ কর"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "প্রিন্ট স্ক্রিন ক্যাপচার ওভারলে খোলে।"
+
+msgid "Read about memory compression"
+msgstr "মেমরি কম্প্রেশন সম্পর্কে পড়ুন"
+
+msgid "Read about updates and packages"
+msgstr "আপডেট ও প্যাকেজ সম্পর্কে পড়ুন"
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"দেখুন কীভাবে UFLinux Alpine Linux-এর উপর ভিত্তি করে তৈরি হয়, সফটওয়্যার "
+"পরিচালনা করে, এবং আপনার মেশিনের জন্য মেমরি ও পাওয়ার সেটিংস অভিযোজিত করে।"
+
+msgid "See supported devices"
+msgstr "সমর্থিত ডিভাইসগুলো দেখুন"
+
+msgid "Start a private session"
+msgstr "একটি প্রাইভেট সেশন শুরু করুন"
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device"
+" images have separate validation coverage."
+msgstr ""
+"বর্তমান বিল্ড ম্যাট্রিক্স BIOS এবং UEFI-এ x86_64 ISOগুলো পরীক্ষা করে এবং "
+"অন্যান্য ISOগুলোর জন্য আর্কিটেকচার-নির্দিষ্ট বুট ও ইনস্টলেশন পরীক্ষা ব্যবহার"
+" করে। ডিভাইস ইমেজগুলোর আলাদা ভ্যালিডেশন কভারেজ রয়েছে।"
+
+msgid ""
+"The graphical installer guides you through setup from the live session."
+msgstr "গ্রাফিক্যাল ইনস্টলার লাইভ সেশন থেকে সেটআপের মাধ্যমে আপনাকে পথ দেখায়।"

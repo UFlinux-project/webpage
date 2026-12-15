@@ -12,15 +12,17 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
-msgstr ""
+msgstr "64 位 Arm（ARM64），例如 Cortex-A53、A55、A72 和 A76。"
 
 msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
+"搭載 64 位 Intel 或 AMD 處理器的電腦，例如 Intel Core 2 Duo、Core i3/i5/i7/i9、AMD Athlon "
+"64 和 Ryzen。"
 
 msgid "A LITTLE GUIDANCE"
-msgstr ""
+msgstr "下載指引"
 
 msgid "A familiar rhythm"
 msgstr ""
@@ -32,18 +34,18 @@ msgid "A focused desktop with the tools you reach for every day."
 msgstr ""
 
 msgid "A good first boot."
-msgstr ""
+msgstr "順利完成第一次開機。"
 
 msgid "A minimal Alpine Linux desktop"
-msgstr ""
+msgstr "基於 Alpine Linux 的簡潔桌面"
 
 msgid ""
 "A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
 " underneath."
-msgstr ""
+msgstr "以 Alpine Linux 為基礎的簡潔桌面。介面熟悉好上手，系統構成簡單。"
 
 msgid "A small system. Room for your ideas."
-msgstr ""
+msgstr "輕巧的系統，給創意留出空間。"
 
 msgid ""
 "A taskbar, an application menu, and window controls that get out of your "
@@ -51,25 +53,25 @@ msgid ""
 msgstr ""
 
 msgid "All images"
-msgstr ""
+msgstr "所有映像"
 
 msgid "Another board / I’m not sure"
-msgstr ""
+msgstr "其他主機板 / 我不確定"
 
 msgid "Appearance"
 msgstr "外觀"
 
 msgid "Architecture help"
-msgstr ""
+msgstr "架構幫助"
 
 msgid "Artwork & licenses"
-msgstr ""
+msgstr "美術作品與許可證"
 
 msgid "Artwork and licenses"
-msgstr ""
+msgstr "美術作品和許可證"
 
 msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr ""
+msgstr "UFlinux 網站所用美術作品的作者與授權資訊。"
 
 msgid "Available now"
 msgstr ""
@@ -79,21 +81,23 @@ msgid ""
 "images must be decompressed from Zstandard first. Confirm the exact device "
 "and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
+"請先備份目標磁碟機。寫入映像會覆寫磁碟機的內容。磁碟映像必須先以 Zstandard 解壓縮。請確認正確的裝置，並依照版本指南操作。專案未提供 "
+"Secure Boot 簽章。"
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
 "compatible firmware. Review the release documentation and verify the "
 "checksum before use."
-msgstr ""
+msgstr "開發板映像含有該裝置專用的開機檔案。通用 ISO 需要相容的韌體。使用前請閱讀版本說明，並核對檢查碼。"
 
 msgid "Browse all images"
-msgstr ""
+msgstr "瀏覽所有映像"
 
 msgid "Browse downloads"
-msgstr ""
+msgstr "瀏覽下載"
 
 msgid "Built in the open."
-msgstr ""
+msgstr "開源建置。"
 
 msgid ""
 "Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
@@ -101,43 +105,43 @@ msgid ""
 msgstr ""
 
 msgid "Built on shared work."
-msgstr ""
+msgstr "基於協作成果建置。"
 
 msgid "CPU architecture examples"
-msgstr ""
+msgstr "處理器架構範例"
 
 msgid "CREDITS"
-msgstr ""
+msgstr "致謝"
 
 msgid "Check firmware requirements first"
-msgstr ""
+msgstr "請先檢查韌體要求"
 
 msgid "Check the target architecture."
-msgstr ""
+msgstr "檢查目標架構。"
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
 "device."
-msgstr ""
+msgstr "請謹慎選擇。驗證您的下載。請遵循您裝置的文件。"
 
 msgid "Choose the hardware you will run UFlinux on."
-msgstr ""
+msgstr "選擇將在其上執行 UFlinux 的硬體。"
 
 msgid "Choose the right image"
-msgstr ""
+msgstr "選擇正確的映像"
 
 msgid "Choose your image"
-msgstr ""
+msgstr "選擇您的映像"
 
 msgid "DOWNLOAD UFLINUX"
-msgstr ""
+msgstr "下載 UFLinux"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Dark"
 msgstr "深色"
 
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
-msgstr ""
+msgstr "Dark Ivy 桌布：帶有水滴的深色葉子"
 
 msgid "Different hardware.<br>Same quiet confidence."
 msgstr ""
@@ -162,7 +166,7 @@ msgstr ""
 msgid ""
 "Download UFlinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
-msgstr ""
+msgstr "下載 UFlinux ISO 和磁碟映像。按架構和裝置選擇，提供檢查碼連結及映像選擇嚮導。"
 
 msgid "Downloads"
 msgstr "下載"
@@ -171,7 +175,7 @@ msgid "Everything in its place."
 msgstr ""
 
 msgid "Experimental"
-msgstr ""
+msgstr "實驗性"
 
 msgid ""
 "Experimental technology preview. Physical hardware and display support are "
@@ -179,13 +183,13 @@ msgid ""
 msgstr ""
 
 msgid "Find my image"
-msgstr ""
+msgstr "查詢我的映像"
 
 msgid "Find the right image, or go straight to the complete list."
-msgstr ""
+msgstr "找到正確的映像，或直接前往完整清單。"
 
 msgid "Find your image"
-msgstr ""
+msgstr "查詢您的映像"
 
 msgid ""
 "Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
@@ -193,96 +197,100 @@ msgid ""
 msgstr ""
 
 msgid "GET STARTED"
-msgstr ""
+msgstr "入門指南"
 
 msgid "Generic ISO · compatible firmware required"
-msgstr ""
+msgstr "通用 ISO · 需要相容的韌體"
 
 msgid "Get started"
-msgstr ""
+msgstr "入門指南"
 
 msgid "Getting started"
 msgstr "入門指南"
 
 msgid "Hard drives and SSDs"
-msgstr ""
+msgstr "硬碟和固態硬碟"
 
 msgid "How to check your architecture"
-msgstr ""
+msgstr "如何檢查您的架構"
 
 msgid "How would you like to start?"
-msgstr ""
+msgstr "您希望如何開始？"
 
 msgid "IMAGE SELECTOR"
-msgstr ""
+msgstr "映像選擇器"
 
 msgid ""
 "ISO installation and board-image first boot follow different procedures. "
 "Read the documentation for partition requirements, login details, account "
 "setup and updates."
-msgstr ""
+msgstr "從 ISO 安裝與使用開發板映像首次開機的步驟不同。請查閱說明文件，了解分割區需求、登入方式、帳號設定及更新。"
 
 msgid "Install and make it yours"
-msgstr ""
+msgstr "安裝並定製您的系統"
 
 msgid "Installed PC, board & VM images"
-msgstr ""
+msgstr "已安裝的 PC、開發板和虛擬機器映像"
 
 msgid "Installed disk · F2FS"
-msgstr ""
+msgstr "已安裝磁碟 · F2FS"
 
 msgid "Installed disk · XFS"
-msgstr ""
+msgstr "已安裝磁碟 · XFS"
 
 msgid "Installed virtual disk"
-msgstr ""
+msgstr "已安裝虛擬磁碟"
 
 msgid "I’m not sure"
-msgstr ""
+msgstr "我不確定"
 
 msgid ""
 "Leaf and stem merged into one continuous vector silhouette; original "
 "circular badge retained."
-msgstr ""
+msgstr "葉子和莖合併為一個連續的向量剪影；保留原始圓形徽章。"
 
 msgid "Less noise.<br>More Linux."
-msgstr ""
+msgstr "少一點干擾。<br>專注 Linux。"
 
 msgid "Live / installer ISOs"
-msgstr ""
+msgstr "試用與安裝 ISO 映像"
 
 msgid "Live desktop / installer"
-msgstr ""
+msgstr "Live 桌面 / 安裝程式"
 
 msgid "Made to feel at home."
-msgstr ""
+msgstr "讓您有賓至如歸的感覺。"
 
 msgid "Main navigation"
-msgstr ""
+msgstr "主導航"
 
 msgid "Match the guest configuration, not the browser"
-msgstr ""
+msgstr "匹配來賓配置，而非瀏覽器"
 
 msgid "Most modern PCs and laptops"
-msgstr ""
+msgstr "大多數現代 PC 和膝上型電腦"
 
 msgid "Not sure where to start?"
-msgstr ""
+msgstr "不知道從哪裡開始？"
 
 msgid "Older releases"
-msgstr ""
+msgstr "舊版本"
 
 msgid ""
 "On Linux, <code>uname -m</code> reports the architecture of the running "
 "kernel. For Arm boards, check the boot firmware and use a board-specific "
 "image when available."
 msgstr ""
+"在 Linux 上，<code>uname -m</code> 會顯示目前執行的核心架構。若使用 Arm "
+"開發板，請先確認開機韌體，並優先使用該開發板的專用映像。"
 
 msgid ""
 "On Linux, run uname -m. On Windows, open Settings → System → About → System "
 "type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
 "enough. If uncertain, check the project hardware guide before downloading."
 msgstr ""
+"在 Linux 上，請執行 uname -m。在 Windows 上，請開啟「設定 → 系統 → 關於 → 系統類型」。ARM 和 RISC-V "
+"開發板除了處理器架構相符，也需要相容的韌體。不確定時，請在下載前查閱本專案的硬體指南。"
 
 msgid ""
 "Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
@@ -291,16 +299,16 @@ msgid ""
 msgstr ""
 
 msgid "Original source"
-msgstr ""
+msgstr "原始來源"
 
 msgid "Other hardware / I’m not sure"
-msgstr ""
+msgstr "其他硬體 / 我不確定"
 
 msgid "Overview"
 msgstr "概覽"
 
 msgid "PC or laptop"
-msgstr ""
+msgstr "PC 或膝上型電腦"
 
 msgid ""
 "PCs, virtual machines, and selected single-board computers. Let us help you "
@@ -308,25 +316,25 @@ msgid ""
 msgstr ""
 
 msgid "Prepare your media"
-msgstr ""
+msgstr "準備您的介質"
 
 msgid "Read documentation"
-msgstr ""
+msgstr "閱讀文件"
 
 msgid "Read the setup guide"
-msgstr ""
+msgstr "閱讀設定指南"
 
 msgid "Ready for the everyday"
 msgstr ""
 
 msgid "Recommended image"
-msgstr ""
+msgstr "推薦映像"
 
 msgid "Release information from GitHub"
-msgstr ""
+msgstr "來自 GitHub 的發行資訊"
 
 msgid "Release notes"
-msgstr ""
+msgstr "發布說明"
 
 msgid "Report an issue"
 msgstr "回報問題"
@@ -337,7 +345,7 @@ msgid ""
 msgstr ""
 
 msgid "Saved release information"
-msgstr ""
+msgstr "已儲存的發行版資訊"
 
 msgid "Select language"
 msgstr "選擇語言"
@@ -346,74 +354,74 @@ msgid "Simple by design."
 msgstr ""
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "開發板"
 
 msgid "Skip to content"
-msgstr ""
+msgstr "跳轉到內容"
 
 msgid "Small at the core"
 msgstr ""
 
 msgid "Source and attribution"
-msgstr ""
+msgstr "來源與署名"
 
 msgid "Start again"
-msgstr ""
+msgstr "重新開始"
 
 msgid "Store"
-msgstr ""
+msgstr "商店"
 
 msgid "THE DESKTOP, RECONSIDERED"
 msgstr ""
 
 msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
+msgstr "感謝專案背後的貢獻者及其藝術作品。"
 
 msgid "This image matches your selected device and architecture."
-msgstr ""
+msgstr "此映像與您選擇的裝置和架構匹配。"
 
 msgid "UFlinux contributors"
-msgstr ""
+msgstr "UFlinux 貢獻者"
 
 msgid "USB drives and SD cards"
-msgstr ""
+msgstr "USB 磁碟機和 SD 卡"
 
 msgid "Unavailable in this release"
-msgstr ""
+msgstr "此版本中不可用"
 
 msgid ""
 "Use a live ISO for a compatible computer or an installer VM. Use the "
 "dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
+msgstr "相容的電腦或用來執行安裝程式的虛擬機器可使用 Live ISO。清單中的開發板或 UEFI 虛擬機器則可使用專用的預裝系統磁碟映像。"
 
 msgid "Verification & installation guide"
-msgstr ""
+msgstr "驗證與安裝指南"
 
 msgid "Verify before writing"
-msgstr ""
+msgstr "寫入前請驗證"
 
 msgid ""
 "Verify your UFlinux download and follow the installation instructions for "
 "your device and release."
-msgstr ""
+msgstr "請驗證您的 UFlinux 下載，並按照您的裝置和版本說明執行安裝步驟。"
 
 msgid "Virtual machine"
-msgstr ""
+msgstr "虛擬機器"
 
 msgid "Where will you run it?"
-msgstr ""
+msgstr "您將在哪裡執行它？"
 
 msgid "Which board do you have?"
-msgstr ""
+msgstr "您使用的是哪塊開發板？"
 
 msgid "Which guest architecture?"
-msgstr ""
+msgstr "哪種來賓架構？"
 
 msgid "Which processor does it use?"
-msgstr ""
+msgstr "它使用哪種處理器？"
 
 msgid "YOUR MATCH"
-msgstr ""
+msgstr "您的匹配項"
 
 msgid "YOUR NEXT BOOT"
 msgstr ""
@@ -422,13 +430,579 @@ msgid "Your choice"
 msgstr ""
 
 msgid "Your hardware. Your Linux."
-msgstr ""
+msgstr "你的硬體，你的 Linux。"
 
 msgid "Your system"
 msgstr ""
 
 msgid "← Back"
-msgstr ""
+msgstr "← 返回"
 
 msgid "Remote Desktop"
 msgstr "遠端桌面"
+
+msgid "1 language"
+msgstr "1 種語言"
+
+msgid "Back to the page"
+msgstr "返回頁面"
+
+msgid "Current language"
+msgstr "目前語言"
+
+msgid "No languages found."
+msgstr "找不到語言。"
+
+msgid "Search languages"
+msgstr "搜尋語言"
+
+msgid "{count} languages"
+msgstr "{count} 種語言"
+
+
+msgid "A desktop for everyday work"
+msgstr "日常工作的桌面環境"
+
+msgid "All features"
+msgstr "所有功能"
+
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux、OpenRC 和 APK"
+
+msgid "Apps and software"
+msgstr "應用與軟體"
+
+msgid "Architecture and boot coverage"
+msgstr "架構與啟動支援"
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr "啟動相容的 ISO 以在選擇磁碟前試用桌面環境。安裝程式允許您在檢視更改之前設定語言、鍵盤、帳號和可選軟體組。"
+
+msgid "Browse published packages"
+msgstr "瀏覽已發布的套件"
+
+msgid "Browse the web Store"
+msgstr "瀏覽網路商店"
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr "使用標籤頁、分屏窗格或 Miller 列進行瀏覽。從「檔案」中開啟本地磁碟機並連線到網路分享。"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr "從桌面擷取螢幕、視窗或區域，並在支援編碼器的硬體上錄製影片。"
+
+msgid "Change settings from the taskbar"
+msgstr "從工作列更改設定"
+
+msgid "Check recording requirements"
+msgstr "檢查錄製要求"
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr "在覆蓋層中選擇螢幕、視窗或區域。如果需要先開啟選單，請設定延遲。該工具可以儲存到資料夾並將截圖複製到剪貼簿。"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr "為 PC、虛擬機器或清單中的某塊開發板選擇映像。"
+
+msgid "Choose screenshot options"
+msgstr "選擇截圖選項"
+
+msgid "Choose who can connect"
+msgstr "選擇誰可以連線"
+
+msgid "Choose your hardware to see available images."
+msgstr "選擇您的硬體以檢視可用映像。"
+
+msgid "Compare device images"
+msgstr "比較裝置映像"
+
+msgid "Connect to a session"
+msgstr "連線到工作階段"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr "從 RDP 用戶端或瀏覽器連線到您的 UFLinux 機器。每個已登入的使用者都會獲得一個私有的桌面工作階段。"
+
+msgid ""
+"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
+msgstr "探索 UFlinux，一個極簡的 Alpine Linux 桌面。下載適用於 PC、虛擬機器和特定開發板的映像。"
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr "在 UFLinux 軟體中探索。目錄可用性取決於您的軟體來源和架構。"
+
+msgid ""
+"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
+msgstr ""
+"請從同一版本下載 ISO 的 SHA256SUMS，或磁碟映像隨附的 .sha256 檔案。核對與下載檔案相符的檢查碼，並驗證其 GitHub "
+"產物證明。"
+
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
+msgstr "實驗性映像。計劃在 SpacemiT K1 上使用串列埠主控台。"
+
+msgid ""
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
+msgstr "實驗性映像。目前的 Dragon Q6A 啟動鏈仍需進行物理驗證。"
+
+msgid "Explore UFLinux features"
+msgstr "瞭解 UFLinux 功能"
+
+msgid "Explore features"
+msgstr "探索功能"
+
+msgid "Features"
+msgstr "功能"
+
+msgid "Files puts folders, drives, and search within reach."
+msgstr "檔案應用可輕鬆造訪資料夾、磁碟機並進行搜尋。"
+
+msgid "Find and preview open apps"
+msgstr "查詢並預覽已開啟的應用"
+
+msgid ""
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
+msgstr "從工作列查詢應用和檔案，並排排列視窗，無需離開目前工作即可造訪 Wi-Fi 或聲音設定。"
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr "在 Pila Wayland 桌面上，透過熟悉的工作列查詢應用、管理視窗並更改日常設定。"
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr "在設定中，選擇哪些使用者或組可以登入。設定工作階段限制，開啟或關閉瀏覽器用戶端，併為您的配置選擇轉碼器。"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr "已安裝的系統使用基於可用記憶體的壓縮交換空間。支援的機器提供電源配置檔案，以實現更安靜的執行、平衡使用或高效能。"
+
+msgid "Keep two windows in view"
+msgstr "同時檢視兩個視窗"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
+"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"在版本下載中查詢適用於 PC、UEFI 虛擬機器和 Raspberry Pi 3–5 的預建置映像。Dragon Q6A 系列和 SpacemiT K1"
+" 開發板映像為實驗性版本。請查閱裝置指南和您的版本中可用的資源。"
+
+msgid "Manage memory and power"
+msgstr "管理記憶體和電源"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr "管理頁面顯示目前版本和可用版本以及下載大小。"
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr "從面板開啟網路、Bluetooth、聲音或電源。在設定中排列顯示器並調整其縮放比例。外觀控制暗色和淺色樣式，並允許您選擇背景。"
+
+msgid "Organize files in one window"
+msgstr "在一個視窗中組織檔案"
+
+msgid "PCs, virtual machines, and boards"
+msgstr "PC、虛擬機器和開發板"
+
+msgid "Pick a prebuilt image"
+msgstr "選擇預建置映像"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "Pila 會在您放置之前預覽視窗位置。"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "列印螢幕鍵將開啟螢幕捕獲覆蓋層。"
+
+msgid "Read about memory compression"
+msgstr "閱讀有關記憶體壓縮的內容"
+
+msgid "Read about updates and packages"
+msgstr "閱讀有關更新和套件的內容"
+
+msgid "Read the Remote Desktop guide"
+msgstr "閱讀遠端桌面指南"
+
+msgid "Read the desktop guide"
+msgstr "閱讀桌面指南"
+
+msgid "Read the installation guide"
+msgstr "閱讀安裝指南"
+
+msgid "Read the screen capture guide"
+msgstr "閱讀螢幕捕獲指南"
+
+msgid "Ready for browsing and email"
+msgstr "已準備好瀏覽網頁和收發電子郵件"
+
+msgid "Record a walkthrough"
+msgstr "錄製操作演示"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or"
+" pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr "錄製整個螢幕或選定區域，然後使用工作列計時器停止或暫停。設定顯示錄製後端是否可用，並允許您選擇音訊和質量。"
+
+msgid "Release downloads"
+msgstr "正式版下載"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "UFLinux 設定中的遠端桌面配置"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr "全新安裝時遠端桌面處於關閉狀態，可在設定中啟用。"
+
+msgid "Review the configuration"
+msgstr "檢視配置"
+
+msgid "Screenshots and screen recording"
+msgstr "螢幕截圖和螢幕錄製"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr "從開始選單搜尋，固定您最常用的應用，並將滑鼠懸停在工作列按鈕上以預覽其視窗。時鐘將開啟日曆和通知中心。"
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr "瞭解 UFLinux 如何基於 Alpine Linux 建置、管理軟體，並根據您的裝置調整記憶體和電源設定。"
+
+msgid "See supported devices"
+msgstr "檢視支援的裝置"
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr "瞭解 UFLinux 的桌面、應用程式、螢幕捕獲、遠端桌面、硬體選項及 Alpine Linux 基礎系統。"
+
+msgid "See the desktop"
+msgstr "檢視桌面"
+
+msgid "See what the machine is doing"
+msgstr "檢視裝置的執行狀態"
+
+msgid "See where an app comes from"
+msgstr "檢視應用的來源"
+
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
+" gaps between windows."
+msgstr "將視窗拖至螢幕頂部或按 Super+Z 即可將其吸附到配置中。選擇預設配置或自訂配置，然後調整視窗之間的間距。"
+
+msgid "Start a private session"
+msgstr "開始私密工作階段"
+
+msgid "Start menu and taskbar"
+msgstr "開始選單和工作列"
+
+msgid "System Information guide"
+msgstr "系統資訊指南"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "系統資訊顯示目前機器的概覽。"
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "不離開桌面即可擷取螢幕截圖"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr "「網路」選單顯示連線控制元件和指向「設定」的快捷方式。"
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "高亮顯示視窗位置的 Pila 平鋪選擇器"
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use"
+" a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr "遠端桌面服務會為每個使用者啟動一個獨立的 Pila 工作階段。請使用原生 RDP 用戶端或可選的瀏覽器用戶端從其他裝置開啟它。"
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "UFLinux 桌面上的「開始」選單和工作列"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "採用預設暗色外觀的 UFLinux 網頁瀏覽器"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr "UFLinux 網頁瀏覽器使用緊湊的工具欄和水平分頁。"
+
+msgid "The UFLinux desktop"
+msgstr "UFLinux 桌面"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "UFLinux 圖形安裝程式的歡迎螢幕"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "UFLinux 工作列，網路選單已展開"
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device"
+" images have separate validation coverage."
+msgstr ""
+"目前的建置矩陣在 BIOS 和 UEFI 中檢查 x86_64 ISO，並使用針對其他 ISO "
+"的特定架構啟動和安裝測試。裝置映像具有單獨的驗證覆蓋範圍。"
+
+msgid ""
+"The graphical installer guides you through setup from the live session."
+msgstr "圖形安裝程式將引導您從即時工作階段中完成設定。"
+
+msgid "The system underneath"
+msgstr "底層系統"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr "桌布也會出現在 UFLinux 桌面的截圖中。桌布衍生作品保留相同的許可證。"
+
+msgid "This release has no image for your selection."
+msgstr "此版本沒有對應您選擇的映像。"
+
+msgid "Try UFLinux"
+msgstr "試用 UFLinux"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr "試用Live 桌面，在 PC 上安裝，或從虛擬機器或所列開發板的預建置映像開始。"
+
+msgid "Try the live desktop on a PC"
+msgstr "在 PC 上試用Live 桌面"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr "UFLinux 檔案，包含主資料夾、側邊欄和檢視控制元件"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr "UFLinux 螢幕截圖覆蓋層，包含螢幕、視窗和區域控制元件"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into"
+" one catalog. Select an available source on an app page and check for "
+"updates under Manage."
+msgstr ""
+"UFLinux 軟體商店將已設定的 APK 套件庫和 Flatpak "
+"遠端來源整合到同一份目錄。您可在應用程式的頁面選取可用來源，並在「管理」中檢查更新。"
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr "UFLinux 軟體商店的「探索」頁面與應用程式分類"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr "UFLinux 軟體商店列出的兩項應用程式更新範例"
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr "顯示硬體概覽的 UFLinux 系統資訊"
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
+" project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux 的基礎系統使用 Alpine Linux、OpenRC 服務和 APK。專案提供經簽名的系統及應用套件，可透過 UFLinux "
+"軟體商店的圖形介面更新。"
+
+msgid "Use quick settings"
+msgstr "使用快速設定"
+
+msgid "Window tiling and displays"
+msgstr "視窗平鋪和顯示器"
+
+msgid "Browse and find files"
+msgstr "瀏覽和查詢檔案"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "源離線時瀏覽快取清單"
+
+msgid ""
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
+msgstr "瀏覽器以 Firefox ESR 為基礎，內建 uBlock Origin，並預先配置了隱私設定。"
+
+msgid "Check versions and download sizes"
+msgstr "檢查版本和下載大小"
+
+msgid "Choose a source on the app page"
+msgstr "在應用頁面選擇源"
+
+msgid "Connect drives and shares"
+msgstr "連線磁碟機與分享"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"連線 SMB、NFS、SFTP、WebDAV 或 FTP 分享，並從網路檢視重新連線。USB 磁碟機會顯示在側邊欄中，並提供卸載和彈出控制元件。"
+
+msgid "Explore UFLinux Files"
+msgstr "瞭解 UFLinux 檔案管理員"
+
+msgid "Explore UFLinux Software"
+msgstr "瞭解 UFLinux 軟體商店"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "瞭解 UFLinux 網頁瀏覽器"
+
+msgid "Find and install an app"
+msgstr "查詢並安裝應用"
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr "查詢應用，在可用時選擇 APK 或 Flatpak 源，並在更新前檢視將發生的變化。"
+
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
+msgstr "在系統資訊中檢視處理器、圖形和儲存詳細資料。使用任務中心即時檢視哪些應用正在使用 CPU 或記憶體。"
+
+msgid "Get to know your computer"
+msgstr "瞭解您的電腦"
+
+msgid "Keep source and destination side by side"
+msgstr "並排顯示源和目標"
+
+msgid "Learn about browser extensions"
+msgstr "瞭解瀏覽器擴充套件"
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr "「管理」會列出已安裝的軟體和可用更新。您可以檢視版本和大小、個別或一併更新，並在「任務」中查看進度。"
+
+msgid "Manage updates"
+msgstr "管理更新"
+
+msgid "Match video formats to your hardware"
+msgstr "將影片格式與您的硬體相匹配"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager"
+" with split views, previews, and archive tools."
+msgstr "在檔案管理員中，透過分屏檢視、預覽和封存檔工具，在本地資料夾、USB 磁碟機和網路分享之間移動。"
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr "同一應用的多個提供源可能顯示在同一頁面上。檢視軟體來源或 Flatpak 遠端來源，選擇您想要的提供源，併為該應用保留首選源。"
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr "開啟系統資訊以檢查處理器、圖形、儲存和作業系統。任務中心顯示即時資源使用和正在執行的程序。"
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context"
+" menu."
+msgstr "從上下文選單中，在另一個分頁、另一個窗格或終端中開啟資料夾。"
+
+msgid "Open a shared folder from Files"
+msgstr "從檔案管理員中開啟分享資料夾"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop"
+" apps."
+msgstr "組織檔案，安裝和更新軟體，並探索 UFLinux 桌面應用。"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without"
+" losing sight of its parent."
+msgstr ""
+"使用 F3 將兩個分頁配對，以便在一個視窗中排序照片、移動下載或複製檔案到磁碟機。使用 Miller 列追蹤資料夾層次結構，同時不丟失其父級。"
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"使用空格鍵預覽選定的檔案，收藏您經常造訪的資料夾，並標記單個檔案。將 ZIP、TAR 和 7z 封存檔作為資料夾瀏覽，並從檔案管理員中提取它們。"
+
+msgid "Preview and organize files"
+msgstr "預覽和組織檔案"
+
+msgid "Preview files and work inside archives"
+msgstr "預覽檔案並在封存檔內工作"
+
+msgid "Read the Files guide"
+msgstr "閱讀檔案管理員指南"
+
+msgid "Read the Software centre guide"
+msgstr "閱讀軟體中心指南"
+
+msgid "Read the browser guide"
+msgstr "閱讀瀏覽器指南"
+
+msgid "Select the server type before entering the address."
+msgstr "輸入地址前，請選擇伺服器型別。"
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr "軟體會保留從每個源下載的最後一個目錄。如果某個軟體來源無法重新整理，您仍然可以瀏覽其快取的清單並檢視重新整理狀態。"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "工作列上的開始選單和固定應用。"
+
+msgid "Start with fewer distractions"
+msgstr "以更少的干擾開始"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "包含地址和登入欄位的「連線到伺服器」對話方塊"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "包含所選資料夾操作的檔案右鍵選單"
+
+msgid ""
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine"
+" can decode in hardware."
+msgstr "轉碼器篩選器會根據可用的硬體解碼能力，限制提供給網站的視訊格式。支援的網站可以選用電腦能以硬體解碼的格式。"
+
+msgid "UFLinux Files"
+msgstr "UFLinux 檔案管理員"
+
+msgid "UFLinux Software"
+msgstr "UFLinux 軟體商店"
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux 網頁瀏覽器"
+
+msgid ""
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux 網頁瀏覽器基於 Firefox ESR，內建 uBlock Origin 並支援僅 HTTPS 模式。Hylki 用於處理郵件，Text"
+" Editor、Papers 和 Loupe 分別用於處理文字、PDF 和影像。"
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr "瀏覽器隨附 uBlock Origin。僅限 HTTPS 模式會優先嘗試建立安全連線，並在開啟只支援 HTTP 的網站前顯示提示。"

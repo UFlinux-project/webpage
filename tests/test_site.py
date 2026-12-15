@@ -224,7 +224,8 @@ class SiteTests(unittest.TestCase):
     def test_feature_locales_and_screenshots(self):
         out = ROOT / 'dist'
         alternates = set(Document((out / 'features/index.html').read_text()).alternates)
-        self.assertTrue({'en', 'cs', 'en-AU', 'en-CA', 'en-GB', 'x-default'} <= alternates)
+        self.assertTrue({'en', 'cs', 'x-default'} <= alternates)
+        self.assertTrue({'en-AU', 'en-CA', 'en-GB'}.isdisjoint(alternates))
         fallback = next((locale['tag'] for locale in LOCALES.values()
                          if locale['dir'] == 'rtl' and locale['tag'] not in alternates), None)
         page_languages = sorted(alternates - {'x-default'})

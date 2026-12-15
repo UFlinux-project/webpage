@@ -12,15 +12,17 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1 && n != 2 && n != 3 && (n % 10 == 4 || n % 10 == 6 || n % 10 == 9);\n"
 
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
-msgstr ""
+msgstr "64-bit na Arm (ARM64), tulad ng Cortex-A53, A55, A72 at A76."
 
 msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
+"64-bit na mga PC ng Intel at AMD, tulad ng Intel Core 2 Duo, Core "
+"i3/i5/i7/i9, AMD Athlon 64 at Ryzen."
 
 msgid "A LITTLE GUIDANCE"
-msgstr ""
+msgstr "KAUNTING GABAY"
 
 msgid "A familiar rhythm"
 msgstr ""
@@ -32,68 +34,79 @@ msgid "A focused desktop with the tools you reach for every day."
 msgstr ""
 
 msgid "A good first boot."
-msgstr ""
+msgstr "Isang magandang unang boot."
 
 msgid "A minimal Alpine Linux desktop"
-msgstr ""
+msgstr "Isang minimal na desktop ng Alpine Linux"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
-"underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
+" underneath."
 msgstr ""
+"Isang minimal na desktop ng Alpine Linux. Pamilyar sa panlabas na anyo. "
+"Nakakapanibagong simple sa loob."
 
 msgid "A small system. Room for your ideas."
-msgstr ""
+msgstr "Isang maliit na sistema. Lugar para sa iyong mga ideya."
 
 msgid ""
-"A taskbar, an application menu, and window controls that get out of your way."
-" Powered by the Pila Wayland compositor."
+"A taskbar, an application menu, and window controls that get out of your "
+"way. Powered by the Pila Wayland compositor."
 msgstr ""
 
 msgid "All images"
-msgstr ""
+msgstr "Lahat ng larawan"
 
 msgid "Another board / I’m not sure"
-msgstr ""
+msgstr "Isa pang board / Hindi ako sigurado"
 
 msgid "Appearance"
 msgstr ""
 
 msgid "Architecture help"
-msgstr ""
+msgstr "Tulong sa arkitektura"
 
 msgid "Artwork & licenses"
-msgstr ""
+msgstr "Mga likhang-sining at lisensya"
 
 msgid "Artwork and licenses"
-msgstr ""
+msgstr "Mga likhang-sining at lisensya"
 
 msgid "Artwork attribution and licenses for the UFlinux website."
 msgstr ""
+"Pagkakilala sa may-akda ng mga likhang-sining at lisensya para sa UFlinux "
+"website."
 
 msgid "Available now"
 msgstr ""
 
 msgid ""
-"Back up the target drive. Writing an image replaces its contents. Disk images"
-" must be decompressed from Zstandard first. Confirm the exact device and "
-"follow the release guide; Secure Boot signatures are not supplied."
+"Back up the target drive. Writing an image replaces its contents. Disk "
+"images must be decompressed from Zstandard first. Confirm the exact device "
+"and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
+"Mag-back up ng target na drive. Ang pagsulat ng isang image ay pumapalit sa "
+"nilalaman nito. Kailangang i-decompress muna ang mga disk image mula sa "
+"Zstandard. Kumpirmahin ang eksaktong device at sundin ang gabay sa paglabas;"
+" hindi ibinibigay ang mga Secure Boot signature."
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
-"compatible firmware. Review the release documentation and verify the checksum"
-" before use."
+"compatible firmware. Review the release documentation and verify the "
+"checksum before use."
 msgstr ""
+"Ang mga board image ay naglalaman ng mga boot file na partikular sa device. "
+"Ang mga generic ISO ay nangangailangan ng compatible na firmware. Suriin ang"
+" dokumentasyon sa paglabas at kumpirmahin ang checksum bago gamitin."
 
 msgid "Browse all images"
-msgstr ""
+msgstr "Mag-browse sa lahat ng image"
 
 msgid "Browse downloads"
-msgstr ""
+msgstr "Mag-browse ng mga download"
 
 msgid "Built in the open."
-msgstr ""
+msgstr "Nakabuo sa paraang bukas."
 
 msgid ""
 "Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
@@ -101,42 +114,44 @@ msgid ""
 msgstr ""
 
 msgid "Built on shared work."
-msgstr ""
+msgstr "Nakabuo sa ibinahaging gawain."
 
 msgid "CPU architecture examples"
-msgstr ""
+msgstr "Mga halimbawa ng arkitektura ng CPU"
 
 msgid "CREDITS"
-msgstr ""
+msgstr "CREDITS"
 
 msgid "Check firmware requirements first"
-msgstr ""
+msgstr "Suriin muna ang mga kinakailangan sa firmware"
 
 msgid "Check the target architecture."
-msgstr ""
+msgstr "Suriin ang target na arkitektura."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
 "device."
 msgstr ""
+"Pumili nang maingat. Beripikahin ang iyong pag-download. Sundin ang "
+"dokumentasyon para sa iyong device."
 
 msgid "Choose the hardware you will run UFlinux on."
-msgstr ""
+msgstr "Piliin ang hardware kung saan mo ipapatakbo UFlinux."
 
 msgid "Choose the right image"
-msgstr ""
+msgstr "Piliin ang tamang imahe"
 
 msgid "Choose your image"
-msgstr ""
+msgstr "Piliin ang iyong imahe"
 
 msgid "DOWNLOAD UFLINUX"
-msgstr ""
+msgstr "I-DOWNLOAD ANG UFLINUX"
 
 msgid "Dark"
 msgstr ""
 
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
-msgstr ""
+msgstr "Wallpaper na Dark Ivy: madidilim na dahon na may mga patak ng tubig"
 
 msgid "Different hardware.<br>Same quiet confidence."
 msgstr ""
@@ -147,10 +162,10 @@ msgid ""
 msgstr ""
 
 msgid "Documentation"
-msgstr ""
+msgstr "Dokumentasyon"
 
 msgid "Download"
-msgstr ""
+msgstr "I-download"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
@@ -159,18 +174,21 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, with"
-" checksum links and an image selection wizard."
+"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"with checksum links and an image selection wizard."
 msgstr ""
+"I-download UFlinux ang mga ISO at imahe ng disk. Pumili ayon sa arkitektura "
+"at aparato, kasama ang mga link ng checksum at isang wizard sa pagpili ng "
+"imahe."
 
 msgid "Downloads"
-msgstr ""
+msgstr "Mga Download"
 
 msgid "Everything in its place."
 msgstr ""
 
 msgid "Experimental"
-msgstr ""
+msgstr "Eksperimental"
 
 msgid ""
 "Experimental technology preview. Physical hardware and display support are "
@@ -178,110 +196,122 @@ msgid ""
 msgstr ""
 
 msgid "Find my image"
-msgstr ""
+msgstr "Hanapin ang aking imahe"
 
 msgid "Find the right image, or go straight to the complete list."
-msgstr ""
+msgstr "Hanapin ang tamang imahe, o dumiretso sa kumpletong listahan."
 
 msgid "Find your image"
-msgstr ""
+msgstr "Hanapin ang iyong imahe"
 
 msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A "
-"consistent dark theme ties it all together."
+"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
+" consistent dark theme ties it all together."
 msgstr ""
 
 msgid "GET STARTED"
-msgstr ""
+msgstr "MAG-START"
 
 msgid "Generic ISO · compatible firmware required"
-msgstr ""
+msgstr "Generic ISO · kinakailangan ang compatible na firmware"
 
 msgid "Get started"
-msgstr ""
+msgstr "Mag-start"
 
 msgid "Getting started"
-msgstr ""
+msgstr "Pagsisimula"
 
 msgid "Hard drives and SSDs"
-msgstr ""
+msgstr "Mga hard drive at SSD"
 
 msgid "How to check your architecture"
-msgstr ""
+msgstr "Paano suriin ang iyong arkitektura"
 
 msgid "How would you like to start?"
-msgstr ""
+msgstr "Paano mo gustong magsimula?"
 
 msgid "IMAGE SELECTOR"
 msgstr ""
 
 msgid ""
-"ISO installation and board-image first boot follow different procedures. Read"
-" the documentation for partition requirements, login details, account setup "
-"and updates."
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
 msgstr ""
+"Ang pag-install ng ISO at ang unang boot gamit ang board-image ay may "
+"magkaibang pamamaraan. Basahin ang dokumentasyon para sa mga kinakailangan "
+"sa partition, detalye sa pag-login, pag-set up ng account, at mga update."
 
 msgid "Install and make it yours"
-msgstr ""
+msgstr "I-install at gawing sa iyo"
 
 msgid "Installed PC, board & VM images"
-msgstr ""
+msgstr "Mga naka-install na PC, board & VM image"
 
 msgid "Installed disk · F2FS"
-msgstr ""
+msgstr "Naka-install na disk · F2FS"
 
 msgid "Installed disk · XFS"
-msgstr ""
+msgstr "Naka-install na disk · XFS"
 
 msgid "Installed virtual disk"
-msgstr ""
+msgstr "Na-install na virtual na disk"
 
 msgid "I’m not sure"
-msgstr ""
+msgstr "Hindi ako sigurado"
 
 msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original circular"
-" badge retained."
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
 msgstr ""
+"Pinagsama ang dahon at tangkay sa isang tuloy-tuloy na vector silhouette; "
+"napanatili ang orihinal na bilog na badge."
 
 msgid "Less noise.<br>More Linux."
-msgstr ""
+msgstr "Mas kaunting ingay.<br>Mas maraming Linux."
 
 msgid "Live / installer ISOs"
-msgstr ""
+msgstr "Mga Live / installer ISO"
 
 msgid "Live desktop / installer"
 msgstr ""
 
 msgid "Made to feel at home."
-msgstr ""
+msgstr "Dinisenyo upang makaramdam ka ng kaginhawahan."
 
 msgid "Main navigation"
-msgstr ""
+msgstr "Pangunahing navigation"
 
 msgid "Match the guest configuration, not the browser"
-msgstr ""
+msgstr "I-match ang configuration ng bisita, hindi ang browser"
 
 msgid "Most modern PCs and laptops"
-msgstr ""
+msgstr "Karamihan sa mga modernong PC at laptop"
 
 msgid "Not sure where to start?"
-msgstr ""
+msgstr "Hindi sigurado kung saan magsisimula?"
 
 msgid "Older releases"
-msgstr ""
+msgstr "Mas lumang release"
 
 msgid ""
 "On Linux, <code>uname -m</code> reports the architecture of the running "
 "kernel. For Arm boards, check the boot firmware and use a board-specific "
 "image when available."
 msgstr ""
+"Sa Linux, <code>uname -m</code> ay nag-uulat ng arkitektura ng tumatakbo na "
+"kernel. Para sa mga Arm board, suriin ang boot firmware at gumamit ng image "
+"na partikular sa board kapag available."
 
 msgid ""
 "On Linux, run uname -m. On Windows, open Settings → System → About → System "
 "type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
 "enough. If uncertain, check the project hardware guide before downloading."
 msgstr ""
+"Sa Linux, patakbuhin ang uname -m. Sa Windows, buksan ang Mga Setting → "
+"Sistema → Tungkol → Uri ng sistema. Kailangan ng mga board na ARM at RISC-V "
+"ng compatible na firmware; hindi sapat ang CPU na tugma. Kung hindi "
+"sigurado, tingnan ang gabay sa hardware ng proyekto bago mag-download."
 
 msgid ""
 "Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
@@ -290,16 +320,16 @@ msgid ""
 msgstr ""
 
 msgid "Original source"
-msgstr ""
+msgstr "Orihinal na pinagmulan"
 
 msgid "Other hardware / I’m not sure"
-msgstr ""
+msgstr "Iba pang hardware / Hindi ako sigurado"
 
 msgid "Overview"
-msgstr ""
+msgstr "Pangkalahatang-ideya"
 
 msgid "PC or laptop"
-msgstr ""
+msgstr "PC o laptop"
 
 msgid ""
 "PCs, virtual machines, and selected single-board computers. Let us help you "
@@ -307,28 +337,28 @@ msgid ""
 msgstr ""
 
 msgid "Prepare your media"
-msgstr ""
+msgstr "Ihanda ang iyong media"
 
 msgid "Read documentation"
-msgstr ""
+msgstr "Magbasa ng dokumentasyon"
 
 msgid "Read the setup guide"
-msgstr ""
+msgstr "Basahin ang gabay sa setup"
 
 msgid "Ready for the everyday"
 msgstr ""
 
 msgid "Recommended image"
-msgstr ""
+msgstr "Inirerekomendang imahe"
 
 msgid "Release information from GitHub"
-msgstr ""
+msgstr "Ilabas ang impormasyon ng release mula sa GitHub"
 
 msgid "Release notes"
-msgstr ""
+msgstr "Mga tala ng release"
 
 msgid "Report an issue"
-msgstr ""
+msgstr "Iulat ang isang isyu"
 
 msgid ""
 "Resized and converted to WebP for this site; derivatives retain the same "
@@ -336,10 +366,10 @@ msgid ""
 msgstr ""
 
 msgid "Saved release information"
-msgstr ""
+msgstr "Na-save na impormasyon ng release"
 
 msgid "Select language"
-msgstr ""
+msgstr "Piliin ang wika"
 
 msgid "Simple by design."
 msgstr ""
@@ -348,71 +378,75 @@ msgid "Single-board computer"
 msgstr ""
 
 msgid "Skip to content"
-msgstr ""
+msgstr "Laktawan patungo sa nilalaman"
 
 msgid "Small at the core"
 msgstr ""
 
 msgid "Source and attribution"
-msgstr ""
+msgstr "Pinagmulan at atribusyon"
 
 msgid "Start again"
-msgstr ""
+msgstr "Magsimula muli"
 
 msgid "Store"
-msgstr ""
+msgstr "Tindahan"
 
 msgid "THE DESKTOP, RECONSIDERED"
 msgstr ""
 
 msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
+msgstr "Salamat sa mga taong nasa likod ng proyekto at ng mga artwork nito."
 
 msgid "This image matches your selected device and architecture."
-msgstr ""
+msgstr "Ang larawang ito ay tumutugma sa napiling device at arkitektura mo."
 
 msgid "UFlinux contributors"
-msgstr ""
+msgstr "UFlinux mga kontribyutor"
 
 msgid "USB drives and SD cards"
-msgstr ""
+msgstr "Mga USB drive at SD card"
 
 msgid "Unavailable in this release"
-msgstr ""
+msgstr "Hindi available sa release na ito"
 
 msgid ""
 "Use a live ISO for a compatible computer or an installer VM. Use the "
 "dedicated installed disk image for a listed board or a UEFI VM."
 msgstr ""
+"Gumamit ng live ISO para sa compatible na computer o installer VM. Gamitin "
+"ang dedikadong installed disk image para sa nakalistang board o UEFI VM."
 
 msgid "Verification & installation guide"
-msgstr ""
+msgstr "Gabay sa beripikasyon at pag-install"
 
 msgid "Verify before writing"
-msgstr ""
+msgstr "Suriin bago magsulat"
 
 msgid ""
 "Verify your UFlinux download and follow the installation instructions for "
 "your device and release."
 msgstr ""
+"Suriin ang iyong UFlinux pag-download at sundin ang mga tagubilin sa pag-"
+"install para sa iyong device at release."
 
 msgid "Virtual machine"
 msgstr ""
 
 msgid "Where will you run it?"
-msgstr ""
+msgstr "Saan mo ito papaandarin?"
 
 msgid "Which board do you have?"
-msgstr ""
+msgstr "Anong board ang mayroon ka?"
 
 msgid "Which guest architecture?"
-msgstr ""
+msgstr "Anong guest architecture?"
 
 msgid "Which processor does it use?"
-msgstr ""
+msgstr "Anong processor ang ginagamit nito?"
 
 msgid "YOUR MATCH"
-msgstr ""
+msgstr "ANG IYONG MATCH"
 
 msgid "YOUR NEXT BOOT"
 msgstr ""
@@ -421,10 +455,702 @@ msgid "Your choice"
 msgstr ""
 
 msgid "Your hardware. Your Linux."
-msgstr ""
+msgstr "Ang iyong hardware. Ang iyong Linux."
 
 msgid "Your system"
 msgstr ""
 
 msgid "← Back"
+msgstr "← Bumalik"
+
+msgid "1 language"
+msgstr "1 wika"
+
+msgid "Back to the page"
+msgstr "Bumalik sa pahina"
+
+msgid "Current language"
+msgstr "Kasalukuyang wika"
+
+msgid "No languages found."
+msgstr "Walang nakitang wika."
+
+msgid "Search languages"
+msgstr "Maghanap ng mga wika"
+
+msgid "{count} languages"
+msgstr "{count} mga wika"
+
+msgid "Remote Desktop"
+msgstr "Malayuang Desktop"
+
+
+msgid "Browse published packages"
+msgstr "Mag-browse ng mga nailathalang package"
+
+msgid "Browse the web Store"
+msgstr "Mag-browse sa web Store"
+
+msgid ""
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"Mag-browse gamit ang Firefox ESR foundation, uBlock Origin, at mga setting "
+"sa privacy na nakakonfigura nang default."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Mag-browse gamit ang mga tab, hinati-hating pane, o Miller columns. Buksan "
+"ang mga lokal na drive at kumonekta sa network share mula sa Files."
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Kunin ang screen, window, o rehiyon mula sa desktop at mag-record ng video "
+"sa hardware gamit ang sinusuportahang encoder."
+
+msgid "Change settings from the taskbar"
+msgstr "Baguhin ang mga setting mula sa taskbar"
+
+msgid "Check recording requirements"
+msgstr "Suriin ang mga kinakailangan sa pag-record"
+
+msgid "A desktop for everyday work"
+msgstr "Isang desktop para sa pang-araw-araw na trabaho"
+
+msgid "All features"
+msgstr "Lahat ng feature"
+
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC, at APK"
+
+msgid "Keep source and destination side by side"
+msgstr "Panatilihing magkatabi ang pinagmulan at destinasyon"
+
+msgid "Keep two windows in view"
+msgstr "Panatilihing nakikita ang dalawang window"
+
+msgid "Learn about browser extensions"
+msgstr "Alamin ang tungkol sa mga browser extension"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
+"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"Maghanap ng mga prebuilt na imahe para sa mga PC, UEFI virtual machine, at "
+"Raspberry Pi 3–5 sa mga download ng release. Ang mga imahe ng Dragon "
+"Q6A-class at SpacemiT K1 board ay eksperimental. Suriin ang device guide at "
+"mga available na asset para sa iyong release."
+
+msgid "Check versions and download sizes"
+msgstr "Suriin ang mga bersyon at laki ng pag-download"
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Piliin ang Screen, Window, o Area sa overlay. Magtakda ng delay kung "
+"kailangan mong buksan muna ang menu. Maaaring mag-save ang tool sa isang "
+"folder at kopyahin ang screenshot sa clipboard."
+
+msgid "Choose a source on the app page"
+msgstr "Piliin ang source sa pahina ng app"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"Piliin ang isang imahe para sa PC, virtual machine, o isa sa mga nakalistang"
+" board."
+
+msgid "Choose screenshot options"
+msgstr "Piliin ang mga opsyon sa screenshot"
+
+msgid "Choose who can connect"
+msgstr "Piliin kung sino ang maaaring kumonekta"
+
+msgid "Choose your hardware to see available images."
+msgstr "Piliin ang iyong hardware upang makita ang mga available na imahe."
+
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
+msgstr ""
+"Eksperimental na imahe. Plano na gumamit ng serial console sa SpacemiT K1."
+
+msgid ""
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
+msgstr ""
+"Eksperimental na imahe. Ang kasalukuyang chain ng boot ng Dragon Q6A ay "
+"nangangailangan pa rin ng pisikal na pagpapatunay."
+
+msgid "Explore UFLinux Files"
+msgstr "Tuklasin UFLinux Mga File"
+
+msgid "Explore UFLinux Software"
+msgstr "Tuklasin UFLinux Software"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "Tuklasin UFLinux Web Browser"
+
+msgid "Explore UFLinux features"
+msgstr "Tuklasin UFLinux mga feature"
+
+msgid "Explore features"
+msgstr "Tuklasin ang mga feature"
+
+msgid "Features"
+msgstr "Mga Feature"
+
+msgid "Files puts folders, drives, and search within reach."
+msgstr ""
+"Inilalagay ng Mga File ang mga folder, drive, at paghahanap sa abot-kamay."
+
+msgid "Find and install an app"
+msgstr "Hanapin at i-install ang isang app"
+
+msgid "Find and preview open apps"
+msgstr "Hanapin at tingnan nang maaga ang mga bukas na app"
+
+msgid ""
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
+msgstr ""
+"Hanapin ang mga app at file mula sa taskbar, ayusin ang mga window nang "
+"magkatabi, at pumunta sa Wi-Fi o tunog nang hindi iniiwan ang iyong trabaho."
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr ""
+"Hanapin ang mga app, pamahalaan ang mga window, at baguhin ang pang-araw-"
+"araw na mga setting mula sa pamilyar na taskbar sa Pila Wayland desktop."
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr ""
+"Hanapin ang mga app, pumili ng APK o Flatpak pinagmulan kung available, at "
+"tingnan kung ano ang magbabago bago mag-update."
+
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
+msgstr ""
+"Hanapin ang mga detalye ng processor, graphics, at storage sa System "
+"Information. Gamitin ang Mission Center upang makita kung aling mga app ang "
+"gumagamit ng CPU o memory sa real time."
+
+msgid "Get to know your computer"
+msgstr "Kilalanin ang iyong computer"
+
+msgid "PCs, virtual machines, and boards"
+msgstr "Mga PC, virtual machine, at board"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without"
+" losing sight of its parent."
+msgstr ""
+"Pagparesin ang dalawang tab gamit ang F3 upang ayusin ang mga larawan, "
+"ilipat ang mga download, o kopyahin ang mga file sa isang drive sa isang "
+"window. Gamitin ang mga column ng Miller upang sundan ang hierarchy ng "
+"folder nang hindi nawawala sa paningin ang parent nito."
+
+msgid "Pick a prebuilt image"
+msgstr "Pumili ng prebuilt na imahe"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "Nagpapakita muna ang Pila ng posisyon ng window bago mo ito ilagay."
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Tingnan muna ang napiling file gamit ang Space, i-bookmark ang mga folder na"
+" madalas mong bisitahin, at lagyan ng bituin ang mga indibidwal na file. "
+"Mag-browse sa mga archive na ZIP, TAR, at 7z bilang mga folder at i-extract "
+"ang mga ito mula sa Files."
+
+msgid "Preview and organize files"
+msgstr "Tingnan muna at ayusin ang mga file"
+
+msgid "Preview files and work inside archives"
+msgstr "Tingnan muna ang mga file at magtrabaho sa loob ng mga archive"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Binubuksan ng Print Screen ang overlay ng pagkuha."
+
+msgid "Read about memory compression"
+msgstr "Magbasa tungkol sa memory compression"
+
+msgid "Read about updates and packages"
+msgstr "Magbasa tungkol sa mga update at package"
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"Sa Mga Setting, piliin kung aling mga user o grupo ang maaaring mag-log in. "
+"Itakda ang mga limitasyon sa sesyon, buksan o isara ang browser client, at "
+"piliin ang mga codec para sa iyong setup."
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"Ang mga naka-install na sistema ay gumagamit ng compressed swap batay sa "
+"available na RAM. Ang mga sinusuportahang makina ay nag-aalok ng mga power "
+"profile para sa mas tahimik na operasyon, balanseng paggamit, o performance."
+
+msgid "Compare device images"
+msgstr "Ihambing ang mga imahe ng device"
+
+msgid "Connect drives and shares"
+msgstr "Ikonekta ang mga drive at share"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Kumonekta sa SMB, NFS, SFTP, WebDAV, o FTP shares at muling kumonekta mula "
+"sa Network view. Lumalabas ang mga USB drive sa sidebar na may mga kontrol "
+"para sa unmount at eject."
+
+msgid "Connect to a session"
+msgstr "Kumonekta sa isang session"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Kumonekta sa iyong UFLinux machine mula sa isang RDP client o browser. Bawat"
+" naka-log in na user ay nakakakuha ng pribadong desktop session."
+
+msgid ""
+"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
+msgstr ""
+"Tuklasin ang UFlinux, isang minimal na Alpine Linux desktop. I-download ang "
+"mga imahe para sa PCs, virtual machines at napiling mga board."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"Tuklasin sa UFLinux Software. Ang pagkakaroon ng catalog ay nakadepende sa "
+"iyong mga source at architecture."
+
+msgid ""
+"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
+msgstr ""
+"I-download ang SHA256SUMS para sa mga ISO, o ang .sha256 sidecar para sa mga"
+" disk image, mula sa parehong release. Suriin ang entry para sa iyong "
+"download at beripikahin ang GitHub artifact attestation nito."
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"Buksan ang Network, Bluetooth, Tunog, o Kuryente mula sa panel. Ayusin ang "
+"mga monitor at i-adjust ang kanilang scale sa Mga Setting. Kinokontrol ng "
+"Anyo ang madilim at maliwanag na mga estilo at pinapayagan kang pumili ng "
+"background."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Buksan ang Impormasyon ng Sistema upang suriin ang processor, graphics, "
+"storage, at operating system. Ipinapakita ng Mission Center ang real-time na"
+" paggamit ng resources at mga prosesong tumatakbo."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context"
+" menu."
+msgstr ""
+"Buksan ang isang folder sa ibang tab, sa kabilang pane, o sa terminal mula "
+"sa context menu nito."
+
+msgid "Open a shared folder from Files"
+msgstr "Buksan ang isang shared folder mula sa Mga File"
+
+msgid "Organize files in one window"
+msgstr "Ayusin ang mga file sa isang window"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop"
+" apps."
+msgstr ""
+"Ayusin ang mga file, i-install at i-update ang software, at tuklasin ang "
+"UFLinux mga desktop app."
+
+msgid "Apps and software"
+msgstr "Mga app at software"
+
+msgid "Architecture and boot coverage"
+msgstr "Arkitektura at saklaw ng boot"
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"I-boot ang isang compatible na ISO upang subukan ang desktop bago pumili ng "
+"disk. Pinapayagan ka ng installer na itakda ang wika, keyboard, account, at "
+"mga opsyonal na grupo ng software bago suriin ang mga pagbabago."
+
+msgid "Browse and find files"
+msgstr "Mag-browse at maghanap ng mga file"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Mag-browse sa mga cached listing kapag offline ang source"
+
+msgid "Manage memory and power"
+msgstr "Pamahalaan ang memorya at kuryente"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr ""
+"Pamahalaan ang mga palabas: kasalukuyan at magagamit na mga bersyon kasama "
+"ang laki ng download."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"Pamahalaan ang mga palabas: naka-install na software at magagamit na update."
+" Suriin ang mga bersyon at laki, i-update nang isa-isa o sabay-sabay, at "
+"subaybayan ang pag-unlad sa Mga Gawain."
+
+msgid "Manage updates"
+msgstr "Pamahalaan ang mga update"
+
+msgid "Match video formats to your hardware"
+msgstr "I-match ang mga format ng video sa iyong hardware"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager"
+" with split views, previews, and archive tools."
+msgstr ""
+"Maglipat sa pagitan ng mga lokal na folder, USB drive, at network share sa "
+"isang file manager na may split view, preview, at mga tool sa archive."
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"Ang mga alok para sa parehong app ay maaaring lumitaw nang magkasama sa "
+"isang pahina. Tingnan ang repositoryo o Flatpak remote, piliin ang alok na "
+"gusto mo, at itakda ang paboritong pinagmumulan para sa app na iyon."
+
+msgid "Read the Files guide"
+msgstr "Basahin ang gabay sa Mga File"
+
+msgid "Read the Remote Desktop guide"
+msgstr "Basahin ang gabay sa Remote Desktop"
+
+msgid "Read the Software centre guide"
+msgstr "Basahin ang gabay sa Software centre"
+
+msgid "Read the browser guide"
+msgstr "Basahin ang gabay sa browser"
+
+msgid "Read the desktop guide"
+msgstr "Basahin ang gabay sa desktop"
+
+msgid "Read the installation guide"
+msgstr "Basahin ang gabay sa pag-install"
+
+msgid "Read the screen capture guide"
+msgstr "Basahin ang gabay sa screen capture"
+
+msgid "Ready for browsing and email"
+msgstr "Handa na para sa pag-browse at email"
+
+msgid "Record a walkthrough"
+msgstr "Mag-record ng walkthrough"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or"
+" pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr ""
+"I-record ang display o isang napiling bahagi, pagkatapos ay gamitin ang "
+"timer sa taskbar upang itigil o ipahinto. Ipinapakita ng Mga Setting kung "
+"available ang backend ng pag-record at hinahayaan kang pumili ng audio at "
+"kalidad."
+
+msgid "Release downloads"
+msgstr "Ilabas ang mga download"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "Pag-configure ng Remote Desktop sa UFLinux Mga Setting"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr ""
+"Nakapatay ang Remote Desktop sa bagong install at maaaring i-enable ito sa "
+"Mga Setting."
+
+msgid "Review the configuration"
+msgstr "Suriin ang configuration"
+
+msgid "Screenshots and screen recording"
+msgstr "Mga screenshot at pag-record ng screen"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"Maghanap mula sa Start, i-pin ang mga app na pinakaginagamit mo, at ilagay "
+"ang cursor sa ibabaw ng button sa taskbar para makita ang preview ng mga "
+"window nito. Binubuksan ng orasan ang kalendaryo at sentro ng abiso."
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"Tingnan kung paano UFLinux nagbuo sa Alpine Linux, namamahala ng software, "
+"at iniaangkop ang mga setting ng memorya at power sa iyong makina."
+
+msgid "See supported devices"
+msgstr "Tingnan ang mga sinusuportahang device"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Menu ng Start at mga naka-pin na app sa taskbar."
+
+msgid "Start menu and taskbar"
+msgstr "Menu ng Start at taskbar"
+
+msgid "Start with fewer distractions"
+msgstr "Magsimula nang may mas kaunting abala"
+
+msgid "System Information guide"
+msgstr "Gabay sa Impormasyon ng Sistema"
+
+msgid "System Information shows an overview of the current machine."
+msgstr ""
+"Ipinapakita ng Impormasyon ng Sistema ang pangkalahatang-ideya ng "
+"kasalukuyang makina."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "Kumuha ng screenshot nang hindi umaalis sa desktop"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr ""
+"Ang dialog na Konektahin sa Server na may mga field para sa address at pag-"
+"login"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr ""
+"Ang menu sa konteksto ng Mga File na may mga aksyon para sa napiling folder"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr ""
+"Ipinapakita ng menu ng Network ang mga kontrol sa koneksyon at isang "
+"shortcut papunta sa Mga Setting."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr ""
+"Ang pumipili ng paghahati ng Pila na may binigyang-diin na posisyon ng "
+"window"
+
+msgid "Window tiling and displays"
+msgstr "Window tiling at mga display"
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"Kasama ang uBlock Origin. Sinusubukan muna ng HTTPS-Only Mode ang secure na "
+"koneksyon at hihingi ito ng pahintulot sa iyo bago buksan ang isang site na "
+"sumusuporta lamang sa HTTP."
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"Tingnan ang UFLinux desktop, mga app, screen capture, Remote Desktop, mga "
+"opsyon sa hardware, at pundasyon ng Alpine Linux."
+
+msgid "See the desktop"
+msgstr "Tingnan ang desktop"
+
+msgid "See what the machine is doing"
+msgstr "Tingnan kung ano ang ginagawa ng makina"
+
+msgid "See where an app comes from"
+msgstr "Tingnan kung saan nagmula ang isang app"
+
+msgid "Select the server type before entering the address."
+msgstr "Piliin ang uri ng server bago ilagay ang address."
+
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
+" gaps between windows."
+msgstr ""
+"I-akma ang isang window sa isang layout sa pamamagitan ng paghila nito sa "
+"itaas ng display o pagpindot sa Super+Z. Pumili ng preset o gumawa ng sarili"
+" mong layout, pagkatapos ay i-adjust ang mga puwang sa pagitan ng mga "
+"window."
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"Pinapanatili ng software ang huling catalog na na-download nito mula sa "
+"bawat pinagmulan. Kung hindi ma-refresh ang isang repository, maaari ka pa "
+"ring mag-browse sa mga cached listing nito at tingnan ang status ng refresh."
+
+msgid "Start a private session"
+msgstr "Simulan ang pribadong sesyon"
+
+msgid "The system underneath"
+msgstr "Ang sistema sa ilalim"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr ""
+"Lumilitaw din ang wallpaper sa mga screenshot ng UFLinux desktop. "
+"Pinapanatili ng mga derivative ng wallpaper ang parehong lisensya."
+
+msgid "This release has no image for your selection."
+msgstr "Walang larawan ang release na ito para sa iyong pinili."
+
+msgid "Try UFLinux"
+msgstr "Subukan ang UFLinux"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr ""
+"Subukan ang live desktop, i-install sa PC, o magsimula sa prebuilt na imahe "
+"para sa virtual machine o nakalistang board."
+
+msgid "Try the live desktop on a PC"
+msgstr "Subukan ang live desktop sa PC"
+
+msgid "UFLinux Files"
+msgstr "UFLinux Mga File"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr ""
+"UFLinux Mga File na may folder na Home, sidebar, at mga kontrol sa view"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux Overlay ng Screen Capture na may mga kontrol sa screen, window, at "
+"area"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into"
+" one catalog. Select an available source on an app page and check for "
+"updates under Manage."
+msgstr ""
+"UFLinux Pinagsasama ng Software ang mga nakonfigurang APK repository at "
+"Flatpak remote sa isang catalog. Pumili ng available na source sa pahina ng "
+"app at tingnan ang mga update sa ilalim ng Manage."
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use"
+" a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"Ang serbisyo ng Remote Desktop ay nagsisimula ng hiwalay na sesyon ng Pila "
+"para sa bawat user. Gumamit ng katutubong RDP client o ng opsyonal na "
+"browser client upang buksan ito mula sa ibang device."
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "Ang menu ng Start at taskbar sa UFLinux desktop"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "Ang UFLinux Web Browser sa default nitong madilim na anyo"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr ""
+"Ang UFLinux Web Browser ay gumagamit ng compact na toolbar at pahalang na "
+"mga tab."
+
+msgid "The UFLinux desktop"
+msgstr "Ang UFLinux desktop"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "Ang UFLinux graphical installer welcome screen"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "Ang UFLinux taskbar na bukas ang menu ng Network"
+
+msgid ""
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine"
+" can decode in hardware."
+msgstr ""
+"Nililimitahan ng codec filter ang mga format ng video na iniaanunsyo sa mga "
+"site batay sa available na hardware decoding. Maaaring pumili ang mga "
+"sinusuportahang site ng format na kayang i-decode ng makina sa hardware."
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device"
+" images have separate validation coverage."
+msgstr ""
+"Sinusuri ng kasalukuyang build matrix ang x86_64 ISOs sa BIOS at UEFI at "
+"gumagamit ng mga test sa boot at installation na partikular sa arkitektura "
+"para sa iba pang ISOs. Ang mga device image ay may hiwalay na coverage sa "
+"validation."
+
+msgid ""
+"The graphical installer guides you through setup from the live session."
+msgstr "Ginagabayan ka ng graphical installer sa setup mula sa live session."
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr ""
+"UFLinux Software na nagpapakita ng pahinang Discover at mga kategorya ng "
+"aplikasyon"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr ""
+"UFLinux Software na nagpapakita ng dalawang halimbawang update ng aplikasyon"
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr ""
+"UFLinux Impormasyon ng Sistema na nagpapakita ng pangkalahatang-ideya ng "
+"hardware"
+
+msgid ""
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux Pinagsasama ng Web Browser ang Firefox ESR sa uBlock Origin at "
+"HTTPS-Only Mode. Hinahawakan ng Hylki ang email, samantalang tinutugunan ng "
+"Text Editor, Papers, at Loupe ang teksto, PDFs, at mga larawan."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
+" project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux gumagamit ng Alpine Linux, mga serbisyo ng OpenRC, at APK para sa "
+"base system. Naglalathala ang proyekto ng mga naka-sign na package ng "
+"sistema at aplikasyon, na may mga graphical update na makukuha sa "
+"pamamagitan ng UFLinux Software."
+
+msgid "Use quick settings"
+msgstr "Gamitin ang mabilis na mga setting"

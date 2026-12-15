@@ -1,6 +1,6 @@
 # UFlinux website
 
-Static website for UFlinux with 156 language routes. English supplies the source copy, and language catalogs supply available translations. Python 3.10+ builds full HTML documents, and HTMX 4.0.1 loaded from cdnjs progressively enhances internal links with mouseover preloading. Node.js 22+ runs the build-time minifiers.
+Static website for UFlinux with localized routes. English supplies the source copy, and language catalogs supply available translations. Python 3.10+ builds full HTML documents, and HTMX 4.0.1 loaded from cdnjs progressively enhances internal links with mouseover preloading. Node.js 22+ runs the build-time minifiers.
 
 ## Build and preview
 
