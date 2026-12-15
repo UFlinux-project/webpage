@@ -6,6 +6,8 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 from releases import normalize, ARCHES, TARGETS
 
+LOCALES = json.loads((ROOT/'po/locales.json').read_text())
+
 class Document(HTMLParser):
     def __init__(self,text):
         super().__init__(); self.links=[]; self.ids=set(); self.lang=None; self.metadata={}; self.canonical=None; self.alternates={}; self.icons=[]; self.feed(text)
@@ -54,7 +56,7 @@ class SiteTests(unittest.TestCase):
         out=ROOT/'dist'
         for file in out.rglob('*.html'):
             doc=Document(file.read_text())
-            self.assertIn(doc.lang,('en','cs'))
+            self.assertIn(doc.lang,{locale['tag'] for locale in LOCALES.values()})
             for link in doc.links:
                 parsed=urlsplit(link); target=out/unquote(parsed.path).lstrip('/')
                 if parsed.path.endswith('/'): target=target/'index.html'
@@ -175,7 +177,8 @@ class SiteTests(unittest.TestCase):
                         'og:site_name','og:locale','og:locale:alternate','og:image:alt'):
                 self.assertTrue(meta.get(key),f'{file}: missing {key}')
             self.assertEqual(meta['og:url'],doc.canonical)
-            self.assertEqual(meta['og:locale'],'cs_CZ' if doc.lang=='cs' else 'en_GB')
+            locale = next(locale for locale in LOCALES.values() if locale['tag'] == doc.lang)
+            self.assertEqual(meta['og:locale'], 'en_GB' if doc.lang == 'en' else locale['locale'].split('.')[0])
             self.assertEqual(meta['og:locale:alternate'],'en_GB' if doc.lang=='cs' else 'cs_CZ')
             self.assertEqual(meta['og:image:type'],'image/jpeg')
             self.assertEqual((meta['og:image:width'],meta['og:image:height']),('1200','630'))
@@ -189,7 +192,7 @@ class SiteTests(unittest.TestCase):
         import xml.etree.ElementTree as ET
         root=ET.parse(ROOT/'dist/sitemap.xml').getroot()
         locations=[x.text for x in root.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
-        self.assertEqual(len(locations),8)
+        self.assertEqual(len(locations),4 * len(LOCALES))
         self.assertFalse(any('/image/' in x or '/choose/' in x for x in locations))
         for route in ('','downloads/','guide/','credits/'):
             en=Document((ROOT/f'dist/{route}index.html').read_text())
@@ -212,7 +215,7 @@ class SiteTests(unittest.TestCase):
                 data=json.loads(scripts[0])
                 self.assertEqual(data['@context'],'https://schema.org')
                 graph={node['@type']:node for node in data['@graph']}
-                prefix='cs/' if doc.lang=='cs' else ''
+                prefix=doc.lang.lower()+'/' if doc.lang!='en' else ''
                 home=file == out/f'{prefix}index.html'
                 downloads=file == out/f'{prefix}downloads/index.html'
                 page=graph['CollectionPage' if downloads else 'WebPage']

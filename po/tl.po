@@ -1,0 +1,430 @@
+# Translations for uflinux-webpage.
+msgid ""
+msgstr ""
+"Project-Id-Version: uflinux-webpage\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: UFLinux contributors\n"
+"Language-Team: Tagalog\n"
+"Language: tl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=((((((0 == 0)) && ((n == 1) || (n == 2) || (n == 3))) || (((0 == 0)) && (!(((n % 10) == 4) || ((n % 10) == 6) || ((n % 10) == 9))))) || ((!((0 == 0))) && (!(((0 % 10) == 4) || ((0 % 10) == 6) || ((0 % 10) == 9))))) ? 0 : 1);\n"
+
+msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
+msgstr ""
+
+msgid ""
+"64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
+"Athlon 64 and Ryzen."
+msgstr ""
+
+msgid "A LITTLE GUIDANCE"
+msgstr ""
+
+msgid "A familiar rhythm"
+msgstr ""
+
+msgid "A few hardware questions. One matching image."
+msgstr ""
+
+msgid "A focused desktop with the tools you reach for every day."
+msgstr ""
+
+msgid "A good first boot."
+msgstr ""
+
+msgid "A minimal Alpine Linux desktop"
+msgstr ""
+
+msgid ""
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
+msgstr ""
+
+msgid "A small system. Room for your ideas."
+msgstr ""
+
+msgid ""
+"A taskbar, an application menu, and window controls that get out of your way."
+" Powered by the Pila Wayland compositor."
+msgstr ""
+
+msgid "All images"
+msgstr ""
+
+msgid "Another board / I’m not sure"
+msgstr ""
+
+msgid "Appearance"
+msgstr ""
+
+msgid "Architecture help"
+msgstr ""
+
+msgid "Artwork & licenses"
+msgstr ""
+
+msgid "Artwork and licenses"
+msgstr ""
+
+msgid "Artwork attribution and licenses for the UFlinux website."
+msgstr ""
+
+msgid "Available now"
+msgstr ""
+
+msgid ""
+"Back up the target drive. Writing an image replaces its contents. Disk images"
+" must be decompressed from Zstandard first. Confirm the exact device and "
+"follow the release guide; Secure Boot signatures are not supplied."
+msgstr ""
+
+msgid ""
+"Board images contain device-specific boot files. Generic ISOs require "
+"compatible firmware. Review the release documentation and verify the checksum"
+" before use."
+msgstr ""
+
+msgid "Browse all images"
+msgstr ""
+
+msgid "Browse downloads"
+msgstr ""
+
+msgid "Built in the open."
+msgstr ""
+
+msgid ""
+"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
+"straightforward foundation you can make your own."
+msgstr ""
+
+msgid "Built on shared work."
+msgstr ""
+
+msgid "CPU architecture examples"
+msgstr ""
+
+msgid "CREDITS"
+msgstr ""
+
+msgid "Check firmware requirements first"
+msgstr ""
+
+msgid "Check the target architecture."
+msgstr ""
+
+msgid ""
+"Choose carefully. Verify your download. Follow the documentation for your "
+"device."
+msgstr ""
+
+msgid "Choose the hardware you will run UFlinux on."
+msgstr ""
+
+msgid "Choose the right image"
+msgstr ""
+
+msgid "Choose your image"
+msgstr ""
+
+msgid "DOWNLOAD UFLINUX"
+msgstr ""
+
+msgid "Dark"
+msgstr ""
+
+msgid "Dark Ivy wallpaper: dark leaves with water droplets"
+msgstr ""
+
+msgid "Different hardware.<br>Same quiet confidence."
+msgstr ""
+
+msgid ""
+"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
+"for PCs, virtual machines and selected boards."
+msgstr ""
+
+msgid "Documentation"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid ""
+"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
+"the same release. Run sha256sum -c with the checksum file in the download "
+"directory. Review GitHub artifact attestations as well."
+msgstr ""
+
+msgid ""
+"Download UFlinux ISO and disk images. Choose by architecture and device, with"
+" checksum links and an image selection wizard."
+msgstr ""
+
+msgid "Downloads"
+msgstr ""
+
+msgid "Everything in its place."
+msgstr ""
+
+msgid "Experimental"
+msgstr ""
+
+msgid ""
+"Experimental technology preview. Physical hardware and display support are "
+"limited; SpacemiT K1 may require a serial console."
+msgstr ""
+
+msgid "Find my image"
+msgstr ""
+
+msgid "Find the right image, or go straight to the complete list."
+msgstr ""
+
+msgid "Find your image"
+msgstr ""
+
+msgid ""
+"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A "
+"consistent dark theme ties it all together."
+msgstr ""
+
+msgid "GET STARTED"
+msgstr ""
+
+msgid "Generic ISO · compatible firmware required"
+msgstr ""
+
+msgid "Get started"
+msgstr ""
+
+msgid "Getting started"
+msgstr ""
+
+msgid "Hard drives and SSDs"
+msgstr ""
+
+msgid "How to check your architecture"
+msgstr ""
+
+msgid "How would you like to start?"
+msgstr ""
+
+msgid "IMAGE SELECTOR"
+msgstr ""
+
+msgid ""
+"ISO installation and board-image first boot follow different procedures. Read"
+" the documentation for partition requirements, login details, account setup "
+"and updates."
+msgstr ""
+
+msgid "Install and make it yours"
+msgstr ""
+
+msgid "Installed PC, board & VM images"
+msgstr ""
+
+msgid "Installed disk · F2FS"
+msgstr ""
+
+msgid "Installed disk · XFS"
+msgstr ""
+
+msgid "Installed virtual disk"
+msgstr ""
+
+msgid "I’m not sure"
+msgstr ""
+
+msgid ""
+"Leaf and stem merged into one continuous vector silhouette; original circular"
+" badge retained."
+msgstr ""
+
+msgid "Less noise.<br>More Linux."
+msgstr ""
+
+msgid "Live / installer ISOs"
+msgstr ""
+
+msgid "Live desktop / installer"
+msgstr ""
+
+msgid "Made to feel at home."
+msgstr ""
+
+msgid "Main navigation"
+msgstr ""
+
+msgid "Match the guest configuration, not the browser"
+msgstr ""
+
+msgid "Most modern PCs and laptops"
+msgstr ""
+
+msgid "Not sure where to start?"
+msgstr ""
+
+msgid "Older releases"
+msgstr ""
+
+msgid ""
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
+msgstr ""
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+
+msgid ""
+"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
+"architectures and board images have different validation coverage. CPU "
+"architecture alone does not guarantee device compatibility."
+msgstr ""
+
+msgid "Original source"
+msgstr ""
+
+msgid "Other hardware / I’m not sure"
+msgstr ""
+
+msgid "Overview"
+msgstr ""
+
+msgid "PC or laptop"
+msgstr ""
+
+msgid ""
+"PCs, virtual machines, and selected single-board computers. Let us help you "
+"choose the right starting point."
+msgstr ""
+
+msgid "Prepare your media"
+msgstr ""
+
+msgid "Read documentation"
+msgstr ""
+
+msgid "Read the setup guide"
+msgstr ""
+
+msgid "Ready for the everyday"
+msgstr ""
+
+msgid "Recommended image"
+msgstr ""
+
+msgid "Release information from GitHub"
+msgstr ""
+
+msgid "Release notes"
+msgstr ""
+
+msgid "Report an issue"
+msgstr ""
+
+msgid ""
+"Resized and converted to WebP for this site; derivatives retain the same "
+"license."
+msgstr ""
+
+msgid "Saved release information"
+msgstr ""
+
+msgid "Select language"
+msgstr ""
+
+msgid "Simple by design."
+msgstr ""
+
+msgid "Single-board computer"
+msgstr ""
+
+msgid "Skip to content"
+msgstr ""
+
+msgid "Small at the core"
+msgstr ""
+
+msgid "Source and attribution"
+msgstr ""
+
+msgid "Start again"
+msgstr ""
+
+msgid "Store"
+msgstr ""
+
+msgid "THE DESKTOP, RECONSIDERED"
+msgstr ""
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr ""
+
+msgid "This image matches your selected device and architecture."
+msgstr ""
+
+msgid "UFlinux contributors"
+msgstr ""
+
+msgid "USB drives and SD cards"
+msgstr ""
+
+msgid "Unavailable in this release"
+msgstr ""
+
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+
+msgid "Verification & installation guide"
+msgstr ""
+
+msgid "Verify before writing"
+msgstr ""
+
+msgid ""
+"Verify your UFlinux download and follow the installation instructions for "
+"your device and release."
+msgstr ""
+
+msgid "Virtual machine"
+msgstr ""
+
+msgid "Where will you run it?"
+msgstr ""
+
+msgid "Which board do you have?"
+msgstr ""
+
+msgid "Which guest architecture?"
+msgstr ""
+
+msgid "Which processor does it use?"
+msgstr ""
+
+msgid "YOUR MATCH"
+msgstr ""
+
+msgid "YOUR NEXT BOOT"
+msgstr ""
+
+msgid "Your choice"
+msgstr ""
+
+msgid "Your hardware. Your Linux."
+msgstr ""
+
+msgid "Your system"
+msgstr ""
+
+msgid "← Back"
+msgstr ""
