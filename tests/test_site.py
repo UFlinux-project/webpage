@@ -1,13 +1,14 @@
 import json, re, subprocess, sys, unittest
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit, unquote
+from urllib.parse import parse_qs, urljoin, urlsplit, unquote
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 from releases import normalize, ARCHES, TARGETS
 
 LOCALES = json.loads((ROOT/'po/locales.json').read_text())
-FEATURE_ROUTES = ('features/', 'desktop/', 'apps/', 'screen-capture/', 'remote-desktop/', 'devices/', 'system/')
+FEATURE_ROUTES = ('features/', 'desktop/', 'apps/', 'apps/files/', 'apps/software/', 'apps/web-browser/',
+                  'screen-capture/', 'remote-desktop/', 'devices/', 'system/')
 
 class Document(HTMLParser):
     def __init__(self,text):
@@ -43,6 +44,24 @@ class SiteTests(unittest.TestCase):
             text=file.read_text()
             self.assertEqual(Document(text).links.count('/assets/style.css'),1,str(file))
             self.assertNotIn('<style',text,str(file))
+
+    def test_language_directory(self):
+        out = ROOT / 'dist'
+        routes = set(json.loads((out / 'assets/language-routes.json').read_text()))
+        for prefix in ('', 'cs/', 'ar/'):
+            with self.subTest(prefix=prefix):
+                picker = (out / prefix / 'languages/index.html').read_text()
+                before = Document((out / prefix / 'downloads/choose/pc/index.html').read_text())
+                link = next(urlsplit(href) for href in before.links
+                            if urlsplit(href).path == f'/{prefix}languages/')
+                self.assertEqual(parse_qs(link.query).get('from'), ['/downloads/choose/pc/'])
+                self.assertEqual(picker.count('data-language-card'), len(LOCALES))
+                self.assertIn('Czech', picker)
+                self.assertIn('čeština', picker)
+                self.assertIn('🇨🇿', picker)
+                self.assertEqual(Document(picker).metadata['robots'], 'noindex,follow')
+                self.assertNotIn(f'/{prefix}languages/', routes)
+                self.assertIn(f'/{prefix}downloads/choose/pc/', routes)
 
     def test_favicon_preference_on_every_page(self):
         expected=[

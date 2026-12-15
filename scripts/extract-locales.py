@@ -5,7 +5,7 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
 sources = [ast.parse((root / "scripts" / name).read_text())
-           for name in ("build.py", "showcase.py")]
+           for name in ("build.py", "showcase.py", "language_picker.py")]
 messages = {
     node.args[0].value for source in sources for node in ast.walk(source)
     if (isinstance(node, ast.Call) and isinstance(node.func, ast.Name)

@@ -4,6 +4,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+from language_picker import button as language_button, picker as language_picker
 from releases import ARCHES, REPO, TARGETS, latest, load_snapshot
 from showcase import build_showcase, screenshot, showcase_messages
 ROOT=Path(__file__).resolve().parents[1]
@@ -15,6 +16,7 @@ if '--offline' in sys.argv:
 else:
     catalog,catalog_source=latest(ROOT/'data/releases.json')
 LOCALES = json.loads((ROOT / 'po/locales.json').read_text())
+LANGUAGE_CARDS = json.loads((ROOT / 'po/language-cards.json').read_text())
 MESSAGES = json.loads(subprocess.check_output(['node', str(ROOT / 'scripts/read-catalogs.mjs')]))
 
 def translation(lang, english):
@@ -114,11 +116,9 @@ def render(lang,route,title,description,body,index=True,*,alternate_locales=None
         for code in seo_locales
     ) if index else ''
     x_default = f'<link rel="alternate" hreflang="x-default" href="{origin}{route}">' if index else ''
-    language_links = ''.join(
-        f'<a href="{prefix_for(code)}{route}" lang="{locale["tag"]}"'
-        + (' aria-current="true"' if code == lang else '') + f'>{esc(locale["name"])}</a>'
-        for code, locale in sorted(LOCALES.items(), key=lambda item: (item[0] != lang, item[1]['name'].casefold()))
-    )
+    picker_link = language_button(prefix + '/languages/', route, tr('Select language'),
+                                  label, icon('language'), missing=route == '/404/')
+    picker_styles = f'<link rel="stylesheet" href="{a("language-picker.css")}">' if route == '/languages/' else ''
 
     nav=[('/',tr('Overview')),('/downloads/',tr('Downloads')),('/guide/',tr('Get started'))]
     docs_origin='https://docs.uflinux.org'+prefix+'/'
@@ -149,6 +149,8 @@ def render(lang,route,title,description,body,index=True,*,alternate_locales=None
 <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="stylesheet" href="{a('style.css')}" hx-preserve="true" id="site-styles">
+{picker_styles}
+<script defer src="{a('language-picker.js')}"></script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&amp;display=swap" media="print" onload="&quot;use strict&quot;; this.onload=null; this.media='all';" hx-preserve="true" id="ubuntu-fonts">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/fontawesome.min.css" integrity="sha384-m8DKa0MtZAZlyNgF18TSkQRYTPDY0sEELpwK2YijfYnVFH8kxiaO6hvopM168nue" crossorigin="anonymous" media="print" onload="&quot;use strict&quot;; this.onload=null; this.media='all';" hx-preserve="true" id="fa-fontawesome">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/solid.min.css" integrity="sha384-p/nJzgOJxEnSeUkMQ0nk5oPsUT5x8eOWi6pxU2ls9qcO9B78dCvZk0JSAOXWXUQN" crossorigin="anonymous" media="print" onload="&quot;use strict&quot;; this.onload=null; this.media='all';" hx-preserve="true" id="fa-solid">
@@ -162,7 +164,7 @@ def render(lang,route,title,description,body,index=True,*,alternate_locales=None
 <div id="page" data-language="{lang}" hx-history-elt hx-boost:inherited="true" hx-target:inherited="#page" hx-select:inherited="#page" hx-swap:inherited="outerHTML" hx-preload:inherited="mouseover">
 <header class="header"><a class="brand" href="{prefix}/"><img src="{a('logo.svg')}" width="35" height="35" alt=""><span class="wordmark">UFlinux.</span></a>
 <nav aria-label="{tr('Main navigation')}">{navhtml}</nav>
-<div class="language-switcher" hx-boost="false"><details><summary aria-label="{tr('Select language')}">{icon('language')}{label}{icon('chevron-down')}</summary><div>{language_links}</div></details></div></header>
+<div class="language-switcher" hx-ignore>{picker_link}</div></header>
 <main id="main" tabindex="-1">{body}</main>
 <footer><div><a class="brand" href="{prefix}/"><span class="wordmark">UFlinux.</span></a><p>{tr('A small system. Room for your ideas.')}</p></div>
 <div class="footer-links"><a href="{REPO}" hx-boost="false">GitHub ↗</a><a href="{REPO}/issues" hx-boost="false">{tr('Report an issue')} ↗</a>
@@ -188,6 +190,13 @@ def build_language(lang):
     def feature_page(route, title, description, body, social):
         render(lang, route, title, description, body, lang in FEATURE_LOCALES,
                alternate_locales=FEATURE_LOCALES, social=social)
+    def picker_text(english, czech):
+        return t(english) if lang != 'cs' or translation(lang, english) else esc(czech)
+    picker_title = t('Select language')
+    page('/languages/', picker_title, picker_title,
+         f'<div class="section language-picker-page" hx-ignore><h1>{picker_title}</h1>'
+         + language_picker(LANGUAGE_CARDS, lang, lambda code: prefix_for(code) + '/', picker_text)
+         + '</div>', False)
     def options(items):
         return '<div class="options">'+''.join(link(route,f'<span>{label}<small>{hint}</small></span><span aria-hidden="true">↗</span>','option') for route,label,hint in items)+'</div>'
     def step(route,title,items,back='/downloads/choose/'):
@@ -206,7 +215,7 @@ def build_language(lang):
 <section class="section showcase-home">
 <div><h2>{t('A desktop for everyday work')}</h2><p>{t('Find apps and files from the taskbar, arrange windows side by side, and get to Wi-Fi or sound without leaving your work.')}</p>
 <div class="actions">{link('/features/', t('Explore features'))}{link('/desktop/', t('See the desktop'), 'button secondary')}</div></div>
-{screenshot('start-menu', t('The Start menu and taskbar on the UFLinux desktop'), t('Start menu and pinned apps in a development build.'), a)}
+{screenshot('start-menu', t('The Start menu and taskbar on the UFLinux desktop'), t('Start menu and pinned apps on the taskbar.'), a)}
 </section>
 <section class="section showcase-home-links"><h2>{t('Try UFLinux')}</h2><p>{t('Choose an image for a PC, a virtual machine, or one of the listed boards.')}</p>
 <div class="actions">{link('/devices/', t('See supported devices'), 'button secondary')}{link('/downloads/choose/', t('Choose your image'))}</div></section>"""
@@ -311,6 +320,7 @@ with TemporaryDirectory(prefix='.build-',dir=ROOT) as directory:
     errorfile=OUT/'404/index.html'
     errorfile.write_text(errorfile.read_text().replace('/404/','/'))
     shutil.move(errorfile,OUT/'404.html'); (OUT/'404').rmdir()
+    subprocess.run(['node',str(ROOT/'scripts/language-routes.mjs'),str(OUT)],check=True)
     subprocess.run(['node',str(ROOT/'scripts/minify.mjs'),str(OUT)],check=True)
     if dist.exists(): shutil.rmtree(dist)
     OUT.rename(dist)

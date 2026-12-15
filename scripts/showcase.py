@@ -54,7 +54,7 @@ def feature_content(t, docs, prefix, lang):
         Feature('desktop', t('The UFLinux desktop'),
             t('Find apps, manage windows, and change everyday settings from a familiar taskbar on the Pila Wayland desktop.'),
             t('Read the desktop guide'), docs + 'desktop/overview/',
-            Figure('start-menu', t('The Start menu and taskbar on the UFLinux desktop'), t('Start menu and pinned apps in a development build.')),
+            Figure('start-menu', t('The Start menu and taskbar on the UFLinux desktop'), t('Start menu and pinned apps on the taskbar.')),
             (
                 Section(t('Keep two windows in view'),
                     t('Snap a window to a layout by dragging it to the top of the display or pressing Super+Z. Choose a preset or design your own layout, then adjust the gaps between windows.'),
@@ -69,22 +69,25 @@ def feature_content(t, docs, prefix, lang):
                     t('Start menu and taskbar'), docs + 'desktop/start-menu/'),
             )),
         Feature('apps', t('Apps and software'),
-            t('Browse and update software, work with local files and network shares, and discover the apps included in current UFLinux builds.'),
+            t('Organize files, install and update software, and explore the UFLinux desktop apps.'),
             t('Browse the web Store'), store,
             Figure('software-discover', t('UFLinux Software showing the Discover page and application categories'), t('Discover in UFLinux Software. Catalog availability depends on your sources and architecture.')),
             (
                 Section(t('Organize files in one window'),
                     t('Browse with tabs, split panes, or Miller columns. Open local drives and connect to a network share from Files.'),
-                    t('UFLinux Files guide'), docs + 'desktop/files/',
+                    t('Explore UFLinux Files'), prefix + '/apps/files/',
                     Figure('files-home', t('UFLinux Files with the Home folder, sidebar, and view controls'), t('Files puts folders, drives, and search within reach.'))),
                 Section(t('See where an app comes from'),
                     t('UFLinux Software brings configured APK repositories and Flatpak remotes into one catalog. Select an available source on an app page and check for updates under Manage.'),
-                    t('Software centre guide'), docs + 'desktop/software/',
+                    t('Explore UFLinux Software'), prefix + '/apps/software/',
                     Figure('software-updates', t('UFLinux Software showing two example application updates'), t('Manage shows current and available versions alongside download sizes.'))),
                 Section(t('Ready for browsing and email'),
-                    t('Current builds include the Firefox ESR-based UFLinux Web Browser with uBlock Origin and Hylki for email. Text Editor, Papers, and Loupe cover common document and image tasks.'),
-                    t('UFLinux Web Browser guide'), docs + 'desktop/web-browser/',
+                    t('UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, PDFs, and images.'),
+                    t('Explore UFLinux Web Browser'), prefix + '/apps/web-browser/',
                     Figure('web-browser', t('The UFLinux Web Browser in its default dark appearance'), t('The UFLinux Web Browser uses a compact toolbar and horizontal tabs.'))),
+                Section(t('Get to know your computer'),
+                    t('Find processor, graphics, and storage details in System Information. Use Mission Center to see which apps are using CPU or memory in real time.'),
+                    t('System Information guide'), docs + 'desktop/system-information/'),
             )),
         Feature('screen-capture', t('Screenshots and screen recording'),
             t('Capture a screen, window, or region from the desktop and record video on hardware with a supported encoder.'),
@@ -134,20 +137,64 @@ def feature_content(t, docs, prefix, lang):
                     t('Installed systems use compressed swap based on available RAM. Supported machines offer power profiles for quieter operation, balanced use, or performance.'),
                     t('Read about memory compression'), docs + 'reference/memory-compression/'),
                 Section(t('See what the machine is doing'),
-                    t('Open System Information to inspect the processor, graphics, storage, and operating system. Mission Center shows live resource use and running processes in current builds.'),
+                    t('Open System Information to inspect the processor, graphics, storage, and operating system. Mission Center shows live resource use and running processes.'),
                     t('System Information guide'), docs + 'desktop/system-information/'),
+            )),
+        Feature('apps/files', t('UFLinux Files'),
+            t('Move between local folders, USB drives, and network shares in a file manager with split views, previews, and archive tools.'),
+            t('Read the Files guide'), docs + 'desktop/files/',
+            Figure('files-home', t('UFLinux Files with the Home folder, sidebar, and view controls'), t('Files puts folders, drives, and search within reach.')),
+            (
+                Section(t('Keep source and destination side by side'),
+                    t('Pair two tabs with F3 to sort photos, move downloads, or copy files to a drive in one window. Use Miller columns to follow a folder hierarchy without losing sight of its parent.'),
+                    t('Browse and find files'), docs + 'desktop/files/' + ('#procházení-a-hledání-souborů' if lang == 'cs' else '#browse-and-find-files'),
+                    Figure('files-context', t('The Files context menu with actions for a selected folder'), t('Open a folder in another tab, the other pane, or a terminal from its context menu.'))),
+                Section(t('Open a shared folder from Files'),
+                    t('Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the Network view. USB drives appear in the sidebar with unmount and eject controls.'),
+                    t('Connect drives and shares'), docs + 'desktop/files/' + ('#disky-a-síťová-sdílení' if lang == 'cs' else '#drives-and-network-shares'),
+                    Figure('files-connect', t('The Connect to Server dialog with address and login fields'), t('Select the server type before entering the address.'))),
+                Section(t('Preview files and work inside archives'),
+                    t('Preview a selected file with Space, bookmark folders you visit often, and star individual files. Browse ZIP, TAR, and 7z archives as folders and extract them from Files.'),
+                    t('Preview and organize files'), docs + 'desktop/files/'),
+            )),
+        Feature('apps/software', t('UFLinux Software'),
+            t('Find apps, pick an APK or Flatpak source where available, and see what will change before you update.'),
+            t('Browse the web Store'), store,
+            Figure('software-discover', t('UFLinux Software showing the Discover page and application categories'), t('Discover in UFLinux Software. Catalog availability depends on your sources and architecture.')),
+            (
+                Section(t('Choose a source on the app page'),
+                    t('Offers for the same app can appear together on one page. See the repository or Flatpak remote, select the offer you want, and keep a preferred source for that app.'),
+                    t('Find and install an app'), docs + 'desktop/software/' + ('#vyhledání-a-instalace-aplikace' if lang == 'cs' else '#find-and-install-an-app')),
+                Section(t('Check versions and download sizes'),
+                    t('Manage shows installed software and available updates. Review versions and sizes, update individually or together, and follow progress in Tasks.'),
+                    t('Manage updates'), docs + 'desktop/software/' + ('#aktualizace' if lang == 'cs' else '#updates'),
+                    Figure('software-updates', t('UFLinux Software showing two example application updates'), t('Manage shows current and available versions alongside download sizes.'))),
+                Section(t('Browse cached listings when a source is offline'),
+                    t('Software keeps the last catalog it downloaded from each source. If a repository cannot refresh, you can still browse its cached listings and see the refresh status.'),
+                    t('Read the Software centre guide'), docs + 'desktop/software/'),
+            )),
+        Feature('apps/web-browser', t('UFLinux Web Browser'),
+            t('Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings configured out of the box.'),
+            t('Read the browser guide'), docs + 'desktop/web-browser/',
+            Figure('web-browser', t('The UFLinux Web Browser in its default dark appearance'), t('The UFLinux Web Browser uses a compact toolbar and horizontal tabs.')),
+            (
+                Section(t('Start with fewer distractions'),
+                    t('uBlock Origin is included. HTTPS-Only Mode tries a secure connection first and prompts you before opening a site that only supports HTTP.'),
+                    t('Read the browser guide'), docs + 'desktop/web-browser/'),
+                Section(t('Match video formats to your hardware'),
+                    t('The codec filter limits the video formats advertised to sites based on available hardware decoding. Supported sites can select a format the machine can decode in hardware.'),
+                    t('Learn about browser extensions'), docs + 'desktop/web-browser/'),
             )),
     )
 
 
 def showcase_labels(t):
     return (
-        t('Development previews are shown throughout. Check what ships in the release you download.'),
-        t('Release and development builds'),
         t('Explore UFLinux features'),
         t('See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware options, and Alpine Linux foundation.'),
         t('Choose your image'),
         t('All features'),
+        t('Apps and software'),
     )
 
 
@@ -165,7 +212,7 @@ def showcase_messages():
 
 def build_showcase(t, asset, render, prefix, docs, lang, content_locale):
     features = feature_content(t, docs, prefix, lang)
-    version_note, version_link, hub_title, hub_description, choose_image, all_features = showcase_labels(t)
+    hub_title, hub_description, choose_image, all_features, all_apps = showcase_labels(t)
     hub_url = prefix + '/features/'
 
     def action(href, label, style='button'):
@@ -182,28 +229,22 @@ def build_showcase(t, asset, render, prefix, docs, lang, content_locale):
     def frame(body):
         return f'<div class="showcase" lang="{content_locale["tag"]}" dir="{content_locale["dir"]}">{body}</div>'
 
-    def release_note():
-        url = docs + 'reference/releases/'
-        return (
-            f'<p class="section showcase-release">{version_note} '
-            f'{action(url, version_link, "showcase-link")}</p>'
-        )
-
     cards = ''.join(
         f'<a class="showcase-card" href="{prefix}/{feature.slug}/"><h2>{feature.title}</h2>'
-        f'<p>{feature.description}</p></a>' for feature in features
+        f'<p>{feature.description}</p></a>' for feature in features if '/' not in feature.slug
     )
     main_figure = features[0].lead
     body = lead(hub_title, hub_description, main_figure,
                 action(prefix + '/downloads/choose/', choose_image))
-    body += release_note() + f'<div class="section showcase-cards">{cards}</div>'
+    body += f'<div class="section showcase-cards">{cards}</div>'
     render('/features/', hub_title, hub_description, frame(body),
            ('screenshots/start-menu-social.jpg', main_figure.alt))
 
     for feature in features:
         buttons = action(feature.href, feature.label)
-        buttons += action(hub_url, all_features, 'button secondary')
-        body = lead(feature.title, feature.description, feature.lead, buttons) + release_note()
+        parent_url, parent_label = (prefix + '/apps/', all_apps) if feature.slug.startswith('apps/') else (hub_url, all_features)
+        buttons += action(parent_url, parent_label, 'button secondary')
+        body = lead(feature.title, feature.description, feature.lead, buttons)
         for section in feature.sections:
             layout = ' showcase-detail' if section.figure else ''
             body += (

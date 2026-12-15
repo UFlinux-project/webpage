@@ -12,15 +12,17 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
-msgstr ""
+msgstr "64 ビット Arm（ARM64）。Cortex-A53、A55、A72、A76 など。"
 
 msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
+"Intel Core 2 Duo、Core i3/i5/i7/i9、AMD Athlon 64、Ryzen など、64 ビットの Intel または "
+"AMD プロセッサーを搭載した PC。"
 
 msgid "A LITTLE GUIDANCE"
-msgstr ""
+msgstr "少しのガイド"
 
 msgid "A familiar rhythm"
 msgstr ""
@@ -32,18 +34,18 @@ msgid "A focused desktop with the tools you reach for every day."
 msgstr ""
 
 msgid "A good first boot."
-msgstr ""
+msgstr "良い初回起動。"
 
 msgid "A minimal Alpine Linux desktop"
-msgstr ""
+msgstr "Alpine Linux ベースのシンプルなデスクトップ"
 
 msgid ""
 "A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
 " underneath."
-msgstr ""
+msgstr "最小構成の Alpine Linux デスクトップ。表面は馴染みやすく、内側は爽やかなほどシンプル。"
 
 msgid "A small system. Room for your ideas."
-msgstr ""
+msgstr "小さなシステム。あなたのアイデアのためのスペース。"
 
 msgid ""
 "A taskbar, an application menu, and window controls that get out of your "
@@ -51,25 +53,25 @@ msgid ""
 msgstr ""
 
 msgid "All images"
-msgstr ""
+msgstr "すべてのイメージ"
 
 msgid "Another board / I’m not sure"
-msgstr ""
+msgstr "他のボード / 不明"
 
 msgid "Appearance"
 msgstr "外観"
 
 msgid "Architecture help"
-msgstr ""
+msgstr "アーキテクチャのヘルプ"
 
 msgid "Artwork & licenses"
-msgstr ""
+msgstr "アートワークとライセンス"
 
 msgid "Artwork and licenses"
-msgstr ""
+msgstr "アートワークとライセンス"
 
 msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr ""
+msgstr "UFlinux ウェブサイトのアートワークのクレジットとライセンス。"
 
 msgid "Available now"
 msgstr ""
@@ -79,21 +81,25 @@ msgid ""
 "images must be decompressed from Zstandard first. Confirm the exact device "
 "and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
+"ターゲットドライブをバックアップしてください。イメージの書き込みは、その中身を置き換えます。ディスクイメージはまず Zstandard "
+"から解凍する必要があります。正確なデバイスを確認し、リリースガイドに従ってください。Secure Boot の署名は提供されていません。"
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
 "compatible firmware. Review the release documentation and verify the "
 "checksum before use."
 msgstr ""
+"ボードイメージにはデバイス固有のブートファイルが含まれています。汎用 ISO "
+"には互換性のあるファームウェアが必要です。使用前にリリースドキュメントを確認し、チェックサムを検証してください。"
 
 msgid "Browse all images"
-msgstr ""
+msgstr "すべてのイメージを参照"
 
 msgid "Browse downloads"
-msgstr ""
+msgstr "ダウンロードを参照"
 
 msgid "Built in the open."
-msgstr ""
+msgstr "オープンに構築。"
 
 msgid ""
 "Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
@@ -101,43 +107,43 @@ msgid ""
 msgstr ""
 
 msgid "Built on shared work."
-msgstr ""
+msgstr "共有された作業の上に構築。"
 
 msgid "CPU architecture examples"
-msgstr ""
+msgstr "CPU アーキテクチャの例"
 
 msgid "CREDITS"
-msgstr ""
+msgstr "クレジット"
 
 msgid "Check firmware requirements first"
-msgstr ""
+msgstr "まずファームウェアの要件を確認してください"
 
 msgid "Check the target architecture."
-msgstr ""
+msgstr "ターゲットアーキテクチャを確認してください。"
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
 "device."
-msgstr ""
+msgstr "慎重に選択してください。ダウンロードを検証してください。デバイスのドキュメントに従ってください。"
 
 msgid "Choose the hardware you will run UFlinux on."
-msgstr ""
+msgstr "UFlinux を実行するハードウェアを選択してください。"
 
 msgid "Choose the right image"
-msgstr ""
+msgstr "適切なイメージを選択"
 
 msgid "Choose your image"
-msgstr ""
+msgstr "イメージを選択"
 
 msgid "DOWNLOAD UFLINUX"
-msgstr ""
+msgstr "UFLinux をダウンロード"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Dark"
 msgstr "暗い"
 
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
-msgstr ""
+msgstr "Dark Ivy ウォールペーパー：水滴のついた暗い葉"
 
 msgid "Different hardware.<br>Same quiet confidence."
 msgstr ""
@@ -163,6 +169,8 @@ msgid ""
 "Download UFlinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
+"UFlinux の ISO "
+"とディスクイメージをダウンロード。アーキテクチャとデバイスで選択し、チェックサムリンクとイメージ選択ウィザードを使用できます。"
 
 msgid "Downloads"
 msgstr "ダウンロード"
@@ -171,7 +179,7 @@ msgid "Everything in its place."
 msgstr ""
 
 msgid "Experimental"
-msgstr ""
+msgstr "実験的"
 
 msgid ""
 "Experimental technology preview. Physical hardware and display support are "
@@ -179,13 +187,13 @@ msgid ""
 msgstr ""
 
 msgid "Find my image"
-msgstr ""
+msgstr "イメージを探す"
 
 msgid "Find the right image, or go straight to the complete list."
-msgstr ""
+msgstr "適切なイメージを見つけたり、完全なリストに直接移動したりできます。"
 
 msgid "Find your image"
-msgstr ""
+msgstr "イメージを探す"
 
 msgid ""
 "Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
@@ -193,96 +201,102 @@ msgid ""
 msgstr ""
 
 msgid "GET STARTED"
-msgstr ""
+msgstr "はじめに"
 
 msgid "Generic ISO · compatible firmware required"
-msgstr ""
+msgstr "汎用 ISO · 互換性のあるファームウェアが必要です"
 
 msgid "Get started"
-msgstr ""
+msgstr "はじめに"
 
 msgid "Getting started"
 msgstr "はじめに"
 
 msgid "Hard drives and SSDs"
-msgstr ""
+msgstr "ハードドライブと SSD"
 
 msgid "How to check your architecture"
-msgstr ""
+msgstr "アーキテクチャの確認方法"
 
 msgid "How would you like to start?"
-msgstr ""
+msgstr "どのように開始しますか？"
 
 msgid "IMAGE SELECTOR"
-msgstr ""
+msgstr "イメージセレクター"
 
 msgid ""
 "ISO installation and board-image first boot follow different procedures. "
 "Read the documentation for partition requirements, login details, account "
 "setup and updates."
 msgstr ""
+"ISO "
+"インストールとボードイメージの初回起動では、手順が異なります。パーティション要件、ログイン詳細、アカウント設定、更新について、ドキュメントをお読みください。"
 
 msgid "Install and make it yours"
-msgstr ""
+msgstr "インストールして、自分らしく"
 
 msgid "Installed PC, board & VM images"
-msgstr ""
+msgstr "インストール済み PC、ボード、VM イメージ"
 
 msgid "Installed disk · F2FS"
-msgstr ""
+msgstr "インストール済みディスク · F2FS"
 
 msgid "Installed disk · XFS"
-msgstr ""
+msgstr "インストール済みディスク · XFS"
 
 msgid "Installed virtual disk"
-msgstr ""
+msgstr "インストール済み仮想ディスク"
 
 msgid "I’m not sure"
-msgstr ""
+msgstr "わかりません"
 
 msgid ""
 "Leaf and stem merged into one continuous vector silhouette; original "
 "circular badge retained."
-msgstr ""
+msgstr "葉と茎が一つの連続したベクトルシルエットに統合されています。元の円形バッジは保持されています。"
 
 msgid "Less noise.<br>More Linux."
-msgstr ""
+msgstr "ノイズを減らす。<br>Linux をもっと。"
 
 msgid "Live / installer ISOs"
-msgstr ""
+msgstr "ライブ / インストーラー ISO"
 
 msgid "Live desktop / installer"
-msgstr ""
+msgstr "ライブデスクトップ / インストーラー"
 
 msgid "Made to feel at home."
-msgstr ""
+msgstr "まるで自宅のように。"
 
 msgid "Main navigation"
-msgstr ""
+msgstr "メインナビゲーション"
 
 msgid "Match the guest configuration, not the browser"
-msgstr ""
+msgstr "ブラウザではなく、ゲスト設定に合わせる"
 
 msgid "Most modern PCs and laptops"
-msgstr ""
+msgstr "ほとんどの最新のPCやノートPC"
 
 msgid "Not sure where to start?"
-msgstr ""
+msgstr "どこから始めればいいか分からない？"
 
 msgid "Older releases"
-msgstr ""
+msgstr "古いリリース"
 
 msgid ""
 "On Linux, <code>uname -m</code> reports the architecture of the running "
 "kernel. For Arm boards, check the boot firmware and use a board-specific "
 "image when available."
 msgstr ""
+"Linuxでは、<code>uname -m</code> "
+"が実行中のカーネルのアーキテクチャを報告します。Armボードの場合、ブートファームウェアを確認し、利用可能な場合はボード固有のイメージを使用してください。"
 
 msgid ""
 "On Linux, run uname -m. On Windows, open Settings → System → About → System "
 "type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
 "enough. If uncertain, check the project hardware guide before downloading."
 msgstr ""
+"Linuxでは、uname -m を実行します。Windowsでは、設定 → システム → 情報 → システムの種類 を開きます。ARMおよびRISC-"
+"Vボードには互換性のあるファームウェアが必要です。CPUが一致しているだけでは不十分です。不明な場合は、ダウンロード前にプロジェクトのハードウェアガイドを確認してください。"
 
 msgid ""
 "Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
@@ -291,16 +305,16 @@ msgid ""
 msgstr ""
 
 msgid "Original source"
-msgstr ""
+msgstr "元のソース"
 
 msgid "Other hardware / I’m not sure"
-msgstr ""
+msgstr "その他のハードウェア / 不明"
 
 msgid "Overview"
 msgstr "アクティビティ画面"
 
 msgid "PC or laptop"
-msgstr ""
+msgstr "PCまたはノートPC"
 
 msgid ""
 "PCs, virtual machines, and selected single-board computers. Let us help you "
@@ -308,25 +322,25 @@ msgid ""
 msgstr ""
 
 msgid "Prepare your media"
-msgstr ""
+msgstr "メディアの準備"
 
 msgid "Read documentation"
-msgstr ""
+msgstr "ドキュメントを読む"
 
 msgid "Read the setup guide"
-msgstr ""
+msgstr "セットアップガイドを読む"
 
 msgid "Ready for the everyday"
 msgstr ""
 
 msgid "Recommended image"
-msgstr ""
+msgstr "推奨イメージ"
 
 msgid "Release information from GitHub"
-msgstr ""
+msgstr "GitHubからのリリース情報"
 
 msgid "Release notes"
-msgstr ""
+msgstr "リリースノート"
 
 msgid "Report an issue"
 msgstr "問題を報告"
@@ -337,7 +351,7 @@ msgid ""
 msgstr ""
 
 msgid "Saved release information"
-msgstr ""
+msgstr "保存されたリリース情報"
 
 msgid "Select language"
 msgstr "言語を選択"
@@ -346,74 +360,76 @@ msgid "Simple by design."
 msgstr ""
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "シングルボードコンピュータ"
 
 msgid "Skip to content"
-msgstr ""
+msgstr "コンテンツへスキップ"
 
 msgid "Small at the core"
 msgstr ""
 
 msgid "Source and attribution"
-msgstr ""
+msgstr "ソースとクレジット"
 
 msgid "Start again"
-msgstr ""
+msgstr "最初からやり直す"
 
 msgid "Store"
-msgstr ""
+msgstr "ストア"
 
 msgid "THE DESKTOP, RECONSIDERED"
 msgstr ""
 
 msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
+msgstr "プロジェクトとそのアートワークを支える皆様に感謝いたします。"
 
 msgid "This image matches your selected device and architecture."
-msgstr ""
+msgstr "このイメージは、選択したデバイスとアーキテクチャに一致しています。"
 
 msgid "UFlinux contributors"
-msgstr ""
+msgstr "UFlinux 人の貢献者"
 
 msgid "USB drives and SD cards"
-msgstr ""
+msgstr "USBドライブとSDカード"
 
 msgid "Unavailable in this release"
-msgstr ""
+msgstr "このリリースでは利用できません"
 
 msgid ""
 "Use a live ISO for a compatible computer or an installer VM. Use the "
 "dedicated installed disk image for a listed board or a UEFI VM."
 msgstr ""
+"互換性のあるコンピュータにはライブISOを、インストーラVMには専用イメージを使用してください。リストにあるボードやUEFI "
+"VMには、専用のインストール済みディスクイメージを使用してください。"
 
 msgid "Verification & installation guide"
-msgstr ""
+msgstr "検証とインストールガイド"
 
 msgid "Verify before writing"
-msgstr ""
+msgstr "書き込み前に検証"
 
 msgid ""
 "Verify your UFlinux download and follow the installation instructions for "
 "your device and release."
-msgstr ""
+msgstr "UFlinux のダウンロードを検証し、デバイスとリリースに応じたインストール手順に従ってください。"
 
 msgid "Virtual machine"
-msgstr ""
+msgstr "仮想マシン"
 
 msgid "Where will you run it?"
-msgstr ""
+msgstr "どこで実行しますか？"
 
 msgid "Which board do you have?"
-msgstr ""
+msgstr "どのボードをお持ちですか？"
 
 msgid "Which guest architecture?"
-msgstr ""
+msgstr "どのゲストアーキテクチャですか？"
 
 msgid "Which processor does it use?"
-msgstr ""
+msgstr "どのプロセッサを使用していますか？"
 
 msgid "YOUR MATCH"
-msgstr ""
+msgstr "一致する項目"
 
 msgid "YOUR NEXT BOOT"
 msgstr ""
@@ -422,10 +438,648 @@ msgid "Your choice"
 msgstr ""
 
 msgid "Your hardware. Your Linux."
-msgstr ""
+msgstr "あなたのハードウェア。あなたの Linux。"
 
 msgid "Your system"
 msgstr ""
 
 msgid "← Back"
+msgstr "← 戻る"
+
+msgid "A desktop for everyday work"
+msgstr "日常業務のためのデスクトップ"
+
+msgid "All features"
+msgstr "すべての機能"
+
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux、OpenRC、APK"
+
+msgid "Apps and software"
+msgstr "アプリとソフトウェア"
+
+msgid "Architecture and boot coverage"
+msgstr "アーキテクチャとブートの対応状況"
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
 msgstr ""
+"互換性のある ISO "
+"をブートして、ディスクを選択する前にデスクトップを試すことができます。インストーラーでは、変更を確認する前に、言語、キーボード、アカウント、および任意のソフトウェアグループを設定できます。"
+
+msgid ""
+"Browse and update software, work with local files and network shares, and "
+"discover the apps included in current UFLinux builds."
+msgstr "ソフトウェアの閲覧と更新、ローカルファイルとネットワーク共有の操作、および現在の UFLinux ビルドに含まれるアプリの発見。"
+
+msgid "Browse published packages"
+msgstr "公開されているパッケージを閲覧"
+
+msgid "Browse the web Store"
+msgstr "Web ストアを閲覧"
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr "タブ、分割ペイン、またはミラーカラムで閲覧。Files からローカルドライブを開き、ネットワーク共有に接続できます。"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr "デスクトップの画面、ウィンドウ、または領域をキャプチャし、対応するエンコーダーを備えたハードウェアで動画を記録します。"
+
+msgid "Change settings from the taskbar"
+msgstr "タスクバーから設定を変更"
+
+msgid "Check recording requirements"
+msgstr "録画要件を確認"
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"オーバーレイで「画面」「ウィンドウ」「領域」を選択します。最初にメニューを開く必要がある場合は、遅延を設定します。このツールはフォルダーに保存し、スクリーンショットをクリップボードにコピーできます。"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr "PC、仮想マシン、または一覧に示されているボードのいずれか用のイメージを選択します。"
+
+msgid "Choose screenshot options"
+msgstr "スクリーンショットのオプションを選択"
+
+msgid "Choose who can connect"
+msgstr "接続可能なユーザーを選択"
+
+msgid "Choose your hardware to see available images."
+msgstr "ハードウェアを選択して、利用可能なイメージを確認します。"
+
+msgid "Compare device images"
+msgstr "デバイスイメージを比較"
+
+msgid "Connect to a session"
+msgstr "セッションに接続"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"RDPクライアントまたはブラウザからUFLinuxマシンに接続します。サインインした各ユーザーには、プライベートなデスクトップセッションが割り当てられます。"
+
+msgid ""
+"Current builds include the Firefox ESR-based UFLinux Web Browser with uBlock"
+" Origin and Hylki for email. Text Editor, Papers, and Loupe cover common "
+"document and image tasks."
+msgstr ""
+
+msgid ""
+"Development previews are shown throughout. Check what ships in the release "
+"you download."
+msgstr "開発プレビューが随所に表示されます。ダウンロードするリリースに含まれる内容を確認してください。"
+
+msgid ""
+"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
+msgstr ""
+"UFlinuxは、最小限のAlpine Linuxデスクトップです。PC、仮想マシン、および特定のボード用のイメージをダウンロードできます。"
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr "UFLinuxソフトウェアで発見できます。カタログの利用可能性は、ソースとアーキテクチャによって異なります。"
+
+msgid ""
+"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
+msgstr ""
+"同じリリースから、ISO用のSHA256SUMSまたはディスクイメージ用の.sha256サイドカーをダウンロードします。ダウンロードのエントリを確認し、そのGitHubアーティファクトの証明を検証してください。"
+
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
+msgstr "実験的なイメージです。SpacemiT K1ではシリアルコンソールを使用する計画を立ててください。"
+
+msgid ""
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
+msgstr "実験的なイメージです。現在の Dragon Q6A ブートチェーンには、物理的な検証が必要です。"
+
+msgid "Explore UFLinux features"
+msgstr "UFLinux の機能を見る"
+
+msgid "Explore features"
+msgstr "機能を探索"
+
+msgid "Features"
+msgstr "機能"
+
+msgid "Files puts folders, drives, and search within reach."
+msgstr "Files は、フォルダ、ドライブ、検索を手の届くところに置きます。"
+
+msgid "Find and preview open apps"
+msgstr "開いているアプリを検索してプレビュー"
+
+msgid ""
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
+msgstr "タスクバーからアプリとファイルを検索し、ウィンドウを並べて配置し、作業を中断せずに Wi-Fi やサウンドにアクセスできます。"
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr "Pila Wayland デスクトップの慣れ親しんだタスクバーから、アプリを検索し、ウィンドウを管理し、日常的な設定を変更できます。"
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"設定で、サインインできるユーザーまたはグループを選択します。セッションの制限を設定し、ブラウザクライアントをオンまたはオフにし、セットアップに適したコーデックを選択します。"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"インストールされたシステムは、利用可能な RAM "
+"に基づいて圧縮スワップを使用します。対応するマシンでは、静かな動作、バランスの取れた使用、またはパフォーマンスのための電力プロファイルを提供します。"
+
+msgid "Keep two windows in view"
+msgstr "2 つのウィンドウを同時に表示"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
+"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"リリースのダウンロードで、PC、UEFI 仮想マシン、Raspberry Pi 3–5 向けのプレビルドイメージを探してください。Dragon Q6A "
+"クラスおよび SpacemiT K1 ボードのイメージは実験的です。リリースのデバイスガイドと利用可能なアセットを確認してください。"
+
+msgid "Manage memory and power"
+msgstr "メモリと電力を管理"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr "Manage は、現在のバージョンと利用可能なバージョンをダウンロードサイズとともに表示します。"
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"パネルからネットワーク、Bluetooth、サウンド、または電力を開きます。設定でモニターを配置し、そのスケールを調整します。外観は暗いスタイルと明るいスタイルを制御し、背景を選択できます。"
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes in current builds."
+msgstr ""
+"システム情報を開き、プロセッサ、グラフィックス、ストレージ、オペレーティングシステムを確認します。Mission Center "
+"は、現在のビルドでライブのリソース使用量と実行中のプロセスを表示します。"
+
+msgid "Organize files in one window"
+msgstr "1 つのウィンドウでファイルを整理"
+
+msgid "PCs, virtual machines, and boards"
+msgstr "PC、仮想マシン、ボード"
+
+msgid "Pick a prebuilt image"
+msgstr "プレビルトイメージを選択"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "Pila は、ドロップする前にウィンドウの位置をプレビューします。"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Print Screen キーでキャプチャオーバーレイを開きます。"
+
+msgid "Read about memory compression"
+msgstr "メモリ圧縮について読む"
+
+msgid "Read about updates and packages"
+msgstr "更新とパッケージについて読む"
+
+msgid "Read the Remote Desktop guide"
+msgstr "リモートデスクトップガイドを読む"
+
+msgid "Read the desktop guide"
+msgstr "デスクトップガイドを読む"
+
+msgid "Read the installation guide"
+msgstr "インストールガイドを読む"
+
+msgid "Read the screen capture guide"
+msgstr "スクリーンキャプチャガイドを読む"
+
+msgid "Ready for browsing and email"
+msgstr "ブラウジングとメールの準備が完了"
+
+msgid "Record a walkthrough"
+msgstr "ウォークスルーを記録"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or"
+" pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr ""
+"ディスプレイまたは選択した領域を記録し、タスクバーのタイマーで停止または一時停止します。設定では、記録バックエンドが利用可能かどうかを表示し、オーディオと品質を選択できます。"
+
+msgid "Release and development builds"
+msgstr "リリース版と開発版"
+
+msgid "Release downloads"
+msgstr "リリース版のダウンロード"
+
+msgid "Remote Desktop"
+msgstr "リモートデスクトップ"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "UFLinux 設定でのリモートデスクトップ設定"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr "新規インストールではリモートデスクトップはオフになっています。設定で有効にできます。"
+
+msgid "Review the configuration"
+msgstr "設定を確認する"
+
+msgid "Screenshots and screen recording"
+msgstr "スクリーンショットと画面録画"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"スタートから検索し、よく使うアプリをピン留めします。タスクバーのボタンにカーソルを合わせると、そのウィンドウをプレビューできます。時計をクリックすると、カレンダーと通知センターが開きます。"
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"UFLinuxがAlpine "
+"Linuxをどのように基盤としているか、ソフトウェアをどのように管理し、メモリと電力設定をどのようにマシンに合わせて調整するかを確認します。"
+
+msgid "See supported devices"
+msgstr "対応デバイスを見る"
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"UFLinuxのデスクトップ、アプリ、画面キャプチャ、リモートデスクトップ、ハードウェアオプション、およびAlpine Linuxの基盤を確認します。"
+
+msgid "See the desktop"
+msgstr "デスクトップを見る"
+
+msgid "See what the machine is doing"
+msgstr "マシンの動作状況を確認する"
+
+msgid "See where an app comes from"
+msgstr "アプリのソースを確認する"
+
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
+" gaps between windows."
+msgstr ""
+"ウィンドウをディスプレイの上部にドラッグするか、Super+Zを押してレイアウトにスナップします。プリセットを選択するか独自のレイアウトを設計し、ウィンドウ間の間隔を調整します。"
+
+msgid "Software centre guide"
+msgstr "ソフトウェアセンターガイド"
+
+msgid "Start a private session"
+msgstr "プライベートセッションを開始する"
+
+msgid "Start menu and pinned apps in a development build."
+msgstr "開発版のスタートメニューとピン留めされたアプリ。"
+
+msgid "Start menu and taskbar"
+msgstr "スタートメニューとタスクバー"
+
+msgid "System Information guide"
+msgstr "システム情報ガイド"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "システム情報は、現在のマシンの概要を表示します。"
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "デスクトップから離れずにスクリーンショットを撮る"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr "ネットワークメニューには、接続のコントロールと設定へのショートカットが表示されます。"
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "ハイライトされたウィンドウ位置を持つ Pila タイル選択ツール"
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use"
+" a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"リモートデスクトップサービスは、各ユーザーに対して個別の Pila セッションを開始します。ネイティブの RDP "
+"クライアントまたはオプションのブラウザクライアントを使用して、別のデバイスから開きます。"
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "UFLinux デスクトップのスタートメニューとタスクバー"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "デフォルトのダーク外観の UFLinux Web ブラウザ"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr "UFLinux Web ブラウザは、コンパクトなツールバーと水平タブを使用します。"
+
+msgid "The UFLinux desktop"
+msgstr "UFLinux のデスクトップ"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "UFLinux グラフィカルインストーラーのウェルカム画面"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "ネットワークメニューが開いている UFLinux タスクバー"
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device"
+" images have separate validation coverage."
+msgstr ""
+"現在のビルドマトリックスは x86_64 の ISO を BIOS と UEFI でチェックし、その他の ISO "
+"にはアーキテクチャ固有のブートおよびインストールテストを使用します。デバイスイメージには個別の検証カバレッジがあります。"
+
+msgid ""
+"The graphical installer guides you through setup from the live session."
+msgstr "グラフィカルインストーラーは、ライブセッションからセットアップを案内します。"
+
+msgid "The system underneath"
+msgstr "その下にあるシステム"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr "壁紙は UFLinux デスクトップのスクリーンショットにも表示されます。壁紙の派生作品は同じライセンスを保持します。"
+
+msgid "This release has no image for your selection."
+msgstr "このリリースには、選択した項目に対応するイメージがありません。"
+
+msgid "Try UFLinux"
+msgstr "UFLinux を試す"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr "ライブデスクトップを試す、PC にインストールする、または仮想マシンまたはリストにあるボード用のプレビルトイメージから始める。"
+
+msgid "Try the live desktop on a PC"
+msgstr "PCでライブデスクトップを試す"
+
+msgid "UFLinux Files guide"
+msgstr ""
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr "ホームフォルダ、サイドバー、表示コントロール付きの UFLinux Files"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr "画面、ウィンドウ、領域のコントロール付きの UFLinux スクリーンキャプチャオーバーレイ"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into"
+" one catalog. Select an available source on an app page and check for "
+"updates under Manage."
+msgstr ""
+"UFLinux Software は、設定済みの APK リポジトリと Flatpak リモートを 1 "
+"つのカタログにまとめます。アプリページで利用可能なソースを選択し、[管理] で更新を確認してください。"
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr "Discover ページとアプリケーションカテゴリを表示する UFLinux ソフトウェア"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr "2 つのアプリケーション更新の例を表示する UFLinux ソフトウェア"
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr "ハードウェア概要を表示する UFLinux システム情報"
+
+msgid "UFLinux Web Browser guide"
+msgstr ""
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
+" project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux は、ベースシステムとして Alpine Linux、OpenRC サービス、APK "
+"を使用しています。プロジェクトは署名済みのシステムおよびアプリケーションパッケージを公開しており、UFLinux Software "
+"を通じてグラフィカルな更新が利用可能です。"
+
+msgid "Use quick settings"
+msgstr "クイック設定を使用"
+
+msgid "Window tiling and displays"
+msgstr "ウィンドウタイルとディスプレイ"
+
+msgid "Browse and find files"
+msgstr "ファイルを閲覧して検索"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "ソースがオフラインの場合、キャッシュされたリストを閲覧"
+
+msgid ""
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
+msgstr "Firefox ESRを基盤とし、uBlock Originとプライバシー設定が初期状態で構成されたブラウザで閲覧します。"
+
+msgid "Check versions and download sizes"
+msgstr "バージョンとダウンロードサイズを確認"
+
+msgid "Choose a source on the app page"
+msgstr "アプリページでソースを選択"
+
+msgid "Connect drives and shares"
+msgstr "ドライブと共有に接続"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"SMB、NFS、SFTP、WebDAV、FTP の共有に接続し、ネットワークビューから再接続できます。USB "
+"ドライブはサイドバーに表示され、アンマウントと取り出しのコントロールが付いています。"
+
+msgid "Explore UFLinux Files"
+msgstr "UFLinux ファイルを見る"
+
+msgid "Explore UFLinux Software"
+msgstr "UFLinux ソフトウェアを見る"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "UFLinux ウェブブラウザーを見る"
+
+msgid "Find and install an app"
+msgstr "アプリを検索してインストール"
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr "アプリを検索し、利用可能な場合はAPKまたはFlatpakソースを選択して、更新前に変更内容を確認します。"
+
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
+msgstr ""
+"システム情報でプロセッサ、グラフィックス、ストレージの詳細を確認します。Mission "
+"Centerで、CPUやメモリを使用しているアプリをリアルタイムで確認できます。"
+
+msgid "Get to know your computer"
+msgstr "お使いのコンピューターを知る"
+
+msgid "Keep source and destination side by side"
+msgstr "ソースと宛先を並べて表示"
+
+msgid "Learn about browser extensions"
+msgstr "ブラウザ拡張機能について学ぶ"
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr "インストール済みソフトウェアと利用可能な更新を管理します。バージョンとサイズを確認し、個別またはまとめて更新し、タスクで進捗を追跡します。"
+
+msgid "Manage updates"
+msgstr "更新を管理"
+
+msgid "Match video formats to your hardware"
+msgstr "ビデオ形式をハードウェアに合わせる"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager"
+" with split views, previews, and archive tools."
+msgstr ""
+"分割ビュー、プレビュー、アーカイブツールを備えたファイルマネージャーで、ローカルフォルダ、USBドライブ、ネットワーク共有の間を移動します。"
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"同じアプリのオファーが1つのページに一緒に表示されることがあります。リポジトリまたはFlatpakリモートを確認し、希望するオファーを選択し、そのアプリの優先ソースを保持します。"
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"システム情報を開いて、プロセッサ、グラフィックス、ストレージ、オペレーティングシステムを確認します。Mission "
+"Centerは、リソースの使用状況と実行中のプロセスをライブで表示します。"
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context"
+" menu."
+msgstr "コンテキストメニューから、別のタブ、もう一方のペイン、またはターミナルでフォルダーを開きます。"
+
+msgid "Open a shared folder from Files"
+msgstr "Files から共有フォルダーを開く"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop"
+" apps."
+msgstr "ファイルを整理し、ソフトウェアをインストールおよび更新して、UFLinux のデスクトップアプリを探索します。"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without"
+" losing sight of its parent."
+msgstr ""
+"F3 キーで 2 つのタブをペアリングして、1 "
+"つのウィンドウ内で写真を並べ替え、ダウンロードを移動、またはドライブにファイルをコピーします。Miller "
+"列を使用して、親フォルダーを見失わずにフォルダー階層を追跡できます。"
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Space キーで選択したファイルをプレビューし、よく訪れるフォルダーをブックマークし、個々のファイルをスターでマークします。ZIP、TAR、7z "
+"アーカイブをフォルダーとして参照し、Files から展開できます。"
+
+msgid "Preview and organize files"
+msgstr "ファイルをプレビューして整理する"
+
+msgid "Preview files and work inside archives"
+msgstr "ファイルをプレビューしてアーカイブ内で作業する"
+
+msgid "Read the Files guide"
+msgstr "ファイルのガイドを読む"
+
+msgid "Read the Software centre guide"
+msgstr "ソフトウェアセンターガイドを読む"
+
+msgid "Read the browser guide"
+msgstr "ブラウザガイドを読む"
+
+msgid "Select the server type before entering the address."
+msgstr "アドレスを入力する前にサーバータイプを選択してください。"
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"ソフトウェアは、各ソースからダウンロードした最後のカタログを保持します。リポジトリを更新できない場合でも、キャッシュされたリストを参照し、更新状態を確認できます。"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "タスクバーのスタートメニューとピン留めされたアプリ。"
+
+msgid "Start with fewer distractions"
+msgstr "少ない妨げで始める"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "アドレスとログインフィールドを持つサーバー接続ダイアログ"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "選択したフォルダーのアクションを含むファイルのコンテキストメニュー"
+
+msgid ""
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine"
+" can decode in hardware."
+msgstr ""
+"コーデックフィルターは、利用可能なハードウェアデコードに基づいて、サイトに表示される動画形式を制限します。対応するサイトは、マシンがハードウェアでデコードできる形式を選択できます。"
+
+msgid "UFLinux Files"
+msgstr "UFLinux ファイル"
+
+msgid "UFLinux Software"
+msgstr "UFLinux ソフトウェア"
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux ウェブブラウザー"
+
+msgid ""
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux ウェブブラウザーは Firefox ESR をベースに、uBlock Origin と HTTPS のみモードを備えています。メールには"
+" Hylki、テキスト、PDF、画像にはそれぞれ Text Editor、Papers、Loupe が利用できます。"
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin が含まれています。HTTPS 専用モードはまず安全な接続を試み、HTTP "
+"のみ対応するサイトをオープンする前に確認を求めます。"
+
+msgid "1 language"
+msgstr "1 言語"
+
+msgid "Back to the page"
+msgstr "ページに戻る"
+
+msgid "Current language"
+msgstr "現在の言語"
+
+msgid "No languages found."
+msgstr "該当する言語がありません。"
+
+msgid "Search languages"
+msgstr "言語を検索"
+
+msgid "{count} languages"
+msgstr "{count} 言語"
