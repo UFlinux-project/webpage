@@ -7,6 +7,7 @@ sys.path.insert(0,str(ROOT/'scripts'))
 from releases import normalize, ARCHES, TARGETS
 
 LOCALES = json.loads((ROOT/'po/locales.json').read_text())
+FEATURE_ROUTES = ('features/', 'desktop/', 'apps/', 'screen-capture/', 'remote-desktop/', 'devices/', 'system/')
 
 class Document(HTMLParser):
     def __init__(self,text):
@@ -201,12 +202,53 @@ class SiteTests(unittest.TestCase):
             image=ROOT/'dist'/urlsplit(meta['og:image']).path.lstrip('/')
             self.assertEqual(image.read_bytes()[:2],b'\xff\xd8')
 
+    def test_feature_locales_and_screenshots(self):
+        out = ROOT / 'dist'
+        alternates = set(Document((out / 'features/index.html').read_text()).alternates)
+        self.assertTrue({'en', 'cs', 'en-AU', 'en-CA', 'en-GB', 'x-default'} <= alternates)
+        fallback = next((locale['tag'] for locale in LOCALES.values()
+                         if locale['dir'] == 'rtl' and locale['tag'] not in alternates), None)
+        page_languages = sorted(alternates - {'x-default'})
+        if fallback:
+            page_languages.append(fallback)
+        for route in FEATURE_ROUTES:
+            for language in page_languages:
+                prefix = '' if language == 'en' else language.lower() + '/'
+                with self.subTest(route=route, language=language):
+                    page = (out / prefix / route / 'index.html').read_text()
+                    document = Document(page)
+                    if language == fallback:
+                        self.assertEqual(document.metadata['robots'], 'noindex,follow')
+                        self.assertFalse(document.alternates)
+                        self.assertRegex(page, r'<div class=showcase lang=en\b')
+                    else:
+                        self.assertNotIn('robots', document.metadata)
+                        self.assertEqual(set(document.alternates), alternates)
+                        self.assertEqual(document.alternates[language], document.canonical)
+                        self.assertRegex(page, rf'<div class=showcase lang={re.escape(language)}\b')
+                    self.assertIn('/assets/screenshots/', document.metadata['og:image'])
+                    shots = {link for link in document.links if link.endswith('.avif')}
+                    self.assertTrue(shots)
+                    for shot in shots:
+                        image = (out / shot.lstrip('/')).read_bytes()
+                        self.assertEqual(image[8:12], b'avif')
+                        self.assertIn(b'nclx\x00\x01\x00\x0d\x00\x01\x00', image)
+                        self.assertIn(b'pixi\x00\x00\x00\x00\x03\x0a\x0a\x0a', image)
+
     def test_sitemap_and_locales(self):
         import xml.etree.ElementTree as ET
         root=ET.parse(ROOT/'dist/sitemap.xml').getroot()
         locations=[x.text for x in root.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
-        self.assertEqual(len(locations),4 * len(LOCALES))
+        featured = set(Document((ROOT/'dist/features/index.html').read_text()).alternates) - {'x-default'}
+        self.assertEqual(len(locations), 4 * len(LOCALES) + len(featured) * len(FEATURE_ROUTES))
         self.assertFalse(any('/image/' in x or '/choose/' in x for x in locations))
+        for route in FEATURE_ROUTES:
+            self.assertEqual(
+                {url for url in locations
+                 if route in (urlsplit(url).path[1:], urlsplit(url).path.split('/', 2)[-1])},
+                {'https://uflinux.org/' + ('' if tag == 'en' else tag.lower() + '/') + route
+                 for tag in featured},
+            )
         for route in ('','downloads/','guide/','credits/'):
             en=Document((ROOT/f'dist/{route}index.html').read_text())
             cs=Document((ROOT/f'dist/cs/{route}index.html').read_text())

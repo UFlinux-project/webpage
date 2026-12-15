@@ -5,6 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from releases import ARCHES, REPO, TARGETS, latest, load_snapshot
+from showcase import build_showcase, screenshot, showcase_messages
 ROOT=Path(__file__).resolve().parents[1]
 FALLBACK_ICONS=('favicon.ico','favicon.png')
 origin=os.getenv('SITE_ORIGIN','https://uflinux.org').rstrip('/')
@@ -16,13 +17,17 @@ else:
 LOCALES = json.loads((ROOT / 'po/locales.json').read_text())
 MESSAGES = json.loads(subprocess.check_output(['node', str(ROOT / 'scripts/read-catalogs.mjs')]))
 
-def localized(lang, english):
+def translation(lang, english):
     translated = MESSAGES.get(lang, {}).get(english)
     if not translated:
         parent = {'ca@valencia': 'ca', 'sr@ije': 'sr', 'zh_HK': 'zh_TW'}.get(lang)
         if not parent and '_' in lang and lang not in {'az_IR', 'zh_CN', 'zh_TW'}:
             parent = lang.split('_')[0]
         translated = MESSAGES.get(parent, {}).get(english)
+    return translated
+
+def localized(lang, english):
+    translated = translation(lang, english)
     if not translated:
         return english
     value = html.escape(translated, quote=True)
@@ -30,6 +35,12 @@ def localized(lang, english):
         if tag in english:
             value = value.replace(html.escape(tag), tag)
     return value
+
+SHOWCASE_MESSAGES = showcase_messages()
+FEATURE_LOCALES = tuple(
+    lang for lang in LOCALES
+    if lang == 'en' or all(translation(lang, message) for message in SHOWCASE_MESSAGES)
+)
 
 def og_locale(lang):
     return 'en_GB' if lang == 'en' else LOCALES[lang]['locale'].split('.')[0]
@@ -82,7 +93,7 @@ def structured_data(lang, route, canonical, title, description):
                       separators=(',', ':')).replace('<', r'\u003c')
 
 sitemap=[]
-def render(lang,route,title,description,body,index=True):
+def render(lang,route,title,description,body,index=True,*,alternate_locales=None,social=None):
     cs=lang=='cs'
     title, description = html.unescape(title), html.unescape(description)
     def tr(en): return localized(lang,en)
@@ -97,10 +108,12 @@ def render(lang,route,title,description,body,index=True):
     tag = LOCALES[lang]['tag']
     direction = LOCALES[lang]['dir']
     label = esc(LOCALES[lang]['name'])
+    seo_locales = LOCALES if alternate_locales is None else alternate_locales
     alternates = ''.join(
-        f'<link rel="alternate" hreflang="{locale["tag"]}" href="{origin}{prefix_for(code)}{route}">'
-        for code, locale in LOCALES.items()
+        f'<link rel="alternate" hreflang="{LOCALES[code]["tag"]}" href="{origin}{prefix_for(code)}{route}">'
+        for code in seo_locales
     ) if index else ''
+    x_default = f'<link rel="alternate" hreflang="x-default" href="{origin}{route}">' if index else ''
     language_links = ''.join(
         f'<a href="{prefix_for(code)}{route}" lang="{locale["tag"]}"'
         + (' aria-current="true"' if code == lang else '') + f'>{esc(locale["name"])}</a>'
@@ -111,6 +124,8 @@ def render(lang,route,title,description,body,index=True):
     docs_origin='https://docs.uflinux.org'+prefix+'/'
     store_origin='https://store.uflinux.org'+('/cs/' if cs else '/')
     navhtml=''.join(f'<a href="{prefix+p}"'+(' aria-current="page"' if route==p else '')+f'>{label}</a>' for p,label in nav)+f'<a href="{docs_origin}" hx-boost="false">{tr("Documentation")}</a>'+f'<a href="{store_origin}" hx-boost="false">{tr("Store")}</a>'
+    social_path, social_alt = social or ('og-image.jpg', tr('Dark Ivy wallpaper: dark leaves with water droplets'))
+    social_url = origin + a(social_path)
     document=f"""<!doctype html>
 <html lang="{tag}" dir="{direction}" prefix="og: https://ogp.me/ns#"><head hx-head="merge">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -119,17 +134,17 @@ def render(lang,route,title,description,body,index=True):
 <meta name="theme-color" content="#191919"><meta name="color-scheme" content="dark">
 <link rel="canonical" href="{canonical}">
 {alternates}
-<link rel="alternate" hreflang="x-default" href="{origin}{route}">
+{x_default}
 <meta property="og:title" content="{esc(title)} · UFlinux"><meta property="og:description" content="{esc(description)}">
 <meta property="og:type" content="website"><meta property="og:url" content="{canonical}">
 <meta property="og:site_name" content="UFlinux">
 <meta property="og:locale" content="{og_locale(lang)}"><meta property="og:locale:alternate" content="{'en_GB' if cs else 'cs_CZ'}">
-<meta property="og:image" content="{origin}{a('og-image.jpg')}">
+<meta property="og:image" content="{social_url}">
 <meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{tr('Dark Ivy wallpaper: dark leaves with water droplets')}">
+<meta property="og:image:alt" content="{social_alt}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)} · UFlinux">
-<meta name="twitter:description" content="{esc(description)}"><meta name="twitter:image" content="{origin}{a('og-image.jpg')}">
-<meta name="twitter:image:alt" content="{tr('Dark Ivy wallpaper: dark leaves with water droplets')}">
+<meta name="twitter:description" content="{esc(description)}"><meta name="twitter:image" content="{social_url}">
+<meta name="twitter:image:alt" content="{social_alt}">
 <link rel="icon" href="/favicon.ico" type="image/vnd.microsoft.icon" sizes="32x32">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
@@ -151,7 +166,7 @@ def render(lang,route,title,description,body,index=True):
 <main id="main" tabindex="-1">{body}</main>
 <footer><div><a class="brand" href="{prefix}/"><span class="wordmark">UFlinux.</span></a><p>{tr('A small system. Room for your ideas.')}</p></div>
 <div class="footer-links"><a href="{REPO}" hx-boost="false">GitHub ↗</a><a href="{REPO}/issues" hx-boost="false">{tr('Report an issue')} ↗</a>
-<a href="{prefix}/credits/">{tr('Artwork & licenses')}</a></div><small>© {tr('UFlinux contributors')} · {tr('Built in the open.')}</small></footer>
+<a href="{prefix}/features/">{tr('Features')}</a><a href="{prefix}/credits/">{tr('Artwork & licenses')}</a></div><small>© {tr('UFlinux contributors')} · {tr('Built in the open.')}</small></footer>
 </div></body></html>"""
     # Keep source translations readable; replace decorative symbols at render time.
     document=document.replace(' ↓</a>',' '+icon('download')+'</a>')
@@ -170,6 +185,9 @@ def build_language(lang):
     def intro(kicker,title,text):
         return f'<section class="intro"><p class="eyebrow">{kicker}</p><h1>{title}</h1><p class="lead">{text}</p></section>'
     def page(route,title,text,body,index=True): render(lang,route,title,text,body,index)
+    def feature_page(route, title, description, body, social):
+        render(lang, route, title, description, body, lang in FEATURE_LOCALES,
+               alternate_locales=FEATURE_LOCALES, social=social)
     def options(items):
         return '<div class="options">'+''.join(link(route,f'<span>{label}<small>{hint}</small></span><span aria-hidden="true">↗</span>','option') for route,label,hint in items)+'</div>'
     def step(route,title,items,back='/downloads/choose/'):
@@ -179,19 +197,25 @@ def build_language(lang):
         page(route,title,text,body,False)
     release=esc(catalog['tag'])
     home=f"""<section class="hero">
-<picture><source srcset="{a('ivy-720.webp')} 720w, {a('ivy-1440.webp')} 1440w, {a('ivy-1920.webp')} 1920w" sizes="100vw" type="image/webp"><img class="hero-image" src="{a('ivy-1440.webp')}" alt="" width="1920" height="1200" fetchpriority="high"></picture>
+<picture><source srcset="{a('ivy-720.avif')} 720w, {a('ivy-1440.avif')} 1440w, {a('ivy-1920.avif')} 1920w" sizes="100vw" type="image/avif"><img class="hero-image" src="{a('ivy-1440.avif')}" alt="" width="1920" height="1200" fetchpriority="high"></picture>
 <div class="hero-content"><a class="release-pill" href="{pre}/downloads/"><span class="status-dot{' status-dot-github' if catalog_source=='github' else ''}" role="img" aria-label="{t('Release information from GitHub') if catalog_source=='github' else t('Saved release information')}" title="{t('Release information from GitHub') if catalog_source=='github' else t('Saved release information')}"></span>{release} <span> / </span>{t('Release downloads')} ↗</a>
 <h1>{t('Less noise.<br>More Linux.')}</h1>
 <p>{t('A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple underneath.')}</p>
 <div class="actions">{link('/downloads/choose/',t('Find your image')+' <span aria-hidden="true">↗</span>')}{link('/downloads/#images',t('Browse downloads'),'button secondary')}</div>
 </div><div class="hero-bottom"><span>ALPINE LINUX / WAYLAND</span><span>{t('Made to feel at home.')} ↓</span></div></section>
-<section class="section"><div class="section-heading"><p class="eyebrow">{t('THE DESKTOP, RECONSIDERED')}</p><h2>{t('Everything in its place.')}</h2><p>{t('A focused desktop with the tools you reach for every day.')}</p></div>
-<div class="features"><article><span class="feature-number">01 /</span><h3>{t('A familiar rhythm')}</h3><p>{t('A taskbar, an application menu, and window controls that get out of your way. Development builds use the Pila Wayland compositor.')}</p></article>
-<article><span class="feature-number">02 /</span><h3>{t('Small at the core')}</h3><p>{t('Built on Alpine Linux 3.25 with OpenRC and APK package management. A straightforward foundation you can make your own.')}</p></article>
-<article><span class="feature-number">03 /</span><h3>{t('Ready for the everyday')}</h3><p>{t('UFLinux Files and Software, media tools, and system settings. Development builds include the Firefox ESR-based UFLinux Web Browser and Hylki mail.')}</p></article></div></section>
-<section class="callout"><div><p class="eyebrow">{t('YOUR NEXT BOOT')}</p><h2>{t('Different hardware.<br>Same quiet confidence.')}</h2><p>{t('PCs, virtual machines, and selected single-board computers. Let us help you choose the right starting point.')}</p>{link('/downloads/choose/',t('Choose your image')+' ↗')}</div>
-<div class="system-card"><div class="window-bar"><span aria-hidden="true"></span><b>UFlinux</b><div class="window-controls" aria-hidden="true"><span class="window-control">{icon('minus')}</span><span class="window-control">{icon('square','regular')}</span><span class="window-control close">{icon('xmark')}</span></div></div><div class="system-body"><img src="{a('logo.svg')}" width="76" height="76" alt="" loading="lazy"><h3>{t('Simple by design.')}</h3><p>Alpine Linux + Wayland</p><div class="system-row"><span>{t('Appearance')}</span><span>{t('Dark')} ◐</span></div><div class="system-row"><span>{t('Your system')}</span><span>{t('Your choice')} ↗</span></div></div></div></section>"""
+<section class="section showcase-home">
+<div><h2>{t('A desktop for everyday work')}</h2><p>{t('Find apps and files from the taskbar, arrange windows side by side, and get to Wi-Fi or sound without leaving your work.')}</p>
+<div class="actions">{link('/features/', t('Explore features'))}{link('/desktop/', t('See the desktop'), 'button secondary')}</div></div>
+{screenshot('start-menu', t('The Start menu and taskbar on the UFLinux desktop'), t('Start menu and pinned apps in a development build.'), a)}
+</section>
+<section class="section showcase-home-links"><h2>{t('Try UFLinux')}</h2><p>{t('Choose an image for a PC, a virtual machine, or one of the listed boards.')}</p>
+<div class="actions">{link('/devices/', t('See supported devices'), 'button secondary')}{link('/downloads/choose/', t('Choose your image'))}</div></section>"""
     page('/',t('A minimal Alpine Linux desktop'),t('Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, virtual machines and selected boards.'),home)
+    content_language = lang if lang in FEATURE_LOCALES else 'en'
+    build_showcase(
+        lambda en: localized(content_language, en), a, feature_page, pre,
+        docs, lang, LOCALES[content_language],
+    )
     def asset_card(item):
         name=esc(item['name']); size=f"{item['size']/1024**3:.2f} GiB"
         key=item['key']; label=TARGETS[key][0] if key in TARGETS else (key or name)
@@ -263,7 +287,7 @@ def build_language(lang):
         guide+=f'<article class="guide-step"><span class="feature-number">{number} /</span><div><h2>{title}</h2><p>{text}</p>{cpu_guide if number=="01" else ""}<a href="{esc(url)}" hx-boost="false">{t("Read documentation")} ↗</a></div></article>'
     page('/guide/',t('Getting started'),t('Verify your UFlinux download and follow the installation instructions for your device and release.'),guide)
     credits=intro(t('CREDITS'),t('Built on shared work.'),t('Thank you to the people behind the project and its artwork.'))
-    credits+=f'<div class="prose"><p>Dark Ivy — Garrett LeSage / GNOME, <a href="https://creativecommons.org/licenses/by-sa/3.0/" hx-boost="false">CC BY-SA 3.0</a>. {t("Resized and converted to WebP for this site; derivatives retain the same license.")} <a href="https://github.com/GNOME/gnome-backgrounds/tree/3.38.0" hx-boost="false">{t("Original source")} ↗</a></p><p>UFlinux logo — UFlinux project, GPL-3.0-only. {t("Leaf and stem merged into one continuous vector silhouette; original circular badge retained.")} <a href="{a("LOGO-LICENSE.txt")}" hx-boost="false">GPL-3.0</a> · <a href="{docs}developer/artwork-and-licenses/" hx-boost="false">{t("Source and attribution")}</a></p><p>Ubuntu — Canonical Ltd., <a href="/assets/fonts/LICENSE.txt" hx-boost="false">Ubuntu Font Licence</a>.</p><p>Font Awesome Free 7.3.1 — <a href="https://fontawesome.com/license/free" hx-boost="false">SIL OFL 1.1 / MIT / CC BY 4.0</a>.</p><p>HTMX 4.0.1 — <a href="{a("vendor/LICENSE.txt")}" hx-boost="false">Zero-Clause BSD</a>.</p></div>'
+    credits+=f'<div class="prose"><p>Dark Ivy — Garrett LeSage / GNOME, <a href="https://creativecommons.org/licenses/by-sa/3.0/" hx-boost="false">CC BY-SA 3.0</a>. {t("The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper derivatives retain the same license.")} <a href="https://github.com/GNOME/gnome-backgrounds/tree/3.38.0" hx-boost="false">{t("Original source")} ↗</a></p><p>UFlinux logo — UFlinux project, GPL-3.0-only. {t("Leaf and stem merged into one continuous vector silhouette; original circular badge retained.")} <a href="{a("LOGO-LICENSE.txt")}" hx-boost="false">GPL-3.0</a> · <a href="{docs}developer/artwork-and-licenses/" hx-boost="false">{t("Source and attribution")}</a></p><p>Ubuntu — Canonical Ltd., <a href="/assets/fonts/LICENSE.txt" hx-boost="false">Ubuntu Font Licence</a>.</p><p>Font Awesome Free 7.3.1 — <a href="https://fontawesome.com/license/free" hx-boost="false">SIL OFL 1.1 / MIT / CC BY 4.0</a>.</p><p>HTMX 4.0.1 — <a href="{a("vendor/LICENSE.txt")}" hx-boost="false">Zero-Clause BSD</a>.</p></div>'
     page('/credits/',t('Artwork and licenses'),t('Artwork attribution and licenses for the UFlinux website.'),credits)
 # Publish the completed build only after minification succeeds.
 dist=ROOT/'dist'

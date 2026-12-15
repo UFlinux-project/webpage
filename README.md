@@ -39,7 +39,7 @@ The wizard only recommends recognized assets actually present in the latest stab
 
 Edit English source strings in the generator, run `python3 scripts/extract-locales.py`, and update the Czech catalog. Images link directly to GitHub Releases. The guide and navbar link to the matching language route on docs.uflinux.org. The last navbar item links to the Czech storefront from Czech pages and to the root storefront from other pages. Review hardware status copy when project support changes.
 
-Artwork sources, adaptations, and licenses are credited on /credits/ and /cs/credits/. To recreate wallpaper assets, run `python3 scripts/prepare-assets.py` with Pillow installed; this is not needed for builds. Preserve the original Ivy JPEG as the source for those derivatives.
+Artwork sources, adaptations, and licenses are credited on /credits/ and /cs/credits/. To recreate wallpaper assets, run `python3 scripts/prepare-assets.py` with Pillow and FFmpeg with libaom installed; production builds use the prepared assets. Preserve the original Ivy JPEG as the source for those derivatives.
 
 The main site hosts `/favicon.svg`, `/favicon.png`, and `/favicon.ico` for all three UFlinux sites. The build derives the SVG from the logo at 32 × 32 pixels. To regenerate the matching raster fallbacks, use ImageMagick.
 
@@ -64,7 +64,9 @@ The build writes the minified stylesheet to `dist/assets/style.css`. Every docum
 
 The release status dot is green only when the build successfully fetches release metadata from GitHub. Snapshot fallback and offline builds use a neutral dot. This reflects the data source at build time, not a live browser connectivity check.
 
-Open Graph metadata is rendered into every HTML document, including per-page title, description and canonical URL, locale alternatives, image type/dimensions/alt text, and matching Twitter cards. The local 1200×630 JPEG preview is derived from Dark Ivy and inherits its CC BY-SA 3.0 license (see Credits). Regenerate it with scripts/prepare-assets.py; production builds do not need Pillow.
+Open Graph metadata is rendered into every HTML document, including per-page title, description and canonical URL, locale alternatives, image type/dimensions/alt text, and matching Twitter cards. The default 1200×630 JPEG preview is derived from Dark Ivy and inherits its CC BY-SA 3.0 license (see Credits). The feature pages use dedicated JPEG previews from their lead screenshots.
+
+The showcase uses 10-bit SDR AVIF screenshots in `assets/screenshots/`, with native-width and 640-pixel variants. The build reads the intrinsic dimensions from `dimensions.json`. Use `encode_avif` in `scripts/prepare-assets.py` to prepare an sRGB capture, and `social_image` for its share preview. Keep the corresponding docs copies in sync when replacing an image. Feature routes use English and Czech for indexing and hreflang, with English content available from the other language routes.
 
 Interface icons use Font Awesome Free 7.3.1 from cdnjs (core, solid and regular styles only), pinned with SRI. Stylesheets load asynchronously; icon space is reserved and text labels remain usable without icon fonts. UFlinux branding and the language menu uses language names.
 

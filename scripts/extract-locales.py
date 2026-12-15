@@ -4,9 +4,10 @@ import json
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
-source = ast.parse((root / "scripts/build.py").read_text())
+sources = [ast.parse((root / "scripts" / name).read_text())
+           for name in ("build.py", "showcase.py")]
 messages = {
-    node.args[0].value for node in ast.walk(source)
+    node.args[0].value for source in sources for node in ast.walk(source)
     if (isinstance(node, ast.Call) and isinstance(node.func, ast.Name)
         and node.func.id in {"t", "tr"} and node.args
         and isinstance(node.args[0], ast.Constant)
