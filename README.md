@@ -1,6 +1,6 @@
 # UFlinux website
 
-English and Czech static website for UFlinux. Python 3.10+ builds full HTML documents, and HTMX 4.0.1 loaded from cdnjs progressively enhances internal links with mouseover preloading. Node.js 22+ runs the build-time minifiers.
+Static website for UFlinux with 156 language routes. English supplies the source copy, and language catalogs supply available translations. Python 3.10+ builds full HTML documents, and HTMX 4.0.1 loaded from cdnjs progressively enhances internal links with mouseover preloading. Node.js 22+ runs the build-time minifiers.
 
 ## Build and preview
 
@@ -29,7 +29,7 @@ The canonical origin defaults to https://uflinux.org. Change it through `SITE_OR
 
 ## Structure and maintenance
 
-- `scripts/build.py`: bilingual page rendering and static wizard graph.
+- `scripts/build.py`: localized page rendering and static wizard graph.
 - `scripts/releases.py`: shared release normalization and refresh checker.
 - `assets/`: optimized wallpaper, CSS and site JS. HTMX core and its preload/head extensions use pinned cdnjs URLs with subresource integrity and deferred loading.
 - `scripts/minify.mjs`: minifies generated HTML and local CSS, JavaScript, and SVG files. The Python generator writes compact release JSON and sitemap XML.
@@ -37,7 +37,7 @@ The canonical origin defaults to https://uflinux.org. Change it through `SITE_OR
 
 The wizard only recommends recognized assets actually present in the latest stable release. Unknown ISO/disk images appear in the list without recommendation. Results are noindex and omitted from the sitemap. Language links use full navigation to update document language reliably. External image downloads never use HTMX or preloading.
 
-Edit bilingual strings together in the generator. Images link directly to GitHub Releases; the guide and navbar link to docs.uflinux.org, with Czech documentation used for Czech pages. The navbar's last item is the storefront at `store.uflinux.org`, in the language of the page, because the package browser is now the one site whose navbar item does not lead to itself. Hardware status copy should be reviewed when project support changes.
+Edit English source strings in the generator, run `python3 scripts/extract-locales.py`, and update the Czech catalog. Images link directly to GitHub Releases. The guide and navbar link to the matching language route on docs.uflinux.org. The last navbar item links to the Czech storefront from Czech pages and to the root storefront from other pages. Review hardware status copy when project support changes.
 
 Artwork sources, adaptations, and licenses are credited on /credits/ and /cs/credits/. To recreate wallpaper assets, run `python3 scripts/prepare-assets.py` with Pillow installed; this is not needed for builds. Preserve the original Ivy JPEG as the source for those derivatives.
 
@@ -58,13 +58,13 @@ Ubuntu uses a Google Fonts stylesheet link with display=swap, which Cloudflare F
 
 After deployment, inspect the custom-domain network requests to verify Cloudflare rewrites font delivery to same-origin URLs. Do not infer activation from a local preview. Documentation: https://developers.cloudflare.com/speed/optimization/content/fonts/
 
-Assets keep their original filenames without content hashes or cache-busting parameters. Browsers may cache assets but must revalidate them before reuse. The language menu is the one used by the package browser and the documentation site: a `details` element listing English and Čeština with translation and caret icons, so it needs no script at all. It keeps the equivalent page or wizard step and opens without JavaScript.
+Assets keep their original filenames without content hashes or cache-busting parameters. Browsers may cache assets but must revalidate them before reuse. The language menu is the one used by the package browser and the documentation site: a `details` element listing the supported languages with translation and caret icons, so it needs no script at all. It keeps the equivalent page or wizard step and opens without JavaScript.
 
 The build writes the minified stylesheet to `dist/assets/style.css`. Every document links to this stylesheet in the head, and HTMX keeps the loaded copy during navigation. The Ubuntu stylesheet loads with print media and switches to screen after loading, with display=swap. JavaScript-disabled browsers keep the system-font fallback and all navigation still works. Verify Cloudflare Fonts rewriting on the deployed custom domain.
 
 The release status dot is green only when the build successfully fetches release metadata from GitHub. Snapshot fallback and offline builds use a neutral dot. This reflects the data source at build time, not a live browser connectivity check.
 
-Open Graph metadata is rendered into every HTML document, including per-page title, description and canonical URL, English/Czech locale alternatives, image type/dimensions/alt text, and matching Twitter cards. The local 1200×630 JPEG preview is derived from Dark Ivy and inherits its CC BY-SA 3.0 license (see Credits). Regenerate it with scripts/prepare-assets.py; production builds do not need Pillow.
+Open Graph metadata is rendered into every HTML document, including per-page title, description and canonical URL, locale alternatives, image type/dimensions/alt text, and matching Twitter cards. The local 1200×630 JPEG preview is derived from Dark Ivy and inherits its CC BY-SA 3.0 license (see Credits). Regenerate it with scripts/prepare-assets.py; production builds do not need Pillow.
 
 Interface icons use Font Awesome Free 7.3.1 from cdnjs (core, solid and regular styles only), pinned with SRI. Stylesheets load asynchronously; icon space is reserved and text labels remain usable without icon fonts. UFlinux branding and the language menu uses language names.
 

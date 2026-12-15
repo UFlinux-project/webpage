@@ -121,10 +121,23 @@ class SiteTests(unittest.TestCase):
         with patch.object(Path,'read_text',read), patch.object(sys,'argv',['build.py','--offline']):
             runpy.run_path(str(ROOT/'scripts/build.py'),run_name='__main__')
         result=ROOT/'dist/downloads/image/rpi/index.html'
-        self.assertIn('Unavailable in this release',result.read_text())
-        self.assertNotIn(late['url'],result.read_text())
+        missing=result.read_text()
+        self.assertIn('Unavailable in this release',missing)
+        self.assertNotIn('Recommended image',missing)
+        self.assertNotIn(late['url'],missing)
         subprocess.run([sys.executable,'scripts/build.py','--offline'],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
         self.assertIn(late['url'],result.read_text())
+
+    def test_documentation_links_follow_page_locale(self):
+        for prefix in ('', 'cs/', 'de/'):
+            with self.subTest(prefix=prefix):
+                docs_url=f'https://docs.uflinux.org/{prefix}'
+                pages={'index.html': docs_url,
+                       'guide/index.html': docs_url+'reference/releases/',
+                       'downloads/index.html': docs_url+'reference/architectures/',
+                       'credits/index.html': docs_url+'developer/artwork-and-licenses/'}
+                for page, target in pages.items():
+                    self.assertIn(target, (ROOT/'dist'/prefix/page).read_text())
 
     def test_failed_fetch_preserves_existing_output(self):
         from unittest.mock import patch

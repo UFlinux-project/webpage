@@ -22,9 +22,6 @@ msgstr "MALÁ NÁPOVĚDA"
 msgid "A familiar rhythm"
 msgstr "Známý rytmus"
 
-msgid "A few hardware questions. One matching image."
-msgstr "Několik otázek o hardwaru. Jeden vhodný obraz."
-
 msgid "A focused desktop with the tools you reach for every day."
 msgstr "Přehledný desktop s nástroji, které potřebujete každý den."
 
@@ -40,8 +37,8 @@ msgstr "Minimalistický desktop založený na Alpine Linuxu. Známé prostředí
 msgid "A small system. Room for your ideas."
 msgstr "Malý systém. Prostor pro vaše nápady."
 
-msgid "A taskbar, an application menu, and window controls that get out of your way. Powered by the Pila Wayland compositor."
-msgstr "Hlavní panel, nabídka aplikací a ovládání oken, které nepřekáží. Základem je Wayland kompozitor Pila."
+msgid "A taskbar, an application menu, and window controls that get out of your way. Development builds use the Pila Wayland compositor."
+msgstr "Hlavní panel, nabídka aplikací a ovládání oken, které nepřekáží. Vývojová sestavení používají kompozitor Pila pro Wayland."
 
 msgid "All images"
 msgstr "Všechny obrazy"
@@ -51,6 +48,9 @@ msgstr "Jiná deska / Nevím"
 
 msgid "Appearance"
 msgstr "Vzhled"
+
+msgid "Architecture and boot coverage"
+msgstr "Architektury a ověření startu"
 
 msgid "Architecture help"
 msgstr "Nápověda k architektuře"
@@ -63,9 +63,6 @@ msgstr "Autoři a licence"
 
 msgid "Artwork attribution and licenses for the UFlinux website."
 msgstr "Autoři grafiky a licence webu UFlinux."
-
-msgid "Available now"
-msgstr "Právě k dispozici"
 
 msgid "Back up the target drive. Writing an image replaces its contents. Disk images must be decompressed from Zstandard first. Confirm the exact device and follow the release guide; Secure Boot signatures are not supplied."
 msgstr "Zálohujte cílový disk. Zápis obrazu nahradí jeho obsah. Diskové obrazy nejprve rozbalte ze Zstandardu. Ověřte přesné cílové zařízení a postupujte podle dokumentace vydání; podpisy pro Secure Boot nejsou dodávány."
@@ -109,6 +106,9 @@ msgstr "Vyberte hardware, na kterém bude UFlinux běžet."
 msgid "Choose the right image"
 msgstr "Vyberte správný obraz"
 
+msgid "Choose your hardware to see available images."
+msgstr "Vyberte hardware a zobrazte dostupné obrazy."
+
 msgid "Choose your image"
 msgstr "Vybrat obraz"
 
@@ -124,8 +124,8 @@ msgstr "Tapeta Dark Ivy: tmavé listy s kapkami vody"
 msgid "Different hardware.<br>Same quiet confidence."
 msgstr "Různý hardware.<br>Stejný klid."
 
-msgid "Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images for PCs, virtual machines and selected boards."
-msgstr "Objevte UFlinux, minimalistický desktop s Alpine Linuxem a kompozitorem Pila. Stáhněte obrazy pro PC, virtuální stroje a vybrané desky."
+msgid "Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, virtual machines and selected boards."
+msgstr "Objevte UFlinux, minimalistické pracovní prostředí založené na Alpine Linuxu. Stáhněte obrazy pro PC, virtuální stroje a vybrané desky."
 
 msgid "Documentation"
 msgstr "Dokumentace"
@@ -133,8 +133,8 @@ msgstr "Dokumentace"
 msgid "Download"
 msgstr "Stáhnout"
 
-msgid "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from the same release. Run sha256sum -c with the checksum file in the download directory. Review GitHub artifact attestations as well."
-msgstr "Stáhněte SHA256SUMS pro ISO nebo soubor .sha256 pro diskový obraz ze stejného vydání. Ve složce se staženým obrazem spusťte sha256sum -c se souborem kontrolních součtů. Ověřte také atestace artefaktů GitHubu."
+msgid "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from the same release. Check the entry for your download and verify its GitHub artifact attestation."
+msgstr "Stáhněte SHA256SUMS pro ISO nebo soubor .sha256 pro diskový obraz ze stejného vydání. Ověřte kontrolní součet staženého souboru a jeho atestaci na GitHubu."
 
 msgid "Download UFlinux ISO and disk images. Choose by architecture and device, with checksum links and an image selection wizard."
 msgstr "Stáhněte ISO a diskové obrazy UFlinuxu podle architektury a zařízení. Kontrolní součty a průvodce výběrem obrazu."
@@ -142,17 +142,17 @@ msgstr "Stáhněte ISO a diskové obrazy UFlinuxu podle architektury a zařízen
 msgid "Downloads"
 msgstr "Ke stažení"
 
-msgid "English"
-msgstr "Čeština"
-
 msgid "Everything in its place."
 msgstr "Všechno na svém místě."
 
 msgid "Experimental"
 msgstr "Experimentální"
 
-msgid "Experimental technology preview. Physical hardware and display support are limited; SpacemiT K1 may require a serial console."
-msgstr "Experimentální technologická ukázka. Podpora fyzického hardwaru a obrazu je omezená; SpacemiT K1 může vyžadovat sériovou konzoli."
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
+msgstr "Experimentální obraz. Na deskách SpacemiT K1 počítejte se sériovou konzolí."
+
+msgid "Experimental image. The current Dragon Q6A boot chain still needs physical validation."
+msgstr "Experimentální obraz. Současný postup zavádění na Dragon Q6A ještě vyžaduje ověření na skutečném hardwaru."
 
 msgid "Find my image"
 msgstr "Najít můj obraz"
@@ -162,9 +162,6 @@ msgstr "Najděte správný obraz, nebo přejděte rovnou na úplný seznam."
 
 msgid "Find your image"
 msgstr "Najít vhodný obraz"
-
-msgid "Firefox ESR, UFLinux Files and Software, media tools, and system settings. A consistent dark theme ties it all together."
-msgstr "Firefox ESR, UFLinux Files a Software, multimediální nástroje a nastavení systému. Vše spojuje jednotný tmavý vzhled."
 
 msgid "GET STARTED"
 msgstr "ZAČÍNÁME"
@@ -247,9 +244,6 @@ msgstr "V Linuxu příkaz <code>uname -m</code> zobrazí architekturu běžící
 msgid "On Linux, run uname -m. On Windows, open Settings → System → About → System type. ARM and RISC-V boards need compatible firmware; a matching CPU is not enough. If uncertain, check the project hardware guide before downloading."
 msgstr "V Linuxu spusťte uname -m. Ve Windows otevřete Nastavení → Systém → O systému → Typ systému. Desky ARM a RISC-V potřebují kompatibilní firmware; shodný procesor nestačí. Pokud si nejste jisti, ověřte zařízení v dokumentaci projektu."
 
-msgid "Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other architectures and board images have different validation coverage. CPU architecture alone does not guarantee device compatibility."
-msgstr "Pouze ISO x86_64 má nastavené testy spuštění v BIOS a UEFI VM. Ostatní architektury a obrazy desek mají jiné pokrytí testy. Samotná architektura procesoru nezaručuje kompatibilitu zařízení."
-
 msgid "Original source"
 msgstr "Původní zdroj"
 
@@ -279,6 +273,9 @@ msgstr "Pro každý den"
 
 msgid "Recommended image"
 msgstr "Doporučený obraz"
+
+msgid "Release downloads"
+msgstr "Obrazy ke stažení"
 
 msgid "Release information from GitHub"
 msgstr "Informace o vydání z GitHubu"
@@ -325,8 +322,17 @@ msgstr "DESKTOP JINAK"
 msgid "Thank you to the people behind the project and its artwork."
 msgstr "Děkujeme lidem, kteří tvoří projekt a jeho vzhled."
 
+msgid "The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses architecture-specific boot and installation tests for the other ISOs. Device images have separate validation coverage."
+msgstr "Aktuální sestavení ověřuje ISO pro x86_64 v režimech BIOS i UEFI. Ostatní ISO mají testy startu a instalace podle architektury. Obrazy zařízení se ověřují samostatně."
+
 msgid "This image matches your selected device and architecture."
 msgstr "Tento obraz odpovídá vybranému zařízení a architektuře."
+
+msgid "This release has no image for your selection."
+msgstr "V tomto vydání není pro vybranou možnost k dispozici žádný obraz."
+
+msgid "UFLinux Files and Software, media tools, and system settings. Development builds include the Firefox ESR-based UFLinux Web Browser and Hylki mail."
+msgstr "Soubory a Software UFLinux, multimediální nástroje a nastavení systému. Vývojová sestavení obsahují webový prohlížeč UFLinux založený na Firefoxu ESR a poštovní klient Hylki."
 
 msgid "UFlinux contributors"
 msgstr "Přispěvatelé UFlinux"
@@ -378,9 +384,6 @@ msgstr "Váš hardware. Váš Linux."
 
 msgid "Your system"
 msgstr "Váš systém"
-
-msgid "Čeština"
-msgstr "English"
 
 msgid "← Back"
 msgstr "← Zpět"

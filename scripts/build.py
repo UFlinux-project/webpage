@@ -108,7 +108,7 @@ def render(lang,route,title,description,body,index=True):
     )
 
     nav=[('/',tr('Overview')),('/downloads/',tr('Downloads')),('/guide/',tr('Get started'))]
-    docs_origin='https://docs.uflinux.org'+('/cs/' if cs else '/')
+    docs_origin='https://docs.uflinux.org'+prefix+'/'
     store_origin='https://store.uflinux.org'+('/cs/' if cs else '/')
     navhtml=''.join(f'<a href="{prefix+p}"'+(' aria-current="page"' if route==p else '')+f'>{label}</a>' for p,label in nav)+f'<a href="{docs_origin}" hx-boost="false">{tr("Documentation")}</a>'+f'<a href="{store_origin}" hx-boost="false">{tr("Store")}</a>'
     document=f"""<!doctype html>
@@ -162,7 +162,8 @@ def render(lang,route,title,description,body,index=True):
     if index: sitemap.append(url)
 
 def build_language(lang):
-    cs=lang=='cs'; pre=prefix_for(lang)
+    pre=prefix_for(lang)
+    docs='https://docs.uflinux.org'+pre+'/'
     def t(en): return localized(lang,en)
     def link(route,label,cls='button'):
         return f'<a class="{cls}" href="{pre}{route}">{label}</a>'
@@ -179,18 +180,18 @@ def build_language(lang):
     release=esc(catalog['tag'])
     home=f"""<section class="hero">
 <picture><source srcset="{a('ivy-720.webp')} 720w, {a('ivy-1440.webp')} 1440w, {a('ivy-1920.webp')} 1920w" sizes="100vw" type="image/webp"><img class="hero-image" src="{a('ivy-1440.webp')}" alt="" width="1920" height="1200" fetchpriority="high"></picture>
-<div class="hero-content"><a class="release-pill" href="{pre}/downloads/"><span class="status-dot{' status-dot-github' if catalog_source=='github' else ''}" role="img" aria-label="{t('Release information from GitHub') if catalog_source=='github' else t('Saved release information')}" title="{t('Release information from GitHub') if catalog_source=='github' else t('Saved release information')}"></span>{release} <span> / </span>{t('Available now')} ↗</a>
+<div class="hero-content"><a class="release-pill" href="{pre}/downloads/"><span class="status-dot{' status-dot-github' if catalog_source=='github' else ''}" role="img" aria-label="{t('Release information from GitHub') if catalog_source=='github' else t('Saved release information')}" title="{t('Release information from GitHub') if catalog_source=='github' else t('Saved release information')}"></span>{release} <span> / </span>{t('Release downloads')} ↗</a>
 <h1>{t('Less noise.<br>More Linux.')}</h1>
 <p>{t('A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple underneath.')}</p>
 <div class="actions">{link('/downloads/choose/',t('Find your image')+' <span aria-hidden="true">↗</span>')}{link('/downloads/#images',t('Browse downloads'),'button secondary')}</div>
-</div><div class="hero-bottom"><span>ALPINE LINUX / PILA / WAYLAND</span><span>{t('Made to feel at home.')} ↓</span></div></section>
+</div><div class="hero-bottom"><span>ALPINE LINUX / WAYLAND</span><span>{t('Made to feel at home.')} ↓</span></div></section>
 <section class="section"><div class="section-heading"><p class="eyebrow">{t('THE DESKTOP, RECONSIDERED')}</p><h2>{t('Everything in its place.')}</h2><p>{t('A focused desktop with the tools you reach for every day.')}</p></div>
-<div class="features"><article><span class="feature-number">01 /</span><h3>{t('A familiar rhythm')}</h3><p>{t('A taskbar, an application menu, and window controls that get out of your way. Powered by the Pila Wayland compositor.')}</p></article>
+<div class="features"><article><span class="feature-number">01 /</span><h3>{t('A familiar rhythm')}</h3><p>{t('A taskbar, an application menu, and window controls that get out of your way. Development builds use the Pila Wayland compositor.')}</p></article>
 <article><span class="feature-number">02 /</span><h3>{t('Small at the core')}</h3><p>{t('Built on Alpine Linux 3.25 with OpenRC and APK package management. A straightforward foundation you can make your own.')}</p></article>
-<article><span class="feature-number">03 /</span><h3>{t('Ready for the everyday')}</h3><p>{t('Firefox ESR, UFLinux Files and Software, media tools, and system settings. A consistent dark theme ties it all together.')}</p></article></div></section>
+<article><span class="feature-number">03 /</span><h3>{t('Ready for the everyday')}</h3><p>{t('UFLinux Files and Software, media tools, and system settings. Development builds include the Firefox ESR-based UFLinux Web Browser and Hylki mail.')}</p></article></div></section>
 <section class="callout"><div><p class="eyebrow">{t('YOUR NEXT BOOT')}</p><h2>{t('Different hardware.<br>Same quiet confidence.')}</h2><p>{t('PCs, virtual machines, and selected single-board computers. Let us help you choose the right starting point.')}</p>{link('/downloads/choose/',t('Choose your image')+' ↗')}</div>
-<div class="system-card"><div class="window-bar"><span aria-hidden="true"></span><b>UFlinux</b><div class="window-controls" aria-hidden="true"><span class="window-control">{icon('minus')}</span><span class="window-control">{icon('square','regular')}</span><span class="window-control close">{icon('xmark')}</span></div></div><div class="system-body"><img src="{a('logo.svg')}" width="76" height="76" alt="" loading="lazy"><h3>{t('Simple by design.')}</h3><p>Alpine Linux + Pila</p><div class="system-row"><span>{t('Appearance')}</span><span>{t('Dark')} ◐</span></div><div class="system-row"><span>{t('Your system')}</span><span>{t('Your choice')} ↗</span></div></div></div></section>"""
-    page('/',t('A minimal Alpine Linux desktop'),t('Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images for PCs, virtual machines and selected boards.'),home)
+<div class="system-card"><div class="window-bar"><span aria-hidden="true"></span><b>UFlinux</b><div class="window-controls" aria-hidden="true"><span class="window-control">{icon('minus')}</span><span class="window-control">{icon('square','regular')}</span><span class="window-control close">{icon('xmark')}</span></div></div><div class="system-body"><img src="{a('logo.svg')}" width="76" height="76" alt="" loading="lazy"><h3>{t('Simple by design.')}</h3><p>Alpine Linux + Wayland</p><div class="system-row"><span>{t('Appearance')}</span><span>{t('Dark')} ◐</span></div><div class="system-row"><span>{t('Your system')}</span><span>{t('Your choice')} ↗</span></div></div></div></section>"""
+    page('/',t('A minimal Alpine Linux desktop'),t('Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, virtual machines and selected boards.'),home)
     def asset_card(item):
         name=esc(item['name']); size=f"{item['size']/1024**3:.2f} GiB"
         key=item['key']; label=TARGETS[key][0] if key in TARGETS else (key or name)
@@ -201,11 +202,11 @@ def build_language(lang):
     images=[x for x in catalog['assets'] if x['name'].endswith(('.iso','.img.zst'))]
     images.sort(key=lambda item: item['key'] != 'x86_64')
     download=intro(t('DOWNLOAD UFLINUX'),t('Your hardware. Your Linux.'),t('Find the right image, or go straight to the complete list.'))
-    download+=f'<div class="wizard-banner"><div><p class="eyebrow">{t("A LITTLE GUIDANCE")}</p><h2>{t("Not sure where to start?")}</h2><p>{t("A few hardware questions. One matching image.")}</p></div>{link("/downloads/choose/",t("Find my image")+" ↗")}</div>'
+    download+=f'<div class="wizard-banner"><div><p class="eyebrow">{t("A LITTLE GUIDANCE")}</p><h2>{t("Not sure where to start?")}</h2><p>{t("Choose your hardware to see available images.")}</p></div>{link("/downloads/choose/",t("Find my image")+" ↗")}</div>'
     download+=f'<section class="section" id="images"><div class="list-heading"><h2>{t("All images")}</h2><a href="{esc(catalog["url"])}" hx-boost="false">{release} · {t("Release notes")} ↗</a></div>'
     for suffix,title in [('.iso',t('Live / installer ISOs')),('.img.zst',t('Installed PC, board & VM images'))]:
         download+=f'<h3 class="group-title">{title}</h3>'+''.join(asset_card(x) for x in images if x['name'].endswith(suffix))
-    download+=f'<p class="note">{t("Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other architectures and board images have different validation coverage. CPU architecture alone does not guarantee device compatibility.")}</p><div class="actions">{link("/guide/",t("Verification & installation guide"),"text-link")}<a href="{REPO}/releases" hx-boost="false">{t("Older releases")} ↗</a></div></section>'
+    download+=f'<p class="note">{t("The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses architecture-specific boot and installation tests for the other ISOs. Device images have separate validation coverage.")} <a href="{docs}reference/architectures/" hx-boost="false">{t("Architecture and boot coverage")} ↗</a></p><div class="actions">{link("/guide/",t("Verification & installation guide"),"text-link")}<a href="{REPO}/releases" hx-boost="false">{t("Older releases")} ↗</a></div></section>'
     page('/downloads/',t('Downloads'),t('Download UFlinux ISO and disk images. Choose by architecture and device, with checksum links and an image selection wizard.'),download)
     step('/downloads/choose/',t('Where will you run it?'),[
         ('/downloads/choose/pc/',t('PC or laptop'),'Intel / AMD'),
@@ -227,15 +228,23 @@ def build_language(lang):
     for key in (*ARCHES,*TARGETS):
         item=next((x for x in images if x['key']==key),None)
         label=TARGETS[key][0] if key in TARGETS else key
+        if not item:
+            title=t('Unavailable in this release')
+            message=t('This release has no image for your selection.')
+            body=intro(esc(label),title,message)
+            body+=f'<div class="actions step-footer result-actions">{link("/downloads/#images",t("All images"))}{link("/downloads/choose/",t("Start again"),"text-link")}</div>'
+            page(result(key),title+' · '+label,message,body,False)
+            continue
         text=t('This image matches your selected device and architecture.')
         body=intro(t('YOUR MATCH'),esc(label),text)
-        body+='<div class="result-panel">'+(asset_card(item) if item else f'<h2>{t("Unavailable in this release")}</h2>')+'</div>'
+        body+='<div class="result-panel">'+asset_card(item)+'</div>'
         body+=f'<p class="note">{t("Board images contain device-specific boot files. Generic ISOs require compatible firmware. Review the release documentation and verify the checksum before use.")}</p>'
-        if key in ('qcs6490','spacemit-k1'):
-            body+=f'<p class="note">{t("Experimental technology preview. Physical hardware and display support are limited; SpacemiT K1 may require a serial console.")}</p>'
+        if key == 'qcs6490':
+            body+=f'<p class="note">{t("Experimental image. The current Dragon Q6A boot chain still needs physical validation.")}</p>'
+        elif key == 'spacemit-k1':
+            body+=f'<p class="note">{t("Experimental image. Plan to use a serial console on SpacemiT K1.")}</p>'
         body+=f'<div class="actions step-footer result-actions">{link("/guide/",t("Read the setup guide"))}{link("/downloads/choose/",t("Start again"),"text-link")}{link("/downloads/#images",t("All images"),"text-link")}</div>'
         page(result(key),t('Recommended image')+' · '+label,text,body,False)
-    docs='https://docs.uflinux.org'+('/cs/' if cs else '/')
     guide=intro(t('GET STARTED'),t('A good first boot.'),t('Choose carefully. Verify your download. Follow the documentation for your device.'))
     cpu_examples=[
         ('x86_64',t('64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD Athlon 64 and Ryzen.')),
@@ -248,13 +257,13 @@ def build_language(lang):
     """
     for number,title,text,url in [
         ('01',t('Choose the right image'),t('Use a live ISO for a compatible computer or an installer VM. Use the dedicated installed disk image for a listed board or a UEFI VM.'),docs+'reference/architectures/'),
-        ('02',t('Verify before writing'),t('Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from the same release. Run sha256sum -c with the checksum file in the download directory. Review GitHub artifact attestations as well.'),catalog['url']),
+        ('02',t('Verify before writing'),t('Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from the same release. Check the entry for your download and verify its GitHub artifact attestation.'),docs+'reference/releases/'),
         ('03',t('Prepare your media'),t('Back up the target drive. Writing an image replaces its contents. Disk images must be decompressed from Zstandard first. Confirm the exact device and follow the release guide; Secure Boot signatures are not supplied.'),docs+'devices/'),
         ('04',t('Install and make it yours'),t('ISO installation and board-image first boot follow different procedures. Read the documentation for partition requirements, login details, account setup and updates.'),docs+'installing/')]:
         guide+=f'<article class="guide-step"><span class="feature-number">{number} /</span><div><h2>{title}</h2><p>{text}</p>{cpu_guide if number=="01" else ""}<a href="{esc(url)}" hx-boost="false">{t("Read documentation")} ↗</a></div></article>'
     page('/guide/',t('Getting started'),t('Verify your UFlinux download and follow the installation instructions for your device and release.'),guide)
     credits=intro(t('CREDITS'),t('Built on shared work.'),t('Thank you to the people behind the project and its artwork.'))
-    credits+=f'<div class="prose"><p>Dark Ivy — Garrett LeSage / GNOME, <a href="https://creativecommons.org/licenses/by-sa/3.0/" hx-boost="false">CC BY-SA 3.0</a>. {t("Resized and converted to WebP for this site; derivatives retain the same license.")} <a href="https://github.com/GNOME/gnome-backgrounds/tree/3.38.0" hx-boost="false">{t("Original source")} ↗</a></p><p>UFlinux logo — UFlinux project, GPL-3.0-only. {t("Leaf and stem merged into one continuous vector silhouette; original circular badge retained.")} <a href="{a("LOGO-LICENSE.txt")}" hx-boost="false">GPL-3.0</a> · <a href="https://docs.uflinux.org{'/cs' if cs else ''}/developer/artwork-and-licenses/" hx-boost="false">{t("Source and attribution")}</a></p><p>Ubuntu — Canonical Ltd., <a href="/assets/fonts/LICENSE.txt" hx-boost="false">Ubuntu Font Licence</a>.</p><p>Font Awesome Free 7.3.1 — <a href="https://fontawesome.com/license/free" hx-boost="false">SIL OFL 1.1 / MIT / CC BY 4.0</a>.</p><p>HTMX 4.0.1 — <a href="{a("vendor/LICENSE.txt")}" hx-boost="false">Zero-Clause BSD</a>.</p></div>'
+    credits+=f'<div class="prose"><p>Dark Ivy — Garrett LeSage / GNOME, <a href="https://creativecommons.org/licenses/by-sa/3.0/" hx-boost="false">CC BY-SA 3.0</a>. {t("Resized and converted to WebP for this site; derivatives retain the same license.")} <a href="https://github.com/GNOME/gnome-backgrounds/tree/3.38.0" hx-boost="false">{t("Original source")} ↗</a></p><p>UFlinux logo — UFlinux project, GPL-3.0-only. {t("Leaf and stem merged into one continuous vector silhouette; original circular badge retained.")} <a href="{a("LOGO-LICENSE.txt")}" hx-boost="false">GPL-3.0</a> · <a href="{docs}developer/artwork-and-licenses/" hx-boost="false">{t("Source and attribution")}</a></p><p>Ubuntu — Canonical Ltd., <a href="/assets/fonts/LICENSE.txt" hx-boost="false">Ubuntu Font Licence</a>.</p><p>Font Awesome Free 7.3.1 — <a href="https://fontawesome.com/license/free" hx-boost="false">SIL OFL 1.1 / MIT / CC BY 4.0</a>.</p><p>HTMX 4.0.1 — <a href="{a("vendor/LICENSE.txt")}" hx-boost="false">Zero-Clause BSD</a>.</p></div>'
     page('/credits/',t('Artwork and licenses'),t('Artwork attribution and licenses for the UFlinux website.'),credits)
 # Publish the completed build only after minification succeeds.
 dist=ROOT/'dist'

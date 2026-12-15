@@ -16,9 +16,6 @@ msgstr ""
 msgid "A familiar rhythm"
 msgstr ""
 
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
 msgid "A focused desktop with the tools you reach for every day."
 msgstr ""
 
@@ -34,7 +31,7 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr ""
 
-msgid "A taskbar, an application menu, and window controls that get out of your way. Powered by the Pila Wayland compositor."
+msgid "A taskbar, an application menu, and window controls that get out of your way. Development builds use the Pila Wayland compositor."
 msgstr ""
 
 msgid "All images"
@@ -44,6 +41,9 @@ msgid "Another board / I’m not sure"
 msgstr ""
 
 msgid "Appearance"
+msgstr ""
+
+msgid "Architecture and boot coverage"
 msgstr ""
 
 msgid "Architecture help"
@@ -56,9 +56,6 @@ msgid "Artwork and licenses"
 msgstr ""
 
 msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr ""
-
-msgid "Available now"
 msgstr ""
 
 msgid "Back up the target drive. Writing an image replaces its contents. Disk images must be decompressed from Zstandard first. Confirm the exact device and follow the release guide; Secure Boot signatures are not supplied."
@@ -103,6 +100,9 @@ msgstr ""
 msgid "Choose the right image"
 msgstr ""
 
+msgid "Choose your hardware to see available images."
+msgstr ""
+
 msgid "Choose your image"
 msgstr ""
 
@@ -118,7 +118,7 @@ msgstr ""
 msgid "Different hardware.<br>Same quiet confidence."
 msgstr ""
 
-msgid "Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images for PCs, virtual machines and selected boards."
+msgid "Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, virtual machines and selected boards."
 msgstr ""
 
 msgid "Documentation"
@@ -127,7 +127,7 @@ msgstr ""
 msgid "Download"
 msgstr ""
 
-msgid "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from the same release. Run sha256sum -c with the checksum file in the download directory. Review GitHub artifact attestations as well."
+msgid "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from the same release. Check the entry for your download and verify its GitHub artifact attestation."
 msgstr ""
 
 msgid "Download UFlinux ISO and disk images. Choose by architecture and device, with checksum links and an image selection wizard."
@@ -142,7 +142,10 @@ msgstr ""
 msgid "Experimental"
 msgstr ""
 
-msgid "Experimental technology preview. Physical hardware and display support are limited; SpacemiT K1 may require a serial console."
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
+msgstr ""
+
+msgid "Experimental image. The current Dragon Q6A boot chain still needs physical validation."
 msgstr ""
 
 msgid "Find my image"
@@ -152,9 +155,6 @@ msgid "Find the right image, or go straight to the complete list."
 msgstr ""
 
 msgid "Find your image"
-msgstr ""
-
-msgid "Firefox ESR, UFLinux Files and Software, media tools, and system settings. A consistent dark theme ties it all together."
 msgstr ""
 
 msgid "GET STARTED"
@@ -238,9 +238,6 @@ msgstr ""
 msgid "On Linux, run uname -m. On Windows, open Settings → System → About → System type. ARM and RISC-V boards need compatible firmware; a matching CPU is not enough. If uncertain, check the project hardware guide before downloading."
 msgstr ""
 
-msgid "Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other architectures and board images have different validation coverage. CPU architecture alone does not guarantee device compatibility."
-msgstr ""
-
 msgid "Original source"
 msgstr ""
 
@@ -269,6 +266,9 @@ msgid "Ready for the everyday"
 msgstr ""
 
 msgid "Recommended image"
+msgstr ""
+
+msgid "Release downloads"
 msgstr ""
 
 msgid "Release information from GitHub"
@@ -316,7 +316,16 @@ msgstr ""
 msgid "Thank you to the people behind the project and its artwork."
 msgstr ""
 
+msgid "The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses architecture-specific boot and installation tests for the other ISOs. Device images have separate validation coverage."
+msgstr ""
+
 msgid "This image matches your selected device and architecture."
+msgstr ""
+
+msgid "This release has no image for your selection."
+msgstr ""
+
+msgid "UFLinux Files and Software, media tools, and system settings. Development builds include the Firefox ESR-based UFLinux Web Browser and Hylki mail."
 msgstr ""
 
 msgid "UFlinux contributors"
