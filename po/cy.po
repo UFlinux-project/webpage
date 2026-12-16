@@ -12,15 +12,17 @@ msgstr ""
 "Plural-Forms: nplurals=6; plural=(n == 0 ? 0 : n == 1 ? 1 : n == 2 ? 2 : n == 3 ? 3 : n == 6 ? 4 : 5);\n"
 
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
-msgstr ""
+msgstr "Arm 64-did (ARM64), megis Cortex-A53, A55, A72 ac A76."
 
 msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
+"PCau 64-did Intel ac AMD, megis Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
+"Athlon 64 a Ryzen."
 
 msgid "A LITTLE GUIDANCE"
-msgstr ""
+msgstr "YCHYDIG O ARWEINIAD"
 
 msgid "A familiar rhythm"
 msgstr ""
@@ -32,18 +34,20 @@ msgid "A focused desktop with the tools you reach for every day."
 msgstr ""
 
 msgid "A good first boot."
-msgstr ""
+msgstr "Cychwyn cyntaf da."
 
 msgid "A minimal Alpine Linux desktop"
-msgstr ""
+msgstr "Desg Alpine Linux leiafswm"
 
 msgid ""
 "A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
 "underneath."
 msgstr ""
+"Desg Alpine Linux leiafswm. Yn gyfarwydd ar yr wyneb. Yn syml ac yn adfywiol"
+" o danodd."
 
 msgid "A small system. Room for your ideas."
-msgstr ""
+msgstr "System fach. Lle i'ch syniadau."
 
 msgid ""
 "A taskbar, an application menu, and window controls that get out of your way."
@@ -51,25 +55,25 @@ msgid ""
 msgstr ""
 
 msgid "All images"
-msgstr ""
+msgstr "Holl ddelweddau"
 
 msgid "Another board / I’m not sure"
-msgstr ""
+msgstr "Bwrdd arall / Dw i ddim yn siŵr"
 
 msgid "Appearance"
 msgstr ""
 
 msgid "Architecture help"
-msgstr ""
+msgstr "Cymorth pensaernïaeth"
 
 msgid "Artwork & licenses"
-msgstr ""
+msgstr "Gwaith celf & trwyddedau"
 
 msgid "Artwork and licenses"
-msgstr ""
+msgstr "Gwaith celf a thrwyddedau"
 
 msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr ""
+msgstr "Priodoliadau gwaith celf a thrwyddedau ar gyfer y UFlinux gwefan."
 
 msgid "Available now"
 msgstr ""
@@ -79,21 +83,28 @@ msgid ""
 " must be decompressed from Zstandard first. Confirm the exact device and "
 "follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
+"Gwneud copi wrth gefn o'r gyriant targed. Mae ysgrifennu delwedd yn disodli "
+"ei chynnwys. Rhaid dad-gywasgu delweddau disg o Zstandard yn gyntaf. "
+"Cadarnhewch y ddyfais union a dilynwch y canllaw rhyddhau; nid yw llofnodion"
+" Secure Boot yn cael eu darparu."
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
 "compatible firmware. Review the release documentation and verify the checksum"
 " before use."
 msgstr ""
+"Mae delweddau byrddau yn cynnwys ffeiliau cychwyn sy'n benodol i'r ddyfais. "
+"Mae angen firmware cydnaws ar ISOau cyffredinol. Adolygwch y dogfennaeth "
+"ryddhau a dilyswch y checksum cyn ei ddefnyddio."
 
 msgid "Browse all images"
-msgstr ""
+msgstr "Porwch drwy'r holl ddelweddau"
 
 msgid "Browse downloads"
-msgstr ""
+msgstr "Porwch drwy lawrlwythiadau"
 
 msgid "Built in the open."
-msgstr ""
+msgstr "Wedi'i adeiladu'n agored."
 
 msgid ""
 "Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
@@ -101,42 +112,44 @@ msgid ""
 msgstr ""
 
 msgid "Built on shared work."
-msgstr ""
+msgstr "Wedi'i adeiladu ar waith a rennir."
 
 msgid "CPU architecture examples"
-msgstr ""
+msgstr "Enghreifftiau o bensaernïaeth CPU"
 
 msgid "CREDITS"
 msgstr "CREDITS"
 
 msgid "Check firmware requirements first"
-msgstr ""
+msgstr "Gwiriwch ofynion y firmware yn gyntaf"
 
 msgid "Check the target architecture."
-msgstr ""
+msgstr "Gwiriwch y pensaernïaeth darged."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
 "device."
 msgstr ""
+"Dewiswch yn ofalus. Gwiriwch eich lawrlwythiad. Dilynwch y dogfennaeth ar "
+"gyfer eich dyfais."
 
 msgid "Choose the hardware you will run UFlinux on."
-msgstr ""
+msgstr "Dewiswch y caledwedd y byddwch yn rhedeg UFlinux arno."
 
 msgid "Choose the right image"
-msgstr ""
+msgstr "Dewiswch y ddelwedd gywir"
 
 msgid "Choose your image"
-msgstr ""
+msgstr "Dewiswch eich delwedd"
 
 msgid "DOWNLOAD UFLINUX"
-msgstr ""
+msgstr "LLAWLWYTHO UFLINUX"
 
 msgid "Dark"
 msgstr ""
 
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
-msgstr ""
+msgstr "Wal ddelwedd Dark Ivy: dail tywyll gyda diferynnau dŵr"
 
 msgid "Different hardware.<br>Same quiet confidence."
 msgstr ""
@@ -147,10 +160,10 @@ msgid ""
 msgstr ""
 
 msgid "Documentation"
-msgstr ""
+msgstr "Dogfennaeth"
 
 msgid "Download"
-msgstr ""
+msgstr "Lawrlwytho"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
@@ -162,15 +175,17 @@ msgid ""
 "Download UFlinux ISO and disk images. Choose by architecture and device, with"
 " checksum links and an image selection wizard."
 msgstr ""
+"Lawrlwythwch UFlinux ISO a delweddau disg. Dewiswch yn ôl adeiladwaith a "
+"dyfais, gyda dolenni checksum a dewisydd delweddau."
 
 msgid "Downloads"
-msgstr ""
+msgstr "Lawrlwythiadau"
 
 msgid "Everything in its place."
 msgstr ""
 
 msgid "Experimental"
-msgstr ""
+msgstr "Arbrofol"
 
 msgid ""
 "Experimental technology preview. Physical hardware and display support are "
@@ -178,13 +193,13 @@ msgid ""
 msgstr ""
 
 msgid "Find my image"
-msgstr ""
+msgstr "Darganfyddwch fy llun"
 
 msgid "Find the right image, or go straight to the complete list."
-msgstr ""
+msgstr "Darganfyddwch y llun cywir, neu ewch yn syth at y rhestr gyflawn."
 
 msgid "Find your image"
-msgstr ""
+msgstr "Darganfyddwch eich llun"
 
 msgid ""
 "Firefox ESR, UFLinux Files and Software, media tools, and system settings. A "
@@ -192,96 +207,108 @@ msgid ""
 msgstr ""
 
 msgid "GET STARTED"
-msgstr ""
+msgstr "DECHREUWCH"
 
 msgid "Generic ISO · compatible firmware required"
-msgstr ""
+msgstr "ISO Cyffredinol · mae firmware cydnaws yn ofynnol"
 
 msgid "Get started"
-msgstr ""
+msgstr "Dechrau"
 
 msgid "Getting started"
-msgstr ""
+msgstr "Dechrau"
 
 msgid "Hard drives and SSDs"
-msgstr ""
+msgstr "Drives caled a SSDau"
 
 msgid "How to check your architecture"
-msgstr ""
+msgstr "Sut i wirio dy bensaernïaeth"
 
 msgid "How would you like to start?"
-msgstr ""
+msgstr "Sut wyt ti eisiau dechrau?"
 
 msgid "IMAGE SELECTOR"
-msgstr ""
+msgstr "DETHOLYDD DELWEDD"
 
 msgid ""
 "ISO installation and board-image first boot follow different procedures. Read"
 " the documentation for partition requirements, login details, account setup "
 "and updates."
 msgstr ""
+"Mae gosod ISO a chychwyn cyntaf delwedd y bwrdd yn dilyn gweithdrefnau "
+"gwahanol. Darllen y dogfennaeth ar gyfer gofynion rhannu, manylion "
+"mewngofnodi, gosod cyfrif ac diwediadau."
 
 msgid "Install and make it yours"
-msgstr ""
+msgstr "Gosod a'i wneud yn dy un di"
 
 msgid "Installed PC, board & VM images"
-msgstr ""
+msgstr "Delweddau PC, bwrdd a VM wedi'u gosod"
 
 msgid "Installed disk · F2FS"
-msgstr ""
+msgstr "Disg wedi'i osod · F2FS"
 
 msgid "Installed disk · XFS"
-msgstr ""
+msgstr "Disg wedi'i osod · XFS"
 
 msgid "Installed virtual disk"
-msgstr ""
+msgstr "Disg rhithwir wedi'i osod"
 
 msgid "I’m not sure"
-msgstr ""
+msgstr "Dw i ddim yn siŵr"
 
 msgid ""
 "Leaf and stem merged into one continuous vector silhouette; original circular"
 " badge retained."
 msgstr ""
+"Mae'r dail a'r coesyn wedi'u cyfuno'n un silwét fector barhaus; cadwyd y "
+"baton crwn gwreiddiol."
 
 msgid "Less noise.<br>More Linux."
-msgstr ""
+msgstr "Llai o sŵn.<br>Mwy o Linux."
 
 msgid "Live / installer ISOs"
-msgstr ""
+msgstr "ISOau byw / gosodwr"
 
 msgid "Live desktop / installer"
-msgstr ""
+msgstr "Desg fyw / gosodwr"
 
 msgid "Made to feel at home."
-msgstr ""
+msgstr "Wedi'i wneud i deimlo fel cartref."
 
 msgid "Main navigation"
-msgstr ""
+msgstr "Llwybr nawigio prifol"
 
 msgid "Match the guest configuration, not the browser"
-msgstr ""
+msgstr "Cyfateb y ffurfweddiad gwesteiwr, nid y porwr"
 
 msgid "Most modern PCs and laptops"
-msgstr ""
+msgstr "Y rhan fwyaf o gyfrifiaduron personol a gliniaduron modern"
 
 msgid "Not sure where to start?"
-msgstr ""
+msgstr "Ddim yn siŵr ble i ddechrau?"
 
 msgid "Older releases"
-msgstr ""
+msgstr "Rhyddiadau hŷn"
 
 msgid ""
 "On Linux, <code>uname -m</code> reports the architecture of the running "
 "kernel. For Arm boards, check the boot firmware and use a board-specific "
 "image when available."
 msgstr ""
+"Ar Linux, <code>uname -m</code> yn adrodd ar bensaernïaeth y craidd sy'n "
+"rhedeg. Ar gyfer byrddau Arm, gwiriwch y firmware cychwyn a defnyddiwch "
+"ddelwedd benodol i'r bwrdd pan fo ar gael."
 
 msgid ""
 "On Linux, run uname -m. On Windows, open Settings → System → About → System "
 "type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
 "enough. If uncertain, check the project hardware guide before downloading."
 msgstr ""
+"Ar Linux, rhedeg uname -m. Ar Windows, agor Gosodiadau → System → Am → Math "
+"o system. Mae angen firmware cydnaws ar fyrddau ARM a RISC-V; nid yw CPU "
+"sy'n cyfateb yn ddigon. Os ydych yn ansicr, gwiriwch ganllaw caledwedd y "
+"prosiect cyn lawrlwytho."
 
 msgid ""
 "Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
@@ -290,16 +317,16 @@ msgid ""
 msgstr ""
 
 msgid "Original source"
-msgstr ""
+msgstr "Ffynhonnell wreiddiol"
 
 msgid "Other hardware / I’m not sure"
-msgstr ""
+msgstr "Caledwedd arall / Nid wyf yn siŵr"
 
 msgid "Overview"
-msgstr ""
+msgstr "Trosolwg"
 
 msgid "PC or laptop"
-msgstr ""
+msgstr "PC neu gliniadur"
 
 msgid ""
 "PCs, virtual machines, and selected single-board computers. Let us help you "
@@ -307,28 +334,28 @@ msgid ""
 msgstr ""
 
 msgid "Prepare your media"
-msgstr ""
+msgstr "Paratowch eich cyfryngau"
 
 msgid "Read documentation"
-msgstr ""
+msgstr "Darllenwch y dogfennaeth"
 
 msgid "Read the setup guide"
-msgstr ""
+msgstr "Darllen y canllaw Gosod Up"
 
 msgid "Ready for the everyday"
 msgstr ""
 
 msgid "Recommended image"
-msgstr ""
+msgstr "Delwedd a argymhellir"
 
 msgid "Release information from GitHub"
-msgstr ""
+msgstr "Gwybodaeth rhyddhau o GitHub"
 
 msgid "Release notes"
-msgstr ""
+msgstr "Nodiadau rhyddhau"
 
 msgid "Report an issue"
-msgstr ""
+msgstr "Adrodd ar fater"
 
 msgid ""
 "Resized and converted to WebP for this site; derivatives retain the same "
@@ -336,83 +363,88 @@ msgid ""
 msgstr ""
 
 msgid "Saved release information"
-msgstr ""
+msgstr "Gwybodaeth rhyddhau a gedwir"
 
 msgid "Select language"
-msgstr ""
+msgstr "Dewis iaith"
 
 msgid "Simple by design."
 msgstr ""
 
 msgid "Single-board computer"
-msgstr ""
+msgstr "Cyfrifiadur un bwrdd"
 
 msgid "Skip to content"
-msgstr ""
+msgstr "Neidiwch i'r cynnwys"
 
 msgid "Small at the core"
 msgstr ""
 
 msgid "Source and attribution"
-msgstr ""
+msgstr "Ffynhonnell ac atribiwt"
 
 msgid "Start again"
-msgstr ""
+msgstr "Dechreuwch eto"
 
 msgid "Store"
-msgstr ""
+msgstr "Storio"
 
 msgid "THE DESKTOP, RECONSIDERED"
 msgstr ""
 
 msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
+msgstr "Diolch i'r bobl y tu ôl i'r prosiect a'i gelfwaith."
 
 msgid "This image matches your selected device and architecture."
 msgstr ""
+"Mae'r ddelwedd hon yn cyfateb i'ch dyfais a'ch pensaernïaeth a ddewiswyd."
 
 msgid "UFlinux contributors"
-msgstr ""
+msgstr "UFlinux cyfranwyr"
 
 msgid "USB drives and SD cards"
-msgstr ""
+msgstr "Gyriannau USB a chardiau SD"
 
 msgid "Unavailable in this release"
-msgstr ""
+msgstr "Heb ei gael yn y rhyddhawiad hwn"
 
 msgid ""
 "Use a live ISO for a compatible computer or an installer VM. Use the "
 "dedicated installed disk image for a listed board or a UEFI VM."
 msgstr ""
+"Defnyddiwch ISO byw ar gyfer cyfrifiadur cydnaws neu VM osodwr. Defnyddiwch "
+"y ddelwedd disg gosodedig benodol ar gyfer bwrdd a restrir neu VM UEFI."
 
 msgid "Verification & installation guide"
-msgstr ""
+msgstr "Canllaw dilysu a gosod"
 
 msgid "Verify before writing"
-msgstr ""
+msgstr "Dilyswch cyn ysgrifennu"
 
 msgid ""
 "Verify your UFlinux download and follow the installation instructions for "
 "your device and release."
 msgstr ""
+"Dilyswch eich lawrlwythiad UFlinux ac dilynwch y cyfarwyddiadau gosod ar "
+"gyfer eich dyfais a'ch rhyddhawiad."
 
 msgid "Virtual machine"
-msgstr ""
+msgstr "Peiriant rhithwir"
 
 msgid "Where will you run it?"
-msgstr ""
+msgstr "Ble fyddwch chi'n ei redeg?"
 
 msgid "Which board do you have?"
-msgstr ""
+msgstr "Pa fwrdd sydd gennych chi?"
 
 msgid "Which guest architecture?"
-msgstr ""
+msgstr "Pa bensaernïaeth westeiwr?"
 
 msgid "Which processor does it use?"
-msgstr ""
+msgstr "Pa brosesydd y mae'n ei ddefnyddio?"
 
 msgid "YOUR MATCH"
-msgstr ""
+msgstr "EICH GEM"
 
 msgid "YOUR NEXT BOOT"
 msgstr ""
@@ -421,10 +453,690 @@ msgid "Your choice"
 msgstr ""
 
 msgid "Your hardware. Your Linux."
-msgstr ""
+msgstr "Eich caledwedd. Eich Linux."
 
 msgid "Your system"
 msgstr ""
 
 msgid "← Back"
+msgstr "← I ôl"
+
+
+msgid "1 language"
+msgstr "1 iaith"
+
+msgid "Back to the page"
+msgstr "Yn ôl i'r dudalen"
+
+msgid "Browse and find files"
+msgstr "Pori a dod o hyd i ffeiliau"
+
+msgid "Current language"
+msgstr "Iaith gyfredol"
+
+msgid "Explore UFLinux Files"
+msgstr "Archwiliwch UFLinux Ffeiliau"
+
+msgid "Explore UFLinux Software"
+msgstr "Archwiliwch UFLinux Meddalwedd"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "Archwiliwch UFLinux Porwr Gwe"
+
+msgid "Explore UFLinux features"
+msgstr "Archwiliwch UFLinux nodweddion"
+
+msgid "Find and install an app"
+msgstr "Chwilio am ap a'i osod"
+
+msgid "No languages found."
+msgstr "Ni chanfuwyd unrhyw ieithoedd."
+
+msgid "Remote Desktop"
+msgstr "Desg O bell"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "Ffurfweddiad Desg O bell yn UFLinux Gosodiadau"
+
+msgid "Search languages"
+msgstr "Ieithoedd chwilio"
+
+msgid "Start menu and taskbar"
+msgstr "Menu Dechrau a bar tasgau"
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "Y dewisydd tiliannu Pila gyda safle ffenestr wedi'i amlygu"
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "Y menu Dechrau a'r bar tasgau ar y UFLinux ddesg"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "Sgrin groesawu'r gosodwr graffig UFLinux"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "Y bar dasg UFLinux gyda'r ddewislen Rhwydwaith ar agor"
+
+msgid "UFLinux Files"
+msgstr "UFLinux Ffeiliau"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr "UFLinux Haen dros Dal Sgrin gyda rheolyddion sgrin, ffenestr ac ardal"
+
+msgid "UFLinux Software"
+msgstr "UFLinux Meddalwedd"
+
+msgid "UFLinux Software showing the Discover page and application categories"
 msgstr ""
+"UFLinux Meddalwedd sy'n dangos y dudalen Darganfod a chategorïau cymwysiadau"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr ""
+"UFLinux Meddalwedd sy'n dangos dau ddiweddariad cymhwysiad enghreifftiol"
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr "UFLinux Gwybodaeth System sy'n dangos trosolwg y caledwedd"
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux Porwr Gwe"
+
+msgid "{count} languages"
+msgstr "{count} ieithoedd"
+
+msgid "Read the Files guide"
+msgstr "Darllen y canllaw Ffeiliau"
+
+msgid "Read the Remote Desktop guide"
+msgstr "Darllen y canllaw Desg O Bell"
+
+msgid "Read the Software centre guide"
+msgstr "Darllen y canllaw Canolfan Feddalwedd"
+
+msgid "Read the browser guide"
+msgstr "Darllen y canllaw Porwr"
+
+msgid "Read the desktop guide"
+msgstr "Darllen y canllaw Desg"
+
+msgid "Read the installation guide"
+msgstr "Darllen y canllaw Gosod"
+
+msgid "Read the screen capture guide"
+msgstr "Darllen y canllaw Dal Sgrin"
+
+msgid "Ready for browsing and email"
+msgstr "Paratowyd ar gyfer pori ac e-bost"
+
+msgid "Record a walkthrough"
+msgstr "Recordio taith gam wrth gam"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or"
+" pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr ""
+"Recordio'r arddangosfa neu ardal ddethol, yna defnyddio amserydd y bar "
+"tasgau i atal neu oedi. Mae Gosodiadau'n dangos a yw cefndir recordio ar "
+"gael ac yn caniatáu ichi ddewis sain a chyfansoddiad."
+
+msgid "A desktop for everyday work"
+msgstr "Desg ar gyfer gwaith bob dydd"
+
+msgid "All features"
+msgstr "Holl nodweddion"
+
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC, ac APK"
+
+msgid "Apps and software"
+msgstr "Apliau a meddalwedd"
+
+msgid "Choose a source on the app page"
+msgstr "Dewiswch ffynhonnell ar dudalen yr ap"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"Dewiswch ddelwedd ar gyfer PC, peiriant rhithwir, neu un o'r byrddau a "
+"restrir."
+
+msgid "Choose screenshot options"
+msgstr "Dewiswch opsiynau sgrinlun"
+
+msgid "Choose who can connect"
+msgstr "Dewiswch pwy all gysylltu"
+
+msgid "Choose your hardware to see available images."
+msgstr "Dewiswch eich caledwedd i weld delweddau sydd ar gael."
+
+msgid "Compare device images"
+msgstr "Cymharwch ddelweddau dyfeisiau"
+
+msgid "Connect drives and shares"
+msgstr "Cysylltwch gyriannau a rhannau"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Cysylltwch â rhannau SMB, NFS, SFTP, WebDAV, neu FTP ac ailgysylltwch o'r "
+"Olygfa Rhwydwaith. Mae cyriannau USB yn ymddangos yn y bar ochr gyda "
+"rheolyddion dadfachu a thaflu allan."
+
+msgid "Get to know your computer"
+msgstr "Dysga am dy gyfrifiadur"
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"Yn Gosodiadau, dewis pa ddefnyddwyr neu grwpiau all fewngofnodi. Gosod "
+"terfynau sesiwn, troi cleient y porwr ymlaen neu i ffwrdd, a dewis codectau "
+"ar gyfer dy osodiad."
+
+msgid ""
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
+msgstr ""
+"Porwch gyda sylfaen Firefox ESR, uBlock Origin, a gosodiadau preifatrwydd "
+"wedi'u ffurfweddu o'r dechrau."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Porwch gyda thabiau, paneli rhannedig, neu golofnau Miller. Agorwch yriannau"
+" lleol a chysylltwch â rhannu rhwydwaith o Ffeiliau."
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Dal sgrin, ffenestr, neu ranbarth o'r desg gwaith ac recordio fideo ar "
+"gyfarpar sydd â chodwr a gefnogir."
+
+msgid "Change settings from the taskbar"
+msgstr "Newidiwch osodiadau o'r bar tasgau"
+
+msgid "Check recording requirements"
+msgstr "Gwiriwch ofynion recordio"
+
+msgid "Check versions and download sizes"
+msgstr "Gwiriwch fersiynau a meintiau lawrlwytho"
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Dewiswch Sgrin, Ffenestr, neu Ardal yn yr haen oruwch. Gosodwch oedi os oes "
+"angen i chi agor menu yn gyntaf. Gall y offeryn arbed i ffolder a chopïo'r "
+"sgrinlun i'r clipbord."
+
+msgid "PCs, virtual machines, and boards"
+msgstr "PCau, peiriannau rhithwir, a byrddau"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without"
+" losing sight of its parent."
+msgstr ""
+"Pâr dwy daflen â F3 i drefnu ffotograffau, symud lawrlwythiadau, neu gopïo "
+"ffeiliau i gyriant mewn un ffenestr. Defnyddiwch golofnau Miller i ddilyn "
+"hierarchaeth ffolder heb golli golwg ar ei rieni."
+
+msgid "Pick a prebuilt image"
+msgstr "Dewiswch ddelwedd a adeiladwyd ymlaen llaw"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "Mae Pila yn rhagolwg o safle'r ffenestr cyn i chi ei gollwng."
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Gweler rhagolwg o ffeil a ddewiswyd gyda Space, nodwch ffolderi rydych yn eu"
+" mynychu'n aml fel nodau llyfr, a sêr ffeiliau unigol. Porwch archifau ZIP, "
+"TAR, a 7z fel ffolderi ac echdynnwch nhw o Ffeiliau."
+
+msgid "Preview and organize files"
+msgstr "Gweler rhagolwg o ffeiliau a'u trefnu"
+
+msgid "Preview files and work inside archives"
+msgstr "Gweler rhagolwg o ffeiliau a gweithio y tu mewn i archifau"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Mae Print Screen yn agor yr haen dal."
+
+msgid "Read about memory compression"
+msgstr "Darllenwch am gywasgu cof"
+
+msgid "Read about updates and packages"
+msgstr "Darllenwch am ddiweddariadau a phecynnau"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"Mae systemau wedi'u gosod yn defnyddio swap cywasgedig yn seiliedig ar RAM "
+"sydd ar gael. Mae peiriannau a gefnogir yn cynnig proffiliau pŵer ar gyfer "
+"gweithrediad tawelach, defnydd cytbwys, neu berfformiad."
+
+msgid "Keep source and destination side by side"
+msgstr "Cadw'r ffynhonnell a'r gyrchfan ochr yn ochr"
+
+msgid "Keep two windows in view"
+msgstr "Cadw dwy ffenestr mewn golwg"
+
+msgid "Learn about browser extensions"
+msgstr "Dysgu am estyniadau porwr"
+
+msgid "Connect to a session"
+msgstr "Cysylltu â sesiwn"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Cysylltu â'ch UFLinux peiriant o gleient RDP neu porwr. Mae pob defnyddiwr "
+"sydd wedi mewngofnodi yn cael sesiwn desg breifat."
+
+msgid ""
+"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
+msgstr ""
+"Darganfyddwch UFlinux, desg Alpine Linux feintiol. Lawrlwythwch ddelweddau "
+"ar gyfer PCau, peiriannau rhithwir a bwrddau dethol."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"Darganfyddwch yn UFLinux Meddalwedd. Mae argaeledd y catalog yn dibynnu ar "
+"eich ffynonellau ac adeiladwaith."
+
+msgid ""
+"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
+msgstr ""
+"Lawrlwythwch SHA256SUMS ar gyfer ISOau, neu'r .sha256 sidecar ar gyfer "
+"delweddau disg, o'r un rhyddhawiad. Gwiriwch yr entry ar gyfer eich "
+"lawrlwythiad a dilyswch ei dystiolaeth arteffact GitHub."
+
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
+msgstr ""
+"Delwedd arbrofol. Cynlluniwch ddefnyddio consol gyfresol ar SpacemiT K1."
+
+msgid ""
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
+msgstr ""
+"Delwedd arbrofol. Mae cadwyn gychwyn Dragon Q6A bresennol yn dal angen "
+"dilysu corfforol."
+
+msgid "Explore features"
+msgstr "Archwiliwch nodweddion"
+
+msgid "Features"
+msgstr "Nodweddion"
+
+msgid "Files puts folders, drives, and search within reach."
+msgstr "Mae Ffeiliau yn rhoi ffolderi, gyriannau a chwilio o fewn cyrraedd."
+
+msgid "Find and preview open apps"
+msgstr "Darganfyddwch a rhagolwg apiau agored"
+
+msgid ""
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
+msgstr ""
+"Darganfyddwch apiau a ffeiliau o'r bar tasgau, trefnwch ffenestri ochr yn "
+"ochr, a chyrchwch Wi-Fi neu sain heb adael eich gwaith."
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr ""
+"Darganfyddwch apiau, rheolwch ffenestri, a newidiwch osodiadau bob dydd o "
+"far tasgau cyfarwydd ar ddesg Pila Wayland."
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr ""
+"Darganfyddwch apiau, dewiswch APK neu Flatpak ffynhonnell lle bo ar gael, a "
+"gwelwch beth fydd yn newid cyn i chi ddiweddaru."
+
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
+msgstr ""
+"Darganfyddwch fanylion prosesydd, graffeg a storio yn Wybodaeth System. "
+"Defnyddiwch Ganolfan Genhadaeth i weld pa apiau sy'n defnyddio CPU neu gof "
+"mewn amser real."
+
+msgid "Architecture and boot coverage"
+msgstr "Pensaernïaeth a gorchudd cychwyn"
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Cychwynwch ISO cydnaws i brofi'r desg gwaith cyn dewis disg. Mae'r gosodwr "
+"yn caniatáu ichi osod yr iaith, y bysellfwrdd, y cyfrif, a grwpiau "
+"meddalwedd dewisol cyn adolygu'r newidiadau."
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Porwch drwy'r rhestrau wedi'u cache pan fo ffynhonnell all-lein"
+
+msgid "Browse published packages"
+msgstr "Porwch drwy becynnau a gyhoeddwyd"
+
+msgid "Browse the web Store"
+msgstr "Porwch y Siop We"
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"Agorwch Rhwydwaith, Bluetooth, Sain, neu Bŵer o'r panel. Trefnwch fonitorau "
+"a addaswch eu graddfa yn y Gosodiadau. Mae Ymddangosiad yn rheoli'r "
+"arddulliau tywyll a golau ac yn caniatáu i chi ddewis cefndir."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Agorwch Wybodaeth System i archwilio'r prosesydd, y graffeg, y storfa a'r "
+"system weithredu. Mae Mission Center yn dangos defnydd adnoddau byw a "
+"phrosesau sy'n rhedeg."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context"
+" menu."
+msgstr ""
+"Agorwch ffolder mewn tab arall, y panel arall, neu derfynell o'i fwydlen "
+"gyd-destun."
+
+msgid "Open a shared folder from Files"
+msgstr "Agorwch ffolder a rennir o Ffeiliau"
+
+msgid "Organize files in one window"
+msgstr "Trefnu ffeiliau mewn un ffenestr"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop"
+" apps."
+msgstr ""
+"Trefnu ffeiliau, gosod ac uwchraddio meddalwedd, ac archwilio'r apiau desg "
+"UFLinux."
+
+msgid "Manage memory and power"
+msgstr "Rheoli cof a phŵer"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr ""
+"Rheoli fersiynau presennol a chyfredol rhaglenni ynghyd â maintiau "
+"lawrlwytho."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"Rheoli meddalwedd wedi'i osod ar raglenni ac diwediadau sydd ar gael. "
+"Adolygu fersiynau a meintiau, diweddaru'n unigol neu gyda'i gilydd, a dilyn "
+"cynnydd mewn Tasgau."
+
+msgid "Manage updates"
+msgstr "Rheoli diwediadau"
+
+msgid "Match video formats to your hardware"
+msgstr "Cyfateb fformatau fideo i'ch caledwedd"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager"
+" with split views, previews, and archive tools."
+msgstr ""
+"Symud rhwng ffolderi lleol, gyriannau USB, a rhannau rhwydwaith mewn "
+"rheolydd ffeiliau sydd â golygfeydd wedi'u rhannu, rhagolwg, a chyfryngau "
+"archifio."
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"Gall cynigion ar gyfer yr un ap ymddangos gyda'i gilydd ar un tudalen. "
+"Gweler y storfa neu Flatpak o bell, dewiswch y cynnig rydych chi ei eisiau, "
+"a chadww ffynhonnell a ffefrir ar gyfer yr ap hwnnw."
+
+msgid "Window tiling and displays"
+msgstr "Tileio ffenestri a dangosfyrddau"
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"Mae uBlock Origin wedi'i gynnwys. Mae Modd HTTPS yn ceisio cysylltiad diogel"
+" yn gyntaf ac yn gofyn i chi cyn agor gwefan sy'n cefnogi HTTP yn unig."
+
+msgid "See what the machine is doing"
+msgstr "Gweler beth mae'r peiriant yn ei wneud"
+
+msgid "See where an app comes from"
+msgstr "Gweler o ble mae ap yn dod"
+
+msgid "Select the server type before entering the address."
+msgstr "Dewiswch y math o weinydd cyn nodi'r cyfeiriad."
+
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
+" gaps between windows."
+msgstr ""
+"Ffocyswch ffenestr ar drefn drwy ei llusgo i frig y sgrin neu wasgu Super+Z."
+" Dewiswch ragosodiad neu ddylunio eich trefn eich hun, yna addaswch y "
+"bylchau rhwng ffenestri."
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"Mae'r feddalwedd yn cadw'r catalog diwethaf a lawrlwythodd o bob "
+"ffynhonnell. Os na all storfa adnewyddu, gallwch o hyd bori ei rhestrau "
+"wedi'u cacheio a gweld statws adnewyddu."
+
+msgid "Start a private session"
+msgstr "Dechreuwch sesiwn breifat"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Menu Dechrau ac apiau wedi'u pinio ar y bar tasgau."
+
+msgid "Start with fewer distractions"
+msgstr "Dechreuwch gyda llai o ymyrraeth"
+
+msgid "Release downloads"
+msgstr "Rhyddhau lawrlwythiadau"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr ""
+"Mae Remote Desktop wedi'i ddiffodd ar osodiad newydd ac fe'i gellir ei "
+"alluogi yn y Gosodiadau."
+
+msgid "Review the configuration"
+msgstr "Adolygu'r ffurfweddiad"
+
+msgid "Screenshots and screen recording"
+msgstr "Sgrinluniau a recordio sgrin"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"Chwiliwch o Dechrau, piniwch y cymwysiadau rydych chi'n eu defnyddio fwyaf, "
+"a rhowch eich llaw dros botwm bar tasgau i weld rhagolwg o'i ffenestri. "
+"Mae'r cloc yn agor calendr a chanolfan hysbysiadau."
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"Gweler sut mae UFLinux yn adeiladu ar Alpine Linux, yn rheoli meddalwedd, ac"
+" yn addasu gosodiadau cof a pŵer i'ch peiriant."
+
+msgid "See supported devices"
+msgstr "Gweler dyfeisiau a gefnogir"
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"Gweler y UFLinux desg, cymwysiadau, dal sgrin, Remote Desktop, opsiynau "
+"caledwedd, a sylfaen Alpine Linux."
+
+msgid "See the desktop"
+msgstr "Gweler y ddesg"
+
+msgid "System Information guide"
+msgstr "Canllaw Gwybodaeth System"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "Mae Gwybodaeth System yn dangos trosolwg o'r peiriant presennol."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "Tynnwch sgrinlun heb adael y desg waith"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "Y deialog Cysylltu â Gweinydd gyda meysydd cyfeiriad a mewngofnodi"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr ""
+"Y menu cyd-destun Ffeiliau gydag weithredoedd ar gyfer ffolder a ddewiswyd"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr ""
+"Mae'r menu Rhwydwaith yn dangos rheolyddion cysylltu a llwybr byr i "
+"Gosodiadau."
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use"
+" a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"Mae'r gwasanaeth Desg Waith O Bell yn cychwyn sesiwn Pila ar wahân ar gyfer "
+"pob defnyddiwr. Defnyddiwch gleient RDP gwreiddiol neu'r cleient porwr "
+"dewisol i'w agor o ddyfais arall."
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "Y UFLinux Porwr Gwe yn ei ymddangosiad tywyll diofyn"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr ""
+"Mae'r UFLinux Porwr Gwe yn defnyddio bar offer cryno a thabiau llorweddol."
+
+msgid "The UFLinux desktop"
+msgstr "Y UFLinux desg waith"
+
+msgid ""
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine"
+" can decode in hardware."
+msgstr ""
+"Mae'r hidlydd codec yn cyfyngu ar y fformatau fideo a hysbysebir i wefannau "
+"yn seiliedig ar ddadgodio caledwedd sydd ar gael. Gall gwefannau a gefnogir "
+"ddewis fformat y gall y peiriant ei ddadgodio mewn caledwedd."
+
+msgid ""
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux Mae'r Porwr Gwe yn paru Firefox ESR â uBlock Origin a Modd HTTPS-"
+"Only. Mae Hylki yn trin e-bost, tra bod Golygydd Testun, Papers, a Loupe yn "
+"ymdrin â testun, PDFau, ac delweddau."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
+" project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux yn defnyddio Alpine Linux, gwasanaethau OpenRC, ac APK ar gyfer y "
+"system sylfaenol. Mae'r prosiect yn cyhoeddi pecynnau system a chymhwysiad "
+"wedi'u llofnodi, gydag diweddariadau graffig ar gael trwy UFLinux "
+"Meddalwedd."
+
+msgid "Use quick settings"
+msgstr "Defnyddiwch osodiadau cyflym"
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device"
+" images have separate validation coverage."
+msgstr ""
+"Mae'r matrics adeiladu presennol yn gwirio x86_64 ISOs yn BIOS a UEFI ac yn "
+"defnyddio profion cychwyn a gosod sy'n benodol i'r pensaernïaeth ar gyfer y "
+"ISOs eraill. Mae gan ddelweddau dyfeisiau gwmpas dilysu ar wahân."
+
+msgid ""
+"The graphical installer guides you through setup from the live session."
+msgstr "Mae'r gosodwr graffigol yn eich tywys drwy'r gosodiad o'r sesiwn fyw."
+
+msgid "The system underneath"
+msgstr "Y system oddi tano"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr ""
+"Mae'r papur wal hefyd yn ymddangos mewn sgrinluniau o'r UFLinux desg waith. "
+"Mae deilliadau papur wal yn cadw'r un trwydded."
+
+msgid "This release has no image for your selection."
+msgstr "Nid oes gan y rhyddhawiad hwn ddelwedd ar gyfer eich dewis."
+
+msgid "Try UFLinux"
+msgstr "Rhowch gynnig ar UFLinux"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr ""
+"Rhowch gynnig ar ddesg waith fyw, gosodwch ar PC, neu ddechreuwch gyda "
+"delwedd ragadeiledig ar gyfer peiriant rhithwir neu fwrdd a restrir."
+
+msgid "Try the live desktop on a PC"
+msgstr "Rhowch gynnig ar y desg waith fyw ar PC"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr ""
+"UFLinux Ffeiliau gyda'r ffolder Cartref, y bar ochr, a'r rheolyddion golwg"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into"
+" one catalog. Select an available source on an app page and check for "
+"updates under Manage."
+msgstr ""
+"UFLinux Mae meddalwedd yn dod â chronfeydd data APK wedi'u ffurfweddu a "
+"Flatpak pellgyfrwng i un catalog. Dewiswch ffynhonnell ar gael ar dudalen ap"
+" ac archwiliwch am ddiweddariadau o dan Reoli."
+
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
+"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"Chwiliwch am ddelweddau rhag-wneud ar gyfer PCau, peiriannau rhithwir UEFI, "
+"a Raspberry Pi 3–5 yn y lawrlwythiadau rhyddhau. Mae delweddau byrddau "
+"Dragon Q6A-class a SpacemiT K1 yn arbrofol. Gwiriwch y canllaw dyfais a'r "
+"asedau sydd ar gael ar gyfer eich rhyddhau."

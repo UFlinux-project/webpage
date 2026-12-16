@@ -127,7 +127,7 @@ msgid ""
 msgstr "신중하게 선택하세요. 다운로드를 확인하세요. 장치별 문서를 따르세요."
 
 msgid "Choose the hardware you will run UFlinux on."
-msgstr ""
+msgstr "UFlinux을 실행할 하드웨어를 선택하십시오."
 
 msgid "Choose the right image"
 msgstr "올바른 이미지를 선택하세요"
@@ -1025,3 +1025,38 @@ msgid ""
 "The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
 "derivatives retain the same license."
 msgstr "배경 화면은 UFLinux 데스크톱 스크린샷에도 나타납니다. 배경 화면 파생물은 동일한 라이선스를 유지합니다."
+
+
+msgid "Try UFLinux"
+msgstr "UFLinux 시도"
+
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin이 포함되어 있습니다. HTTPS-Only 모드는 먼저 안전한 연결을 시도하며, HTTP만 지원하는 사이트를 열기"
+" 전에 사용자에게 확인을 요청합니다."
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"UFLinux이 Alpine Linux를 기반으로 어떻게 구축되고, 소프트웨어를 관리하며, 메모리 및 전력 설정을 사용 중인 머신에 맞게"
+" 어떻게 조정하는지 살펴보세요."
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device"
+" images have separate validation coverage."
+msgstr ""
+"현재 빌드 매트릭스는 BIOS 및 UEFI에서 x86_64 ISO를 확인하며, 나머지 ISO에 대해서는 아키텍처별 부팅 및 설치 테스트를"
+" 사용합니다. 디바이스 이미지는 별도의 검증 커버리지를 가집니다."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
+" project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux은 기본 시스템에 Alpine Linux, OpenRC 서비스 및 APK를 사용합니다. 이 프로젝트는 서명된 시스템 및 "
+"애플리케이션 패키지를 공개하며, 그래픽 업데이트는 UFLinux Software를 통해 이용할 수 있습니다."
