@@ -222,7 +222,8 @@ def build_language(lang):
     page('/',t('A minimal Alpine Linux desktop'),t('Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, virtual machines and selected boards.'),home)
     content_language = lang if lang in FEATURE_LOCALES else 'en'
     build_showcase(
-        lambda en: localized(content_language, en), a, feature_page, pre,
+        lambda en: localized(content_language, en),
+        lambda en: translation(content_language, en), a, feature_page, pre,
         docs, lang, LOCALES[content_language],
     )
     def asset_card(item):

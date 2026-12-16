@@ -68,6 +68,8 @@ Open Graph metadata is rendered into every HTML document, including per-page tit
 
 The showcase uses 10-bit SDR AVIF screenshots in `assets/screenshots/`, with native-width and 640-pixel variants. The build reads the intrinsic dimensions from `dimensions.json`. Use `encode_avif` in `scripts/prepare-assets.py` to prepare an sRGB capture, and `social_image` for its share preview. Keep the corresponding docs copies in sync when replacing an image. A locale with complete showcase translations gets localized feature pages, sitemap entries, and hreflang links. Feature routes with incomplete showcase translations display the English copy and stay out of the sitemap.
 
+On localized Czech showcase pages, a Czech capture such as `installer-cs-welcome` is used when listed in `dimensions.json`. Supply a matching JPEG preview for a localized lead image. New sections added through `feature_details` use a marked English fallback while their translations are pending, so the existing localized showcase pages remain indexed.
+
 Interface icons use Font Awesome Free 7.3.1 from cdnjs (core, solid and regular styles only), pinned with SRI. Stylesheets load asynchronously; icon space is reserved and text labels remain usable without icon fonts.
 
 Icon layout regression: with Playwright available to Node and `dist/` served locally, run `node tests/icon-layout.cjs`. It delays Font Awesome CSS and fonts separately, then compares icon and surrounding element positions on English/Czech, mobile/desktop, downloads and wizard pages. Set `SITE_URL` or `TEST_CHROMIUM` to override the server or browser. The icon containers reserve both width and height in inline CSS before any CDN resource arrives.

@@ -255,6 +255,17 @@ class SiteTests(unittest.TestCase):
                         self.assertIn(b'nclx\x00\x01\x00\x0d\x00\x01\x00', image)
                         self.assertIn(b'pixi\x00\x00\x00\x00\x03\x0a\x0a\x0a', image)
 
+    def test_setup_showcase_uses_localized_images(self):
+        out = ROOT / 'dist'
+        english = Document((out / 'devices/index.html').read_text())
+        czech = Document((out / 'cs/devices/index.html').read_text())
+        self.assertIn('/assets/screenshots/installer-welcome.avif', english.links)
+        self.assertIn('/assets/screenshots/oobe-welcome.avif', english.links)
+        self.assertIn('/assets/screenshots/installer-cs-welcome.avif', czech.links)
+        self.assertIn('/assets/screenshots/oobe-cs-welcome.avif', czech.links)
+        self.assertTrue(czech.metadata['og:image'].endswith('/installer-cs-welcome-social.jpg'))
+        self.assertEqual(english.alternates, czech.alternates)
+
     def test_sitemap_and_locales(self):
         import xml.etree.ElementTree as ET
         root=ET.parse(ROOT/'dist/sitemap.xml').getroot()

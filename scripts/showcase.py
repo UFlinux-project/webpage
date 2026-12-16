@@ -32,7 +32,15 @@ class Feature(NamedTuple):
     sections: tuple[Section, ...]
 
 
-def screenshot(name, alt, caption, asset, *, priority=False):
+def screenshot_name(name, language):
+    localized_name = name.replace('-', '-cs-', 1)
+    if language == 'cs' and localized_name in SCREENSHOTS:
+        return localized_name
+    return name
+
+
+def screenshot(name, alt, caption, asset, *, priority=False, language='en'):
+    name = screenshot_name(name, language)
     width, height = SCREENSHOTS[name]
     full = asset(f'screenshots/{name}.avif')
     small = asset(f'screenshots/{name}-640.avif')
@@ -198,6 +206,35 @@ def showcase_labels(t):
     )
 
 
+def feature_details(t, docs):
+    return {
+        'desktop': Section(
+            t('Use the desktop in your language'),
+            t('Choose your display language, regional formats, and keyboard layout in Settings. Start shows the translated names and descriptions of bundled apps when available.'),
+            t('Set your language and region'), docs + 'desktop/language-and-region/'),
+        'devices': Section(
+            t('Set up a preinstalled computer'),
+            t('UFlinux Setup opens on device images and computers prepared with OEM installation. The owner chooses their language, tests the keyboard, and creates an account. Setup can finish offline.'),
+            t('Read the first-boot guide'), docs + 'first-boot/',
+            Figure('oobe-welcome', t('The UFLinux Setup welcome screen with the display language selector'),
+                   t('Choose a display language on first boot.'))),
+        'system': Section(
+            t('Get system packages and apps from one repository'),
+            t('UFlinux publishes applications, system packages, GPU drivers, and kernels in one signed APKv3 repository. Check the upgrade guide before moving an existing installation to it.'),
+            t('Read the upgrade guide'), docs + 'updating/'),
+        'apps/software': Section(
+            t('Check for updates in the live session'),
+            t('Open Software and choose Refresh to check the sources manually while you are trying UFlinux. Automatic checks resume on an installed system when enabled in Preferences.'),
+            t('Read about software updates'), docs + 'desktop/software/'),
+        'apps/files': Section(
+            t('See more in the file list'),
+            t('Use View and sort to resize icons independently in the grid, list, and columns. Local files can show video frames, PDF first pages, or embedded album art. Press Space for a preview or right-click a local item to create a desktop shortcut.'),
+            t('Read the Files guide'), docs + 'desktop/files/',
+            Figure('files-preview', t('UFLinux Files showing a photo in the preview pane beside its folder'),
+                   t('Select a file and press Space to open the preview.'))),
+    }
+
+
 def showcase_messages():
     messages = set()
 
@@ -210,8 +247,11 @@ def showcase_messages():
     return messages
 
 
-def build_showcase(t, asset, render, prefix, docs, lang, content_locale):
+def build_showcase(t, has_translation, asset, render, prefix, docs, lang, content_locale):
     features = feature_content(t, docs, prefix, lang)
+    english_details = feature_details(lambda message: message, docs)
+    localized_details = feature_details(t, docs)
+    language = content_locale['tag']
     hub_title, hub_description, choose_image, all_features, all_apps = showcase_labels(t)
     hub_url = prefix + '/features/'
 
@@ -223,11 +263,19 @@ def build_showcase(t, asset, render, prefix, docs, lang, content_locale):
         return (
             f'<section class="section showcase-intro"><div><h1>{title}</h1>'
             f'<p class="lead">{description}</p><div class="actions">{button}</div></div>'
-            f'{screenshot(*figure, asset, priority=True)}</section>'
+            f'{screenshot(*figure, asset, priority=True, language=language)}</section>'
         )
 
     def frame(body):
         return f'<div class="showcase" lang="{content_locale["tag"]}" dir="{content_locale["dir"]}">{body}</div>'
+
+    def detail_section(section, attributes=''):
+        layout = ' showcase-detail' if section.figure else ''
+        return (
+            f'<section class="section showcase-section{layout}"{attributes}><div><h2>{section.title}</h2>'
+            f'<p>{section.text}</p>{action(section.href, section.label, "showcase-link")}</div>'
+            f'{screenshot(*section.figure, asset, language=language) if section.figure else ""}</section>'
+        )
 
     cards = ''.join(
         f'<a class="showcase-card" href="{prefix}/{feature.slug}/"><h2>{feature.title}</h2>'
@@ -245,17 +293,19 @@ def build_showcase(t, asset, render, prefix, docs, lang, content_locale):
         parent_url, parent_label = (prefix + '/apps/', all_apps) if feature.slug.startswith('apps/') else (hub_url, all_features)
         buttons += action(parent_url, parent_label, 'button secondary')
         body = lead(feature.title, feature.description, feature.lead, buttons)
-        for section in feature.sections:
-            layout = ' showcase-detail' if section.figure else ''
-            body += (
-                f'<section class="section showcase-section{layout}"><div><h2>{section.title}</h2>'
-                f'<p>{section.text}</p>{action(section.href, section.label, "showcase-link")}</div>'
-                f'{screenshot(*section.figure, asset) if section.figure else ""}</section>'
-            )
+        body += ''.join(detail_section(section) for section in feature.sections)
+        if detail := english_details.get(feature.slug):
+            messages = (detail.title, detail.text, detail.label)
+            if detail.figure:
+                messages += (detail.figure.alt, detail.figure.caption)
+            if language == 'en' or all(has_translation(message) for message in messages):
+                body += detail_section(localized_details[feature.slug])
+            else:
+                body += detail_section(detail, ' lang="en" dir="ltr"')
         body += (
             f'<div class="section showcase-next actions">'
             f'{action(prefix + "/downloads/choose/", choose_image)}'
             f'{action(hub_url, all_features, "button secondary")}</div>'
         )
         render(f'/{feature.slug}/', feature.title, feature.description, frame(body),
-               (f'screenshots/{feature.lead.name}-social.jpg', feature.lead.alt))
+               (f'screenshots/{screenshot_name(feature.lead.name, language)}-social.jpg', feature.lead.alt))
