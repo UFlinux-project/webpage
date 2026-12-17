@@ -1279,3 +1279,73 @@ msgstr ""
 
 msgid "Taskbar Search showing matching apps and a file"
 msgstr "การค้นหาบนแถบงานแสดงผลโปรแกรมที่ตรงกับแฟ้ม"
+
+msgid "Adjust the browser toolbar"
+msgstr "ปรับแต่งแถบเครื่องมือของเบราว์เซอร์"
+
+msgid "Arrange and pin apps"
+msgstr "จัดเรียงและปักหมุดแอป"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "จัดเรียงทางลัดบนเดสก์ท็อปและแถบงานของคุณ"
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"ขั้นตอนการตั้งค่าทั้งสองใช้การควบคุมเครือข่ายจากการตั้งค่า รวมถึง Wi-Fi ซ่อน "
+"ที่อยู่แบบแมนนวล และ WireGuard "
+"การติดตั้งส่วนตัวจะเก็บการเชื่อมต่อที่บันทึกไว้ "
+"ในขณะที่เจ้าของจะกำหนดค่าเครือข่ายในการบูตครั้งแรกหลังการติดตั้ง OEM"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"เลือกแอปพลิเคชันในแถบด้านข้างเพื่อเรียกดูและเปิดแอปที่ติดตั้งไว้ "
+"ลากแอปไปยังเดสก์ท็อปหรือแถบงานเพื่อเก็บไว้ให้เข้าถึงได้ง่าย"
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "เลือกแอปพลิเคชันในแถบด้านข้างเพื่อเรียกดูแอปที่ติดตั้งแล้ว"
+
+msgid "Connect during installation or first boot"
+msgstr "เชื่อมต่อระหว่างการติดตั้งหรือการบูตครั้งแรก"
+
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
+msgstr ""
+"ลากแอปจากรุ่นเริ่มต้นหรือไฟล์เพื่อสร้างทางลัดบนเดสก์ท็อป "
+"หรือวางระหว่างตัวเรียกใช้แถบงานเพื่อปักหมุด "
+"เลือกไอคอนเดสก์ท็อปหลายไอคอนเพื่อเคลื่อนย้ายพร้อมกัน"
+
+msgid "Open installed apps from Files"
+msgstr "เปิดแอปที่ติดตั้งไว้จากไฟล์"
+
+msgid "Select several desktop icons to move them together."
+msgstr "เลือกไอคอนเดสก์ท็อปหลายรายการเพื่อย้ายไปพร้อมกัน"
+
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
+msgstr ""
+"เปลี่ยนจากเดสก์ท็อปเดียวเป็นเดสก์ท็อปแบบไดนามิกในการตั้งค่า → เดสก์ท็อป "
+"เปิดภาพรวมด้วย Super+Tab และลากหน้าต่างระหว่างเดสก์ท็อป Pila "
+"จะเตรียมเดสก์ท็อปว่างหนึ่งเดสก์ท็อปไว้ในโหมดไดนามิก"
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "หน้าแอปพลิเคชันใน UFlinux Files แสดงแอปที่ติดตั้งแล้ว"
+
+msgid ""
+"The default horizontal layout keeps the sidebar button hidden. Enable it from"
+" about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"เลย์เอาต์แนวนอนเริ่มต้นจะซ่อนปุ่มแถบด้านข้าง คุณสามารถเปิดใช้งานได้จาก "
+"about:config โดยใช้ค่า browser.uflinux.showSidebarButton"
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "ไอคอนที่เลือกไว้สามไอคอนบนเดสก์ท็อป UFLinux"

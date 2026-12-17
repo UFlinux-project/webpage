@@ -1287,3 +1287,74 @@ msgstr ""
 
 msgid "Taskbar Search showing matching apps and a file"
 msgstr "ການ​ຄົ້ນຫາ​ໃນ​ແຖບ​ວຽກ​ສະແດງ​ໃຫ້ເຫັນ​ການ​ກົງກັນ​ກັບ​ໂປແກຼມ ແລະ ເອກະສານ"
+
+msgid "Adjust the browser toolbar"
+msgstr "ປັບແຖບເຄື່ອງມືຂອງໂປຣແກຣມເບິ່ງເວັບ"
+
+msgid "Arrange and pin apps"
+msgstr "ຈັດລຽງ ແລະ ເຊື່ອມແອັບ"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "ຈັດລຽງລັດທະນະທຳຢູ່ເທິງເດັສທັບ ແລະ ແຖບໜ້າວຽກຂອງທ່ານ"
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"ທັງສອງຂັ້ນຕອນການຕິດຕັ້ງໃຊ້ການຄວບຄຸມເຄືອຂ່າຍຈາກການຕັ້ງຄ່າ, ລວມທັງ Wi-Fi "
+"ທີ່ຖືກເຊື່ອງ, ການກຳນົດທີ່ຢູ່ແບບມື ແລະ WireGuard. "
+"ການຕິດຕັ້ງແບບສ່ວນຕົວຈະຮັກສາການເຊື່ອມຕໍ່ທີ່ບັນທຶກໄວ້, "
+"ໃນຂະນະທີ່ເຈົ້າຂອງຈະຕັ້ງຄ່າເຄືອຂ່າຍໃນການເປີດເຄື່ອງຄັ້ງທຳອິດຫຼັງຈາກການຕິດຕັ້ງ "
+"OEM."
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"ເລືອກແອັບພລິເຄຊັນໃນແຖບຂ້າງເພື່ອເບິ່ງ ແລະ ເລີ່ມໃຊ້ແອັບທີ່ຕິດຕັ້ງແລ້ວ. "
+"ລາກແອັບໄປໃສ່ເທິງເດັສທັບ ຫຼື ແຖບໜ້າວຽກເພື່ອໃຫ້ມັນຢູ່ໃກ້ຄຽງ."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "ເລືອກແອັບພລິເຄຊັນໃນແຖບຂ້າງເພື່ອເບິ່ງແອັບທີ່ຕິດຕັ້ງແລ້ວ."
+
+msgid "Connect during installation or first boot"
+msgstr "ເຊື່ອມຕໍ່ໃນລະຫວ່າງການຕິດຕັ້ງ ຫຼື ການເປີດເຄື່ອງຄັ້ງທຳອິດ"
+
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
+msgstr ""
+"ລາກແອັບຈາກເມນູເລີ່ມ ຫຼື ແອັບໄຟລ໌ໄປໃສ່ເດັສທັອບເພື່ອສ້າງທາງລັດ. "
+"ຖ້າຕ້ອງການປັກໝຸດແອັບ ໃຫ້ປ່ອຍແອັບລົງລະຫວ່າງຕົວເປີດແອັບໃນແຖບວຽກ. "
+"ເລືອກຫຼາຍໄອຄອນເທິງເດັສທັອບເພື່ອຍ້າຍພ້ອມກັນ."
+
+msgid "Open installed apps from Files"
+msgstr "ເປີດແອັບທີ່ຕິດຕັ້ງແລ້ວຈາກໄຟລ໌"
+
+msgid "Select several desktop icons to move them together."
+msgstr "ເລືອກໄອຄອນໂຕະເຮັດວຽກຫຼາຍໜ່ວຍເພື່ອຍ້າຍພ້ອມກັນ."
+
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
+msgstr ""
+"ປ່ຽນຈາກເດັສທັບດຽວໄປເປັນເດັສທັບແບບໄດນາມິກໃນການຕັ້ງຄ່າ → ເດັສທັບ. "
+"ເປີດພາບລວມດ້ວຍ Super+Tab ແລະ ລາກໜ້າຕ່າງໄປມາລະຫວ່າງເດັສທັບຕ່າງໆ. Pila "
+"ຈະຮັກສາເດັສທັບວ່າງໜຶ່ງໄວ້ໃນໂໝດແບບໄດນາມິກ."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "ໜ້າແອັບພລິເຄຊັນໃນໄຟລ໌ UFlinux ສະແດງແອັບພລິເຂຊັນທີ່ຕິດຕັ້ງແລ້ວ"
+
+msgid ""
+"The default horizontal layout keeps the sidebar button hidden. Enable it from"
+" about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"ການຈັດວາງແນວນອນແບບເລີ່ມຕົ້ນຈະເຊື່ອງປຸ່ມແຖບຂ້າງ. ເປີດໃຊ້ມັນຈາກ about:config "
+"ດ້ວຍຄ່າຕັ້ງຄ່າ browser.uflinux.showSidebarButton."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "ໄອຄອນທີ່ເລືອກໄວ້ 3 ຕົວຢູ່ເທິ່ງເດັສທັບ UFLinux"

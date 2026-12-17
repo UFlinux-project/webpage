@@ -1348,3 +1348,76 @@ msgstr "ဒက်စ်တော့ကို သင့်ဘာသာစကာ�
 
 msgid "Work across virtual desktops"
 msgstr "ပုံတူဒက်စ်တော့များအကြား ပြောင်းလဲအသုံးပြုပါ"
+
+msgid "Adjust the browser toolbar"
+msgstr "ဘရောက်ဇာ တိုဘားကို ချိန်ညှိပါ"
+
+msgid "Arrange and pin apps"
+msgstr "အက်ပ်များကို စီစဉ်ပြီး တွဲချပါ"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "ဒက်စ်တော့နှင့် တာ့စ်ဘားပေါ်ရှိ တိုက်ရိုက်လင့်များကို စီစဉပါ"
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"တပ်ဆင်မှုနှင့် ပထမဆုံး စတင်သတ်မှတ်မှု နှစ်ခုစလုံးတွင် ဆက်တင်များရှိ "
+"ကွန်ရက်ထိန်းချုပ်မှုများကို သုံးနိုင်သည်။ ထိုထိန်းချုပ်မှုများတွင် "
+"ဖျောက်ထားသော Wi-Fi၊ လိပ်စာကို ကိုယ်တိုင်သတ်မှတ်ခြင်းနှင့် WireGuard ပါဝင်သည်။"
+" ကိုယ်ပိုင်တပ်ဆင်မှုတွင် သိမ်းထားသော ချိတ်ဆက်မှုများ ဆက်ရှိနေသည်။ OEM "
+"တပ်ဆင်မှုတွင် ပထမဆုံး စက်စတင်ချိန်၌ ပိုင်ရှင်က ကွန်ရက်ကို သတ်မှတ်သည်။"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"တပ်ဆင်ပြီးသော အက်ပ်များကို ရှာဖွေပြီး ဖွင့်ရန် ဘေးဘားတွင် အက်ပ်များကို "
+"ရွေးချယ်ပါ။ အက်ပ်တစ်ခုကို ဒက်စ်တော့ သို့မဟုတ် တာ့စ်ဘားသို့ ဆွဲသွားပြီး "
+"အမြဲတမ်း ရရှိနိုင်အောင် ထားပါ။"
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "တပ်ဆင်ထားသော အက်ပ်များကို ကြည့်ရန် ဘေးဘောင်ရှိ «အက်ပ်များ» ကို ရွေးပါ။"
+
+msgid "Connect during installation or first boot"
+msgstr "တပ်ဆင်နေစဉ် သို့မဟုတ် ပထမဆုံး စတင်မှုတွင် ဆက်သွယ်ပါ"
+
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
+msgstr ""
+"ဒက်စတော့ဖြတ်လမ်းတစ်ခု ဖန်တီးရန် စတင်မီနူး သို့မဟုတ် ဖိုင်များမှ အက်ပ်ကို "
+"ဆွဲယူပါ။ ပင်တွဲရန် လုပ်ဆောင်စရာတန်းရှိ အက်ပ်ဖွင့်ကိရိယာများကြားတွင် ချထားပါ။ "
+"ဒက်စတော့အိုင်ကွန် အများအပြားကို ရွေးချယ်ပြီး အတူရွှေ့နိုင်သည်။"
+
+msgid "Open installed apps from Files"
+msgstr "ဖိုင်များမှ တပ်ဆင်ပြီးသော အက်ပ်များကို ဖွင့်ပါ"
+
+msgid "Select several desktop icons to move them together."
+msgstr "တစ်ပြိုင်နက် ရွှေ့ရန် ဒက်စ်တော့ အိုင်ကွန်များကို ရွေးချယ်ပါ။"
+
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
+msgstr ""
+"သတ်မှတ်ချက်များ → ဒက်စ်တော့ တွင် ဒက်စ်တော့တစ်ခုတည်းမှ ဒိုင်းနမစ် "
+"ဒက်စ်တော့များသို့ ပြောင်းပါ။ Super+Tab ဖြင့် ခြုံငုံမြင်ကွင်းကို ဖွင့်ပြီး "
+"ဒက်စ်တော့ကြားတွင် ဝင်းဒိုးများကို ဆွဲရွှေ့ပါ။ ဒိုင်းနမစ် မုဒ်တွင် Pila သည် "
+"ဒက်စ်တော့လွတ်တစ်ခုကို အဆင်သင့် ထားရှိသည်။"
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "တပ်ဆင်ထားသော အက်ပ်များကို ပြသသည့် UFLinux ဖိုင်၏ «အက်ပ်များ» စာမျက်နှာ"
+
+msgid ""
+"The default horizontal layout keeps the sidebar button hidden. Enable it from"
+" about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"မူလ အလျားလိုက်အစီအစဉ်တွင် ဘေးဘောင်ခလုတ်ကို ဖျောက်ထားသည်။ ၎င်းကို ပြရန် "
+"about:config တွင် browser.uflinux.showSidebarButton သတ်မှတ်ချက်ကို ဖွင့်ပါ။"
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "UFLinux ဒက်စ်တော့ရှိ ရွေးချယ်ထားသော အိုင်ကွန် သုံးခု"
