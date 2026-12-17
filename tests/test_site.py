@@ -247,6 +247,7 @@ class SiteTests(unittest.TestCase):
                         self.assertEqual(document.alternates[language], document.canonical)
                         self.assertRegex(page, rf'<div class=showcase lang={re.escape(language)}\b')
                     self.assertIn('/assets/screenshots/', document.metadata['og:image'])
+                    self.assertNotIn('-640.avif', page)
                     shots = {link for link in document.links if link.endswith('.avif')}
                     self.assertTrue(shots)
                     for shot in shots:
@@ -264,6 +265,18 @@ class SiteTests(unittest.TestCase):
         self.assertIn('/assets/screenshots/installer-cs-welcome.avif', czech.links)
         self.assertIn('/assets/screenshots/oobe-cs-welcome.avif', czech.links)
         self.assertTrue(czech.metadata['og:image'].endswith('/installer-cs-welcome-social.jpg'))
+        self.assertEqual(english.alternates, czech.alternates)
+
+    def test_desktop_showcase_uses_localized_settings(self):
+        out = ROOT / 'dist'
+        english = Document((out / 'desktop/index.html').read_text())
+        czech = Document((out / 'cs/desktop/index.html').read_text())
+        self.assertIn('/assets/screenshots/settings-desktop.avif', english.links)
+        self.assertIn('/assets/screenshots/settings-cs-desktop.avif', czech.links)
+        for name in ('taskbar-search', 'desktop-overview'):
+            image = f'/assets/screenshots/{name}.avif'
+            self.assertIn(image, english.links)
+            self.assertIn(image, czech.links)
         self.assertEqual(english.alternates, czech.alternates)
 
     def test_sitemap_and_locales(self):

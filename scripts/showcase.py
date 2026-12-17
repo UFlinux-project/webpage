@@ -39,17 +39,14 @@ def screenshot_name(name, language):
     return name
 
 
-def screenshot(name, alt, caption, asset, *, priority=False, language='en'):
+def screenshot(name, alt, caption, asset, *, priority=False, language='en', attributes=''):
     name = screenshot_name(name, language)
     width, height = SCREENSHOTS[name]
     full = asset(f'screenshots/{name}.avif')
-    small = asset(f'screenshots/{name}-640.avif')
-    sizes = '(max-width: 700px) calc(100vw - 48px), (max-width: 1280px) 57vw, 680px'
     loading = 'fetchpriority="high"' if priority else 'loading="lazy" decoding="async"'
     return (
-        f'<figure class="showcase-shot"><a href="{full}" hx-boost="false">'
-        f'<img src="{full}" srcset="{small} 640w, {full} {width}w" sizes="{sizes}"'
-        f' width="{width}" height="{height}" alt="{alt}" {loading}></a>'
+        f'<figure class="showcase-shot"{attributes}><a href="{full}" hx-boost="false">'
+        f'<img src="{full}" width="{width}" height="{height}" alt="{alt}" {loading}></a>'
         f'<figcaption>{caption}</figcaption></figure>'
     )
 
@@ -208,30 +205,50 @@ def showcase_labels(t):
 
 def feature_details(t, docs):
     return {
-        'desktop': Section(
-            t('Use the desktop in your language'),
-            t('Choose your display language, regional formats, and keyboard layout in Settings. Start shows the translated names and descriptions of bundled apps when available.'),
-            t('Set your language and region'), docs + 'desktop/language-and-region/'),
-        'devices': Section(
+        'desktop': (
+            Section(
+                t('Search from the taskbar'),
+                t('Press Super+S or click Search to find apps and files in the same index used by Files. Filter results to apps or files, and use the arrow keys to see details before opening a result.'),
+                t('Use Start and taskbar Search'), docs + 'desktop/start-menu/',
+                Figure('taskbar-search', t('Taskbar Search showing matching apps and a file'),
+                       t('Search lists matching apps above files and shows actions for the selected result.'))),
+            Section(
+                t('Work across virtual desktops'),
+                t('Open Overview with Super+Tab and drag windows between desktops. Pila keeps an empty desktop ready. In Settings → Desktop, you can choose a single desktop, change the taskbar controls, or adjust motion effects.'),
+                t('Configure the desktop'), docs + 'desktop/settings/',
+                Figure('desktop-overview', t('Overview showing Files and Settings on one desktop and an empty desktop beside it'),
+                       t('Overview shows open windows and desktop thumbnails. Drag a window onto a thumbnail to move it.'))),
+            Section(
+                t('Choose your desktop controls'),
+                t('Choose a search box or icon, show or hide Overview, and pick which running apps appear on the taskbar.'),
+                t('Configure the desktop'), docs + 'desktop/settings/',
+                Figure('settings-desktop', t('Desktop settings with taskbar, file search, and virtual desktop controls'),
+                       t('Choose which taskbar controls to display and how virtual desktops are managed.'))),
+            Section(
+                t('Use the desktop in your language'),
+                t('Choose your display language, regional formats, and keyboard layout in Settings. Start shows the translated names and descriptions of bundled apps when available.'),
+                t('Set your language and region'), docs + 'desktop/language-and-region/'),
+        ),
+        'devices': (Section(
             t('Set up a preinstalled computer'),
             t('UFlinux Setup opens on device images and computers prepared with OEM installation. The owner chooses their language, tests the keyboard, and creates an account. Setup can finish offline.'),
             t('Read the first-boot guide'), docs + 'first-boot/',
             Figure('oobe-welcome', t('The UFLinux Setup welcome screen with the display language selector'),
-                   t('Choose a display language on first boot.'))),
-        'system': Section(
+                   t('Choose a display language on first boot.'))),),
+        'system': (Section(
             t('Get system packages and apps from one repository'),
             t('UFlinux publishes applications, system packages, GPU drivers, and kernels in one signed APKv3 repository. Check the upgrade guide before moving an existing installation to it.'),
-            t('Read the upgrade guide'), docs + 'updating/'),
-        'apps/software': Section(
+            t('Read the upgrade guide'), docs + 'updating/'),),
+        'apps/software': (Section(
             t('Check for updates in the live session'),
             t('Open Software and choose Refresh to check the sources manually while you are trying UFlinux. Automatic checks resume on an installed system when enabled in Preferences.'),
-            t('Read about software updates'), docs + 'desktop/software/'),
-        'apps/files': Section(
+            t('Read about software updates'), docs + 'desktop/software/'),),
+        'apps/files': (Section(
             t('See more in the file list'),
             t('Use View and sort to resize icons independently in the grid, list, and columns. Local files can show video frames, PDF first pages, or embedded album art. Press Space for a preview or right-click a local item to create a desktop shortcut.'),
             t('Read the Files guide'), docs + 'desktop/files/',
             Figure('files-preview', t('UFLinux Files showing a photo in the preview pane beside its folder'),
-                   t('Select a file and press Space to open the preview.'))),
+                   t('Select a file and press Space to open the preview.'))),),
     }
 
 
@@ -269,12 +286,12 @@ def build_showcase(t, has_translation, asset, render, prefix, docs, lang, conten
     def frame(body):
         return f'<div class="showcase" lang="{content_locale["tag"]}" dir="{content_locale["dir"]}">{body}</div>'
 
-    def detail_section(section, attributes=''):
+    def detail_section(section, attributes='', figure_attributes=''):
         layout = ' showcase-detail' if section.figure else ''
         return (
             f'<section class="section showcase-section{layout}"{attributes}><div><h2>{section.title}</h2>'
             f'<p>{section.text}</p>{action(section.href, section.label, "showcase-link")}</div>'
-            f'{screenshot(*section.figure, asset, language=language) if section.figure else ""}</section>'
+            f'{screenshot(*section.figure, asset, language=language, attributes=figure_attributes) if section.figure else ""}</section>'
         )
 
     cards = ''.join(
@@ -294,12 +311,16 @@ def build_showcase(t, has_translation, asset, render, prefix, docs, lang, conten
         buttons += action(parent_url, parent_label, 'button secondary')
         body = lead(feature.title, feature.description, feature.lead, buttons)
         body += ''.join(detail_section(section) for section in feature.sections)
-        if detail := english_details.get(feature.slug):
+        for detail, localized in zip(english_details.get(feature.slug, ()),
+                                     localized_details.get(feature.slug, ())):
             messages = (detail.title, detail.text, detail.label)
-            if detail.figure:
-                messages += (detail.figure.alt, detail.figure.caption)
             if language == 'en' or all(has_translation(message) for message in messages):
-                body += detail_section(localized_details[feature.slug])
+                if detail.figure and language != 'en' and not all(
+                    has_translation(message) for message in (detail.figure.alt, detail.figure.caption)
+                ):
+                    body += detail_section(localized._replace(figure=detail.figure), figure_attributes=' lang="en" dir="ltr"')
+                else:
+                    body += detail_section(localized)
             else:
                 body += detail_section(detail, ' lang="en" dir="ltr"')
         body += (
