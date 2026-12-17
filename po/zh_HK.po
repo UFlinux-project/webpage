@@ -595,3 +595,65 @@ msgstr "搜尋功能會將符合的應用程式列於檔案上方，並顯示所
 
 msgid "Taskbar Search showing matching apps and a file"
 msgstr "工作列搜尋顯示符合的應用程式與檔案"
+
+msgid "Adjust the browser toolbar"
+msgstr "調整瀏覽器工具列"
+
+msgid "Arrange and pin apps"
+msgstr "排列並固定應用程式"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "排列桌面與工作列上的捷徑"
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"兩種設定流程皆使用「設定」中的「網路」控制項，包括隱藏的 Wi-Fi、手動位址設定與 WireGuard。個人安裝會保留已儲存的連線，而擁有者則會在 "
+"OEM 安裝後的首次開機時設定網路。"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr "在側邊欄中選擇「應用程式」以瀏覽並啟動已安裝的應用程式。將應用程式拖曳至桌面或工作列，即可隨時取用。"
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "在側邊欄中選擇「應用程式」以瀏覽已安裝的應用程式。"
+
+msgid "Connect during installation or first boot"
+msgstr "在安裝期間或首次開機時連線"
+
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
+msgstr "從「開始」或「檔案」拖曳應用程式以建立桌面捷徑，或將其放置於工作列啟動器之間以固定。選取多個桌面圖示可一併移動。"
+
+msgid "Open installed apps from Files"
+msgstr "從「檔案」開啟已安裝的應用程式"
+
+msgid "Select several desktop icons to move them together."
+msgstr "選取多個桌面圖示以一併移動。"
+
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
+msgstr ""
+"在「設定」→「桌面」中從單一桌面切換為動態桌面。使用 Super+Tab 開啟「概覽」，並拖曳視窗至不同桌面。在動態模式下，Pila "
+"會保留一個空的桌面待命。"
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "UFLinux 檔案中的「應用程式」頁面，顯示已安裝的應用程式"
+
+msgid ""
+"The default horizontal layout keeps the sidebar button hidden. Enable it from"
+" about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"預設的水平版面配置會隱藏側邊欄按鈕。您可以在 about:config 中啟用 browser.uflinux.showSidebarButton "
+"偏好設定來顯示它。"
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "UFLinux 桌面上的三個已選取圖示"

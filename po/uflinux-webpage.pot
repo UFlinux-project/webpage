@@ -31,6 +31,9 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr ""
 
+msgid "Adjust the browser toolbar"
+msgstr ""
+
 msgid "All features"
 msgstr ""
 
@@ -52,6 +55,12 @@ msgstr ""
 msgid "Architecture help"
 msgstr ""
 
+msgid "Arrange and pin apps"
+msgstr ""
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr ""
+
 msgid "Artwork & licenses"
 msgstr ""
 
@@ -71,6 +80,9 @@ msgid "Board images contain device-specific boot files. Generic ISOs require com
 msgstr ""
 
 msgid "Boot a compatible ISO to try the desktop before choosing a disk. The installer lets you set the language, keyboard, account, and optional software groups before reviewing the changes."
+msgstr ""
+
+msgid "Both setup flows use the Network controls from Settings, including hidden Wi-Fi, manual addressing, and WireGuard. Personal installations retain saved connections, while the owner configures networking on first boot after OEM installation."
 msgstr ""
 
 msgid "Browse all images"
@@ -130,6 +142,12 @@ msgstr ""
 msgid "Check versions and download sizes"
 msgstr ""
 
+msgid "Choose Applications in the sidebar to browse and launch installed apps. Drag an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr ""
+
 msgid "Choose Screen, Window, or Area in the overlay. Set a delay if you need to open a menu first. The tool can save to a folder and copy the screenshot to the clipboard."
 msgstr ""
 
@@ -184,6 +202,9 @@ msgstr ""
 msgid "Connect drives and shares"
 msgstr ""
 
+msgid "Connect during installation or first boot"
+msgstr ""
+
 msgid "Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the Network view. USB drives appear in the sidebar with unmount and eject controls."
 msgstr ""
 
@@ -224,6 +245,9 @@ msgid "Download UFlinux ISO and disk images. Choose by architecture and device, 
 msgstr ""
 
 msgid "Downloads"
+msgstr ""
+
+msgid "Drag an app from Start or Files to create a desktop shortcut, or drop it between taskbar launchers to pin it. Select several desktop icons to move them together."
 msgstr ""
 
 msgid "Experimental"
@@ -415,9 +439,6 @@ msgstr ""
 msgid "Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors and adjust their scale in Settings. Appearance controls the dark and light styles and lets you choose a background."
 msgstr ""
 
-msgid "Open Overview with Super+Tab and drag windows between desktops. Pila keeps an empty desktop ready. In Settings → Desktop, you can choose a single desktop, change the taskbar controls, or adjust motion effects."
-msgstr ""
-
 msgid "Open Software and choose Refresh to check the sources manually while you are trying UFlinux. Automatic checks resume on an installed system when enabled in Preferences."
 msgstr ""
 
@@ -428,6 +449,9 @@ msgid "Open a folder in another tab, the other pane, or a terminal from its cont
 msgstr ""
 
 msgid "Open a shared folder from Files"
+msgstr ""
+
+msgid "Open installed apps from Files"
 msgstr ""
 
 msgid "Organize files in one window"
@@ -607,6 +631,9 @@ msgstr ""
 msgid "Select language"
 msgstr ""
 
+msgid "Select several desktop icons to move them together."
+msgstr ""
+
 msgid "Select the server type before entering the address."
 msgstr ""
 
@@ -649,6 +676,9 @@ msgstr ""
 msgid "Store"
 msgstr ""
 
+msgid "Switch from a single desktop to dynamic desktops in Settings → Desktop. Open Overview with Super+Tab and drag windows between desktops. Pila keeps one empty desktop ready in dynamic mode."
+msgstr ""
+
 msgid "System Information guide"
 msgstr ""
 
@@ -662,6 +692,9 @@ msgid "Taskbar Search showing matching apps and a file"
 msgstr ""
 
 msgid "Thank you to the people behind the project and its artwork."
+msgstr ""
+
+msgid "The Applications page in UFLinux Files showing installed apps"
 msgstr ""
 
 msgid "The Connect to Server dialog with address and login fields"
@@ -706,6 +739,9 @@ msgstr ""
 msgid "The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses architecture-specific boot and installation tests for the other ISOs. Device images have separate validation coverage."
 msgstr ""
 
+msgid "The default horizontal layout keeps the sidebar button hidden. Enable it from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+
 msgid "The graphical installer guides you through setup from the live session."
 msgstr ""
 
@@ -719,6 +755,9 @@ msgid "This image matches your selected device and architecture."
 msgstr ""
 
 msgid "This release has no image for your selection."
+msgstr ""
+
+msgid "Three selected icons on the UFLinux desktop"
 msgstr ""
 
 msgid "Try UFLinux"

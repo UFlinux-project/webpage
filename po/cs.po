@@ -1215,8 +1215,8 @@ msgstr "Hledání v nabídce Start a na hlavním panelu"
 msgid "Work across virtual desktops"
 msgstr "Pracujte na více virtuálních plochách"
 
-msgid "Open Overview with Super+Tab and drag windows between desktops. Pila keeps an empty desktop ready. In Settings → Desktop, you can choose a single desktop, change the taskbar controls, or adjust motion effects."
-msgstr "Klávesami Super+Tab otevřete přehled a tažením přesunete okna mezi plochami. Pila udržuje prázdnou plochu připravenou. V části Nastavení → Plocha můžete přepnout na jedinou plochu, změnit ovládání hlavního panelu nebo upravit animace."
+msgid "Switch from a single desktop to dynamic desktops in Settings → Desktop. Open Overview with Super+Tab and drag windows between desktops. Pila keeps one empty desktop ready in dynamic mode."
+msgstr "V části Nastavení → Plocha můžete přepnout z jedné plochy na dynamické plochy. Klávesami Super+Tab otevřete Přehled a tažením přesunete okna mezi plochami. V dynamickém režimu Pila udržuje jednu prázdnou plochu připravenou."
 
 msgid "Choose your desktop controls"
 msgstr "Přizpůsobte ovládání plochy"
@@ -1243,3 +1243,42 @@ msgstr "Přehled se Soubory a Nastavením na jedné ploše a prázdnou plochou v
 
 msgid "Overview shows open windows and desktop thumbnails. Drag a window onto a thumbnail to move it."
 msgstr "Přehled zobrazuje otevřená okna a náhledy ploch. Přetažením okna na náhled ho přesunete na danou plochu."
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "Uspořádejte zástupce na ploše a hlavním panelu"
+
+msgid "Drag an app from Start or Files to create a desktop shortcut, or drop it between taskbar launchers to pin it. Select several desktop icons to move them together."
+msgstr "Přetažením aplikace z nabídky Start nebo ze Souborů na plochu vytvoříte zástupce. Přetažením mezi spouštěče na hlavním panelu ji připnete. Více vybraných ikon na ploše můžete přesunout společně."
+
+msgid "Arrange and pin apps"
+msgstr "Uspořádat a připnout aplikace"
+
+msgid "Connect during installation or first boot"
+msgstr "Připojte se během instalace nebo při prvním spuštění"
+
+msgid "Both setup flows use the Network controls from Settings, including hidden Wi-Fi, manual addressing, and WireGuard. Personal installations retain saved connections, while the owner configures networking on first boot after OEM installation."
+msgstr "Instalátor i průvodce prvním spuštěním používají ovládání sítě z Nastavení včetně skrytých sítí Wi-Fi, ručního nastavení adres a WireGuardu. Osobní instalace zachová uložená připojení. Po instalaci OEM nastaví síť majitel při prvním spuštění."
+
+msgid "Open installed apps from Files"
+msgstr "Spouštějte nainstalované aplikace ze Souborů"
+
+msgid "Choose Applications in the sidebar to browse and launch installed apps. Drag an app to the desktop or taskbar to keep it within reach."
+msgstr "V postranním panelu vyberte Aplikace a procházejte nebo spouštějte nainstalované aplikace. Přetažením aplikace na plochu nebo hlavní panel ji budete mít po ruce."
+
+msgid "Adjust the browser toolbar"
+msgstr "Přizpůsobte lištu prohlížeče"
+
+msgid "The default horizontal layout keeps the sidebar button hidden. Enable it from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr "Ve výchozím rozložení s vodorovnými kartami je tlačítko postranního panelu skryté. Zobrazíte ho nastavením předvolby browser.uflinux.showSidebarButton v about:config."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "Tři vybrané ikony na ploše UFLinux"
+
+msgid "Select several desktop icons to move them together."
+msgstr "Vyberte více ikon na ploše a přesuňte je společně."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "Stránka Aplikace v Souborech UFLinux s nainstalovanými aplikacemi"
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "Nainstalované aplikace zobrazíte volbou Aplikace v postranním panelu."

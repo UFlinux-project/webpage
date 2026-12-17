@@ -214,7 +214,7 @@ def feature_details(t, docs):
                        t('Search lists matching apps above files and shows actions for the selected result.'))),
             Section(
                 t('Work across virtual desktops'),
-                t('Open Overview with Super+Tab and drag windows between desktops. Pila keeps an empty desktop ready. In Settings → Desktop, you can choose a single desktop, change the taskbar controls, or adjust motion effects.'),
+                t('Switch from a single desktop to dynamic desktops in Settings → Desktop. Open Overview with Super+Tab and drag windows between desktops. Pila keeps one empty desktop ready in dynamic mode.'),
                 t('Configure the desktop'), docs + 'desktop/settings/',
                 Figure('desktop-overview', t('Overview showing Files and Settings on one desktop and an empty desktop beside it'),
                        t('Overview shows open windows and desktop thumbnails. Drag a window onto a thumbnail to move it.'))),
@@ -228,13 +228,23 @@ def feature_details(t, docs):
                 t('Use the desktop in your language'),
                 t('Choose your display language, regional formats, and keyboard layout in Settings. Start shows the translated names and descriptions of bundled apps when available.'),
                 t('Set your language and region'), docs + 'desktop/language-and-region/'),
+            Section(
+                t('Arrange shortcuts on your desktop and taskbar'),
+                t('Drag an app from Start or Files to create a desktop shortcut, or drop it between taskbar launchers to pin it. Select several desktop icons to move them together.'),
+                t('Arrange and pin apps'), docs + 'desktop/start-menu/',
+                Figure('desktop-icon-group', t('Three selected icons on the UFLinux desktop'),
+                       t('Select several desktop icons to move them together.'))),
         ),
         'devices': (Section(
             t('Set up a preinstalled computer'),
             t('UFlinux Setup opens on device images and computers prepared with OEM installation. The owner chooses their language, tests the keyboard, and creates an account. Setup can finish offline.'),
             t('Read the first-boot guide'), docs + 'first-boot/',
             Figure('oobe-welcome', t('The UFLinux Setup welcome screen with the display language selector'),
-                   t('Choose a display language on first boot.'))),),
+                   t('Choose a display language on first boot.'))),
+            Section(
+                t('Connect during installation or first boot'),
+                t('Both setup flows use the Network controls from Settings, including hidden Wi-Fi, manual addressing, and WireGuard. Personal installations retain saved connections, while the owner configures networking on first boot after OEM installation.'),
+                t('Read the installation guide'), docs + 'installing/'),),
         'system': (Section(
             t('Get system packages and apps from one repository'),
             t('UFlinux publishes applications, system packages, GPU drivers, and kernels in one signed APKv3 repository. Check the upgrade guide before moving an existing installation to it.'),
@@ -248,7 +258,17 @@ def feature_details(t, docs):
             t('Use View and sort to resize icons independently in the grid, list, and columns. Local files can show video frames, PDF first pages, or embedded album art. Press Space for a preview or right-click a local item to create a desktop shortcut.'),
             t('Read the Files guide'), docs + 'desktop/files/',
             Figure('files-preview', t('UFLinux Files showing a photo in the preview pane beside its folder'),
-                   t('Select a file and press Space to open the preview.'))),),
+                   t('Select a file and press Space to open the preview.'))),
+            Section(
+                t('Open installed apps from Files'),
+                t('Choose Applications in the sidebar to browse and launch installed apps. Drag an app to the desktop or taskbar to keep it within reach.'),
+                t('Read the Files guide'), docs + 'desktop/files/',
+                Figure('files-applications', t('The Applications page in UFLinux Files showing installed apps'),
+                       t('Choose Applications in the sidebar to browse installed apps.'))),),
+        'apps/web-browser': (Section(
+            t('Adjust the browser toolbar'),
+            t('The default horizontal layout keeps the sidebar button hidden. Enable it from about:config with the browser.uflinux.showSidebarButton preference.'),
+            t('Read the browser guide'), docs + 'desktop/web-browser/'),),
     }
 
 
