@@ -18,7 +18,8 @@ def encode_avif(source, destination, width, *, crf=25):
     subprocess.run([
         'ffmpeg', '-v', 'error', '-y', '-i', str(source), '-map_metadata', '-1',
         '-vf', convert, '-frames:v', '1', '-c:v', 'libaom-av1', '-crf', str(crf),
-        '-b:v', '0', '-cpu-used', '4', '-still-picture', '1', str(destination),
+        '-b:v', '0', '-cpu-used', '4', '-still-picture', '1',
+        '-bsf:v', 'extract_extradata', str(destination),
     ], check=True)
 
 

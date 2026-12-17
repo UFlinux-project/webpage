@@ -1121,3 +1121,161 @@ msgstr ""
 "ค้นหาภาพที่สร้างไว้ล่วงหน้าสำหรับ PC UEFI เครื่องเสมือน และ Raspberry Pi 3–5"
 " ในการดาวน์โหลดเวอร์ชันปล่อย ภาพสำหรับบอร์ด Dragon Q6A-class และ SpacemiT K1"
 " เป็นภาพทดลอง ตรวจสอบคู่มืออุปกรณ์และสื่อที่มีอยู่สำหรับเวอร์ชันปล่อยของคุณ"
+
+msgid "Check for updates in the live session"
+msgstr "ตรวจสอบการอัปเดตในเซสชันแบบสด"
+
+msgid "Choose a display language on first boot."
+msgstr "เลือกภาษาแสดงผลในการบูตครั้งแรก"
+
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr "เลือกควบคุมแถบงานที่จะแสดงและวิธีการจัดการเดสก์ท็อปเสมือน"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"เลือกภาษาแสดงผล รูปแบบภูมิภาค และเลย์เอาต์คีย์บอร์ดในการตั้งค่า "
+"เมนูเริ่มจะแสดงชื่อและคำอธิบายที่แปลแล้วของแอปที่รวมมาเมื่อพร้อมใช้งาน"
+
+msgid "Configure the desktop"
+msgstr "กำหนดค่าเดสก์ท็อป"
+
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
+msgstr "การตั้งค่าเดสก์ท็อปพร้อมแถบงาน การค้นหาไฟล์ และควบคุมเดสก์ท็อปเสมือน"
+
+msgid "Get system packages and apps from one repository"
+msgstr "รับแพ็กเกจระบบและแอปจากแหล่งเดียว"
+
+msgid ""
+"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
+" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
+" change the taskbar controls, or adjust motion effects."
+msgstr ""
+"เปิดภาพรวมด้วย Super+Tab และลากหน้าต่างระหว่างเดสก์ท็อป Pila "
+"จะเตรียมเดสก์ท็อปว่างไว้เสมอ ในการตั้งค่า → เดสก์ท็อป "
+"คุณสามารถเลือกเดสก์ท็อปเดียว เปลี่ยนการควบคุมแถบงาน "
+"หรือปรับเอฟเฟกต์การเคลื่อนไหว"
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFlinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"เปิดซอฟต์แวร์และเลือกรีเฟรชเพื่อตรวจสอบแหล่งข้อมูลด้วยตนเองขณะทดลองใช้ "
+"UFlinux "
+"การตรวจสอบอัตโนมัติจะกลับมาทำงานในระบบที่ติดตั้งแล้วเมื่อเปิดใช้งานในตัวเลือก"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"กด Super+S หรือคลิกค้นหาเพื่อหาแอปและไฟล์ในดัชนีเดียวกันที่ใช้โดยไฟล์ "
+"กรองผลลัพธ์เป็นแอปหรือไฟล์ และใช้ปุ่มลูกศรเพื่อดูรายละเอียดก่อนเปิดผลลัพธ์"
+
+msgid "Read about software updates"
+msgstr "อ่านเกี่ยวกับการอัปเดตซอฟต์แวร์"
+
+msgid "Read the first-boot guide"
+msgstr "อ่านคู่มือการบูตครั้งแรก"
+
+msgid "Read the upgrade guide"
+msgstr "อ่านคู่มือการอัปเกรด"
+
+msgid "Search from the taskbar"
+msgstr "ค้นหาจากแถบงาน"
+
+msgid "See more in the file list"
+msgstr "ดูเพิ่มเติมในรายการไฟล์"
+
+msgid "Select a file and press Space to open the preview."
+msgstr "เลือกไฟล์และกด Space เพื่อเปิดตัวอย่าง"
+
+msgid "Set up a preinstalled computer"
+msgstr "ตั้งค่าคอมพิวเตอร์ที่ติดตั้งล่วงหน้า"
+
+msgid "Set your language and region"
+msgstr "ตั้งค่าภาษาและภูมิภาคของคุณ"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "หน้าจอต้อนรับการตั้งค่า UFlinux พร้อมตัวเลือกภาษาแสดงผล"
+
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr "ไฟล์ UFlinux แสดงภาพถ่ายในแผงตัวอย่างถัดจากโฟลเดอร์"
+
+msgid ""
+"UFlinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"การตั้งค่า UFlinux "
+"เปิดขึ้นบนภาพอุปกรณ์และคอมพิวเตอร์ที่เตรียมไว้สำหรับการติดตั้ง OEM "
+"เจ้าของเลือกภาษา ทดสอบคีย์บอร์ด และสร้างบัญชี "
+"การตั้งค่าสามารถเสร็จสิ้นแบบออฟไลน์ได้"
+
+msgid ""
+"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"one signed APKv3 repository. Check the upgrade guide before moving an "
+"existing installation to it."
+msgstr ""
+"UFlinux เผยแพร่แอปพลิเคชัน แพ็กเกจระบบ ไดรเวอร์ GPU "
+"และเคอร์เนลในหนึ่งเดียวที่ลงนามใน APKv3 repository "
+"โปรดตรวจสอบคู่มือการอัปเกรดก่อนย้ายการติดตั้งที่มีอยู่ไปยังที่นั่น"
+
+msgid "Use Start and taskbar Search"
+msgstr "ใช้เมนูเริ่มและการค้นหาในแถบงาน"
+
+msgid ""
+"Use View and sort to resize icons independently in the grid, list, and "
+"columns. Local files can show video frames, PDF first pages, or embedded "
+"album art. Press Space for a preview or right-click a local item to create a "
+"desktop shortcut."
+msgstr ""
+"ใช้มุมมองและการจัดเรียงเพื่อปรับขนาดไอคอนในตาราง รายการ และคอลัมน์ "
+"ไฟล์ท้องถิ่นสามารถแสดงเฟรมวิดีโอ หน้าแรกของ PDF หรือภาพปกอัลบั้มที่ฝังอยู่ กด"
+" Space "
+"เพื่อแสดงตัวอย่างหรือคลิกขวาที่ไอเท็มท้องถิ่นเพื่อสร้างทางลัดบนเดสก์ท็อป"
+
+msgid "Use the desktop in your language"
+msgstr "ใช้เดสก์ท็อปในภาษาของคุณ"
+
+msgid "Work across virtual desktops"
+msgstr "ทำงานข้ามเดสก์ท็อปเสมือน"
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"เลือกกล่องหรือไอคอนค้นหา แสดงหรือซ่อนรายละเอียด "
+"และเลือกโปรแกรมที่กำลังทำงานอยู่ให้ปรากฏบนแถบงาน"
+
+msgid "Choose your desktop controls"
+msgstr "เลือกตัวควบคุมบนพื้นที่ทำงานของคุณ"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"แสดงรายละเอียดของแฟ้มและการตั้งค่าบนพื้นที่ทำงานหนึ่ง "
+"และพื้นที่ทำงานว่างด้านข้าง"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"แสดงภาพรวมของหน้าต่างที่เปิดอยู่และภาพตัวอย่างของพื้นที่ทำงาน "
+"ลากหน้าต่างไปยังภาพตัวอย่างเพื่อย้ายมัน"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"ค้นหารายการโปรแกรมที่ตรงกับแฟ้มด้านบน และแสดงการกระทำสำหรับผลลัพธ์ที่เลือก"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "การค้นหาบนแถบงานแสดงผลโปรแกรมที่ตรงกับแฟ้ม"
