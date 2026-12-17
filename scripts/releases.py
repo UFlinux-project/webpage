@@ -11,31 +11,63 @@ def fetch(url):
         headers['Authorization']='Bearer '+os.environ['GITHUB_TOKEN']
     with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=30) as r:
         return json.load(r)
-def normalize(raw):
+DOWNLOAD = 'https://download.uflinux.org'
+
+
+def image_names(tag):
+    base = 'uflinux-' + tag.removeprefix('v') + '-'
+    names = {base + arch + '.iso': arch for arch in ARCHES}
+    for target, (_, arch) in TARGETS.items():
+        device = 'vm' if target.startswith('vm-') else target
+        names[f'{base}{device}-{arch}.img.zst'] = target
+    return names
+
+
+def normalize(raw, *, snapshot=False):
     if raw.get('draft') or raw.get('prerelease') or not raw.get('tag_name'):
         raise ValueError('Expected a published stable release')
-    version=re.escape(raw['tag_name'].removeprefix('v'))
-    retired=re.compile(r'uflinux-'+version+r'-(?:.+-)?(?:x86|armv7)\.(?:iso|img\.zst)(?:\.sha256)?')
-    assets=[]
+    tag = raw['tag_name']
+    names = image_names(tag)
+    version = re.escape(tag.removeprefix('v'))
+    retired = re.compile(r'uflinux-'+version+r'-(?:.+-)?(?:x86|armv7)\.(?:iso|img\.zst)(?:\.sha256)?')
+    assets = {}
+
+    def add_download(name, size, digest, url=None):
+        expected = f'{DOWNLOAD}/{tag}/{name}'
+        if (not re.fullmatch(r'v\d+\.\d+\.\d+(?:_(?:alpha|beta|rc)\d+)?', tag)
+                or name not in names or type(size) is not int or size < 1
+                or not re.fullmatch(r'sha256:[a-f0-9]{64}', digest or '')
+                or (url is not None and url != expected)):
+            raise ValueError('Invalid UFLinux download metadata')
+        assets.setdefault(name, dict(name=name, url=expected, size=size, key=names[name],
+                                     updated=None, digest=digest))
+
     for a in raw['assets']:
-        name=a['name']; url=a['browser_download_url']
-        if not url.startswith(REPO+'/releases/download/'):
-            raise ValueError('Unexpected release asset origin')
-        if retired.fullmatch(name):
+        name, url = a['name'], a['browser_download_url']
+        if snapshot and url.startswith(DOWNLOAD + '/'):
+            add_download(name, a['size'], a.get('digest'), url)
             continue
-        key=None
-        for arch in ARCHES:
-            if re.fullmatch(r'uflinux-'+version+'-'+arch+r'\.iso',name): key=arch
-        for target,(_,arch) in TARGETS.items():
-            device='vm' if target.startswith('vm-') else target
-            if re.fullmatch(r'uflinux-'+version+'-'+device+'-'+arch+r'\.img\.zst',name): key=target
-        assets.append({'name':name,'url':url,'size':a['size'],'key':key,'updated':a.get('updated_at'),'digest':a.get('digest')})
-    return {'tag':raw['tag_name'],'published':raw['published_at'],'url':raw['html_url'],'assets':sorted(assets,key=lambda a:a['name'])}
+        if not url.startswith(REPO + '/releases/download/'):
+            raise ValueError('Unexpected release asset origin')
+        if retired.fullmatch(name) or re.search(r'\.part\d+$', name):
+            continue
+        assets[name] = dict(name=name, url=url, size=a['size'], key=names.get(name),
+                            updated=a.get('updated_at'), digest=a.get('digest'))
+    blocks = re.findall(r'<!-- uflinux-images-v1 (.+?) -->', raw.get('body') or '')
+    if len(blocks) > 1:
+        raise ValueError('Ambiguous download metadata')
+    if blocks:
+        for record in json.loads(blocks[0]):
+            add_download(record['name'], record['size'], 'sha256:' + record['sha256'])
+    return dict(tag=tag, published=raw['published_at'], url=raw['html_url'],
+                assets=[assets[name] for name in sorted(assets)])
+
+
 def load_snapshot(path):
     saved=json.loads(Path(path).read_text())
     return normalize({'tag_name':saved['tag'],'published_at':saved['published'],
         'html_url':saved['url'],'assets':[dict(a, browser_download_url=a['url'],
-        updated_at=a.get('updated')) for a in saved['assets']]})
+        updated_at=a.get('updated')) for a in saved['assets']]}, snapshot=True)
 
 def latest(snapshot):
     """Return the catalog and its build-time source without changing catalog JSON."""
@@ -64,6 +96,9 @@ if __name__=='__main__':
         deployed=fetch(os.getenv('SITE_ORIGIN','https://uflinux.org').rstrip('/')+'/releases.json')
         if current!=deployed:
             hook=os.environ['CLOUDFLARE_PAGES_DEPLOY_HOOK']
+            if not hook:
+                print('Release snapshot pushed for the Pages Git integration')
+                sys.exit(0)
             with urllib.request.urlopen(urllib.request.Request(hook,data=b'',method='POST'),timeout=30) as response:
                 print('Triggered Cloudflare rebuild:',response.status)
         else: print('Release catalog unchanged')
