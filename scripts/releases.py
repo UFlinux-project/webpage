@@ -4,7 +4,7 @@ from pathlib import Path
 API = 'https://api.github.com/repos/UFlinux-project/uflinux/releases/latest'
 REPO = 'https://github.com/UFlinux-project/uflinux'
 ARCHES = ('x86_64','aarch64','ppc64le','riscv64')
-TARGETS = {'pc-xfs':('PC · XFS','x86_64'), 'pc-f2fs':('PC · F2FS','x86_64'), 'rpi':('Raspberry Pi 3 / 4 / 5','aarch64'), 'qcs6490':('Dragon Q6A / QCS6490','aarch64'), 'spacemit-k1':('SpacemiT K1 / Orange Pi RV2','riscv64'), 'vm-x86_64':('VM · Intel / AMD','x86_64'), 'vm-aarch64':('VM · ARM64','aarch64')}
+TARGETS = {'pc-xfs':('PC · XFS','x86_64'), 'rpi':('Raspberry Pi 3 / 4 / 5','aarch64'), 'qcs6490':('Dragon Q6A / QCS6490','aarch64'), 'spacemit-k1':('SpacemiT K1 / Orange Pi RV2','riscv64'), 'vm-x86_64':('VM · Intel / AMD','x86_64'), 'vm-aarch64':('VM · ARM64','aarch64')}
 def fetch(url):
     headers={'User-Agent':'UFlinux-website','Accept':'application/vnd.github+json'}
     if os.getenv('GITHUB_TOKEN') and url.startswith('https://api.github.com/'):
@@ -33,6 +33,7 @@ def normalize(raw, *, snapshot=False):
     assets = {}
 
     def add_download(name, size, digest, url=None):
+        if name == f'uflinux-{tag[1:]}-pc-f2fs-x86_64.img.zst': return
         expected = f'{DOWNLOAD}/{tag}/{name}'
         if (not re.fullmatch(r'v\d+\.\d+\.\d+(?:_(?:alpha|beta|rc)\d+)?', tag)
                 or name not in names or type(size) is not int or size < 1
@@ -49,7 +50,7 @@ def normalize(raw, *, snapshot=False):
             continue
         if not url.startswith(REPO + '/releases/download/'):
             raise ValueError('Unexpected release asset origin')
-        if retired.fullmatch(name) or re.search(r'\.part\d+$', name):
+        if '-pc-f2fs-' in name or retired.fullmatch(name) or re.search(r'\.part\d+$', name):
             continue
         assets[name] = dict(name=name, url=url, size=a['size'], key=names.get(name),
                             updated=a.get('updated_at'), digest=a.get('digest'))

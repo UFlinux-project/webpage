@@ -249,7 +249,7 @@ def build_language(lang):
         ('/downloads/choose/other/',t('Other hardware / I’m not sure'),t('Architecture help'))],'/downloads/')
     result=lambda key:'/downloads/image/'+key+'/'
     step('/downloads/choose/pc/',t('Which processor does it use?'),[('/downloads/choose/pc/x86_64/','Intel / AMD · 64-bit',t('Most modern PCs and laptops')),('/downloads/choose/other/',t('I’m not sure'),t('How to check your architecture'))])
-    step('/downloads/choose/pc/x86_64/',t('How would you like to start?'),[(result('x86_64'),t('Live desktop / installer'),'ISO'),(result('pc-xfs'),t('Installed disk · XFS'),t('Hard drives and SSDs')),(result('pc-f2fs'),t('Installed disk · F2FS'),t('USB drives and SD cards'))],'/downloads/choose/pc/')
+    step('/downloads/choose/pc/x86_64/',t('How would you like to start?'),[(result('x86_64'),t('Live desktop / installer'),'ISO'),(result('pc-xfs'),t('Installed disk · XFS'),t('XFS on thin LVM'))],'/downloads/choose/pc/')
     step('/downloads/choose/vm/',t('Which guest architecture?'),[('/downloads/choose/vm/'+arch+'/',label,t('Match the guest configuration, not the browser')) for arch,label in [('x86_64','Intel / AMD · x86_64'),('aarch64','ARM64 · aarch64')]])
     for arch in ('x86_64','aarch64'):
         step('/downloads/choose/vm/'+arch+'/',t('How would you like to start?'),[(result(arch),t('Live desktop / installer'),'ISO'),(result('vm-'+arch),t('Installed virtual disk'),'IMG · Zstandard · UEFI')],'/downloads/choose/vm/')

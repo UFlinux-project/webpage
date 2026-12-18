@@ -118,7 +118,7 @@ class SiteTests(unittest.TestCase):
         catalog=json.loads((ROOT/'tests/release-fixture.json').read_text())
         for prefix in ('','cs/'):
             chooser=(ROOT/f'dist/{prefix}downloads/choose/pc/x86_64/index.html').read_text()
-            for key in ('x86_64','pc-xfs','pc-f2fs'):
+            for key in ('x86_64','pc-xfs'):
                 self.assertIn(f'/downloads/image/{key}/',chooser)
                 image=next(a for a in catalog['assets'] if a['key']==key)
                 checksum=next(a for a in catalog['assets'] if a['name']==(image['name']+'.sha256' if key!='x86_64' else 'SHA256SUMS'))
