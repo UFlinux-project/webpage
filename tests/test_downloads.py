@@ -37,3 +37,23 @@ class Downloads(unittest.TestCase):
         for name in ('../bad.iso', 'uflinux-1.0.1-aarch64.iso', 'uflinux-1.0.0-x86_64.iso.part00'):
             with self.assertRaises(ValueError):
                 normalize(self.release(name))
+
+    def test_only_x86_iso_prefers_verified_r2_metadata(self):
+        name = 'uflinux-1.0.0-x86_64.iso'
+        raw = self.release(name)
+        raw['body'] = raw['body'].replace('"name":', '"provider":"r2","name":')
+        raw['assets'].append(dict(name=name, size=3024, digest='sha256:'+'b'*64,
+                                  browser_download_url=REPO + '/releases/download/v1.0.0/' + name))
+        result = normalize(raw)
+        item, = result['assets']
+        self.assertEqual(item['url'], 'https://download2.uflinux.org/v1.0.0/' + name)
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / 'snapshot.json'
+            path.write_text(json.dumps(result))
+            self.assertEqual(load_snapshot(path), result)
+        raw['assets'][0]['size'] = 1
+        with self.assertRaises(ValueError):
+            normalize(raw)
+        raw['body'] = raw['body'].replace('x86_64', 'aarch64')
+        with self.assertRaises(ValueError):
+            normalize(raw)

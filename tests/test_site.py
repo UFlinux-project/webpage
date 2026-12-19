@@ -185,13 +185,14 @@ class SiteTests(unittest.TestCase):
         from unittest.mock import patch
         import runpy
         saved=json.loads((ROOT/'data/releases.json').read_text())
-        from releases import DOWNLOAD
-        external = [dict(name=a['name'], size=a['size'], sha256=a['digest'][7:])
-                    for a in saved['assets'] if a['url'].startswith(DOWNLOAD + '/')]
+        from releases import DOWNLOAD, R2
+        external = [dict(name=a['name'], size=a['size'], sha256=a['digest'][7:],
+                         provider='r2' if a['url'].startswith(R2 + '/') else 'nginx')
+                    for a in saved['assets'] if a['url'].startswith((DOWNLOAD + '/', R2 + '/'))]
         raw={'tag_name':saved['tag'],'published_at':saved['published'],'html_url':saved['url'],
              'body':'<!-- uflinux-images-v1 ' + json.dumps(external) + ' -->',
              'assets':[dict(a,browser_download_url=a['url'],updated_at=a.get('updated'))
-                       for a in saved['assets'] if not a['url'].startswith(DOWNLOAD + '/')]}
+                       for a in saved['assets'] if not a['url'].startswith((DOWNLOAD + '/', R2 + '/'))]}
         self.assertEqual(normalize(raw), saved)
         try:
             for failed in (False,True):
