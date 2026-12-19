@@ -11,6 +11,7 @@ def fetch(url):
         headers['Authorization']='Bearer '+os.environ['GITHUB_TOKEN']
     with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=30) as r:
         return json.load(r)
+R2 = 'https://download2.uflinux.org'
 DOWNLOAD = 'https://download.uflinux.org'
 
 
@@ -32,21 +33,28 @@ def normalize(raw, *, snapshot=False):
     retired = re.compile(r'uflinux-'+version+r'-(?:.+-)?(?:x86|armv7)\.(?:iso|img\.zst)(?:\.sha256)?')
     assets = {}
 
-    def add_download(name, size, digest, url=None):
+    def add_download(name, size, digest, url=None, provider='nginx'):
         if name == f'uflinux-{tag[1:]}-pc-f2fs-x86_64.img.zst': return
-        expected = f'{DOWNLOAD}/{tag}/{name}'
+        if provider not in ('nginx', 'r2') or (provider == 'r2' and names.get(name) != 'x86_64'):
+            raise ValueError('Unexpected image provider')
+        host = R2 if provider == 'r2' else DOWNLOAD
+        expected = f'{host}/{tag}/{name}'
         if (not re.fullmatch(r'v\d+\.\d+\.\d+(?:_(?:alpha|beta|rc)\d+)?', tag)
                 or name not in names or type(size) is not int or size < 1
                 or not re.fullmatch(r'sha256:[a-f0-9]{64}', digest or '')
                 or (url is not None and url != expected)):
             raise ValueError('Invalid UFLinux download metadata')
+        if provider == 'r2' and name in assets:
+            if assets[name]['digest'] != digest or assets[name]['size'] != size:
+                raise ValueError('Conflicting GitHub backup')
+            del assets[name]
         assets.setdefault(name, dict(name=name, url=expected, size=size, key=names[name],
                                      updated=None, digest=digest))
 
     for a in raw['assets']:
         name, url = a['name'], a['browser_download_url']
-        if snapshot and url.startswith(DOWNLOAD + '/'):
-            add_download(name, a['size'], a.get('digest'), url)
+        if snapshot and url.startswith((DOWNLOAD + '/', R2 + '/')):
+            add_download(name, a['size'], a.get('digest'), url, 'r2' if url.startswith(R2 + '/') else 'nginx')
             continue
         if not url.startswith(REPO + '/releases/download/'):
             raise ValueError('Unexpected release asset origin')
@@ -59,7 +67,9 @@ def normalize(raw, *, snapshot=False):
         raise ValueError('Ambiguous download metadata')
     if blocks:
         for record in json.loads(blocks[0]):
-            add_download(record['name'], record['size'], 'sha256:' + record['sha256'])
+            if record.get('provider') != 'github':
+                add_download(record['name'], record['size'], 'sha256:' + record['sha256'],
+                             provider=record.get('provider', 'nginx'))
     return dict(tag=tag, published=raw['published_at'], url=raw['html_url'],
                 assets=[assets[name] for name in sorted(assets)])
 
