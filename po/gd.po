@@ -9,7 +9,11 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n == 1 || n == 11) ? 0 : (n == 2 || n == 12) ? 1 : (n >= 3 && n <= 10 || n >= 13 && n <= 19) ? 2 : 3;\n"
+"Plural-Forms: nplurals=4; plural=(n == 1 || n == 11) ? 0 : (n == 2 || n == "
+"12) ? 1 : (n >= 3 && n <= 10 || n >= 13 && n <= 19) ? 2 : 3;\n"
+
+msgid "1 language"
+msgstr "Cànan 1"
 
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "Arm 64-bit (ARM64), leithid Cortex-A53, A55, A72 agus A76."
@@ -24,14 +28,8 @@ msgstr ""
 msgid "A LITTLE GUIDANCE"
 msgstr "BEAGAN STIÙIRIDH"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "Deasg airson obair làitheil"
 
 msgid "A good first boot."
 msgstr "Ciad thòiseachadh math."
@@ -40,31 +38,44 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "Deasg Alpine Linux as lugha"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
-"Deasg Alpine Linux as lugha. Eòlach air an uachdar. Sìmplidh gu ùrachail fon"
-" uachdar."
+"Deasg Alpine Linux as lugha. Eòlach air an uachdar. Sìmplidh gu ùrachail fon "
+"uachdar."
 
 msgid "A small system. Room for your ideas."
 msgstr "Siostam beag. Àite airson do bheachdan."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "Glan an inneal-bar brabhsair"
+
+msgid "All features"
+msgstr "A h-uile feart"
 
 msgid "All images"
 msgstr "A h-uile ìomhaigh"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC, agus APK"
+
 msgid "Another board / I’m not sure"
 msgstr "Bòrd eile / Chan eil mi cinnteach"
 
-msgid "Appearance"
-msgstr ""
+msgid "Apps and software"
+msgstr "Apagan agus bathar-bog"
+
+msgid "Architecture and boot coverage"
+msgstr "Ailtireachd agus còmhdach boot"
 
 msgid "Architecture help"
 msgstr "Cuideachadh ailtireachd"
+
+msgid "Arrange and pin apps"
+msgstr "Cuir òrdugh air aplacaidean agus pinich iad"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "Cuir òrdugh air ghoireasan air an deasg agus air a’ bhar-tasg"
 
 msgid "Artwork & licenses"
 msgstr "Obair-ealain & ceadan"
@@ -72,19 +83,19 @@ msgstr "Obair-ealain & ceadan"
 msgid "Artwork and licenses"
 msgstr "Obair-ealain agus ceadan"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "Creideas obair-ealain agus ceadan airson an làraich-lìn UFlinux."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "Creideas obair-ealain agus ceadan airson an làraich-lìn UFLinux."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "Air ais gu an duilleag"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
 "images must be decompressed from Zstandard first. Confirm the exact device "
 "and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
-"Dèan cùl-taic den draibh targaide. Bidh sgrìobhadh ìomhaigh a' cur an àite a"
-" susbaint. Feumar ìomhaighean diosg a dhì-chuideamachadh bho Zstandard an "
+"Dèan cùl-taic den draibh targaide. Bidh sgrìobhadh ìomhaigh a' cur an àite a "
+"susbaint. Feumar ìomhaighean diosg a dhì-chuideamachadh bho Zstandard an "
 "toiseach. Dearbhaich an t-inneal ceart agus lean an stiùireadh leigeil ma "
 "sgaoil; chan eilear a' solarachadh soidhnichean Secure Boot."
 
@@ -98,638 +109,45 @@ msgstr ""
 "air an sgrìobhainneachd leigeil ma sgaoil agus dearbhaich an checksum mus "
 "tèid a chleachdadh."
 
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Bootaich ISO co-fhreagarrach gus deasg a dheuchainn mus tagh thu diosg. "
+"Leigidh an stàlaichear leat a' chànan, a' mheur-chlàr, a' chunntas agus "
+"buidhnean bathar-bog roghnach a shuidheachadh mus toir thu sùil air na h-"
+"atharrachaidhean."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"Cleachdaidh an dà shreath stèidheachaidh smachdan Lìonra bho Roghainnean, a’ "
+"gabhail a-steach Wi-Fi falaichte, seòladh làimhe, agus WireGuard. Cumaidh "
+"stèidheachadh pearsanta ceanglaichean air an glèidheadh, fhad ‘s a nì an "
+"neach-seilbh an lìonra a rèiteachadh aig a’ chiad tòiseachadh às dèidh "
+"stèidheachaidh OEM."
+
 msgid "Browse all images"
 msgstr "Rannsaich gach ìomhaigh"
-
-msgid "Browse downloads"
-msgstr "Rannsaich luchdaidhean sìos"
-
-msgid "Built in the open."
-msgstr "Air a thogail gu fosgailte."
-
-msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
-msgstr ""
-
-msgid "Built on shared work."
-msgstr "Air a thogail air obair cho-roinnte."
-
-msgid "CPU architecture examples"
-msgstr "Eisimpleirean de ailtireachd CPU"
-
-msgid "CREDITS"
-msgstr "CREDITS"
-
-msgid "Check firmware requirements first"
-msgstr "Thoir sùil air riatanasan firmware an toiseach"
-
-msgid "Check the target architecture."
-msgstr "Thoir sùil air an ailtireachd targaid."
-
-msgid ""
-"Choose carefully. Verify your download. Follow the documentation for your "
-"device."
-msgstr ""
-"Tagh gu faiceallach. Dearbhaich do luchdachadh sìos. Lean an sgrìobhainnean "
-"airson an inneil agad."
-
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "Tagh am bathar-cruaidh air a bheil thu a' dol a ruith UFlinux."
-
-msgid "Choose the right image"
-msgstr "Tagh an ìomhaigh cheart"
-
-msgid "Choose your image"
-msgstr "Tagh an ìomhaigh agad"
-
-msgid "DOWNLOAD UFLINUX"
-msgstr "LUCHDAICH SÌOS UFLINUX"
-
-msgid "Dark"
-msgstr ""
-
-msgid "Dark Ivy wallpaper: dark leaves with water droplets"
-msgstr "Pàipear-balla Dark Ivy: duilleagan dorcha le boinneagan uisge"
-
-msgid "Different hardware.<br>Same quiet confidence."
-msgstr ""
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
-msgstr ""
-
-msgid "Documentation"
-msgstr "Sgrìobhainnean"
-
-msgid "Download"
-msgstr "Luchdaich sìos"
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
-msgstr ""
-
-msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
-"with checksum links and an image selection wizard."
-msgstr ""
-"Luchdaich sìos ISO UFlinux agus ìomhaighean diosg. Tagh a rèir ailtireachd "
-"agus inneil, le ceanglaichean checksum agus draoidh taghaidh ìomhaigh."
-
-msgid "Downloads"
-msgstr "Luchdaidhean sìos"
-
-msgid "Everything in its place."
-msgstr ""
-
-# Matched against installed GNOME translation catalogs.
-msgid "Experimental"
-msgstr "Deuchainneil"
-
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "Lorg mo ìomhaigh"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "Lorg an ìomhaigh cheart, no rach gu dìreach chun na liosta iomlain."
-
-msgid "Find your image"
-msgstr "Lorg do ìomhaigh"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "Tòisich"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "ISO coitcheann · feumar firmware co-fhreagarrach"
-
-msgid "Get started"
-msgstr "Tòisich"
-
-msgid "Getting started"
-msgstr "Tòiseachadh"
-
-msgid "Hard drives and SSDs"
-msgstr "Draibhean cruaidh agus SSDan"
-
-msgid "How to check your architecture"
-msgstr "Ciamar a nì thu sgrùdadh air an ailtireachd agad"
-
-msgid "How would you like to start?"
-msgstr "Ciamar a bu mhath leat tòiseachadh?"
-
-msgid "IMAGE SELECTOR"
-msgstr "TAGHAIRE ÌOMHAIGH"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"Tha stàladh ISO agus a' chiad bhòt le ìomhaigh a' bhùird a' leantainn "
-"modhan-obrach eadar-dhealaichte. Leugh an sgrìobhainnean airson riatanasan "
-"roinne, mion-fhiosrachadh loga-in, rèiteachadh cunntais agus ùrachaidhean."
-
-msgid "Install and make it yours"
-msgstr "Stàlaich agus dèan e agad fhèin"
-
-msgid "Installed PC, board & VM images"
-msgstr "Ìomhaighean PC, bùird & VM a chaidh an stàladh"
-
-msgid "Installed disk · F2FS"
-msgstr "Diosg a chaidh a stàladh · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "Diosg a chaidh a stàladh · XFS"
-
-msgid "Installed virtual disk"
-msgstr "Diosg brìgheil stàlaichte"
-
-msgid "I’m not sure"
-msgstr "Chan eil mi cinnteach"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr ""
-"Duilleag agus gas air an amalachadh ann an aon silhouet vector "
-"leantainneach; chaidh am bratach cruinn tùsail a ghleidheadh."
-
-msgid "Less noise.<br>More Linux."
-msgstr "Nas lugha de fhuaim.<br>Barrachd Linux."
-
-msgid "Live / installer ISOs"
-msgstr "ISOan Live / stàlaichear"
-
-msgid "Live desktop / installer"
-msgstr "Deasg Live / stàlaichear"
-
-msgid "Made to feel at home."
-msgstr "Air a dhèanamh gus faireachdainn mar a bha thu aig an taigh."
-
-msgid "Main navigation"
-msgstr "Prìomh-nàdarraich"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "Freagair rèiteachadh an aoigheachd, chan e am brabhsair"
-
-msgid "Most modern PCs and laptops"
-msgstr "A' mhòr-chuid de choimpiutairean pearsanta agus laptopan ùra"
-
-msgid "Not sure where to start?"
-msgstr "Chan eil thu cinnteach càite an tòisich thu?"
-
-msgid "Older releases"
-msgstr "Foillseachaidhean nas sine"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"Air Linux, <code>uname -m</code> a' toirt aithris air ailtireachd a' chridhe"
-" a tha a' ruith. Airson bùird Arm, thoir sùil air am firmware boot agus "
-"cleachd ìomhaigh shònraichte don bhòrd nuair a tha i ri fhaighinn."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"Air Linux, ruith uname -m. Air Windows, fosgail Settings → System → About → "
-"System type. Feumaidh bùird ARM agus RISC-V firmware co-fhreagarrach; chan "
-"eil CPU a tha a' freagairt gu leòr. Ma tha thu mì-chinnteach, thoir sùil air"
-" stiùireadh bathar-cruaidh a' phròiseict mus luchdaich thu sìos."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "Stòr tùsail"
-
-msgid "Other hardware / I’m not sure"
-msgstr "Bathar-cruaidh eile / Chan eil mi cinnteach"
-
-msgid "Overview"
-msgstr "Foir-shealladh"
-
-msgid "PC or laptop"
-msgstr "PC no laptop"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "Deasaich do mheadhanan"
-
-msgid "Read documentation"
-msgstr "Leugh an sgrìobhainnean"
-
-msgid "Read the setup guide"
-msgstr "Leugh an stiùireadh rèiteachaidh"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "Ìomhaigh mholta"
-
-msgid "Release information from GitHub"
-msgstr "Fiosrachadh foillseachaidh bho GitHub"
-
-msgid "Release notes"
-msgstr "Notaichean foillseachaidh"
-
-msgid "Report an issue"
-msgstr "Thoir aithris air duilgheadas"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "Fiosrachadh foillseachaidh air a shàbhaladh"
-
-msgid "Select language"
-msgstr "Tagh cànan"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "Coimpiutair le aon bhòrd"
-
-msgid "Skip to content"
-msgstr "Leum gu susbaint"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "Stòr agus creideas"
-
-msgid "Start again"
-msgstr "Tòisich a-rithist"
-
-msgid "Store"
-msgstr "Stòradh"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
-"Tapadh leibh do na daoine air cùl a' phròiseict agus an obair-ealain aige."
-
-msgid "This image matches your selected device and architecture."
-msgstr ""
-"Tha an ìomhaigh seo a' freagairt don inneal agus don ailtireachd a thagh "
-"thu."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux luchd-tabhartais"
-
-msgid "USB drives and SD cards"
-msgstr "Draibhean USB agus cairtean SD"
-
-msgid "Unavailable in this release"
-msgstr "Chan eil ri fhaighinn san leigeil a-mach seo"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"Cleachd ISO beò airson coimpiutair co-fhreagarrach no VM stàlaichear. "
-"Cleachd an ìomhaigh diosg stàlaichte sònraichte airson bòrd a tha air a "
-"liostadh no VM UEFI."
-
-msgid "Verification & installation guide"
-msgstr "Stiùireadh dearbhaidh & stàlaidh"
-
-msgid "Verify before writing"
-msgstr "Dearbhaich mus sgrìobh thu"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"Dearbhaich do luchdachadh sìos UFlinux agus lean na stiùiridhean stàlaidh "
-"airson an inneil agad agus an leigeil a-mach agad."
-
-msgid "Virtual machine"
-msgstr "VM"
-
-msgid "Where will you run it?"
-msgstr "Càite an ruith thu e?"
-
-msgid "Which board do you have?"
-msgstr "Dè am bòrd a th' agad?"
-
-msgid "Which guest architecture?"
-msgstr "Dè an ailtireachd aoigheachd?"
-
-msgid "Which processor does it use?"
-msgstr "Dè am pròiseasar a tha e a' cleachdadh?"
-
-msgid "YOUR MATCH"
-msgstr "DO CHLUICHE"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "Do uidheamachd. Do Linux."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← Air ais"
-
-msgid "1 language"
-msgstr "Cànan 1"
-
-msgid "Back to the page"
-msgstr "Air ais gu an duilleag"
-
-msgid "Current language"
-msgstr "Cànan an-dràsta"
-
-msgid "No languages found."
-msgstr "Cha deach cànanan a lorg."
-
-msgid "Search languages"
-msgstr "Lorg cànanan"
-
-msgid "{count} languages"
-msgstr "Cànanan {count}"
-
 
 msgid "Browse and find files"
 msgstr "Rannsaich agus lorg faidhlichean"
 
-msgid "Explore UFLinux Files"
-msgstr "Rannsaich UFLinux Faidhlichean"
+msgid "Browse cached listings when a source is offline"
+msgstr "Rannsaich liostaichean air an tasgadh nuair a tha stòr far-loidhne"
 
-msgid "Explore UFLinux Software"
-msgstr "Rannsaich UFLinux Bathar-bog"
+msgid "Browse downloads"
+msgstr "Rannsaich luchdaidhean sìos"
 
-msgid "Explore UFLinux Web Browser"
-msgstr "Rannsaich UFLinux Brabhsair Lìn"
+msgid "Browse published packages"
+msgstr "Rannsaich pasganan foillsichte"
 
-msgid "Explore UFLinux features"
-msgstr "Rannsaich UFLinux feartan"
-
-msgid "Find and install an app"
-msgstr "Lorg agus stàlaich aplacaid"
-
-msgid "Remote Desktop"
-msgstr "Deasg Iomallach"
-
-msgid "Remote Desktop configuration in UFLinux Settings"
-msgstr "Rèiteachadh Deasg Iomallach ann an UFLinux Settings"
-
-msgid "Start menu and taskbar"
-msgstr "Clàr-tòiseachaidh agus bàr-gnìomhan"
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr ""
-"An tagraiche leacachaidh Pila le suidheachadh uinneige air a "
-"shoilleireachadh"
-
-msgid "The Start menu and taskbar on the UFLinux desktop"
-msgstr "Am menu Tòiseachaidh agus am bàr-gnìomhan air an deasg UFLinux"
-
-msgid "The UFLinux graphical installer welcome screen"
-msgstr "Sgrion fàilte an UFLinux stàlaichear grafaigeach"
-
-msgid "The UFLinux taskbar with the Network menu open"
-msgstr "Am UFLinux bàr-gnìomha le clàr Lìonra fosgailte"
-
-msgid "UFLinux Files"
-msgstr "UFLinux Faidhlichean"
-
-msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
-msgstr ""
-"UFLinux Còmhdach Glacadh Sgrion le smachdan sgrion, uinneige agus raoin"
-
-msgid "UFLinux Software"
-msgstr "UFLinux Bathar-bog"
-
-msgid "UFLinux Software showing the Discover page and application categories"
-msgstr ""
-"UFLinux Bathar-bog a' sealltainn duilleag Discover agus roinnean aplacaidean"
-
-msgid "UFLinux Software showing two example application updates"
-msgstr "UFLinux Bathar-bog a' sealltainn dà ùrachadh aplacaid eisimpleireach"
-
-msgid "UFLinux System Information showing the hardware overview"
-msgstr ""
-"UFLinux Fiosrachadh Siostaim a' sealltainn sealladh farsaing air a' bhathar-"
-"cruaidh"
-
-msgid "UFLinux Web Browser"
-msgstr "UFLinux Brabhsair Lìn"
-
-msgid "A desktop for everyday work"
-msgstr "Deasg airson obair làitheil"
-
-msgid "All features"
-msgstr "A h-uile feart"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC, agus APK"
-
-msgid "Apps and software"
-msgstr "Apagan agus bathar-bog"
-
-msgid "Read the Files guide"
-msgstr "Leugh an stiùireadh Files"
-
-msgid "Read the Remote Desktop guide"
-msgstr "Leugh an stiùireadh Remote Desktop"
-
-msgid "Read the Software centre guide"
-msgstr "Leugh an stiùireadh Ionad Bathar-bog"
-
-msgid "Read the browser guide"
-msgstr "Leugh an stiùireadh brabhsair"
-
-msgid "Read the desktop guide"
-msgstr "Leugh an stiùireadh deasg"
-
-msgid "Read the installation guide"
-msgstr "Leugh an stiùireadh stàlaidh"
-
-msgid "Read the screen capture guide"
-msgstr "Leugh an stiùireadh glacadh-sgrìn"
-
-msgid "Ready for browsing and email"
-msgstr "Deiseil airson brabhsadh agus post-d"
-
-msgid "Record a walkthrough"
-msgstr "Clàraich coiseachd troimhe"
-
-msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
-"you choose audio and quality."
-msgstr ""
-"Clàraich an taisbeanadh no raon taghte, agus an uair sin cleachd inneal-tìm "
-"na bàr-gnìomhan gus stad no stad-ghluasad a dhèanamh. Tha Settings a' "
-"sealltainn a bheil cùl-fhrithealaiche a' chlàraidh ri fhaighinn agus a' "
-"leigeil leat fuaim agus càileachd a thaghadh."
-
-msgid "Choose a source on the app page"
-msgstr "Tagh stòr air duilleag na h-aplacaid"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr ""
-"Tagh ìomhaigh airson PC, inneal brìgheil, no aon de na bùird a tha air an "
-"liostadh."
-
-msgid "Choose screenshot options"
-msgstr "Tagh roghainnean sgrìn-chlàir"
-
-msgid "Choose who can connect"
-msgstr "Tagh cò as urrainn ceangal"
-
-msgid "Choose your hardware to see available images."
-msgstr ""
-"Tagh am bathar-cruaidh agad gus na h-ìomhaighean a tha rim faighinn "
-"fhaicinn."
-
-msgid "Compare device images"
-msgstr "Dèan coimeas eadar ìomhaighean innealan"
-
-msgid "Connect drives and shares"
-msgstr "Ceangail draibhean agus roinnean"
-
-msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"Ceangail ri roinnean SMB, NFS, SFTP, WebDAV, no FTP agus ceangail a-rithist "
-"bhon Taisbeanadh Lìonra. Tha draibhean USB a' nochdadh anns an oisean-taobh "
-"le smachdan fuasglaidh agus toirt a-mach."
-
-msgid "Get to know your computer"
-msgstr "Ionnsaich do choimpiutair aithneachadh"
-
-msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr ""
-"Ann an Ruidhlichean, tagh dè na luchd-cleachdaidh no na buidhnean a "
-"dh'fhaodas loga-in. Suidhich crìochan seisein, cuir an neach-cliant "
-"brabhsair air no dheth, agus tagh codecs airson do rèiteachadh."
-
-msgid "PCs, virtual machines, and boards"
-msgstr "PCan, innealan brìgheil, agus bùird"
-
-msgid ""
-"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
-msgstr ""
-"Cuir dà thab còmhla le F3 gus dealbhan a chur ann an òrdugh, luchdaidhean "
-"sìos a ghluasad, no faidhlichean a chopaigeadh gu draibh ann an aon uinneag."
-" Cleachd colbhan Miller gus ìre phasganan a leantainn gun a bhith a' call "
-"sealladh air am pàrant."
-
-msgid "Pick a prebuilt image"
-msgstr "Tagh ìomhaigh ro-thogte"
-
-msgid "Pila previews the window position before you drop it."
-msgstr ""
-"Bidh Pila a' ro-shealltainn suidheachadh na h-uinneige mus leig thu sìos i."
-
-msgid ""
-"Preview a selected file with Space, bookmark folders you visit often, and "
-"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
-"extract them from Files."
-msgstr ""
-"Ro-sheall faidhle taghte le Space, cuir comharra-leabhair air pasganan a "
-"bhios tu a' tadhal orra gu tric, agus cuir rionnag air faidhlichean fa leth."
-" Browsaich tasglainnean ZIP, TAR, agus 7z mar phasganan agus thoir a-mach "
-"iad bho Fhaidhlichean."
-
-msgid "Preview and organize files"
-msgstr "Ro-sheall agus eagraich faidhlichean"
-
-msgid "Preview files and work inside archives"
-msgstr "Ro-sheall faidhlichean agus obraich taobh a-staigh tasglainnean"
-
-msgid "Print Screen opens the capture overlay."
-msgstr "Bidh Print Screen a' fosgladh an t-sreath-thaice glacadh."
-
-msgid "Read about memory compression"
-msgstr "Leugh mu dhlùthachadh cuimhne"
-
-msgid "Read about updates and packages"
-msgstr "Leugh mu ùrachaidhean agus pasganan"
-
-msgid "Features"
-msgstr "Feartan"
-
-msgid "Files puts folders, drives, and search within reach."
-msgstr ""
-"Tha Faidhlichean a' cur phasganan, draibhean agus rannsachadh taobh a-staigh"
-" ruigsinneachd."
-
-msgid "Find and preview open apps"
-msgstr "Lorg agus faic ro-shealladh aplacaidean fosgailte"
-
-msgid ""
-"Find apps and files from the taskbar, arrange windows side by side, and get "
-"to Wi-Fi or sound without leaving your work."
-msgstr ""
-"Lorg aplacaidean agus faidhlichean bhon bharra-gnìomha, rèitich uinneagan "
-"taobh ri taobh, agus ruig Wi-Fi no fuaim gun do dh'fhàg thu do obair."
-
-msgid ""
-"Find apps, manage windows, and change everyday settings from a familiar "
-"taskbar on the Pila Wayland desktop."
-msgstr ""
-"Lorg aplacaidean, stiùir uinneagan, agus atharraich roghainnean làitheil bho"
-" bharr-gnìomha eòlach air deasg Pila Wayland."
-
-msgid ""
-"Find apps, pick an APK or Flatpak source where available, and see what will "
-"change before you update."
-msgstr ""
-"Lorg aplacaidean, tagh APK no Flatpak stòr far a bheil e ri fhaighinn, agus "
-"faic dè a dh'atharraicheas mus dèan thu ùrachadh."
-
-msgid ""
-"Find processor, graphics, and storage details in System Information. Use "
-"Mission Center to see which apps are using CPU or memory in real time."
-msgstr ""
-"Lorg mion-fhiosrachadh pròiseasar, grafaigean agus stòraidh ann am "
-"Fiosrachadh Siostaim. Cleachd Mission Center gus faicinn dè na h-aplacaidean"
-" a tha a' cleachdadh CPU no cuimhne ann an àm fìor."
+msgid "Browse the web Store"
+msgstr "Rannsaich an Web Store"
 
 msgid ""
 "Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
@@ -745,6 +163,18 @@ msgstr ""
 "Brosaich le tabaichean, pannalan sgartha, no colbhan Miller. Fosgail "
 "draibhean ionadail agus ceangail ri co-roinn lìonra bho Files."
 
+msgid "Built in the open."
+msgstr "Air a thogail gu fosgailte."
+
+msgid "Built on shared work."
+msgstr "Air a thogail air obair cho-roinnte."
+
+msgid "CPU architecture examples"
+msgstr "Eisimpleirean de ailtireachd CPU"
+
+msgid "CREDITS"
+msgstr "CREIDEASAN"
+
 msgid ""
 "Capture a screen, window, or region from the desktop and record video on "
 "hardware with a supported encoder."
@@ -755,11 +185,32 @@ msgstr ""
 msgid "Change settings from the taskbar"
 msgstr "Atharraich roghainnean bhon bharra-gnìomha"
 
+msgid "Check firmware requirements first"
+msgstr "Thoir sùil air riatanasan firmware an toiseach"
+
+msgid "Check for updates in the live session"
+msgstr "Sgrùd airson ùrachadh san t-seisean beò"
+
 msgid "Check recording requirements"
 msgstr "Thoir sùil air riatanasan clàraidh"
 
+msgid "Check the target architecture."
+msgstr "Thoir sùil air an ailtireachd targaid."
+
 msgid "Check versions and download sizes"
 msgstr "Thoir sùil air dreachan agus meudan luchdaidh a-nuas"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"Tagh Aplacaidean sa bhàr-taoibh gus aplacaidean stèidhichte a dhèanamh "
+"seachad agus a thòiseachadh. Tarraing aplacaid chun an deasg no chun a’ bhar-"
+"tasg gus a chumail faisg ort."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr ""
+"Tagh Aplacaidean sa bhàr-taoibh gus aplacaidean stàlaichte a bhrabhsadh."
 
 msgid ""
 "Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
@@ -771,97 +222,90 @@ msgstr ""
 "pasgan agus lethbhreac a dhèanamh den sgrìn-chlàr chun a' chlò-bhualadair-"
 "phàipeir."
 
-msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
-msgstr ""
-"Bidh siostaman stàlaichte a' cleachdadh swap teannaichte stèidhichte air an "
-"RAM a tha ri fhaighinn. Tha pròifilean cumhachd rim faighinn airson innealan"
-" taiceil airson obrachadh nas sàmhaiche, cleachdadh cothromach, no "
-"coileanadh."
-
-msgid "Keep source and destination side by side"
-msgstr "Cùm an tùs agus an ceann-uidhe ri taobh a chèile"
-
-msgid "Keep two windows in view"
-msgstr "Cùm dà uinneag ri fhaicinn"
-
-msgid "Learn about browser extensions"
-msgstr "Ionnsaich mu leudachaidhean brobhsair"
+msgid "Choose a display language on first boot."
+msgstr "Tagh cànan taisbeanadh aig a' chiad bhrosnachadh."
 
 msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
 msgstr ""
-"Lorg ìomhaighean ro-thogte airson PCan, UEFI innealan brìgheil, agus "
-"Raspberry Pi 3–5 anns na luchdaidhean sìos a' leigeil a-mach. Tha "
-"ìomhaighean bòrd Dragon Q6A-class agus SpacemiT K1 deuchainneach. Thoir sùil"
-" air an stiùireadh inneil agus na goireasan a tha rim faighinn airson do "
-"leigeil a-mach."
+"Tagh bogsa lorg no ìomhaighean, seall no falaich Foir-shealladh, agus tagh "
+"dè na tagraidhean a tha a’ ruith a nochdas air a’ bhar-tasg."
 
-msgid "Architecture and boot coverage"
-msgstr "Ailtireachd agus còmhdach boot"
+msgid "Choose a source on the app page"
+msgstr "Tagh stòr air duilleag na h-aplacaid"
 
 msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
 msgstr ""
-"Bootaich ISO co-fhreagarrach gus deasg a dheuchainn mus tagh thu diosg. "
-"Leigidh an stàlaichear leat a' chànan, a' mheur-chlàr, a' chunntas agus "
-"buidhnean bathar-bog roghnach a shuidheachadh mus toir thu sùil air na "
-"h-atharrachaidhean."
-
-msgid "Browse cached listings when a source is offline"
-msgstr "Rannsaich liostaichean air an tasgadh nuair a tha stòr far-loidhne"
-
-msgid "Browse published packages"
-msgstr "Rannsaich pasganan foillsichte"
-
-msgid "Browse the web Store"
-msgstr "Rannsaich an Web Store"
+"Tagh ìomhaigh airson PC, inneal brìgheil, no aon de na bùird a tha air an "
+"liostadh."
 
 msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
+"Choose carefully. Verify your download. Follow the documentation for your "
+"device."
 msgstr ""
-"Fosgail Network, Bluetooth, Sound, no Power bhon phannal. Rèitich na "
-"monitaran agus atharraich an sgèile ann an Settings. Tha Coltas a' "
-"stiùireadh nan stoidhlichean dorcha is soilleir agus a' leigeil leat cùl-"
-"raon a thaghadh."
+"Tagh gu faiceallach. Dearbhaich do luchdachadh sìos. Lean an sgrìobhainnean "
+"airson an inneil agad."
+
+msgid "Choose screenshot options"
+msgstr "Tagh roghainnean sgrìn-chlàir"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "Tagh am bathar-cruaidh air a bheil thu a' dol a ruith UFLinux."
+
+msgid "Choose the right image"
+msgstr "Tagh an ìomhaigh cheart"
 
 msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
 msgstr ""
-"Fosgail Fiosrachadh Siostaim gus sgrùdadh a dhèanamh air a' phròiseasar, a' "
-"ghrafaig, an stòradh agus an siostam-obrachaidh. Tha Mission Center a' "
-"sealltainn cleachdadh ghoireasan beò agus pròiseasan a tha a' ruith."
+"Tagh dè na smachdan air a' bhàr-tasg a thèid a shealltainn agus mar a bhios "
+"desktopan brìgheil air an riaghladh."
+
+msgid "Choose who can connect"
+msgstr "Tagh cò as urrainn ceangal"
+
+msgid "Choose your desktop controls"
+msgstr "Tagh smachdan an deisg agad"
 
 msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
 msgstr ""
-"Fosgail pasgan ann an tab eile, am pannal eile, no teirminneal bhon chlàr-"
-"co-theacsa aige."
+"Tagh do chànan taisbeanadh, foirmean ionadail, agus mapa-mheur-chlàr anns na "
+"roghainnean. Seall Start na h-ainmean agus na tuairisgeul air a' bhun-"
+"bheachd nuair a tha iad ri làimh."
 
-msgid "Open a shared folder from Files"
-msgstr "Fosgail pasgan co-roinnte bho Files"
+msgid "Choose your hardware to see available images."
+msgstr ""
+"Tagh am bathar-cruaidh agad gus na h-ìomhaighean a tha rim faighinn fhaicinn."
 
-msgid "Organize files in one window"
-msgstr "Eagraich faidhlichean ann an aon uinneag"
+msgid "Choose your image"
+msgstr "Tagh an ìomhaigh agad"
+
+msgid "Compare device images"
+msgstr "Dèan coimeas eadar ìomhaighean innealan"
+
+msgid "Configure the desktop"
+msgstr "Rèitich an deasg"
+
+msgid "Connect drives and shares"
+msgstr "Ceangail draibhean agus roinnean"
+
+msgid "Connect during installation or first boot"
+msgstr "Ceangail rè stèidheachaidh no aig a’ chiad tòiseachadh"
 
 msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
 msgstr ""
-"Eagraich faidhlichean, stàlaich agus ùraich bathar-bog, agus rannsaich na "
-"UFLinux aplacaidean deasg."
+"Ceangail ri roinnean SMB, NFS, SFTP, WebDAV, no FTP agus ceangail a-rithist "
+"bhon Taisbeanadh Lìonra. Tha draibhean USB a' nochdadh anns an oisean-taobh "
+"le smachdan fuasglaidh agus toirt a-mach."
 
 msgid "Connect to a session"
 msgstr "Ceangail ri seisean"
@@ -873,19 +317,40 @@ msgstr ""
 "Ceangail ris an UFLinux inneal agad bho chliant RDP no bho bhrobhsair. "
 "Gheibh gach neach a tha air logadh a-steach seisean deasg prìobhaideach."
 
+msgid "Current language"
+msgstr "Cànan an-dràsta"
+
+msgid "DOWNLOAD UFLINUX"
+msgstr "LUCHDAICH SÌOS UFLINUX"
+
+msgid "Dark Ivy wallpaper: dark leaves with water droplets"
+msgstr "Pàipear-balla Dark Ivy: duilleagan dorcha le boinneagan uisge"
+
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"Desktop settings with taskbar, file search, and virtual desktop controls"
+msgstr ""
+"Roghainnean deasg le bar-tasg, lorg fhaidhlichean, agus smachdan deasg-"
+"virtual"
+
+msgid ""
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
 "virtual machines and selected boards."
 msgstr ""
-"Faigh a-mach UFlinux, deasg Alpine Linux as lugha. Luchdaich sìos "
+"Faigh a-mach UFLinux, deasg Alpine Linux as lugha. Luchdaich sìos "
 "ìomhaighean airson PCan, innealan brìgheil agus bùird taghte."
 
 msgid ""
 "Discover in UFLinux Software. Catalog availability depends on your sources "
 "and architecture."
 msgstr ""
-"Faigh a-mach ann an UFLinux Bathar-bog. Tha ri fhaighinn a' chatalog an urra"
-" ris na stòran agad agus ris an ailtireachd agad."
+"Faigh a-mach ann an UFLinux Bathar-bog. Tha ri fhaighinn a' chatalog an urra "
+"ris na stòran agad agus ris an ailtireachd agad."
+
+msgid "Documentation"
+msgstr "Sgrìobhainnean"
+
+msgid "Download"
+msgstr "Luchdaich sìos"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
@@ -895,6 +360,29 @@ msgstr ""
 "Luchdaich sìos SHA256SUMS airson ISOan, no an .sha256 sidecar airson "
 "ìomhaighean diosg, bhon aon leigeil a-mach. Thoir sùil air an nì airson an "
 "luchdachaidh sìos agad agus dearbhaich dearbhadh artifact GitHub aige."
+
+msgid ""
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
+"with checksum links and an image selection wizard."
+msgstr ""
+"Luchdaich sìos ISO UFLinux agus ìomhaighean diosg. Tagh a rèir ailtireachd "
+"agus inneil, le ceanglaichean checksum agus draoidh taghaidh ìomhaigh."
+
+msgid "Downloads"
+msgstr "Luchdaidhean sìos"
+
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
+msgstr ""
+"Tarraing aplacaid bho Thòisich no Faidhlichean gus gairm-deasg a "
+"chruthachadh, no cuir e eadar luchd-tòiseachaidh a’ bhar-tasg gus a phinich. "
+"Tagh iomadh ìomhaigh deasg gus an gluasad còmhla."
+
+# Matched against installed GNOME translation catalogs.
+msgid "Experimental"
+msgstr "Deuchainneil"
 
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr ""
@@ -908,8 +396,183 @@ msgstr ""
 "Ìomhaigh deuchainneach. Feumaidh slabhraidh boot Dragon Q6A làithreach "
 "dearbhadh corporra fhathast."
 
+msgid "Explore UFLinux Files"
+msgstr "Rannsaich UFLinux Faidhlichean"
+
+msgid "Explore UFLinux Software"
+msgstr "Rannsaich UFLinux Bathar-bog"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "Rannsaich UFLinux Brabhsair Lìn"
+
+msgid "Explore UFLinux features"
+msgstr "Rannsaich UFLinux feartan"
+
 msgid "Explore features"
 msgstr "Rannsaich feartan"
+
+msgid "Features"
+msgstr "Feartan"
+
+msgid "Files puts folders, drives, and search within reach."
+msgstr ""
+"Tha Faidhlichean a' cur phasganan, draibhean agus rannsachadh taobh a-staigh "
+"ruigsinneachd."
+
+msgid "Find and install an app"
+msgstr "Lorg agus stàlaich aplacaid"
+
+msgid "Find and preview open apps"
+msgstr "Lorg agus faic ro-shealladh aplacaidean fosgailte"
+
+msgid ""
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
+msgstr ""
+"Lorg aplacaidean agus faidhlichean bhon bharra-gnìomha, rèitich uinneagan "
+"taobh ri taobh, agus ruig Wi-Fi no fuaim gun do dh'fhàg thu do obair."
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr ""
+"Lorg aplacaidean, stiùir uinneagan, agus atharraich roghainnean làitheil bho "
+"bharr-gnìomha eòlach air deasg Pila Wayland."
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr ""
+"Lorg aplacaidean, tagh APK no Flatpak stòr far a bheil e ri fhaighinn, agus "
+"faic dè a dh'atharraicheas mus dèan thu ùrachadh."
+
+msgid "Find my image"
+msgstr "Lorg mo ìomhaigh"
+
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
+msgstr ""
+"Lorg mion-fhiosrachadh pròiseasar, grafaigean agus stòraidh ann am "
+"Fiosrachadh Siostaim. Cleachd Mission Center gus faicinn dè na h-aplacaidean "
+"a tha a' cleachdadh CPU no cuimhne ann an àm fìor."
+
+msgid "Find the right image, or go straight to the complete list."
+msgstr "Lorg an ìomhaigh cheart, no rach gu dìreach chun na liosta iomlain."
+
+msgid "Find your image"
+msgstr "Lorg do ìomhaigh"
+
+msgid "GET STARTED"
+msgstr "Tòisich"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "ISO coitcheann · feumar firmware co-fhreagarrach"
+
+msgid "Get started"
+msgstr "Tòisich"
+
+msgid "Get system packages and apps from one repository"
+msgstr "Faigh pacaidhean siostaim agus aplacaidean bho aon stòr"
+
+msgid "Get to know your computer"
+msgstr "Ionnsaich do choimpiutair aithneachadh"
+
+msgid "Getting started"
+msgstr "Tòiseachadh"
+
+msgid "How to check your architecture"
+msgstr "Ciamar a nì thu sgrùdadh air an ailtireachd agad"
+
+msgid "How would you like to start?"
+msgstr "Ciamar a bu mhath leat tòiseachadh?"
+
+msgid "IMAGE SELECTOR"
+msgstr "TAGHAIRE ÌOMHAIGH"
+
+msgid ""
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
+msgstr ""
+"Tha stàladh ISO agus a' chiad bhòt le ìomhaigh a' bhùird a' leantainn modhan-"
+"obrach eadar-dhealaichte. Leugh an sgrìobhainnean airson riatanasan roinne, "
+"mion-fhiosrachadh loga-in, rèiteachadh cunntais agus ùrachaidhean."
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"Ann an Ruidhlichean, tagh dè na luchd-cleachdaidh no na buidhnean a "
+"dh'fhaodas loga-in. Suidhich crìochan seisein, cuir an neach-cliant "
+"brabhsair air no dheth, agus tagh codecs airson do rèiteachadh."
+
+msgid "Install and make it yours"
+msgstr "Stàlaich agus dèan e agad fhèin"
+
+msgid "Installed PC, board & VM images"
+msgstr "Ìomhaighean PC, bùird & VM a chaidh an stàladh"
+
+msgid "Installed disk · XFS"
+msgstr "Diosg a chaidh a stàladh · XFS"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"Bidh siostaman stàlaichte a' cleachdadh swap teannaichte stèidhichte air an "
+"RAM a tha ri fhaighinn. Tha pròifilean cumhachd rim faighinn airson innealan "
+"taiceil airson obrachadh nas sàmhaiche, cleachdadh cothromach, no coileanadh."
+
+msgid "Installed virtual disk"
+msgstr "Diosg brìgheil stàlaichte"
+
+msgid "I’m not sure"
+msgstr "Chan eil mi cinnteach"
+
+msgid "Keep source and destination side by side"
+msgstr "Cùm an tùs agus an ceann-uidhe ri taobh a chèile"
+
+msgid "Keep two windows in view"
+msgstr "Cùm dà uinneag ri fhaicinn"
+
+msgid ""
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
+msgstr ""
+"Duilleag agus gas air an amalachadh ann an aon silhouet vector "
+"leantainneach; chaidh am bratach cruinn tùsail a ghleidheadh."
+
+msgid "Learn about browser extensions"
+msgstr "Ionnsaich mu leudachaidhean brobhsair"
+
+msgid "Less noise.<br>More Linux."
+msgstr "Nas lugha de fhuaim.<br>Barrachd Linux."
+
+msgid "Live / installer ISOs"
+msgstr "ISOan Live / stàlaichear"
+
+msgid "Live desktop / installer"
+msgstr "Deasg Live / stàlaichear"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"Lorg ìomhaighean ro-thogte airson PCan, UEFI innealan brìgheil, agus "
+"Raspberry Pi 3–5 anns na luchdaidhean sìos a' leigeil a-mach. Tha "
+"ìomhaighean bòrd Dragon Q6A-class agus SpacemiT K1 deuchainneach. Thoir sùil "
+"air an stiùireadh inneil agus na goireasan a tha rim faighinn airson do "
+"leigeil a-mach."
+
+msgid "Made to feel at home."
+msgstr "Air a dhèanamh gus faireachdainn mar a bha thu aig an taigh."
+
+msgid "Main navigation"
+msgstr "Prìomh-nàdarraich"
 
 msgid "Manage memory and power"
 msgstr "Stiùir cuimhne agus cumhachd"
@@ -930,16 +593,28 @@ msgstr ""
 msgid "Manage updates"
 msgstr "Stiùir ùrachaidhean"
 
+msgid "Match the guest configuration, not the browser"
+msgstr "Freagair rèiteachadh an aoigheachd, chan e am brabhsair"
+
 msgid "Match video formats to your hardware"
 msgstr "Freagair cruthan bhidio ris an uidheam agad"
 
+msgid "Most modern PCs and laptops"
+msgstr "A' mhòr-chuid de choimpiutairean pearsanta agus laptopan ùra"
+
 msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
 msgstr ""
 "Gluais eadar pasganan ionadail, draibhean USB, agus roinnean lìonra ann am "
 "manaidsear faidhlichean le seallaidhean sgartha, ro-sheallaidhean, agus "
 "innealan tasglainn."
+
+msgid "No languages found."
+msgstr "Cha deach cànanan a lorg."
+
+msgid "Not sure where to start?"
+msgstr "Chan eil thu cinnteach càite an tòisich thu?"
 
 msgid ""
 "Offers for the same app can appear together on one page. See the repository "
@@ -950,19 +625,233 @@ msgstr ""
 "Faic an stòr no Flatpak fad-astar, tagh an tairgse a tha thu ag iarraidh, "
 "agus cum stòr as fheàrr leat airson an aplacaid sin."
 
-msgid "Window tiling and displays"
-msgstr "Leacachadh uinneagan agus taisbeanaidhean"
+msgid "Older releases"
+msgstr "Foillseachaidhean nas sine"
 
 msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
 msgstr ""
-"Tha uBlock Origin air a ghabhail a-steach. Bidh Modh HTTPS a' feuchainn ri "
-"ceangal tèarainte an toiseach agus a' cur fios thugad mus fosgail e làrach "
-"nach eil a' toirt taic ach do HTTP."
+"Air Linux, <code>uname -m</code> a' toirt aithris air ailtireachd a' chridhe "
+"a tha a' ruith. Airson bùird Arm, thoir sùil air am firmware boot agus "
+"cleachd ìomhaigh shònraichte don bhòrd nuair a tha i ri fhaighinn."
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"Air Linux, ruith uname -m. Air Windows, fosgail Settings → System → About → "
+"System type. Feumaidh bùird ARM agus RISC-V firmware co-fhreagarrach; chan "
+"eil CPU a tha a' freagairt gu leòr. Ma tha thu mì-chinnteach, thoir sùil air "
+"stiùireadh bathar-cruaidh a' phròiseict mus luchdaich thu sìos."
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"Fosgail Network, Bluetooth, Sound, no Power bhon phannal. Rèitich na "
+"monitaran agus atharraich an sgèile ann an Settings. Tha Coltas a' "
+"stiùireadh nan stoidhlichean dorcha is soilleir agus a' leigeil leat cùl-"
+"raon a thaghadh."
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"Fosgail Software is tagh Ath-nuadhachadh gus na stòrasan a shònrachadh leat "
+"fhèin fhad 'sa tha thu a' feuchainn ri UFLinux. Thèid sgrùdadh fèin-"
+"obrachail air siostam stàlaichte a-rithist nuair a bhios e an comas anns na "
+"Roghainnean."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Fosgail Fiosrachadh Siostaim gus sgrùdadh a dhèanamh air a' phròiseasar, a' "
+"ghrafaig, an stòradh agus an siostam-obrachaidh. Tha Mission Center a' "
+"sealltainn cleachdadh ghoireasan beò agus pròiseasan a tha a' ruith."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr ""
+"Fosgail pasgan ann an tab eile, am pannal eile, no teirminneal bhon chlàr-co-"
+"theacsa aige."
+
+msgid "Open a shared folder from Files"
+msgstr "Fosgail pasgan co-roinnte bho Files"
+
+msgid "Open installed apps from Files"
+msgstr "Fosgail aplacaidean stèidhichte bho Faidhlichean"
+
+msgid "Organize files in one window"
+msgstr "Eagraich faidhlichean ann an aon uinneag"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"Eagraich faidhlichean, stàlaich agus ùraich bathar-bog, agus rannsaich na "
+"UFLinux aplacaidean deasg."
+
+msgid "Original source"
+msgstr "Stòr tùsail"
+
+msgid "Other hardware / I’m not sure"
+msgstr "Bathar-cruaidh eile / Chan eil mi cinnteach"
+
+msgid "Overview"
+msgstr "Foir-shealladh"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"Foir-shealladh a’ sealltainn Faidhlichean agus Roghainnean air aon deasg "
+"agus deasg falamh ri taobh"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"Tha Foir-shealladh a’ taisbeanadh uinneagan fosgailte agus ìomhaighean "
+"bheaga den deasg. Tarraing uinneag air ìomhaigh bheag gus a ghluasad."
+
+msgid "PC or laptop"
+msgstr "PC no laptop"
+
+msgid "PCs, virtual machines, and boards"
+msgstr "PCan, innealan brìgheil, agus bùird"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
+msgstr ""
+"Cuir dà thab còmhla le F3 gus dealbhan a chur ann an òrdugh, luchdaidhean "
+"sìos a ghluasad, no faidhlichean a chopaigeadh gu draibh ann an aon uinneag. "
+"Cleachd colbhan Miller gus ìre phasganan a leantainn gun a bhith a' call "
+"sealladh air am pàrant."
+
+msgid "Pick a prebuilt image"
+msgstr "Tagh ìomhaigh ro-thogte"
+
+msgid "Pila previews the window position before you drop it."
+msgstr ""
+"Bidh Pila a' ro-shealltainn suidheachadh na h-uinneige mus leig thu sìos i."
+
+msgid "Prepare your media"
+msgstr "Deasaich do mheadhanan"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Briog air Super+S no cliog air Lorg gus tagradh is faidhlichean a lorg san "
+"aon inntrigeadh a bhios Files a' cleachdadh. Sgrion na toraidhean gu "
+"aplacaid no faidhle, agus cleachd na h-iuchraichean-saighead gus mion-"
+"fhiosrachadh fhaicinn mus fosgail thu toradh."
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Ro-sheall faidhle taghte le Space, cuir comharra-leabhair air pasganan a "
+"bhios tu a' tadhal orra gu tric, agus cuir rionnag air faidhlichean fa leth. "
+"Browsaich tasglainnean ZIP, TAR, agus 7z mar phasganan agus thoir a-mach iad "
+"bho Fhaidhlichean."
+
+msgid "Preview and organize files"
+msgstr "Ro-sheall agus eagraich faidhlichean"
+
+msgid "Preview files and work inside archives"
+msgstr "Ro-sheall faidhlichean agus obraich taobh a-staigh tasglainnean"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Bidh Print Screen a' fosgladh an t-sreath-thaice glacadh."
+
+msgid "Read about memory compression"
+msgstr "Leugh mu dhlùthachadh cuimhne"
+
+msgid "Read about software updates"
+msgstr "Faic mu ùrachadh bathar-bog"
+
+msgid "Read about updates and packages"
+msgstr "Leugh mu ùrachaidhean agus pasganan"
+
+msgid "Read documentation"
+msgstr "Leugh an sgrìobhainnean"
+
+msgid "Read the Files guide"
+msgstr "Leugh an stiùireadh Files"
+
+msgid "Read the Remote Desktop guide"
+msgstr "Leugh an stiùireadh Remote Desktop"
+
+msgid "Read the Software centre guide"
+msgstr "Leugh an stiùireadh Ionad Bathar-bog"
+
+msgid "Read the browser guide"
+msgstr "Leugh an stiùireadh brabhsair"
+
+msgid "Read the desktop guide"
+msgstr "Leugh an stiùireadh deasg"
+
+msgid "Read the first-boot guide"
+msgstr "Leugh am fiosrachadh mu thòiseachadh"
+
+msgid "Read the installation guide"
+msgstr "Leugh an stiùireadh stàlaidh"
+
+msgid "Read the screen capture guide"
+msgstr "Leugh an stiùireadh glacadh-sgrìn"
+
+msgid "Read the setup guide"
+msgstr "Leugh an stiùireadh rèiteachaidh"
+
+msgid "Read the upgrade guide"
+msgstr "Faic an stiùireadh ùrachaidh"
+
+msgid "Ready for browsing and email"
+msgstr "Deiseil airson brabhsadh agus post-d"
+
+msgid "Recommended image"
+msgstr "Ìomhaigh mholta"
+
+msgid "Record a walkthrough"
+msgstr "Clàraich coiseachd troimhe"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr ""
+"Clàraich an taisbeanadh no raon taghte, agus an uair sin cleachd inneal-tìm "
+"na bàr-gnìomhan gus stad no stad-ghluasad a dhèanamh. Tha Settings a' "
+"sealltainn a bheil cùl-fhrithealaiche a' chlàraidh ri fhaighinn agus a' "
+"leigeil leat fuaim agus càileachd a thaghadh."
 
 msgid "Release downloads"
 msgstr "Leig às luchdachaidhean sìos"
+
+msgid "Release information from GitHub"
+msgstr "Fiosrachadh foillseachaidh bho GitHub"
+
+msgid "Release notes"
+msgstr "Notaichean foillseachaidh"
+
+msgid "Remote Desktop"
+msgstr "Deasg Iomallach"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "Rèiteachadh Deasg Iomallach ann an UFLinux Settings"
 
 msgid ""
 "Remote Desktop is off on a fresh install and can be enabled in Settings."
@@ -970,8 +859,14 @@ msgstr ""
 "Tha Deasg Iomallach dheth ann an stàladh ùr agus faodar a chur air ann an "
 "Ruidhlichean."
 
+msgid "Report an issue"
+msgstr "Thoir aithris air duilgheadas"
+
 msgid "Review the configuration"
 msgstr "Thoir sùil air a' rèiteachadh"
+
+msgid "Saved release information"
+msgstr "Fiosrachadh foillseachaidh air a shàbhaladh"
 
 msgid "Screenshots and screen recording"
 msgstr "Dealbhan-sgrìn agus clàradh sgrìn"
@@ -986,12 +881,28 @@ msgstr ""
 "fhaighinn air na uinneagan aige. Fosgailidh an cloc calendar agus ionad "
 "fiosan."
 
+msgid "Search from the taskbar"
+msgstr "Lorg on bhàr-tasg"
+
+msgid "Search languages"
+msgstr "Lorg cànanan"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"Tha liostaichean lorg a’ sealltainn aplacaidean a tha a’ freagairt os cionn "
+"faidhlichean agus a’ taisbeanadh gnìomhan airson an toraidh air a thaghadh."
+
 msgid ""
 "See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
 "and power settings to your machine."
 msgstr ""
 "Faic mar a tha UFLinux a' togail air Alpine Linux, a' riaghladh bathar-bog, "
 "agus ag atharrachadh roghainnean cuimhne is cumhachd don inneal agad."
+
+msgid "See more in the file list"
+msgstr "Seall barrachd air liosta nan faidhlichean"
 
 msgid "See supported devices"
 msgstr "Faic na h-innealan a tha air an taic"
@@ -1012,18 +923,40 @@ msgstr "Faic dè a tha an t-inneal a' dèanamh"
 msgid "See where an app comes from"
 msgstr "Faic cò às a thig aplacaid"
 
+msgid "Select a file and press Space to open the preview."
+msgstr ""
+"Tagh faidhle is brùth air a' phutan \"Space\" gus an ro-shealladh fhosgladh."
+
+msgid "Select language"
+msgstr "Tagh cànan"
+
+msgid "Select several desktop icons to move them together."
+msgstr "Tagh grunn ìomhaighean deasg gus an gluasad còmhla."
+
 msgid "Select the server type before entering the address."
 msgstr "Tagh seòrsa an fhrithealaiche mus cuir thu a-steach an seòladh."
 
+msgid "Set up a preinstalled computer"
+msgstr "Set up a pre-installed computer"
+
+msgid "Set your language and region"
+msgstr "Suidhich do chànan is do sgìre"
+
+msgid "Single-board computer"
+msgstr "Coimpiutair le aon bhòrd"
+
+msgid "Skip to content"
+msgstr "Leum gu susbaint"
+
 msgid ""
 "Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
 "Ceangail uinneag ri dealbhadh le bhith ga slaodadh gu mullach an "
 "taisbeanaidh no le bhith a' brùthadh Super+Z. Tagh ro-shuidheachadh no "
-"dealbhaich do dhealbhadh fhèin, agus an uair sin atharraich na beàrnan eadar"
-" uinneagan."
+"dealbhaich do dhealbhadh fhèin, agus an uair sin atharraich na beàrnan eadar "
+"uinneagan."
 
 msgid ""
 "Software keeps the last catalog it downloaded from each source. If a "
@@ -1035,38 +968,36 @@ msgstr ""
 "sùil a thoirt air na liostaichean a tha air an tasgadh agus inbhe an "
 "ùrachaidh fhaicinn."
 
+msgid "Source and attribution"
+msgstr "Stòr agus creideas"
+
 msgid "Start a private session"
 msgstr "Tòisich seisean prìobhaideach"
+
+msgid "Start again"
+msgstr "Tòisich a-rithist"
 
 msgid "Start menu and pinned apps on the taskbar."
 msgstr ""
 "Clàr-tòiseachaidh agus aplacaidean air an sreangadh air a' bhàr-gnìomhan."
 
+msgid "Start menu and taskbar"
+msgstr "Clàr-tòiseachaidh agus bàr-gnìomhan"
+
 msgid "Start with fewer distractions"
 msgstr "Tòisich le nas lugha de bhuaireadh"
 
-msgid ""
-"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
-"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
-"PDFs, and images."
-msgstr ""
-"UFLinux Bidh Brabhsair Lìn a' cur Firefox ESR còmhla ri uBlock Origin agus "
-"Modh HTTPS-A-mhàin. Bidh Hylki a' làimhseachadh post-d, fhad 's a tha "
-"Deasaiche Teacsa, Papers, agus Loupe a' còmhdach teacsa, PDFan, agus "
-"ìomhaighean."
+msgid "Store"
+msgstr "Stòradh"
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
 msgstr ""
-"UFLinux a' cleachdadh Alpine Linux, seirbheisean OpenRC, agus APK airson an "
-"t-siostam bunaiteach. Bidh am pròiseact a' foillseachadh pasganan siostaim "
-"agus aplacaidean air an soidhnigeadh, le ùrachaidhean grafaigeach rim "
-"faighinn tro UFLinux Bathar-bog."
-
-msgid "Use quick settings"
-msgstr "Cleachd suidheachaidhean luath"
+"Atharraich bho dheasg singilte gu deasganan dinimigeach ann an Roghainnean → "
+"An deasg. Fosgail Foir-shealladh le Super+Tab agus tarraing uinneagan eadar "
+"deasganan. Cumaidh Pila deasg falamh deiseil ann an modh dinimigeach."
 
 msgid "System Information guide"
 msgstr "Stiùireadh Fiosrachaidh Siostaim"
@@ -1079,9 +1010,22 @@ msgstr ""
 msgid "Take a screenshot without leaving the desktop"
 msgstr "Gabh dealbh-sgrìn gun a bhith a' fàgail a' deasg"
 
-msgid "The Connect to Server dialog with address and login fields"
+msgid "Taskbar Search showing matching apps and a file"
 msgstr ""
-"An dialog Ceangail ri Frithealaiche le raointean seòlaidh agus loga-in"
+"Lorg air a’ bhar-tasg a’ sealltainn aplacaidean a tha a’ freagairt agus "
+"faidhle"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr ""
+"Tapadh leibh do na daoine air cùl a' phròiseict agus an obair-ealain aige."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr ""
+"An duilleag Aplacaidean ann am Faidhlichean UFLinux a’ sealltainn "
+"aplacaidean air an stàladh"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "An dialog Ceangail ri Frithealaiche le raointean seòlaidh agus loga-in"
 
 msgid "The Files context menu with actions for a selected folder"
 msgstr "Clàr-co-theacsa Faidhlichean le gnìomhan airson pasgan taghte"
@@ -1091,14 +1035,24 @@ msgstr ""
 "Tha clàr Lìonra a' sealltainn smachdan ceangail agus goireas luath gu "
 "Ruidhlichean."
 
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr ""
+"An tagraiche leacachaidh Pila le suidheachadh uinneige air a shoilleireachadh"
+
 msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
 "device."
 msgstr ""
 "Bidh an t-seirbheis Deasg Iomallach a' tòiseachadh seisean Pila air leth "
 "airson gach neach-cleachdaidh. Cleachd neach-cliant RDP dùthchasach no an "
 "neach-cliant brabhsair roghnach gus fhosgladh bho inneal eile."
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "Am menu Tòiseachaidh agus am bàr-gnìomhan air an deasg UFLinux"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "Sgrìn fàilte UFLinux Setup le roghainn na cànain a' sealltainn"
 
 msgid "The UFLinux Web Browser in its default dark appearance"
 msgstr "Am UFLinux Brabhsair Lìn anns a' choltas dorcha bunaiteach aige"
@@ -1111,31 +1065,43 @@ msgstr ""
 msgid "The UFLinux desktop"
 msgstr "An UFLinux deasg"
 
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "Sgrion fàilte an UFLinux stàlaichear grafaigeach"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "Am UFLinux bàr-gnìomha le clàr Lìonra fosgailte"
+
 msgid ""
 "The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
 "Tha sìoltachan codec a' cuingealachadh nam foirmean bhidio a thèid a "
 "shanasachadh gu làraich stèidhichte air dì-chòdachadh bathar-cruaidh a tha "
-"ri fhaighinn. Faodaidh làraich a tha air an taic foirm a thaghadh as urrainn"
-" don inneal a dhì-chòdachadh ann am bathar-cruaidh."
+"ri fhaighinn. Faodaidh làraich a tha air an taic foirm a thaghadh as urrainn "
+"don inneal a dhì-chòdachadh ann am bathar-cruaidh."
 
 msgid ""
 "The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
 msgstr ""
 "Tha am matrix togail làithreach a' sgrùdadh x86_64 ISOan ann an BIOS agus "
-"UEFI agus a' cleachdadh deuchainnean boot agus stàlaidh a tha sònraichte don"
-" ailtireachd airson nan ISOan eile. Tha còmhdach dearbhaidh air leth aig "
+"UEFI agus a' cleachdadh deuchainnean boot agus stàlaidh a tha sònraichte don "
+"ailtireachd airson nan ISOan eile. Tha còmhdach dearbhaidh air leth aig "
 "ìomhaighean innealan."
 
 msgid ""
-"The graphical installer guides you through setup from the live session."
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
 msgstr ""
-"Bidh an stàlaichear grafaigeach gad stiùireadh tro rèiteachadh bhon "
-"t-seisean beò."
+"Bidh an rèiteachadh còmhnard àbhaisteach a’ falach am putan taobh. Cuir air "
+"bhog e bho about:config leis an roghainn browser.uflinux.showSidebarButton."
+
+msgid "The graphical installer guides you through setup from the live session."
+msgstr ""
+"Bidh an stàlaichear grafaigeach gad stiùireadh tro rèiteachadh bhon t-"
+"seisean beò."
 
 msgid "The system underneath"
 msgstr "An siostam fodha"
@@ -1148,9 +1114,16 @@ msgstr ""
 "UFLinux deasg. Bidh toraidhean meurtha a' phàipeir-balla a' gleidheadh an "
 "aon chead."
 
+msgid "This image matches your selected device and architecture."
+msgstr ""
+"Tha an ìomhaigh seo a' freagairt don inneal agus don ailtireachd a thagh thu."
+
 msgid "This release has no image for your selection."
 msgstr ""
 "Chan eil ìomhaigh sam bith aig an leigeil a-mach seo airson do thaghadh."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "Tri ìomhaighean air an taghadh air deasg UFLinux"
 
 msgid "Try UFLinux"
 msgstr "Feuch UFLinux"
@@ -1165,115 +1138,93 @@ msgstr ""
 msgid "Try the live desktop on a PC"
 msgstr "Feuch an deasg bheò air PC"
 
-msgid "UFLinux Files with the Home folder, sidebar, and view controls"
-msgstr ""
-"UFLinux Faidhlichean le pasgan Home, oisean-taobh, agus smachdan seallaidh"
-
-msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
-msgstr ""
-"UFLinux Bidh am bathar-bog a' toirt stòran APK a chaidh an rèiteachadh agus "
-"Flatpak iomallachan a-steach do aon chatalog. Tagh stòr a tha ri fhaighinn "
-"air duilleag aplacaid agus thoir sùil air ùrachaidhean fo Stiùireadh."
-
-msgid "Check for updates in the live session"
-msgstr "Sgrùd airson ùrachadh san t-seisean beò"
-
-msgid "Choose a display language on first boot."
-msgstr "Tagh cànan taisbeanadh aig a' chiad bhrosnachadh."
-
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"Tagh dè na smachdan air a' bhàr-tasg a thèid a shealltainn agus mar a bhios "
-"desktopan brìgheil air an riaghladh."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"Tagh do chànan taisbeanadh, foirmean ionadail, agus mapa-mheur-chlàr anns na "
-"roghainnean. Seall Start na h-ainmean agus na tuairisgeul air a' bhun-bheachd"
-" nuair a tha iad ri làimh."
-
-msgid "Configure the desktop"
-msgstr "Rèitich an deasg"
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"Fosgail Software is tagh Ath-nuadhachadh gus na stòrasan a shònrachadh leat "
-"fhèin fhad 'sa tha thu a' feuchainn ri UFlinux. Thèid sgrùdadh fèin-obrachail"
-" air siostam stàlaichte a-rithist nuair a bhios e an comas anns na "
-"Roghainnean."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Briog air Super+S no cliog air Lorg gus tagradh is faidhlichean a lorg san "
-"aon inntrigeadh a bhios Files a' cleachdadh. Sgrion na toraidhean gu aplacaid"
-" no faidhle, agus cleachd na h-iuchraichean-saighead gus mion-fhiosrachadh "
-"fhaicinn mus fosgail thu toradh."
-
-msgid "Read about software updates"
-msgstr "Faic mu ùrachadh bathar-bog"
-
-msgid "Read the first-boot guide"
-msgstr "Leugh am fiosrachadh mu thòiseachadh"
-
-msgid "Read the upgrade guide"
-msgstr "Faic an stiùireadh ùrachaidh"
-
-msgid "Search from the taskbar"
-msgstr "Lorg on bhàr-tasg"
-
-msgid "See more in the file list"
-msgstr "Seall barrachd air liosta nan faidhlichean"
-
-msgid "Select a file and press Space to open the preview."
-msgstr ""
-"Tagh faidhle is brùth air a' phutan \"Space\" gus an ro-shealladh fhosgladh."
-
-msgid "Set up a preinstalled computer"
-msgstr "Set up a pre-installed computer"
-
-msgid "Set your language and region"
-msgstr "Suidhich do chànan is do sgìre"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "Sgrìn fàilte UFLinux Setup le roghainn na cànain a' sealltainn"
+msgid "UFLinux Files"
+msgstr "UFLinux Faidhlichean"
 
 msgid "UFLinux Files showing a photo in the preview pane beside its folder"
 msgstr ""
 "UFLinux Faidhlichean a' sealltainn dealbh sa phannal ro-shealladh ri taobh a "
 "phasgan"
 
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr ""
+"UFLinux Faidhlichean le pasgan Home, oisean-taobh, agus smachdan seallaidh"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux Còmhdach Glacadh Sgrion le smachdan sgrion, uinneige agus raoin"
+
+msgid "UFLinux Software"
+msgstr "UFLinux Bathar-bog"
+
 msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
+msgstr ""
+"UFLinux Bidh am bathar-bog a' toirt stòran APK a chaidh an rèiteachadh agus "
+"Flatpak iomallachan a-steach do aon chatalog. Tagh stòr a tha ri fhaighinn "
+"air duilleag aplacaid agus thoir sùil air ùrachaidhean fo Stiùireadh."
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr ""
+"UFLinux Bathar-bog a' sealltainn duilleag Discover agus roinnean aplacaidean"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr "UFLinux Bathar-bog a' sealltainn dà ùrachadh aplacaid eisimpleireach"
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr ""
+"UFLinux Fiosrachadh Siostaim a' sealltainn sealladh farsaing air a' bhathar-"
+"cruaidh"
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux Brabhsair Lìn"
+
+msgid ""
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux Bidh Brabhsair Lìn a' cur Firefox ESR còmhla ri uBlock Origin agus "
+"Modh HTTPS-A-mhàin. Bidh Hylki a' làimhseachadh post-d, fhad 's a tha "
+"Deasaiche Teacsa, Papers, agus Loupe a' còmhdach teacsa, PDFan, agus "
+"ìomhaighean."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux a' cleachdadh Alpine Linux, seirbheisean OpenRC, agus APK airson an "
+"t-siostam bunaiteach. Bidh am pròiseact a' foillseachadh pasganan siostaim "
+"agus aplacaidean air an soidhnigeadh, le ùrachaidhean grafaigeach rim "
+"faighinn tro UFLinux Bathar-bog."
+
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
 msgstr ""
-"Fosglas UFlinux Setup air ìomhaighean uidheim agus coimpiutairean a chaidh "
+"Fosglas UFLinux Setup air ìomhaighean uidheim agus coimpiutairean a chaidh "
 "ullachadh le stàladh OEM. Tha an sealbhadair a' taghadh a' chànain aca, a' "
-"deuchainneachadh a' mheur-chlàr, agus a' cruthachadh cunntas. 'S urrainn dhut"
-" an stàladh a chrìochnachadh às-loidhne."
+"deuchainneachadh a' mheur-chlàr, agus a' cruthachadh cunntas. 'S urrainn "
+"dhut an stàladh a chrìochnachadh às-loidhne."
+
+msgid "UFLinux contributors"
+msgstr "UFLinux luchd-tabhartais"
 
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"Bidh UFlinux a’ foillseachadh aplacaidean, pacaidhean siostaim, draibhearan "
+"Bidh UFLinux a’ foillseachadh aplacaidean, pacaidhean siostaim, draibhearan "
 "GPU, agus niùclasan ann an aon stòr-dàta APKv3 sònraichte. Thoir sùil air an "
 "treòir ùrachaidh mus gluais thu stàladh làithreach gu seo."
+
+msgid "Unavailable in this release"
+msgstr "Chan eil ri fhaighinn san leigeil a-mach seo"
 
 msgid "Use Start and taskbar Search"
 msgstr "Cleachd Tòisich agus Lorg air a’ bhar-tasg"
@@ -1290,155 +1241,73 @@ msgstr ""
 "shealltainn. Brùth Space airson ro-shealladh no dèan cliog deas air nì "
 "ionadail gus giorrachadh deasg a chruthachadh."
 
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"Cleachd ISO beò airson coimpiutair co-fhreagarrach no VM stàlaichear. "
+"Cleachd an ìomhaigh diosg stàlaichte sònraichte airson bòrd a tha air a "
+"liostadh no VM UEFI."
+
+msgid "Use quick settings"
+msgstr "Cleachd suidheachaidhean luath"
+
 msgid "Use the desktop in your language"
 msgstr "Cleachd an deasg anns a’ chànan agad"
+
+msgid "Verification & installation guide"
+msgstr "Stiùireadh dearbhaidh & stàlaidh"
+
+msgid "Verify before writing"
+msgstr "Dearbhaich mus sgrìobh thu"
+
+msgid ""
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr ""
+"Dearbhaich do luchdachadh sìos UFLinux agus lean na stiùiridhean stàlaidh "
+"airson an inneil agad agus an leigeil a-mach agad."
+
+msgid "Virtual machine"
+msgstr "VM"
+
+msgid "Where will you run it?"
+msgstr "Càite an ruith thu e?"
+
+msgid "Which board do you have?"
+msgstr "Dè am bòrd a th' agad?"
+
+msgid "Which guest architecture?"
+msgstr "Dè an ailtireachd aoigheachd?"
+
+msgid "Which processor does it use?"
+msgstr "Dè am pròiseasar a tha e a' cleachdadh?"
+
+msgid "Window tiling and displays"
+msgstr "Leacachadh uinneagan agus taisbeanaidhean"
 
 msgid "Work across virtual desktops"
 msgstr "Obraich thairis air deasgan brìogha"
 
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"Roghainnean deasg le bar-tasg, lorg fhaidhlichean, agus smachdan deasg-"
-"virtual"
-
-msgid "Get system packages and apps from one repository"
-msgstr "Faigh pacaidhean siostaim agus aplacaidean bho aon stòr"
-
-msgid ""
-"In Settings → Desktop, you can choose a single desktop, change the taskbar "
-"controls, or adjust motion effects."
-msgstr ""
-"Ann an Roghainnean → An deasg, faodaidh tu deasg aonaranach a thaghadh, na "
-"smachdan bar-tasg atharrachadh, no buaidhean gluasaid a cho-rèiteachadh."
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready."
-msgstr ""
-"Fosgail Foir-shealladh le Super+Tab agus tarraing uinneagan eadar deasg-"
-"virtual. Tha Pila a’ cumail deasg falamh deiseil."
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Fosgail Foir-shealladh le Super+Tab agus tarraing uinneagan eadar deasg-"
-"virtual. Tha Pila a’ cumail deasg falamh deiseil. Ann an Roghainnean → An "
-"deasg, faodaidh tu deasg aonaranach a thaghadh, na smachdan bar-tasg "
-"atharrachadh, no buaidhean gluasaid a cho-rèiteachadh."
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"Tagh bogsa lorg no ìomhaighean, seall no falaich Foir-shealladh, agus tagh dè"
-" na tagraidhean a tha a’ ruith a nochdas air a’ bhar-tasg."
-
-msgid "Choose your desktop controls"
-msgstr "Tagh smachdan an deisg agad"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"Foir-shealladh a’ sealltainn Faidhlichean agus Roghainnean air aon deasg agus"
-" deasg falamh ri taobh"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"Tha Foir-shealladh a’ taisbeanadh uinneagan fosgailte agus ìomhaighean bheaga"
-" den deasg. Tarraing uinneag air ìomhaigh bheag gus a ghluasad."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"Tha liostaichean lorg a’ sealltainn aplacaidean a tha a’ freagairt os cionn "
-"faidhlichean agus a’ taisbeanadh gnìomhan airson an toraidh air a thaghadh."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr ""
-"Lorg air a’ bhar-tasg a’ sealltainn aplacaidean a tha a’ freagairt agus "
-"faidhle"
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr ""
-"Tagh Aplacaidean sa bhàr-taoibh gus aplacaidean stàlaichte a bhrabhsadh."
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"Bidh an rèiteachadh còmhnard àbhaisteach a’ falach am putan taobh. Cuir air "
-"bhog e bho about:config leis an roghainn browser.uflinux.showSidebarButton."
-
-msgid "Adjust the browser toolbar"
-msgstr "Glan an inneal-bar brabhsair"
-
-msgid "Arrange and pin apps"
-msgstr "Cuir òrdugh air aplacaidean agus pinich iad"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "Cuir òrdugh air ghoireasan air an deasg agus air a’ bhar-tasg"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"Cleachdaidh an dà shreath stèidheachaidh smachdan Lìonra bho Roghainnean, a’ "
-"gabhail a-steach Wi-Fi falaichte, seòladh làimhe, agus WireGuard. Cumaidh "
-"stèidheachadh pearsanta ceanglaichean air an glèidheadh, fhad ‘s a nì an "
-"neach-seilbh an lìonra a rèiteachadh aig a’ chiad tòiseachadh às dèidh "
-"stèidheachaidh OEM."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"Tagh Aplacaidean sa bhàr-taoibh gus aplacaidean stèidhichte a dhèanamh "
-"seachad agus a thòiseachadh. Tarraing aplacaid chun an deasg no chun a’ bhar-"
-"tasg gus a chumail faisg ort."
-
-msgid "Connect during installation or first boot"
-msgstr "Ceangail rè stèidheachaidh no aig a’ chiad tòiseachadh"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"Tarraing aplacaid bho Thòisich no Faidhlichean gus gairm-deasg a "
-"chruthachadh, no cuir e eadar luchd-tòiseachaidh a’ bhar-tasg gus a phinich. "
-"Tagh iomadh ìomhaigh deasg gus an gluasad còmhla."
-
-msgid "Open installed apps from Files"
-msgstr "Fosgail aplacaidean stèidhichte bho Faidhlichean"
-
-msgid "Select several desktop icons to move them together."
-msgstr "Tagh grunn ìomhaighean deasg gus an gluasad còmhla."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"Atharraich bho dheasg singilte gu deasganan dinimigeach ann an Roghainnean → "
-"An deasg. Fosgail Foir-shealladh le Super+Tab agus tarraing uinneagan eadar "
-"deasganan. Cumaidh Pila deasg falamh deiseil ann an modh dinimigeach."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr ""
-"An duilleag Aplacaidean ann am Faidhlichean UFlinux a’ sealltainn aplacaidean"
-" air an stàladh"
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "Tri ìomhaighean air an taghadh air deasg UFlinux"
-
 msgid "XFS on thin LVM"
 msgstr "XFS air LVM tana"
+
+msgid "YOUR MATCH"
+msgstr "DO CHLUICHE"
+
+msgid "Your hardware. Your Linux."
+msgstr "Do uidheamachd. Do Linux."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"Tha uBlock Origin air a ghabhail a-steach. Bidh Modh HTTPS a' feuchainn ri "
+"ceangal tèarainte an toiseach agus a' cur fios thugad mus fosgail e làrach "
+"nach eil a' toirt taic ach do HTTP."
+
+msgid "{count} languages"
+msgstr "Cànanan {count}"
+
+msgid "← Back"
+msgstr "← Air ais"

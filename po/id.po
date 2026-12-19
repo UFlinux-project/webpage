@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "1 language"
+msgstr "1 bahasa"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "Arm 64-bit (ARM64), seperti Cortex-A53, A55, A72, dan A76."
 
@@ -24,14 +27,8 @@ msgstr ""
 msgid "A LITTLE GUIDANCE"
 msgstr "PETUNJUK SEDIKIT"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "Desktop untuk pekerjaan sehari-hari"
 
 msgid "A good first boot."
 msgstr "Boot pertama yang baik."
@@ -40,8 +37,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "Desktop Alpine Linux minimalis"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "Desktop Alpine Linux minimalis. Familiar di permukaannya. Sederhana secara "
 "menyegarkan di dalamnya."
@@ -49,22 +46,35 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Sistem kecil. Ruang untuk ide-ide Anda."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "Sesuaikan bilah alat browser"
+
+msgid "All features"
+msgstr "Semua fitur"
 
 msgid "All images"
 msgstr "Semua gambar"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC, dan APK"
+
 msgid "Another board / I’m not sure"
 msgstr "Papan lain / Aku tidak yakin"
 
-msgid "Appearance"
-msgstr "Penampilan"
+msgid "Apps and software"
+msgstr "Aplikasi dan perangkat lunak"
+
+msgid "Architecture and boot coverage"
+msgstr "Arsitektur dan cakupan boot"
 
 msgid "Architecture help"
 msgstr "Bantuan arsitektur"
+
+msgid "Arrange and pin apps"
+msgstr "Atur dan sematkan aplikasi"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "Atur pintasan di desktop dan bar tugas Anda"
 
 msgid "Artwork & licenses"
 msgstr "Karya seni & lisensi"
@@ -72,11 +82,11 @@ msgstr "Karya seni & lisensi"
 msgid "Artwork and licenses"
 msgstr "Karya seni dan lisensi"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "Kredit karya seni dan lisensi untuk situs web UFlinux."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "Kredit karya seni dan lisensi untuk situs web UFLinux."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "Kembali ke halaman"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
@@ -96,19 +106,60 @@ msgstr ""
 "yang kompatibel. Tinjau dokumentasi rilis dan verifikasi checksum sebelum "
 "digunakan."
 
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Jalankan ISO yang kompatibel untuk mencoba desktop sebelum memilih disk. "
+"Installer memungkinkan Anda mengatur bahasa, papan ketik, akun, dan grup "
+"perangkat lunak opsional sebelum meninjau perubahan."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"Kedua alur pengaturan menggunakan kontrol Jaringan dari Pengaturan, termasuk "
+"Wi-Fi tersembunyi, penomoran manual, dan WireGuard. Instalasi pribadi "
+"menyimpan koneksi yang disimpan, sementara pemilik mengonfigurasi jaringan "
+"saat pertama kali boot setelah instalasi OEM."
+
 msgid "Browse all images"
 msgstr "Telusuri semua image"
+
+msgid "Browse and find files"
+msgstr "Telusuri dan temukan file"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Telusuri daftar yang disimpan dalam cache saat sumber offline"
 
 msgid "Browse downloads"
 msgstr "Telusuri unduhan"
 
-msgid "Built in the open."
-msgstr "Dibangun secara terbuka."
+msgid "Browse published packages"
+msgstr "Telusuri paket yang telah diterbitkan"
+
+msgid "Browse the web Store"
+msgstr "Telusuri Toko Web"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"Telusuri dengan fondasi Firefox ESR, uBlock Origin, dan pengaturan privasi "
+"yang dikonfigurasi sejak awal."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Telusuri dengan tab, panel terbelah, atau kolom Miller. Buka drive lokal dan "
+"sambungkan ke berbagi jaringan dari Files."
+
+msgid "Built in the open."
+msgstr "Dibangun secara terbuka."
 
 msgid "Built on shared work."
 msgstr "Dibangun di atas kerja bersama."
@@ -117,13 +168,70 @@ msgid "CPU architecture examples"
 msgstr "Contoh arsitektur CPU"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "KREDIT"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Tangkap layar, jendela, atau area dari desktop dan rekam video pada "
+"perangkat keras dengan encoder yang didukung."
+
+msgid "Change settings from the taskbar"
+msgstr "Ubah pengaturan dari bilah tugas"
 
 msgid "Check firmware requirements first"
 msgstr "Periksa persyaratan firmware terlebih dahulu"
 
+msgid "Check for updates in the live session"
+msgstr "Periksa pembaruan dalam sesi langsung"
+
+msgid "Check recording requirements"
+msgstr "Periksa persyaratan perekaman"
+
 msgid "Check the target architecture."
 msgstr "Periksa arsitektur target."
+
+msgid "Check versions and download sizes"
+msgstr "Periksa versi dan ukuran unduhan"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"Pilih Aplikasi di bilah sisi untuk menjelajahi dan meluncurkan aplikasi yang "
+"terinstal. Seret aplikasi ke desktop atau bar tugas untuk menjadikannya "
+"mudah dijangkau."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "Pilih Aplikasi di bilah sisi untuk menelusuri aplikasi yang terpasang."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Pilih Layar, Jendela, atau Area di overlay. Tetapkan penundaan jika perlu "
+"membuka menu terlebih dahulu. Alat ini dapat menyimpan ke folder dan "
+"menyalin tangkapan layar ke papan klip."
+
+msgid "Choose a display language on first boot."
+msgstr "Pilih bahasa tampilan pada boot pertama."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"Pilih kotak atau ikon pencarian, tampilkan atau sembunyikan Gambaran, dan "
+"pilih aplikasi yang berjalan untuk ditampilkan di bar tugas."
+
+msgid "Choose a source on the app page"
+msgstr "Pilih sumber di halaman aplikasi"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"Pilih gambar untuk PC, mesin virtual, atau salah satu papan yang tercantum."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
@@ -132,32 +240,102 @@ msgstr ""
 "Pilih dengan hati-hati. Verifikasi unduhan Anda. Ikuti dokumentasi untuk "
 "perangkat Anda."
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "Pilih perangkat keras tempat Anda akan menjalankan UFlinux."
+msgid "Choose screenshot options"
+msgstr "Pilih opsi tangkapan layar"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "Pilih perangkat keras tempat Anda akan menjalankan UFLinux."
 
 msgid "Choose the right image"
 msgstr "Pilih gambar yang tepat"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"Pilih kontrol bar tugas yang ditampilkan dan cara pengelolaan desktop "
+"virtual."
+
+msgid "Choose who can connect"
+msgstr "Pilih siapa yang dapat terhubung"
+
+msgid "Choose your desktop controls"
+msgstr "Pilih kontrol desktop Anda"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"Pilih bahasa tampilan, format regional, dan tata letak keyboard di "
+"Pengaturan. Mulai menampilkan nama dan deskripsi terjemahan aplikasi bawaan "
+"jika tersedia."
+
+msgid "Choose your hardware to see available images."
+msgstr "Pilih perangkat keras Anda untuk melihat gambar yang tersedia."
+
 msgid "Choose your image"
 msgstr "Pilih gambar Anda"
+
+msgid "Compare device images"
+msgstr "Bandingkan gambar perangkat"
+
+msgid "Configure the desktop"
+msgstr "Konfigurasi desktop"
+
+msgid "Connect drives and shares"
+msgstr "Sambungkan drive dan berbagi"
+
+msgid "Connect during installation or first boot"
+msgstr "Sambungkan selama instalasi atau boot pertama"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Sambungkan ke berbagi SMB, NFS, SFTP, WebDAV, atau FTP lalu sambungkan ulang "
+"dari tampilan Jaringan. Drive USB muncul di bilah samping dengan kontrol "
+"lepaskan pemasangan dan keluarkan."
+
+msgid "Connect to a session"
+msgstr "Sambungkan ke sesi"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Sambungkan ke UFLinux mesin Anda dari klien RDP atau browser. Setiap "
+"pengguna yang telah masuk mendapatkan sesi desktop pribadi."
+
+msgid "Current language"
+msgstr "Bahasa saat ini"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "UNDUH UFLINUX"
 
-# Matched against installed GNOME translation catalogs.
-msgid "Dark"
-msgstr "Gelap"
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "Wallpaper Dark Ivy: daun gelap dengan tetesan air"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"Pengaturan desktop dengan bar tugas, pencarian berkas, dan kontrol desktop "
+"virtual"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"Temukan UFLinux, desktop Alpine Linux minimalis. Unduh gambar untuk PC, "
+"mesin virtual, dan papan yang dipilih."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"Temukan di UFLinux Perangkat Lunak. Ketersediaan katalog bergantung pada "
+"sumber dan arsitektur Anda."
 
 msgid "Documentation"
 msgstr "Dokumentasi"
@@ -167,393 +345,34 @@ msgstr "Unduh"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"Unduh SHA256SUMS untuk ISO, atau .sha256 sidecar untuk gambar disk, dari "
+"rilis yang sama. Periksa entri untuk unduhan Anda dan verifikasi attestasi "
+"artefak GitHub-nya."
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
-"Unduh UFlinux ISO dan citra disk. Pilih berdasarkan arsitektur dan "
+"Unduh UFLinux ISO dan citra disk. Pilih berdasarkan arsitektur dan "
 "perangkat, dengan tautan checksum dan wizard pemilihan citra."
 
 msgid "Downloads"
 msgstr "Unduhan"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"Seret aplikasi dari Mulai atau Berkas untuk membuat pintasan desktop, atau "
+"letakkan di antara peluncur bar tugas untuk menyematkannya. Pilih beberapa "
+"ikon desktop untuk memindahkannya bersama."
 
 msgid "Experimental"
 msgstr "Eksperimental"
-
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "Temukan gambar saya"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "Temukan gambar yang tepat, atau langsung ke daftar lengkap."
-
-msgid "Find your image"
-msgstr "Temukan gambar Anda"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "MEMULAI"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "ISO Umum · firmware kompatibel diperlukan"
-
-msgid "Get started"
-msgstr "Mulai"
-
-msgid "Getting started"
-msgstr "Memulai"
-
-msgid "Hard drives and SSDs"
-msgstr "Hard drive dan SSD"
-
-msgid "How to check your architecture"
-msgstr "Cara memeriksa arsitektur Anda"
-
-msgid "How would you like to start?"
-msgstr "Bagaimana Anda ingin memulai?"
-
-msgid "IMAGE SELECTOR"
-msgstr "PEMILIH IMAGE"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"Instalasi ISO dan boot pertama board-image mengikuti prosedur yang berbeda. "
-"Baca dokumentasi untuk persyaratan partisi, detail login, pengaturan akun, "
-"dan pembaruan."
-
-msgid "Install and make it yours"
-msgstr "Instal dan jadikan milik Anda"
-
-msgid "Installed PC, board & VM images"
-msgstr "Image PC, board, & VM yang telah diinstal"
-
-msgid "Installed disk · F2FS"
-msgstr "Disk yang telah diinstal · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "Disk yang telah diinstal · XFS"
-
-msgid "Installed virtual disk"
-msgstr "Disk virtual telah terpasang"
-
-msgid "I’m not sure"
-msgstr "Saya tidak yakin"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr ""
-"Daun dan batang digabung menjadi satu siluet vektor yang kontinu; lencana "
-"bulat asli tetap dipertahankan."
-
-msgid "Less noise.<br>More Linux."
-msgstr "Lebih sedikit gangguan.<br>Lebih banyak Linux."
-
-msgid "Live / installer ISOs"
-msgstr "ISO Live / installer"
-
-msgid "Live desktop / installer"
-msgstr "Desktop Live / installer"
-
-msgid "Made to feel at home."
-msgstr "Dirancang agar terasa seperti di rumah."
-
-msgid "Main navigation"
-msgstr "Navigasi utama"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "Sesuaikan konfigurasi tamu, bukan browser"
-
-msgid "Most modern PCs and laptops"
-msgstr "Sebagian besar PC dan laptop modern"
-
-msgid "Not sure where to start?"
-msgstr "Tidak yakin harus mulai dari mana?"
-
-msgid "Older releases"
-msgstr "Rilis yang lebih lama"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"Di Linux, <code>uname -m</code> melaporkan arsitektur kernel yang sedang "
-"berjalan. Untuk papan Arm, periksa firmware boot dan gunakan image khusus "
-"papan jika tersedia."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"Di Linux, jalankan uname -m. Di Windows, buka Pengaturan → Sistem → Tentang "
-"→ Tipe Sistem. Papan ARM dan RISC-V memerlukan firmware yang kompatibel; CPU"
-" yang cocok saja tidak cukup. Jika ragu, periksa panduan perangkat keras "
-"proyek sebelum mengunduh."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "Sumber asli"
-
-msgid "Other hardware / I’m not sure"
-msgstr "Perangkat keras lain / Saya tidak yakin"
-
-msgid "Overview"
-msgstr "Gambaran"
-
-msgid "PC or laptop"
-msgstr "PC atau laptop"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "Siapkan media Anda"
-
-msgid "Read documentation"
-msgstr "Baca dokumentasi"
-
-msgid "Read the setup guide"
-msgstr "Baca panduan Pengaturan"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "Gambar yang direkomendasikan"
-
-msgid "Release information from GitHub"
-msgstr "Informasi rilis dari GitHub"
-
-msgid "Release notes"
-msgstr "Catatan rilis"
-
-msgid "Report an issue"
-msgstr "Laporkan masalah"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "Informasi rilis yang disimpan"
-
-msgid "Select language"
-msgstr "Pilih bahasa"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "Komputer papan tunggal"
-
-msgid "Skip to content"
-msgstr "Lewati ke konten"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "Sumber dan atribusi"
-
-msgid "Start again"
-msgstr "Mulai lagi"
-
-msgid "Store"
-msgstr "Toko"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr "Terima kasih kepada orang-orang di balik proyek dan karya seninya."
-
-msgid "This image matches your selected device and architecture."
-msgstr "Gambar ini sesuai dengan perangkat dan arsitektur yang Anda pilih."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux kontributor"
-
-msgid "USB drives and SD cards"
-msgstr "Flashdisk USB dan kartu SD"
-
-msgid "Unavailable in this release"
-msgstr "Tidak tersedia dalam rilis ini"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"Gunakan ISO live untuk komputer yang kompatibel atau VM installer. Gunakan "
-"citra disk terpasang khusus untuk papan yang tercantum atau VM UEFI."
-
-msgid "Verification & installation guide"
-msgstr "Panduan verifikasi & instalasi"
-
-msgid "Verify before writing"
-msgstr "Verifikasi sebelum menulis"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"Verifikasi UFlinux unduhanmu dan ikuti petunjuk instalasi untuk perangkat "
-"serta rilismu."
-
-msgid "Virtual machine"
-msgstr "Mesin virtual"
-
-msgid "Where will you run it?"
-msgstr "Di mana kamu akan menjalankannya?"
-
-msgid "Which board do you have?"
-msgstr "Papan apa yang kamu miliki?"
-
-msgid "Which guest architecture?"
-msgstr "Arsitektur tamu mana?"
-
-msgid "Which processor does it use?"
-msgstr "Prosesor apa yang digunakannya?"
-
-msgid "YOUR MATCH"
-msgstr "PERTANDINGANMU"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "Perangkat kerasmu. Linux-mu."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← Kembali"
-
-msgid "Remote Desktop"
-msgstr "Destop Jauh"
-
-msgid "Back to the page"
-msgstr "Kembali ke halaman"
-
-msgid "Current language"
-msgstr "Bahasa saat ini"
-
-msgid "No languages found."
-msgstr "Tidak ada bahasa yang ditemukan."
-
-msgid "Search languages"
-msgstr "Cari bahasa"
-
-
-msgid "1 language"
-msgstr "1 bahasa"
-
-msgid "A desktop for everyday work"
-msgstr "Desktop untuk pekerjaan sehari-hari"
-
-msgid "All features"
-msgstr "Semua fitur"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC, dan APK"
-
-msgid "Start menu and pinned apps on the taskbar."
-msgstr "Menu Start dan aplikasi yang dipin di bilah tugas."
-
-msgid "Start menu and taskbar"
-msgstr "Menu Start dan bilah tugas"
-
-msgid "Start with fewer distractions"
-msgstr "Mulai dengan gangguan yang lebih sedikit"
-
-msgid "System Information guide"
-msgstr "Panduan Informasi Sistem"
-
-msgid "System Information shows an overview of the current machine."
-msgstr "Informasi Sistem menampilkan ikhtisar mesin saat ini."
-
-msgid "Take a screenshot without leaving the desktop"
-msgstr "Ambil tangkapan layar tanpa meninggalkan desktop"
-
-msgid "The Connect to Server dialog with address and login fields"
-msgstr "Dialog Hubung ke Server dengan kolom alamat dan login"
-
-msgid "The Files context menu with actions for a selected folder"
-msgstr "Menu konteks Berkas dengan tindakan untuk folder yang dipilih"
-
-msgid "The Network menu shows connection controls and a shortcut to Settings."
-msgstr "Menu Jaringan menampilkan kontrol koneksi dan pintasan ke Pengaturan."
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "Pemilih tata letak Pila dengan posisi jendela yang ditandai"
-
-msgid "Read the Files guide"
-msgstr "Baca panduan Berkas"
-
-msgid "Read the Remote Desktop guide"
-msgstr "Baca panduan Desktop Jarak Jauh"
-
-msgid "Read the Software centre guide"
-msgstr "Baca panduan Pusat Perangkat Lunak"
-
-msgid "Read the browser guide"
-msgstr "Baca panduan Peramban"
-
-msgid "Read the desktop guide"
-msgstr "Baca panduan Desktop"
-
-msgid "Read the installation guide"
-msgstr "Baca panduan Instalasi"
-
-msgid "Read the screen capture guide"
-msgstr "Baca panduan Tangkapan Layar"
-
-msgid "Ready for browsing and email"
-msgstr "Siap untuk menjelajah dan menggunakan email"
-
-msgid "Record a walkthrough"
-msgstr "Rekam panduan langkah demi langkah"
-
-msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
-"you choose audio and quality."
-msgstr ""
-"Rekam tampilan atau area yang dipilih, lalu gunakan penghitung waktu di "
-"bilah tugas untuk menghentikan atau menjeda. Pengaturan menunjukkan apakah "
-"backend perekaman tersedia dan memungkinkan Anda memilih audio serta "
-"kualitas."
 
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr ""
@@ -590,167 +409,82 @@ msgstr "Berkas membuat folder, drive, dan pencarian mudah diakses."
 msgid "Find and install an app"
 msgstr "Temukan dan pasang aplikasi"
 
-msgid "Browse cached listings when a source is offline"
-msgstr "Telusuri daftar yang disimpan dalam cache saat sumber offline"
-
-msgid "Browse published packages"
-msgstr "Telusuri paket yang telah diterbitkan"
-
-msgid "Browse the web Store"
-msgstr "Telusuri Toko Web"
+msgid "Find and preview open apps"
+msgstr "Temukan dan lihat pratinjau aplikasi yang terbuka"
 
 msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
 msgstr ""
-"Telusuri dengan fondasi Firefox ESR, uBlock Origin, dan pengaturan privasi "
-"yang dikonfigurasi sejak awal."
+"Temukan aplikasi dan file dari bilah tugas, susun jendela berdampingan, dan "
+"akses Wi-Fi atau suara tanpa meninggalkan pekerjaan Anda."
 
 msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
 msgstr ""
-"Telusuri dengan tab, panel terbelah, atau kolom Miller. Buka drive lokal dan"
-" sambungkan ke berbagi jaringan dari Files."
+"Temukan aplikasi, kelola jendela, dan ubah pengaturan sehari-hari dari bilah "
+"tugas yang familiar di desktop Pila Wayland."
 
 msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
 msgstr ""
-"Tangkap layar, jendela, atau area dari desktop dan rekam video pada "
-"perangkat keras dengan encoder yang didukung."
+"Temukan aplikasi, pilih APK atau sumber Flatpak jika tersedia, dan lihat apa "
+"yang akan berubah sebelum Anda memperbarui."
 
-msgid "Change settings from the taskbar"
-msgstr "Ubah pengaturan dari bilah tugas"
-
-msgid "Release downloads"
-msgstr "Rilis unduhan"
-
-msgid "Remote Desktop configuration in UFLinux Settings"
-msgstr "Konfigurasi Remote Desktop di UFLinux Pengaturan"
+msgid "Find my image"
+msgstr "Temukan gambar saya"
 
 msgid ""
-"Remote Desktop is off on a fresh install and can be enabled in Settings."
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
 msgstr ""
-"Remote Desktop dinonaktifkan pada instalasi baru dan dapat diaktifkan di "
-"Pengaturan."
+"Temukan detail prosesor, grafis, dan penyimpanan di Informasi Sistem. "
+"Gunakan Mission Center untuk melihat aplikasi mana yang menggunakan CPU atau "
+"memori secara real waktu."
 
-msgid "Review the configuration"
-msgstr "Tinjau konfigurasi"
+msgid "Find the right image, or go straight to the complete list."
+msgstr "Temukan gambar yang tepat, atau langsung ke daftar lengkap."
 
-msgid "Screenshots and screen recording"
-msgstr "Tangkapan layar dan perekaman layar"
+msgid "Find your image"
+msgstr "Temukan gambar Anda"
+
+msgid "GET STARTED"
+msgstr "MEMULAI"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "ISO Umum · firmware kompatibel diperlukan"
+
+msgid "Get started"
+msgstr "Mulai"
+
+msgid "Get system packages and apps from one repository"
+msgstr "Dapatkan paket sistem dan aplikasi dari satu repositori"
+
+msgid "Get to know your computer"
+msgstr "Kenali komputer Anda"
+
+msgid "Getting started"
+msgstr "Memulai"
+
+msgid "How to check your architecture"
+msgstr "Cara memeriksa arsitektur Anda"
+
+msgid "How would you like to start?"
+msgstr "Bagaimana Anda ingin memulai?"
+
+msgid "IMAGE SELECTOR"
+msgstr "PEMILIH IMAGE"
 
 msgid ""
-"Search from Start, pin the apps you use most, and hover over a taskbar "
-"button to preview its windows. The clock opens a calendar and notification "
-"centre."
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
 msgstr ""
-"Cari dari Mulai, pasang aplikasi yang paling sering Anda gunakan, dan "
-"arahkan kursor ke tombol taskbar untuk melihat pratinjau jendelanya. Jam "
-"membuka kalender dan pusat notifikasi."
-
-msgid ""
-"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
-"and power settings to your machine."
-msgstr ""
-"Lihat bagaimana UFLinux dibangun di atas Alpine Linux, mengelola perangkat "
-"lunak, serta menyesuaikan pengaturan memori dan daya untuk mesin Anda."
-
-msgid "See supported devices"
-msgstr "Lihat perangkat yang didukung"
-
-msgid "Keep source and destination side by side"
-msgstr "Letakkan sumber dan tujuan berdampingan"
-
-msgid "Keep two windows in view"
-msgstr "Pertahankan dua jendela dalam tampilan"
-
-msgid "Learn about browser extensions"
-msgstr "Pelajari tentang ekstensi browser"
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"Cari citra siap pakai untuk PC, UEFI mesin virtual, dan Raspberry Pi 3–5 di "
-"unduhan rilis. Citra papan Dragon Q6A-class dan SpacemiT K1 bersifat "
-"eksperimental. Periksa panduan perangkat dan aset yang tersedia untuk rilis "
-"Anda."
-
-msgid "Check recording requirements"
-msgstr "Periksa persyaratan perekaman"
-
-msgid "Check versions and download sizes"
-msgstr "Periksa versi dan ukuran unduhan"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"Pilih Layar, Jendela, atau Area di overlay. Tetapkan penundaan jika perlu "
-"membuka menu terlebih dahulu. Alat ini dapat menyimpan ke folder dan "
-"menyalin tangkapan layar ke papan klip."
-
-msgid "Choose a source on the app page"
-msgstr "Pilih sumber di halaman aplikasi"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr ""
-"Pilih gambar untuk PC, mesin virtual, atau salah satu papan yang tercantum."
-
-msgid "Choose screenshot options"
-msgstr "Pilih opsi tangkapan layar"
-
-msgid "Choose who can connect"
-msgstr "Pilih siapa yang dapat terhubung"
-
-msgid "Choose your hardware to see available images."
-msgstr "Pilih perangkat keras Anda untuk melihat gambar yang tersedia."
-
-msgid ""
-"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
-"options, and Alpine Linux foundation."
-msgstr ""
-"Lihat UFLinux desktop, aplikasi, tangkapan layar, Remote Desktop, opsi "
-"perangkat keras, dan fondasi Alpine Linux."
-
-msgid "See the desktop"
-msgstr "Lihat desktop"
-
-msgid "See what the machine is doing"
-msgstr "Lihat apa yang sedang dilakukan mesin"
-
-msgid "See where an app comes from"
-msgstr "Lihat dari mana suatu aplikasi berasal"
-
-msgid "Select the server type before entering the address."
-msgstr "Pilih jenis server sebelum memasukkan alamat."
-
-msgid ""
-"Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
-msgstr ""
-"Tempelkan jendela ke tata letak dengan menyeretnya ke bagian atas layar atau"
-" menekan Super+Z. Pilih preset atau desain tata letak Anda sendiri, lalu "
-"sesuaikan jarak antar jendela."
-
-msgid ""
-"Software keeps the last catalog it downloaded from each source. If a "
-"repository cannot refresh, you can still browse its cached listings and see "
-"the refresh status."
-msgstr ""
-"Perangkat lunak menyimpan katalog terakhir yang diunduh dari setiap sumber. "
-"Jika repositori tidak dapat diperbarui, Anda tetap dapat menjelajahi daftar "
-"yang disimpan dalam cache-nya dan melihat status pembaruan."
-
-msgid "Start a private session"
-msgstr "Mulai sesi pribadi"
+"Instalasi ISO dan boot pertama board-image mengikuti prosedur yang berbeda. "
+"Baca dokumentasi untuk persyaratan partisi, detail login, pengaturan akun, "
+"dan pembaruan."
 
 msgid ""
 "In Settings, choose which users or groups can sign in. Set session limits, "
@@ -760,22 +494,225 @@ msgstr ""
 "batas sesi, nyalakan atau matikan klien browser, dan pilih codec untuk "
 "pengaturan Anda."
 
+msgid "Install and make it yours"
+msgstr "Instal dan jadikan milik Anda"
+
+msgid "Installed PC, board & VM images"
+msgstr "Image PC, board, & VM yang telah diinstal"
+
+msgid "Installed disk · XFS"
+msgstr "Disk yang telah diinstal · XFS"
+
 msgid ""
 "Installed systems use compressed swap based on available RAM. Supported "
 "machines offer power profiles for quieter operation, balanced use, or "
 "performance."
 msgstr ""
-"Sistem yang telah diinstal menggunakan swap terkompresi berdasarkan RAM yang"
-" tersedia. Mesin yang didukung menawarkan profil daya untuk operasi yang "
+"Sistem yang telah diinstal menggunakan swap terkompresi berdasarkan RAM yang "
+"tersedia. Mesin yang didukung menawarkan profil daya untuk operasi yang "
 "lebih tenang, penggunaan seimbang, atau performa."
+
+msgid "Installed virtual disk"
+msgstr "Disk virtual telah terpasang"
+
+msgid "I’m not sure"
+msgstr "Saya tidak yakin"
+
+msgid "Keep source and destination side by side"
+msgstr "Letakkan sumber dan tujuan berdampingan"
+
+msgid "Keep two windows in view"
+msgstr "Pertahankan dua jendela dalam tampilan"
+
+msgid ""
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
+msgstr ""
+"Daun dan batang digabung menjadi satu siluet vektor yang kontinu; lencana "
+"bulat asli tetap dipertahankan."
+
+msgid "Learn about browser extensions"
+msgstr "Pelajari tentang ekstensi browser"
+
+msgid "Less noise.<br>More Linux."
+msgstr "Lebih sedikit gangguan.<br>Lebih banyak Linux."
+
+msgid "Live / installer ISOs"
+msgstr "ISO Live / installer"
+
+msgid "Live desktop / installer"
+msgstr "Desktop Live / installer"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"Cari citra siap pakai untuk PC, UEFI mesin virtual, dan Raspberry Pi 3–5 di "
+"unduhan rilis. Citra papan Dragon Q6A-class dan SpacemiT K1 bersifat "
+"eksperimental. Periksa panduan perangkat dan aset yang tersedia untuk rilis "
+"Anda."
+
+msgid "Made to feel at home."
+msgstr "Dirancang agar terasa seperti di rumah."
+
+msgid "Main navigation"
+msgstr "Navigasi utama"
+
+msgid "Manage memory and power"
+msgstr "Kelola memori dan daya"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr ""
+"Kelola versi acara yang sedang berjalan dan tersedia beserta ukuran unduhan."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"Kelola perangkat lunak acara yang terpasang dan pembaruan yang tersedia. "
+"Tinjau versi dan ukuran, perbarui secara individual atau bersamaan, serta "
+"pantau progres di Tugas."
+
+msgid "Manage updates"
+msgstr "Kelola pembaruan"
+
+msgid "Match the guest configuration, not the browser"
+msgstr "Sesuaikan konfigurasi tamu, bukan browser"
+
+msgid "Match video formats to your hardware"
+msgstr "Sesuaikan format video dengan perangkat keras Anda"
+
+msgid "Most modern PCs and laptops"
+msgstr "Sebagian besar PC dan laptop modern"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
+msgstr ""
+"Pindah antara folder lokal, drive USB, dan berbagi jaringan dalam pengelola "
+"file dengan tampilan terpisah, pratinjau, dan alat arsip."
+
+msgid "No languages found."
+msgstr "Tidak ada bahasa yang ditemukan."
+
+msgid "Not sure where to start?"
+msgstr "Tidak yakin harus mulai dari mana?"
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"Penawaran untuk aplikasi yang sama dapat muncul bersama di satu halaman. "
+"Lihat repositori atau Flatpak jarak jauh, pilih penawaran yang Anda "
+"inginkan, dan tetapkan sumber favorit untuk aplikasi tersebut."
+
+msgid "Older releases"
+msgstr "Rilis yang lebih lama"
+
+msgid ""
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
+msgstr ""
+"Di Linux, <code>uname -m</code> melaporkan arsitektur kernel yang sedang "
+"berjalan. Untuk papan Arm, periksa firmware boot dan gunakan image khusus "
+"papan jika tersedia."
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"Di Linux, jalankan uname -m. Di Windows, buka Pengaturan → Sistem → Tentang "
+"→ Tipe Sistem. Papan ARM dan RISC-V memerlukan firmware yang kompatibel; CPU "
+"yang cocok saja tidak cukup. Jika ragu, periksa panduan perangkat keras "
+"proyek sebelum mengunduh."
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"Buka Jaringan, Bluetooth, Suara, atau Daya dari panel. Atur monitor dan "
+"sesuaikan skalanya di Pengaturan. Penampilan mengontrol gaya gelap dan "
+"terang serta memungkinkan Anda memilih latar belakang."
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"Buka Perangkat Lunak dan pilih Segarkan untuk memeriksa sumber secara manual "
+"saat Anda mencoba UFLinux. Pemeriksaan otomatis dilanjutkan pada sistem "
+"terinstal saat diaktifkan di Preferensi."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Buka Informasi Sistem untuk memeriksa prosesor, grafis, penyimpanan, dan "
+"sistem operasi. Pusat Misi menampilkan penggunaan sumber daya secara "
+"langsung dan proses yang sedang berjalan."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr ""
+"Buka folder di tab lain, panel lain, atau terminal dari menu konteksnya."
+
+msgid "Open a shared folder from Files"
+msgstr "Buka folder bersama dari Berkas"
+
+msgid "Open installed apps from Files"
+msgstr "Buka aplikasi terinstal dari Berkas"
+
+msgid "Organize files in one window"
+msgstr "Atur file dalam satu jendela"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"Atur file, pasang dan perbarui perangkat lunak, serta jelajahi aplikasi "
+"desktop UFLinux."
+
+msgid "Original source"
+msgstr "Sumber asli"
+
+msgid "Other hardware / I’m not sure"
+msgstr "Perangkat keras lain / Saya tidak yakin"
+
+msgid "Overview"
+msgstr "Gambaran"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"Gambaran menampilkan Berkas dan Pengaturan di satu desktop dan desktop "
+"kosong di sebelahnya"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"Gambaran menampilkan jendela terbuka dan miniatur desktop. Seret jendela ke "
+"miniatur untuk memindahkannya."
+
+msgid "PC or laptop"
+msgstr "PC atau laptop"
 
 msgid "PCs, virtual machines, and boards"
 msgstr "PC, mesin virtual, dan papan"
 
 msgid ""
 "Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
 msgstr ""
 "Pasangkan dua tab dengan F3 untuk menyortir foto, memindahkan unduhan, atau "
 "menyalin file ke drive dalam satu jendela. Gunakan kolom Miller untuk "
@@ -787,6 +724,18 @@ msgstr "Pilih gambar siap pakai"
 
 msgid "Pila previews the window position before you drop it."
 msgstr "Pila mempratinjau posisi jendela sebelum Anda meletakkannya."
+
+msgid "Prepare your media"
+msgstr "Siapkan media Anda"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Tekan Super+S atau klik Cari untuk menemukan aplikasi dan berkas dalam "
+"indeks yang sama yang digunakan oleh Berkas. Saring hasil ke aplikasi atau "
+"berkas, dan gunakan tombol panah untuk melihat detail sebelum membuka hasil."
 
 msgid ""
 "Preview a selected file with Space, bookmark folders you visit often, and "
@@ -809,197 +758,307 @@ msgstr "Print Screen membuka tumpang tindih penangkapan layar."
 msgid "Read about memory compression"
 msgstr "Baca tentang kompresi memori"
 
+msgid "Read about software updates"
+msgstr "Baca tentang pembaruan perangkat lunak"
+
 msgid "Read about updates and packages"
 msgstr "Baca tentang pembaruan dan paket"
 
-msgid "Find and preview open apps"
-msgstr "Temukan dan lihat pratinjau aplikasi yang terbuka"
+msgid "Read documentation"
+msgstr "Baca dokumentasi"
+
+msgid "Read the Files guide"
+msgstr "Baca panduan Berkas"
+
+msgid "Read the Remote Desktop guide"
+msgstr "Baca panduan Desktop Jarak Jauh"
+
+msgid "Read the Software centre guide"
+msgstr "Baca panduan Pusat Perangkat Lunak"
+
+msgid "Read the browser guide"
+msgstr "Baca panduan Peramban"
+
+msgid "Read the desktop guide"
+msgstr "Baca panduan Desktop"
+
+msgid "Read the first-boot guide"
+msgstr "Baca panduan boot pertama"
+
+msgid "Read the installation guide"
+msgstr "Baca panduan Instalasi"
+
+msgid "Read the screen capture guide"
+msgstr "Baca panduan Tangkapan Layar"
+
+msgid "Read the setup guide"
+msgstr "Baca panduan Pengaturan"
+
+msgid "Read the upgrade guide"
+msgstr "Baca panduan peningkatan"
+
+msgid "Ready for browsing and email"
+msgstr "Siap untuk menjelajah dan menggunakan email"
+
+msgid "Recommended image"
+msgstr "Gambar yang direkomendasikan"
+
+msgid "Record a walkthrough"
+msgstr "Rekam panduan langkah demi langkah"
 
 msgid ""
-"Find apps and files from the taskbar, arrange windows side by side, and get "
-"to Wi-Fi or sound without leaving your work."
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
 msgstr ""
-"Temukan aplikasi dan file dari bilah tugas, susun jendela berdampingan, dan "
-"akses Wi-Fi atau suara tanpa meninggalkan pekerjaan Anda."
+"Rekam tampilan atau area yang dipilih, lalu gunakan penghitung waktu di "
+"bilah tugas untuk menghentikan atau menjeda. Pengaturan menunjukkan apakah "
+"backend perekaman tersedia dan memungkinkan Anda memilih audio serta "
+"kualitas."
+
+msgid "Release downloads"
+msgstr "Rilis unduhan"
+
+msgid "Release information from GitHub"
+msgstr "Informasi rilis dari GitHub"
+
+msgid "Release notes"
+msgstr "Catatan rilis"
+
+msgid "Remote Desktop"
+msgstr "Destop Jauh"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "Konfigurasi Remote Desktop di UFLinux Pengaturan"
 
 msgid ""
-"Find apps, manage windows, and change everyday settings from a familiar "
-"taskbar on the Pila Wayland desktop."
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
 msgstr ""
-"Temukan aplikasi, kelola jendela, dan ubah pengaturan sehari-hari dari bilah"
-" tugas yang familiar di desktop Pila Wayland."
+"Remote Desktop dinonaktifkan pada instalasi baru dan dapat diaktifkan di "
+"Pengaturan."
+
+msgid "Report an issue"
+msgstr "Laporkan masalah"
+
+msgid "Review the configuration"
+msgstr "Tinjau konfigurasi"
+
+msgid "Saved release information"
+msgstr "Informasi rilis yang disimpan"
+
+msgid "Screenshots and screen recording"
+msgstr "Tangkapan layar dan perekaman layar"
 
 msgid ""
-"Find apps, pick an APK or Flatpak source where available, and see what will "
-"change before you update."
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
 msgstr ""
-"Temukan aplikasi, pilih APK atau sumber Flatpak jika tersedia, dan lihat apa"
-" yang akan berubah sebelum Anda memperbarui."
+"Cari dari Mulai, pasang aplikasi yang paling sering Anda gunakan, dan "
+"arahkan kursor ke tombol taskbar untuk melihat pratinjau jendelanya. Jam "
+"membuka kalender dan pusat notifikasi."
+
+msgid "Search from the taskbar"
+msgstr "Cari dari bar tugas"
+
+msgid "Search languages"
+msgstr "Cari bahasa"
 
 msgid ""
-"Find processor, graphics, and storage details in System Information. Use "
-"Mission Center to see which apps are using CPU or memory in real time."
+"Search lists matching apps above files and shows actions for the selected "
+"result."
 msgstr ""
-"Temukan detail prosesor, grafis, dan penyimpanan di Informasi Sistem. "
-"Gunakan Mission Center untuk melihat aplikasi mana yang menggunakan CPU atau"
-" memori secara real waktu."
-
-msgid "Get to know your computer"
-msgstr "Kenali komputer Anda"
-
-msgid "Apps and software"
-msgstr "Aplikasi dan perangkat lunak"
-
-msgid "Architecture and boot coverage"
-msgstr "Arsitektur dan cakupan boot"
+"Pencarian menampilkan aplikasi yang cocok di atas berkas dan menampilkan "
+"tindakan untuk hasil yang dipilih."
 
 msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
 msgstr ""
-"Jalankan ISO yang kompatibel untuk mencoba desktop sebelum memilih disk. "
-"Installer memungkinkan Anda mengatur bahasa, papan ketik, akun, dan grup "
-"perangkat lunak opsional sebelum meninjau perubahan."
+"Lihat bagaimana UFLinux dibangun di atas Alpine Linux, mengelola perangkat "
+"lunak, serta menyesuaikan pengaturan memori dan daya untuk mesin Anda."
 
-msgid "Browse and find files"
-msgstr "Telusuri dan temukan file"
+msgid "See more in the file list"
+msgstr "Lihat lebih banyak dalam daftar berkas"
 
-msgid "Compare device images"
-msgstr "Bandingkan gambar perangkat"
-
-msgid "Connect drives and shares"
-msgstr "Sambungkan drive dan berbagi"
+msgid "See supported devices"
+msgstr "Lihat perangkat yang didukung"
 
 msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
 msgstr ""
-"Sambungkan ke berbagi SMB, NFS, SFTP, WebDAV, atau FTP lalu sambungkan ulang"
-" dari tampilan Jaringan. Drive USB muncul di bilah samping dengan kontrol "
-"lepaskan pemasangan dan keluarkan."
+"Lihat UFLinux desktop, aplikasi, tangkapan layar, Remote Desktop, opsi "
+"perangkat keras, dan fondasi Alpine Linux."
 
-msgid "Connect to a session"
-msgstr "Sambungkan ke sesi"
+msgid "See the desktop"
+msgstr "Lihat desktop"
+
+msgid "See what the machine is doing"
+msgstr "Lihat apa yang sedang dilakukan mesin"
+
+msgid "See where an app comes from"
+msgstr "Lihat dari mana suatu aplikasi berasal"
+
+msgid "Select a file and press Space to open the preview."
+msgstr "Pilih berkas dan tekan Spasi untuk membuka pratinjau."
+
+msgid "Select language"
+msgstr "Pilih bahasa"
+
+msgid "Select several desktop icons to move them together."
+msgstr "Pilih beberapa ikon desktop untuk memindahkannya bersama."
+
+msgid "Select the server type before entering the address."
+msgstr "Pilih jenis server sebelum memasukkan alamat."
+
+msgid "Set up a preinstalled computer"
+msgstr "Siapkan komputer yang sudah terinstal sebelumnya"
+
+msgid "Set your language and region"
+msgstr "Atur bahasa dan wilayah Anda"
+
+msgid "Single-board computer"
+msgstr "Komputer papan tunggal"
+
+msgid "Skip to content"
+msgstr "Lewati ke konten"
 
 msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
-"Sambungkan ke UFLinux mesin Anda dari klien RDP atau browser. Setiap "
-"pengguna yang telah masuk mendapatkan sesi desktop pribadi."
+"Tempelkan jendela ke tata letak dengan menyeretnya ke bagian atas layar atau "
+"menekan Super+Z. Pilih preset atau desain tata letak Anda sendiri, lalu "
+"sesuaikan jarak antar jendela."
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
 msgstr ""
-"Temukan UFlinux, desktop Alpine Linux minimalis. Unduh gambar untuk PC, "
-"mesin virtual, dan papan yang dipilih."
+"Perangkat lunak menyimpan katalog terakhir yang diunduh dari setiap sumber. "
+"Jika repositori tidak dapat diperbarui, Anda tetap dapat menjelajahi daftar "
+"yang disimpan dalam cache-nya dan melihat status pembaruan."
+
+msgid "Source and attribution"
+msgstr "Sumber dan atribusi"
+
+msgid "Start a private session"
+msgstr "Mulai sesi pribadi"
+
+msgid "Start again"
+msgstr "Mulai lagi"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Menu Start dan aplikasi yang dipin di bilah tugas."
+
+msgid "Start menu and taskbar"
+msgstr "Menu Start dan bilah tugas"
+
+msgid "Start with fewer distractions"
+msgstr "Mulai dengan gangguan yang lebih sedikit"
+
+msgid "Store"
+msgstr "Toko"
 
 msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
 msgstr ""
-"Temukan di UFLinux Perangkat Lunak. Ketersediaan katalog bergantung pada "
-"sumber dan arsitektur Anda."
+"Beralih dari desktop tunggal ke desktop dinamis di Pengaturan → Desktop. "
+"Buka Gambaran dengan Super+Tab dan seret jendela antar desktop. Pila menjaga "
+"satu desktop kosong siap dalam mode dinamis."
+
+msgid "System Information guide"
+msgstr "Panduan Informasi Sistem"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "Informasi Sistem menampilkan ikhtisar mesin saat ini."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "Ambil tangkapan layar tanpa meninggalkan desktop"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "Pencarian Bar Tugas menampilkan aplikasi yang cocok dan sebuah berkas"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr "Terima kasih kepada orang-orang di balik proyek dan karya seninya."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "Halaman Aplikasi di Berkas UFLinux yang menampilkan aplikasi terinstal"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "Dialog Hubung ke Server dengan kolom alamat dan login"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "Menu konteks Berkas dengan tindakan untuk folder yang dipilih"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr "Menu Jaringan menampilkan kontrol koneksi dan pintasan ke Pengaturan."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "Pemilih tata letak Pila dengan posisi jendela yang ditandai"
 
 msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
+"device."
 msgstr ""
-"Unduh SHA256SUMS untuk ISO, atau .sha256 sidecar untuk gambar disk, dari "
-"rilis yang sama. Periksa entri untuk unduhan Anda dan verifikasi attestasi "
-"artefak GitHub-nya."
+"Layanan Remote Desktop memulai sesi Pila terpisah untuk setiap pengguna. "
+"Gunakan klien RDP native atau klien browser opsional untuk membukanya dari "
+"perangkat lain."
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "Menu Start dan bilah tugas di UFLinux desktop"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "Layar selamat datang Pengaturan UFLinux dengan pemilih bahasa tampilan"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "UFLinux Web Browser dalam tampilan gelap bawaannya"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr "UFLinux Web Browser menggunakan bilah alat ringkas dan tab horizontal."
+
+msgid "The UFLinux desktop"
+msgstr "UFLinux desktop"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "UFLinux layar sambutan installer grafis"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "UFLinux bilah tugas dengan menu Jaringan terbuka"
 
 msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
-"Buka Jaringan, Bluetooth, Suara, atau Daya dari panel. Atur monitor dan "
-"sesuaikan skalanya di Pengaturan. Penampilan mengontrol gaya gelap dan "
-"terang serta memungkinkan Anda memilih latar belakang."
+"Filter codec membatasi format video yang ditawarkan ke situs berdasarkan "
+"dekoding perangkat keras yang tersedia. Situs yang didukung dapat memilih "
+"format yang dapat didekode mesin secara perangkat keras."
 
 msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
 msgstr ""
-"Buka Informasi Sistem untuk memeriksa prosesor, grafis, penyimpanan, dan "
-"sistem operasi. Pusat Misi menampilkan penggunaan sumber daya secara "
-"langsung dan proses yang sedang berjalan."
+"Matriks build saat ini memeriksa x86_64 ISO di BIOS dan UEFI serta "
+"menggunakan pengujian boot dan instalasi khusus arsitektur untuk ISO "
+"lainnya. Citra perangkat memiliki cakupan validasi terpisah."
 
 msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
 msgstr ""
-"Buka folder di tab lain, panel lain, atau terminal dari menu konteksnya."
+"Tata letak horizontal bawaan menyembunyikan tombol bilah sisi. Aktifkan dari "
+"about:config dengan preferensi browser.uflinux.showSidebarButton."
 
-msgid "Open a shared folder from Files"
-msgstr "Buka folder bersama dari Berkas"
-
-msgid "Organize files in one window"
-msgstr "Atur file dalam satu jendela"
-
-msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
-msgstr ""
-"Atur file, pasang dan perbarui perangkat lunak, serta jelajahi aplikasi "
-"desktop UFLinux."
-
-msgid "Manage memory and power"
-msgstr "Kelola memori dan daya"
-
-msgid "Manage shows current and available versions alongside download sizes."
-msgstr ""
-"Kelola versi acara yang sedang berjalan dan tersedia beserta ukuran unduhan."
-
-msgid ""
-"Manage shows installed software and available updates. Review versions and "
-"sizes, update individually or together, and follow progress in Tasks."
-msgstr ""
-"Kelola perangkat lunak acara yang terpasang dan pembaruan yang tersedia. "
-"Tinjau versi dan ukuran, perbarui secara individual atau bersamaan, serta "
-"pantau progres di Tugas."
-
-msgid "Manage updates"
-msgstr "Kelola pembaruan"
-
-msgid "Match video formats to your hardware"
-msgstr "Sesuaikan format video dengan perangkat keras Anda"
-
-msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
-msgstr ""
-"Pindah antara folder lokal, drive USB, dan berbagi jaringan dalam pengelola "
-"file dengan tampilan terpisah, pratinjau, dan alat arsip."
-
-msgid ""
-"Offers for the same app can appear together on one page. See the repository "
-"or Flatpak remote, select the offer you want, and keep a preferred source "
-"for that app."
-msgstr ""
-"Penawaran untuk aplikasi yang sama dapat muncul bersama di satu halaman. "
-"Lihat repositori atau Flatpak jarak jauh, pilih penawaran yang Anda "
-"inginkan, dan tetapkan sumber favorit untuk aplikasi tersebut."
-
-msgid "Window tiling and displays"
-msgstr "Penataan jendela dan tampilan"
-
-msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
-msgstr ""
-"uBlock Origin sudah disertakan. Mode HTTPS-Only terlebih dahulu mencoba "
-"koneksi aman dan meminta konfirmasimu sebelum membuka situs yang hanya "
-"mendukung HTTP."
-
-msgid "{count} languages"
-msgstr "Bahasa {count}"
+msgid "The graphical installer guides you through setup from the live session."
+msgstr "Installer grafis memandu Anda melalui proses penyiapan dari sesi live."
 
 msgid "The system underneath"
 msgstr "Sistem di bawahnya"
@@ -1011,8 +1070,14 @@ msgstr ""
 "Wallpaper juga muncul dalam tangkapan layar UFLinux desktop. Turunan "
 "wallpaper mempertahankan lisensi yang sama."
 
+msgid "This image matches your selected device and architecture."
+msgstr "Gambar ini sesuai dengan perangkat dan arsitektur yang Anda pilih."
+
 msgid "This release has no image for your selection."
 msgstr "Rilis ini tidak memiliki gambar untuk pilihan Anda."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "Tiga ikon yang dipilih di desktop UFLinux"
 
 msgid "Try UFLinux"
 msgstr "Coba UFLinux"
@@ -1030,6 +1095,10 @@ msgstr "Coba desktop live di PC"
 msgid "UFLinux Files"
 msgstr "UFLinux Berkas"
 
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr ""
+"Berkas UFLinux menampilkan foto di panel pratinjau di samping foldernya"
+
 msgid "UFLinux Files with the Home folder, sidebar, and view controls"
 msgstr "UFLinux Berkas dengan folder Home, bilah sisi, dan kontrol tampilan"
 
@@ -1042,64 +1111,13 @@ msgid "UFLinux Software"
 msgstr "UFLinux Perangkat Lunak"
 
 msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
 msgstr ""
 "UFLinux Perangkat Lunak menggabungkan repositori APK yang dikonfigurasi dan "
 "Flatpak remote ke dalam satu katalog. Pilih sumber yang tersedia di halaman "
 "aplikasi dan periksa pembaruan di bawah Kelola."
-
-msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
-"device."
-msgstr ""
-"Layanan Remote Desktop memulai sesi Pila terpisah untuk setiap pengguna. "
-"Gunakan klien RDP native atau klien browser opsional untuk membukanya dari "
-"perangkat lain."
-
-msgid "The Start menu and taskbar on the UFLinux desktop"
-msgstr "Menu Start dan bilah tugas di UFLinux desktop"
-
-msgid "The UFLinux Web Browser in its default dark appearance"
-msgstr "UFLinux Web Browser dalam tampilan gelap bawaannya"
-
-msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
-msgstr ""
-"UFLinux Web Browser menggunakan bilah alat ringkas dan tab horizontal."
-
-msgid "The UFLinux desktop"
-msgstr "UFLinux desktop"
-
-msgid "The UFLinux graphical installer welcome screen"
-msgstr "UFLinux layar sambutan installer grafis"
-
-msgid "The UFLinux taskbar with the Network menu open"
-msgstr "UFLinux bilah tugas dengan menu Jaringan terbuka"
-
-msgid ""
-"The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
-msgstr ""
-"Filter codec membatasi format video yang ditawarkan ke situs berdasarkan "
-"dekoding perangkat keras yang tersedia. Situs yang didukung dapat memilih "
-"format yang dapat didekode mesin secara perangkat keras."
-
-msgid ""
-"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
-msgstr ""
-"Matriks build saat ini memeriksa x86_64 ISO di BIOS dan UEFI serta "
-"menggunakan pengujian boot dan instalasi khusus arsitektur untuk ISO "
-"lainnya. Citra perangkat memiliki cakupan validasi terpisah."
-
-msgid ""
-"The graphical installer guides you through setup from the live session."
-msgstr ""
-"Installer grafis memandu Anda melalui proses penyiapan dari sesi live."
 
 msgid "UFLinux Software showing the Discover page and application categories"
 msgstr ""
@@ -1107,8 +1125,7 @@ msgstr ""
 "aplikasi"
 
 msgid "UFLinux Software showing two example application updates"
-msgstr ""
-"UFLinux Perangkat lunak yang menampilkan dua contoh pembaruan aplikasi"
+msgstr "UFLinux Perangkat lunak yang menampilkan dua contoh pembaruan aplikasi"
 
 msgid "UFLinux System Information showing the hardware overview"
 msgstr "UFLinux Informasi Sistem yang menampilkan ikhtisar perangkat keras"
@@ -1126,117 +1143,37 @@ msgstr ""
 "mencakup teks, PDF, dan gambar."
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux menggunakan Alpine Linux, layanan OpenRC, dan APK untuk sistem "
-"dasar. Proyek ini menerbitkan paket sistem dan aplikasi yang ditandatangani,"
-" dengan pembaruan grafis tersedia melalui Perangkat Lunak UFLinux."
-
-msgid "Use quick settings"
-msgstr "Gunakan pengaturan cepat"
-
-msgid "Check for updates in the live session"
-msgstr "Periksa pembaruan dalam sesi langsung"
-
-msgid "Choose a display language on first boot."
-msgstr "Pilih bahasa tampilan pada boot pertama."
+"dasar. Proyek ini menerbitkan paket sistem dan aplikasi yang ditandatangani, "
+"dengan pembaruan grafis tersedia melalui Perangkat Lunak UFLinux."
 
 msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"Pilih kontrol bar tugas yang ditampilkan dan cara pengelolaan desktop "
-"virtual."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"Pilih bahasa tampilan, format regional, dan tata letak keyboard di "
-"Pengaturan. Mulai menampilkan nama dan deskripsi terjemahan aplikasi bawaan "
-"jika tersedia."
-
-msgid "Configure the desktop"
-msgstr "Konfigurasi desktop"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"Pengaturan desktop dengan bar tugas, pencarian berkas, dan kontrol desktop "
-"virtual"
-
-msgid "Get system packages and apps from one repository"
-msgstr "Dapatkan paket sistem dan aplikasi dari satu repositori"
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"Buka Perangkat Lunak dan pilih Segarkan untuk memeriksa sumber secara manual "
-"saat Anda mencoba UFlinux. Pemeriksaan otomatis dilanjutkan pada sistem "
-"terinstal saat diaktifkan di Preferensi."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Tekan Super+S atau klik Cari untuk menemukan aplikasi dan berkas dalam indeks"
-" yang sama yang digunakan oleh Berkas. Saring hasil ke aplikasi atau berkas, "
-"dan gunakan tombol panah untuk melihat detail sebelum membuka hasil."
-
-msgid "Read about software updates"
-msgstr "Baca tentang pembaruan perangkat lunak"
-
-msgid "Read the first-boot guide"
-msgstr "Baca panduan boot pertama"
-
-msgid "Read the upgrade guide"
-msgstr "Baca panduan peningkatan"
-
-msgid "Search from the taskbar"
-msgstr "Cari dari bar tugas"
-
-msgid "See more in the file list"
-msgstr "Lihat lebih banyak dalam daftar berkas"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "Pilih berkas dan tekan Spasi untuk membuka pratinjau."
-
-msgid "Set up a preinstalled computer"
-msgstr "Siapkan komputer yang sudah terinstal sebelumnya"
-
-msgid "Set your language and region"
-msgstr "Atur bahasa dan wilayah Anda"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "Layar selamat datang Pengaturan UFlinux dengan pemilih bahasa tampilan"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"Berkas UFlinux menampilkan foto di panel pratinjau di samping foldernya"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
 msgstr ""
-"Pengaturan UFlinux terbuka pada gambar perangkat dan komputer yang disiapkan "
+"Pengaturan UFLinux terbuka pada gambar perangkat dan komputer yang disiapkan "
 "dengan instalasi OEM. Pemilik memilih bahasa mereka, menguji keyboard, dan "
 "membuat akun. Pengaturan dapat diselesaikan secara offline."
 
+msgid "UFLinux contributors"
+msgstr "UFLinux kontributor"
+
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"UFlinux menerbitkan aplikasi, paket sistem, driver GPU, dan kernel dalam satu"
-" repositori APKv3 yang ditandatangani. Periksa panduan peningkatan sebelum "
-"memindahkan instalasi yang ada ke repositori tersebut."
+"UFLinux menerbitkan aplikasi, paket sistem, driver GPU, dan kernel dalam "
+"satu repositori APKv3 yang ditandatangani. Periksa panduan peningkatan "
+"sebelum memindahkan instalasi yang ada ke repositori tersebut."
+
+msgid "Unavailable in this release"
+msgstr "Tidak tersedia dalam rilis ini"
 
 msgid "Use Start and taskbar Search"
 msgstr "Gunakan Mulai dan Pencarian di bar tugas"
@@ -1252,126 +1189,74 @@ msgstr ""
 "halaman pertama PDF, atau seni album yang tertanam. Tekan Spasi untuk "
 "pratinjau atau klik kanan item lokal untuk membuat pintasan desktop."
 
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"Gunakan ISO live untuk komputer yang kompatibel atau VM installer. Gunakan "
+"citra disk terpasang khusus untuk papan yang tercantum atau VM UEFI."
+
+msgid "Use quick settings"
+msgstr "Gunakan pengaturan cepat"
+
 msgid "Use the desktop in your language"
 msgstr "Gunakan desktop dalam bahasa Anda"
+
+msgid "Verification & installation guide"
+msgstr "Panduan verifikasi & instalasi"
+
+msgid "Verify before writing"
+msgstr "Verifikasi sebelum menulis"
+
+msgid ""
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr ""
+"Verifikasi UFLinux unduhanmu dan ikuti petunjuk instalasi untuk perangkat "
+"serta rilismu."
+
+msgid "Virtual machine"
+msgstr "Mesin virtual"
+
+msgid "Where will you run it?"
+msgstr "Di mana kamu akan menjalankannya?"
+
+msgid "Which board do you have?"
+msgstr "Papan apa yang kamu miliki?"
+
+msgid "Which guest architecture?"
+msgstr "Arsitektur tamu mana?"
+
+msgid "Which processor does it use?"
+msgstr "Prosesor apa yang digunakannya?"
+
+msgid "Window tiling and displays"
+msgstr "Penataan jendela dan tampilan"
 
 msgid "Work across virtual desktops"
 msgstr "Bekerja di seluruh desktop virtual"
 
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Buka Gambaran dengan Super+Tab dan seret jendela antar desktop. Pila menjaga "
-"satu desktop kosong siap digunakan. Di Pengaturan → Desktop, Anda dapat "
-"memilih satu desktop, mengubah kontrol bar tugas, atau menyesuaikan efek "
-"gerakan."
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"Pilih kotak atau ikon pencarian, tampilkan atau sembunyikan Gambaran, dan "
-"pilih aplikasi yang berjalan untuk ditampilkan di bar tugas."
-
-msgid "Choose your desktop controls"
-msgstr "Pilih kontrol desktop Anda"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"Gambaran menampilkan Berkas dan Pengaturan di satu desktop dan desktop kosong"
-" di sebelahnya"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"Gambaran menampilkan jendela terbuka dan miniatur desktop. Seret jendela ke "
-"miniatur untuk memindahkannya."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"Pencarian menampilkan aplikasi yang cocok di atas berkas dan menampilkan "
-"tindakan untuk hasil yang dipilih."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr "Pencarian Bar Tugas menampilkan aplikasi yang cocok dan sebuah berkas"
-
-msgid "Adjust the browser toolbar"
-msgstr "Sesuaikan bilah alat browser"
-
-msgid "Arrange and pin apps"
-msgstr "Atur dan sematkan aplikasi"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "Atur pintasan di desktop dan bar tugas Anda"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"Kedua alur pengaturan menggunakan kontrol Jaringan dari Pengaturan, termasuk "
-"Wi-Fi tersembunyi, penomoran manual, dan WireGuard. Instalasi pribadi "
-"menyimpan koneksi yang disimpan, sementara pemilik mengonfigurasi jaringan "
-"saat pertama kali boot setelah instalasi OEM."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"Pilih Aplikasi di bilah sisi untuk menjelajahi dan meluncurkan aplikasi yang "
-"terinstal. Seret aplikasi ke desktop atau bar tugas untuk menjadikannya mudah"
-" dijangkau."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr "Pilih Aplikasi di bilah sisi untuk menelusuri aplikasi yang terpasang."
-
-msgid "Connect during installation or first boot"
-msgstr "Sambungkan selama instalasi atau boot pertama"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"Seret aplikasi dari Mulai atau Berkas untuk membuat pintasan desktop, atau "
-"letakkan di antara peluncur bar tugas untuk menyematkannya. Pilih beberapa "
-"ikon desktop untuk memindahkannya bersama."
-
-msgid "Open installed apps from Files"
-msgstr "Buka aplikasi terinstal dari Berkas"
-
-msgid "Select several desktop icons to move them together."
-msgstr "Pilih beberapa ikon desktop untuk memindahkannya bersama."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"Beralih dari desktop tunggal ke desktop dinamis di Pengaturan → Desktop. Buka"
-" Gambaran dengan Super+Tab dan seret jendela antar desktop. Pila menjaga satu"
-" desktop kosong siap dalam mode dinamis."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr "Halaman Aplikasi di Berkas UFlinux yang menampilkan aplikasi terinstal"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"Tata letak horizontal bawaan menyembunyikan tombol bilah sisi. Aktifkan dari "
-"about:config dengan preferensi browser.uflinux.showSidebarButton."
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "Tiga ikon yang dipilih di desktop UFlinux"
-
 msgid "XFS on thin LVM"
 msgstr "XFS pada LVM tipis"
+
+msgid "YOUR MATCH"
+msgstr "PERTANDINGANMU"
+
+msgid "Your hardware. Your Linux."
+msgstr "Perangkat kerasmu. Linux-mu."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin sudah disertakan. Mode HTTPS-Only terlebih dahulu mencoba "
+"koneksi aman dan meminta konfirmasimu sebelum membuka situs yang hanya "
+"mendukung HTTP."
+
+msgid "{count} languages"
+msgstr "Bahasa {count}"
+
+msgid "← Back"
+msgstr "← Kembali"
+
+# Matched against installed GNOME translation catalogs.

@@ -9,7 +9,11 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 "
+">= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+
+msgid "1 language"
+msgstr "1 jazyk"
 
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64-бітны Arm (ARM64), напрыклад Cortex-A53, A55, A72 і A76."
@@ -24,14 +28,8 @@ msgstr ""
 msgid "A LITTLE GUIDANCE"
 msgstr "NIEMNI KAREDY"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "Desktop dla štodzionnaj pracy"
 
 msgid "A good first boot."
 msgstr "Dobry pieršy zapusk."
@@ -40,8 +38,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "Мінімальны дэсктоп Alpine Linux"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "Мінімальны дэсктоп Alpine Linux. Знешне знаёмы. Пад гледжаннем — свежая "
 "простасць."
@@ -49,22 +47,35 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Maleńkaja sistema. Miesca dla vašych idej."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "Nastavicca panel instrumentaŭ braŭzera"
+
+msgid "All features"
+msgstr "Usie funkcyi"
 
 msgid "All images"
 msgstr "Usie vyjavy"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC і APK"
+
 msgid "Another board / I’m not sure"
 msgstr "Jašče adna płatforma / Nie ŭpeŭnieny"
 
-msgid "Appearance"
-msgstr "Vyhlad"
+msgid "Apps and software"
+msgstr "Aplikacyi i prahramnaje zabiespiačennie"
+
+msgid "Architecture and boot coverage"
+msgstr "Architektura i achop batu"
 
 msgid "Architecture help"
 msgstr "Dapamoha pa architektury"
+
+msgid "Arrange and pin apps"
+msgstr "Aranžavać i pryklapliacca prahramy"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "Aranžavać skraščennia na vašym stołie i paneli zadań"
 
 msgid "Artwork & licenses"
 msgstr "Malunki i licenzii"
@@ -72,11 +83,11 @@ msgstr "Malunki i licenzii"
 msgid "Artwork and licenses"
 msgstr "Malunki i licenzii"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "Atrybucyja malunkaŭ i licenzii dla veb-sajta UFlinux."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "Atrybucyja malunkaŭ i licenzii dla veb-sajta UFLinux."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "Nazad na stranicu"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
@@ -97,396 +108,43 @@ msgstr ""
 "ISO патрабуюць сумяшчальнага фірмверу. Праверце дакументацыю выпуску і "
 "праверце шэкінг перад выкарыстаннем."
 
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Запусціць сумяшчальную ISO, каб паспрабаваць настольны экран, перш чым "
+"выбіраць дыск. Інсталятар дазваляе задаць мову, клавіятуру, акаўнт і "
+"неабавязковыя групы праграм перад праверкай змен."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"Abadva pravydy ŭstanovki vykarystajucca sietkovyja kantaroly z Naładaŭ, "
+"ŭključajučy schavany Wi-Fi, rukavuju adresacyju i WireGuard. Asobietyja "
+"ŭstanovki zachavajucca zapisanyja ziačy, a vlasnik nastavlaje sietku pry "
+"pieršym zapusku piaslia OEM-ŭstanovki."
+
 msgid "Browse all images"
 msgstr "Pierahlad usich vyjaŭ"
+
+msgid "Browse and find files"
+msgstr "Pierahlad i pošuk fajłaŭ"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Pierahlad kešavanych spisoŭ, kali krynica adklučana"
 
 msgid "Browse downloads"
 msgstr "Pierahladać zahruzki"
 
-msgid "Built in the open."
-msgstr "Zbudavany ŭ ramkach open."
-
-msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
-msgstr ""
-
-msgid "Built on shared work."
-msgstr "Zbudavany na abjadnanaj pracy."
-
-msgid "CPU architecture examples"
-msgstr "Прыклады архітэктуры CPU"
-
-msgid "CREDITS"
-msgstr "CREDITS"
-
-msgid "Check firmware requirements first"
-msgstr "Spačatku pravieryć patrabavanni firmvieru"
-
-msgid "Check the target architecture."
-msgstr "Pravieryć metanaviaznuju architekturu."
-
-msgid ""
-"Choose carefully. Verify your download. Follow the documentation for your "
-"device."
-msgstr ""
-"Vybirać asciarožna. Pravieryć zahruzku. Słuchacca dakumientacyi dla vašaha "
-"pryłady."
-
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "Vybrać aparatnuju častku, na jakoj budzie pracavać UFlinux."
-
-msgid "Choose the right image"
-msgstr "Vybrać pravilnuju vyjavu"
-
-msgid "Choose your image"
-msgstr "Vybrać svaju vyjavu"
-
-msgid "DOWNLOAD UFLINUX"
-msgstr "СІСТЭМАТАРГАВАЦЬ UFLINUX"
-
-msgid "Dark"
-msgstr ""
-
-msgid "Dark Ivy wallpaper: dark leaves with water droplets"
-msgstr "Тэма для стужкі Dark Ivy: цёмныя лісце з кроплямі вады"
-
-msgid "Different hardware.<br>Same quiet confidence."
-msgstr ""
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
-msgstr ""
-
-msgid "Documentation"
-msgstr "Dakumientacyja"
-
-msgid "Download"
-msgstr "Zapampavać"
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
-msgstr ""
-
-msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
-"with checksum links and an image selection wizard."
-msgstr ""
-"Скачайце UFlinux ISO і дыскавыя выявы. Выберыце па архітэктуры і прыладзе з "
-"лінкамі чэк-сум і майстарам выбару выявы."
-
-msgid "Downloads"
-msgstr "Zapampanavanaje"
-
-msgid "Everything in its place."
-msgstr ""
-
-msgid "Experimental"
-msgstr "Ekspierymientalnaje"
-
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "Znajdzi maju vyjavu"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "Znajdzi pravilnuju vyjavu abo adrazu pierajdzi da poŭnaha spisu."
-
-msgid "Find your image"
-msgstr "Znajdzi svaju vyjavu"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "PAČAPASĆ"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "Патрэбны генеральны ISO · сумяшчальная фірмвер"
-
-msgid "Get started"
-msgstr "Pačnicie"
-
-msgid "Getting started"
-msgstr "Pačatak pracy"
-
-msgid "Hard drives and SSDs"
-msgstr "Харддыскі і SSD"
-
-msgid "How to check your architecture"
-msgstr "Jak pravieryć svaju architekturu"
-
-msgid "How would you like to start?"
-msgstr "Jak vy chočacie pačać?"
-
-msgid "IMAGE SELECTOR"
-msgstr "VYBAR IMIEŽ"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"Усталяванне ISO і першае запусканне з дапамогай імеж платы адпаведна "
-"працэдуруюць па-рознаму. Чытайце дакументацыю аб патрабаваннях да раздзелаў,"
-" даных уводу ў сістэму, наладзе акаўнта і абнаўленнях."
-
-msgid "Install and make it yours"
-msgstr "Ustalujcie i zrabicie svaim"
-
-msgid "Installed PC, board & VM images"
-msgstr "Усталяваныя іміж ПК, платы і VM"
-
-msgid "Installed disk · F2FS"
-msgstr "Ustalavany dysk · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "Усталяваны дыск · XFS"
-
-msgid "Installed virtual disk"
-msgstr "Ustalavany virtualny dysk"
-
-msgid "I’m not sure"
-msgstr "JA nie ŭpeŭnieny"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr ""
-"List i sciabło abjadnany ŭ adnu biespierapynnuju viektarnuju siłuetnuju "
-"fihuru; pieršapačatkovy kruhły emblemny elemient zachavany."
-
-msgid "Less noise.<br>More Linux."
-msgstr "Менш шуму.<br>Больш Linux."
-
-msgid "Live / installer ISOs"
-msgstr "ISO-файлы для працы ў рэальным часе / усталявальнікі"
-
-msgid "Live desktop / installer"
-msgstr "Pracoŭnaja panel u realnym časie / ustalavalnik"
-
-msgid "Made to feel at home."
-msgstr "Sprajektavana tak, kab adčuvać siabie jak doma."
-
-msgid "Main navigation"
-msgstr "Asnoŭnaja navihacyja"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "Zviarnicie ŭvahu na kanfihuracyju hosta, a nie na braŭzier"
-
-msgid "Most modern PCs and laptops"
-msgstr "Bolšasć sučasnych PK i noŭtbukaŭ"
-
-msgid "Not sure where to start?"
-msgstr "Nie ŭpeŭnienyja, z čaho pačać?"
-
-msgid "Older releases"
-msgstr "Starejšyja vypuski"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"На Linux <code>uname -m</code> паказвае архітэктуру бягучага ядра. Для плат "
-"на базе Arm праверце фірмвер запуску і выкарыстоўвайце відэарыкл, спецыфічны"
-" для платы, калі ён даступны."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"На Linux запусціце uname -m. На Windows адкрыйце Налада → Сістэма → Аб "
-"праграме → Тып сістэмы. Платы ARM і RISC-V патрабуюць сумяшчальнага "
-"фірмверу; адзіная ЦП не дастаткова. Калі не ўпэўнены, праверце кіраўніцтва "
-"па апаратным абсталяванні праекта перад загрузкай."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "Aryhinalny krynica"
-
-msgid "Other hardware / I’m not sure"
-msgstr "Inšaje abstalavannie / JA nie ŭpeŭnieny"
-
-msgid "Overview"
-msgstr "Ahlad"
-
-msgid "PC or laptop"
-msgstr "PK abo noŭtbuk"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "Padrychtujcie miedyja"
-
-msgid "Read documentation"
-msgstr "Čytajcie dakumientacyju"
-
-msgid "Read the setup guide"
-msgstr "Čytaj kiraŭnictva pa naładžvanni"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "Rekamiendavanaja vyjavy"
-
-msgid "Release information from GitHub"
-msgstr "Інфармацыя аб выпуску з GitHub"
-
-msgid "Release notes"
-msgstr "Notycy vypuskaŭ"
-
-msgid "Report an issue"
-msgstr "Pradstavić pamyłku"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "Sačatanyja danyja vypuskaŭ"
-
-msgid "Select language"
-msgstr "Vybierycie movu"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "Kompjutar na asnovie odnaj płaty"
-
-msgid "Skip to content"
-msgstr "Pierajdzicie da zmiestu"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "Krynica i atrymannie"
-
-msgid "Start again"
-msgstr "Pačać znoŭ"
-
-msgid "Store"
-msgstr "Krama"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr "Dziakuj ludziam za spravu i jaje hrafičnuju pradmietnuju častku."
-
-msgid "This image matches your selected device and architecture."
-msgstr "Hetaje vyjavu adpaviadaje vybranamu vam pryładzie i architektury."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux ŭdzielniki"
-
-msgid "USB drives and SD cards"
-msgstr "USB-назапашвальнікі і SD-карты"
-
-msgid "Unavailable in this release"
-msgstr "Niedastupna ŭ hetym vypusku"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"Выкарыстай жывую ISO для сумяшчальнага камп'ютара або VM усталявальніка. "
-"Выкарыстай спецыяльную здымку дыска для ўсталяванага прынтару або VM UEFI."
-
-msgid "Verification & installation guide"
-msgstr "Instrukcyja pa praviercy i ŭstalavanni"
-
-msgid "Verify before writing"
-msgstr "Praviercie pierad napisanniem"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"Praviercie svajoj dełajni UFlinux i vykonvaj instrukcyi pa ŭstalavanni dla "
-"vašaha pryłady i viersii."
-
-msgid "Virtual machine"
-msgstr "Virtualnaja mašyna"
-
-msgid "Where will you run it?"
-msgstr "Dzie vy budziecie jaje zapuskać?"
-
-msgid "Which board do you have?"
-msgstr "Jakaja płata u vas josć?"
-
-msgid "Which guest architecture?"
-msgstr "Jakaja architektura hosta?"
-
-msgid "Which processor does it use?"
-msgstr "Jaki pracesar jana vykarystoŭvaje?"
-
-msgid "YOUR MATCH"
-msgstr "VAŠY SUPADZIENNIE"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "Ваша апаратура. Ваш Linux."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← Nazad"
-
-msgid "Remote Desktop"
-msgstr "Addaleny pracoŭny stoł"
-
-msgid "1 language"
-msgstr "1 jazyk"
-
-msgid "Back to the page"
-msgstr "Nazad na stranicu"
-
-msgid "Current language"
-msgstr "Biazny jazyk"
-
-msgid "No languages found."
-msgstr "Jaziki nie znachany."
-
-msgid "Search languages"
-msgstr "Pahładzieć jaziki"
-
-msgid "{count} languages"
-msgstr "{count} jaziki"
-
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC і APK"
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "Выбаршчык плайынгу Pila з выдзеленай пазіцыяй акна"
+msgid "Browse published packages"
+msgstr "Pierahladać apublikavanyja pakiety"
+
+msgid "Browse the web Store"
+msgstr "Pierahladać veb-kramu"
 
 msgid ""
 "Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
@@ -502,264 +160,17 @@ msgstr ""
 "Пераглядаць з вкладкамі, раздзеленымі панэлямі або калонамі Miller. "
 "Адкрываць лакальныя дыскі і падключацца да сеткавай спрынта з Files."
 
-msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
-msgstr ""
-"Эксперыментальнае выява. Плануеце выкарыстоўваць серыйную кансоль на "
-"SpacemiT K1."
+msgid "Built in the open."
+msgstr "Zbudavany ŭ ramkach open."
 
-msgid ""
-"Experimental image. The current Dragon Q6A boot chain still needs physical "
-"validation."
-msgstr ""
-"Эксперыментальная выява. Бягучая ланцужок запуску Dragon Q6A па-ранейшаму "
-"патрабуе фізічнай праверкі."
+msgid "Built on shared work."
+msgstr "Zbudavany na abjadnanaj pracy."
 
-msgid "Remote Desktop configuration in UFLinux Settings"
-msgstr "Канфігурацыя Remote Desktop у UFLinux Наладах"
+msgid "CPU architecture examples"
+msgstr "Прыклады архітэктуры CPU"
 
-msgid ""
-"Remote Desktop is off on a fresh install and can be enabled in Settings."
-msgstr ""
-"Remote Desktop адключаны пры новай усталёўцы і можа быць уключаны ў Наладах."
-
-msgid ""
-"Search from Start, pin the apps you use most, and hover over a taskbar "
-"button to preview its windows. The clock opens a calendar and notification "
-"centre."
-msgstr ""
-"Пошук у Start, заціснуць праграмы, якія вы найчасцей выкарыстоўваеце, і "
-"наведаць кнопку панэлі задач, каб праглядзець яе акны. Гадзіннік адкрывае "
-"каляндар і цэнтр паведамленняў."
-
-msgid ""
-"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
-"and power settings to your machine."
-msgstr ""
-"Паглядзіце, як UFLinux нарошчае на Alpine Linux, кіруе праграмным "
-"забеспячэннем і адаптоўвае налады памяці і сілкавання да вашай камп'ютарнай "
-"машыны."
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"Шукайце папярэдне зробленыя выявы для ПК, UEFI віртуальных машын і Raspberry"
-" Pi 3–5 у дампах выпуску. Выявы плат Dragon Q6A-класу і SpacemiT K1 "
-"эксперыментальныя. Праверце кіраўніцтва па прыладзе і даступныя рэсурсы для "
-"вашага выпуску."
-
-msgid ""
-"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
-"options, and Alpine Linux foundation."
-msgstr ""
-"Глядзіце на UFLinux працоўны стол, праграмы, захоп экрана, Remote Desktop, "
-"опцыі абсталявання і фундацыю Alpine Linux."
-
-msgid ""
-"Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
-msgstr ""
-"Прицісніце акно да макета, перацягнуўшы яго ўверх адлюстравання або "
-"націснуўшы Super+Z. Выберыце загадзя вызначаны макет або стварыце свой "
-"уласны макет, затым наладзьце прамежкі паміж акнамі."
-
-msgid ""
-"Find apps, manage windows, and change everyday settings from a familiar "
-"taskbar on the Pila Wayland desktop."
-msgstr ""
-"Знайдзі праграмы, кіруй вокнамі і змяні штодзённыя налады з знаёмай панэлі "
-"задач на настольным стале Pila Wayland."
-
-msgid ""
-"Find apps, pick an APK or Flatpak source where available, and see what will "
-"change before you update."
-msgstr ""
-"Знайдзі праграмы, выберы APK або Flatpak крыніцу, калі ёсць, і ўбачы, што "
-"зменіцца перад абнаўленнем."
-
-msgid ""
-"Find processor, graphics, and storage details in System Information. Use "
-"Mission Center to see which apps are using CPU or memory in real time."
-msgstr ""
-"Знайдзі дэталі працэсара, графікі і захоўвання ў інфармацыі сістэмы. "
-"Выкарыстай Mission Center, каб убачыць, якія праграмы выкарыстоўваюць ЦП або"
-" памяць у рэальным часе."
-
-msgid ""
-"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
-msgstr ""
-"Двойчы падзяліце два ўкладкі F3, каб сартаваць фотаздымкі, перамяшчаць "
-"загрузкі або капіраваць файлы на дыск у адным акне. Выкарыстоўвайце слупкі "
-"Мілера, каб следаваць іерархіі папак без страчвання ўяўлення пра іх бацьку."
-
-msgid "Pila previews the window position before you drop it."
-msgstr "Pila праглядае становішча акна перад тым, як пасадзіць яго."
-
-msgid ""
-"Preview a selected file with Space, bookmark folders you visit often, and "
-"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
-"extract them from Files."
-msgstr ""
-"Праглядзьце выбраны файл з клавішай Space, адзначце папкі, якія часта "
-"наведваеце, і ўкажыце асобныя файлы з зоркай. Пераглядайце архівы ZIP, TAR і"
-" 7z як папкі і выдаляйце іх з Files."
-
-msgid "Print Screen opens the capture overlay."
-msgstr "Print Screen адкрывае пералік на фоне зробленага сэмпліроўвання."
-
-msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
-msgstr ""
-"Усталяваныя сістэмы выкарыстоўваюць стрыжаныя змяшчальныя запасы, "
-"абгрунтаваныя на даступнай RAM. Падтрыманыя машыны прапануюць профілі "
-"энергаспажывання для цішэйшага працы, збалансаванага выкарыстання або "
-"прадукцыйнасці."
-
-msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"Злучыцеся з перадачамі SMB, NFS, SFTP, WebDAV або FTP і перазлучыцеся з "
-"панэлі сеткі. USB-драйверы паўстаюць у бакавой панэлі з кнопкамі адключэння "
-"і выгрузкі."
-
-msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
-msgstr ""
-"Злучыцеся з вашай UFLinux прыладай з кліента RDP або браўзерам. Кожны "
-"карыстальнік, які ўвайшоў у сістэму, атрымлівае прыватны сеанс працоўнага "
-"стала."
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
-msgstr ""
-"Адкрыйце UFlinux — мінімальнае працоўнае стала Alpine Linux. "
-"Сістэматаргавайце выявы для ПК, віртуальных машын і выбраных плат."
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
-msgstr ""
-"Сістэматаргаваце SHA256SUMS для ISO, або .sha256 sidecar для выяв дыскавых "
-"носьбітаў з адной жа версіі. Праверце запіс для вашага сістэматаргавання і "
-"пацвердзіце яго атэстат GitHub-артыкула."
-
-msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
-msgstr ""
-"Запусціць сумяшчальную ISO, каб паспрабаваць настольны экран, перш чым "
-"выбіраць дыск. Інсталятар дазваляе задаць мову, клавіятуру, акаўнт і "
-"неабавязковыя групы праграм перад праверкай змен."
-
-msgid "Open a shared folder from Files"
-msgstr "Адкрыйце спалучаную папку з Files"
-
-msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
-msgstr ""
-"Перамяшчайцеся паміж лакальнымі папках, USB-назапашвальнікамі і сеткавымі "
-"раздзеламі ў файлавай менеджэры з раздзеленымі праглядамі, папярэднімі "
-"выглядамі і інструментамі архівавання."
-
-msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
-msgstr ""
-"uBlock Origin уключаны. Рэжым HTTPS-толькі спачатку паспрабуе бяспечную "
-"злучэнне і запытае вас перад адкрыццём сайта, які падтрымлівае толькі HTTP."
-
-msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
-"device."
-msgstr ""
-"Служба Remote Desktop запускае асобную сеанс Pila для кожнага карыстальніка."
-" Выкарыстайце навучаны кліент RDP або альтэрнатыўны кліент браўзера, каб "
-"адкрыць яе з іншага прылады."
-
-msgid "The Start menu and taskbar on the UFLinux desktop"
-msgstr "Меню Start і панэль задач на дыстаўце UFLinux"
-
-msgid ""
-"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
-msgstr ""
-"Бягучая матрыца зборкі правярае ISO x86_64 у BIOS і UEFI і выкарыстоўвае "
-"архітэктурна асобныя тэсты запуску і ўсталёўкі для астатніх ISO. Імгнеты "
-"прылад маюць асобную дачыненасць да праверкі."
-
-msgid "UFLinux Files with the Home folder, sidebar, and view controls"
-msgstr "UFLinux Файлы з папкай Home, бакавой панэллю і кантроламі прагляду"
-
-msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
-msgstr ""
-"UFLinux Праграмнае забеспячэнне зводзіць наладжаныя рэпазітары APK і Flatpak"
-" рэтахлы адзін у каталог. Выберыце даступны крыніцу на старонцы праграмы і "
-"праверце абнаўленні ў раздзеле Кіраванне."
-
-msgid "UFLinux Software showing the Discover page and application categories"
-msgstr "UFLinux Праграма, якая паказвае старонку Discover і катэгорыі праграм"
-
-msgid ""
-"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
-"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
-"PDFs, and images."
-msgstr ""
-"UFLinux Пары вэб-браўзераў Firefox ESR з uBlock Origin і HTTPS-толькі "
-"рэжымам. Hylki абслугоўвае электронную пошту, тады як Text Editor, Papers і "
-"Loupe абслугоўваюць тэкст, PDF-файлы і выявы."
-
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux выкарыстоўвае Alpine Linux, сервісы OpenRC і APK для базавай "
-"сістэмы. Праект публікуе падпісаныя пакеты сістэмы і праграм, а графічныя "
-"абнаўленні даступныя праз UFLinux Праграму."
-
-
-msgid "A desktop for everyday work"
-msgstr "Desktop dla štodzionnaj pracy"
-
-msgid "All features"
-msgstr "Usie funkcyi"
-
-msgid "Apps and software"
-msgstr "Aplikacyi i prahramnaje zabiespiačennie"
-
-msgid "Architecture and boot coverage"
-msgstr "Architektura i achop batu"
-
-msgid "Browse and find files"
-msgstr "Pierahlad i pošuk fajłaŭ"
-
-msgid "Browse cached listings when a source is offline"
-msgstr "Pierahlad kešavanych spisoŭ, kali krynica adklučana"
-
-msgid "Browse published packages"
-msgstr "Pierahladać apublikavanyja pakiety"
-
-msgid "Browse the web Store"
-msgstr "Pierahladać veb-kramu"
+msgid "CREDITS"
+msgstr "AŬTARY"
 
 msgid ""
 "Capture a screen, window, or region from the desktop and record video on "
@@ -771,11 +182,32 @@ msgstr ""
 msgid "Change settings from the taskbar"
 msgstr "Zmianiać nałady z paneli zadač"
 
+msgid "Check firmware requirements first"
+msgstr "Spačatku pravieryć patrabavanni firmvieru"
+
+msgid "Check for updates in the live session"
+msgstr "Praŭkryć abnaŭleńni ŭ žyvoj sesii"
+
 msgid "Check recording requirements"
 msgstr "Pravieryć patrabavanni zapisu"
 
+msgid "Check the target architecture."
+msgstr "Pravieryć metanaviaznuju architekturu."
+
 msgid "Check versions and download sizes"
 msgstr "Pravieryć viersii i pamiery zahruzki"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"Vybierycca Prahramy na bakaŭoj paneli, kab ahladacca i zapuskacca "
+"ŭstanavlenyja prahramy. Peryciagnicca prahramu na stoł ab panel zadań, kab "
+"jana była blizka."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr ""
+"Vybiareć Prahramy na bakaŭaj paneli kab ahladzieć ustałavanyja prahramy."
 
 msgid ""
 "Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
@@ -786,6 +218,16 @@ msgstr ""
 "nieabchodna spačatku adkryć mieniu. Instrumient moža zachavać u papcy i "
 "skopić schiemu ekrana ŭ bufier abmienu."
 
+msgid "Choose a display language on first boot."
+msgstr "Abierci mову interfejsu pry pieršym zapusie."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"Abiarycie pole abo ikonu pošuku, pakażycie abo schvajcie Ahdad i vybiarycie, "
+"jakija prahramy buduć vyviečanyja na paneli zadań."
+
 msgid "Choose a source on the app page"
 msgstr "Vybrać krynicu na staroncy prahramy"
 
@@ -794,23 +236,101 @@ msgid ""
 msgstr ""
 "Vybrać vyjavu dla PK, virtualnaj mašyny abo adnoj z pieraličanych płat."
 
+msgid ""
+"Choose carefully. Verify your download. Follow the documentation for your "
+"device."
+msgstr ""
+"Vybirać asciarožna. Pravieryć zahruzku. Słuchacca dakumientacyi dla vašaha "
+"pryłady."
+
 msgid "Choose screenshot options"
 msgstr "Vybrać paramietry schiemy ekrana"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "Vybrać aparatnuju častku, na jakoj budzie pracavać UFLinux."
+
+msgid "Choose the right image"
+msgstr "Vybrać pravilnuju vyjavu"
+
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"Vylučycie, jakija eliemienty kiravannia panielliu zadanniaŭ buduć pakazvacca "
+"i jak buduć kiravać virtuaĺnymi pracoŭnymi stalami."
 
 msgid "Choose who can connect"
 msgstr "Vybrać, chto moža padklučycca"
 
+msgid "Choose your desktop controls"
+msgstr "Abiarycie kiertunki dla vašaj nastolnaj systemy"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"Abierci mову interfejsu, rehijanalnyja formaty i klaviaturnuju składku ŭ "
+"Naładah. Mieniu zapusku pakazuje pierakładzieniaja nazvy i apisy ŭbudavanych "
+"prahram, kali jany dostupnyja."
+
 msgid "Choose your hardware to see available images."
 msgstr "Vybrać vašu aparatnuju častku, kab ubačyć dastupnyja vyjavy."
+
+msgid "Choose your image"
+msgstr "Vybrać svaju vyjavu"
 
 msgid "Compare device images"
 msgstr "Paraŭnicie vyjavy pryład"
 
+msgid "Configure the desktop"
+msgstr "Nastaŭlienni pracoŭnaha stala"
+
 msgid "Connect drives and shares"
 msgstr "Złučycie dyski i spadarožniki"
 
+msgid "Connect during installation or first boot"
+msgstr "Piačycca pry ŭstanovce ab pieršym zapusku"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Злучыцеся з перадачамі SMB, NFS, SFTP, WebDAV або FTP і перазлучыцеся з "
+"панэлі сеткі. USB-драйверы паўстаюць у бакавой панэлі з кнопкамі адключэння "
+"і выгрузкі."
+
 msgid "Connect to a session"
 msgstr "Złučyciesia z sieansam"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Злучыцеся з вашай UFLinux прыладай з кліента RDP або браўзерам. Кожны "
+"карыстальнік, які ўвайшоў у сістэму, атрымлівае прыватны сеанс працоўнага "
+"стала."
+
+msgid "Current language"
+msgstr "Biazny jazyk"
+
+msgid "DOWNLOAD UFLINUX"
+msgstr "СІСТЭМАТАРГАВАЦЬ UFLINUX"
+
+msgid "Dark Ivy wallpaper: dark leaves with water droplets"
+msgstr "Тэма для стужкі Dark Ivy: цёмныя лісце з кроплямі вады"
+
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
+msgstr ""
+"Nastaŭlienni pracoŭnaha stala z panielliu zadanniaŭ, pošukam fajlaŭ i "
+"kiravanniem virtuaĺnym pracoŭnym stalom"
+
+msgid ""
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
+msgstr "Adkryjcie UFLinux — minimalnaje pracoŭnaje stała Alpine Linux. Sistematyčna skarystajciesia vyjavami dla PK, virtualnych mašyn i vybranych płat."
 
 msgid ""
 "Discover in UFLinux Software. Catalog availability depends on your sources "
@@ -818,6 +338,54 @@ msgid ""
 msgstr ""
 "Adkryjcie prahramnuju častku UFLinux. Dastupnasć katałoha zaležyć ad vašych "
 "krynic i architektury."
+
+msgid "Documentation"
+msgstr "Dakumientacyja"
+
+msgid "Download"
+msgstr "Zapampavać"
+
+msgid ""
+"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
+msgstr ""
+"Сістэматаргаваце SHA256SUMS для ISO, або .sha256 sidecar для выяв дыскавых "
+"носьбітаў з адной жа версіі. Праверце запіс для вашага сістэматаргавання і "
+"пацвердзіце яго атэстат GitHub-артыкула."
+
+msgid ""
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
+"with checksum links and an image selection wizard."
+msgstr "Skačajcie UFLinux ISO i dyskavyja vyjavy. Vybierycie pa architektury i pryładzie z linkami ček-sum i majstram vybaru vyjavy."
+
+msgid "Downloads"
+msgstr "Zapampanavanaje"
+
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
+msgstr ""
+"Peryciagnicca prahramy z Pačać ab Fajłaŭ, kab stvarycca skraščennia na "
+"stołie, ab upuscca jaju miž zapuskaličami na paneli zadań, kab jaje "
+"pryklapliacca. Vybierycca niekalki ikon na stołie, kab pieranieści jich "
+"razam."
+
+msgid "Experimental"
+msgstr "Ekspierymientalnaje"
+
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
+msgstr ""
+"Эксперыментальнае выява. Плануеце выкарыстоўваць серыйную кансоль на "
+"SpacemiT K1."
+
+msgid ""
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
+msgstr ""
+"Эксперыментальная выява. Бягучая ланцужок запуску Dragon Q6A па-ранейшаму "
+"патрабуе фізічнай праверкі."
 
 msgid "Explore UFLinux Files"
 msgstr "Dasledujcie UFLinux Fajły"
@@ -838,8 +406,7 @@ msgid "Features"
 msgstr "Funkcyi"
 
 msgid "Files puts folders, drives, and search within reach."
-msgstr ""
-"Fajły dazvalajuć padzialać papki, pryłady i pošuk u dastupnym absiahu."
+msgstr "Fajły dazvalajuć padzialać papki, pryłady i pošuk u dastupnym absiahu."
 
 msgid "Find and install an app"
 msgstr "Znajdzicie i ŭstalujcie prahramu"
@@ -851,11 +418,75 @@ msgid ""
 "Find apps and files from the taskbar, arrange windows side by side, and get "
 "to Wi-Fi or sound without leaving your work."
 msgstr ""
-"Znajdzi prahramy i fajły z paneli zadač, razmiasci ŭvachodnyja vokny pobač i"
-" dasiahni Wi-Fi abo huku biez vychadu sa svajoj pracy."
+"Znajdzi prahramy i fajły z paneli zadač, razmiasci ŭvachodnyja vokny pobač i "
+"dasiahni Wi-Fi abo huku biez vychadu sa svajoj pracy."
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr ""
+"Знайдзі праграмы, кіруй вокнамі і змяні штодзённыя налады з знаёмай панэлі "
+"задач на настольным стале Pila Wayland."
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr ""
+"Знайдзі праграмы, выберы APK або Flatpak крыніцу, калі ёсць, і ўбачы, што "
+"зменіцца перад абнаўленнем."
+
+msgid "Find my image"
+msgstr "Znajdzi maju vyjavu"
+
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
+msgstr ""
+"Знайдзі дэталі працэсара, графікі і захоўвання ў інфармацыі сістэмы. "
+"Выкарыстай Mission Center, каб убачыць, якія праграмы выкарыстоўваюць ЦП або "
+"памяць у рэальным часе."
+
+msgid "Find the right image, or go straight to the complete list."
+msgstr "Znajdzi pravilnuju vyjavu abo adrazu pierajdzi da poŭnaha spisu."
+
+msgid "Find your image"
+msgstr "Znajdzi svaju vyjavu"
+
+msgid "GET STARTED"
+msgstr "PAČAPASĆ"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "Патрэбны генеральны ISO · сумяшчальная фірмвер"
+
+msgid "Get started"
+msgstr "Pačnicie"
+
+msgid "Get system packages and apps from one repository"
+msgstr "Atrymać systemnyja pakety i prahramy z adnaho repazytorija"
 
 msgid "Get to know your computer"
 msgstr "Paznajcie svoj kampjutar"
+
+msgid "Getting started"
+msgstr "Pačatak pracy"
+
+msgid "How to check your architecture"
+msgstr "Jak pravieryć svaju architekturu"
+
+msgid "How would you like to start?"
+msgstr "Jak vy chočacie pačać?"
+
+msgid "IMAGE SELECTOR"
+msgstr "VYBAR IMIEŽ"
+
+msgid ""
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
+msgstr ""
+"Усталяванне ISO і першае запусканне з дапамогай імеж платы адпаведна "
+"працэдуруюць па-рознаму. Чытайце дакументацыю аб патрабаваннях да раздзелаў, "
+"даных уводу ў сістэму, наладзе акаўнта і абнаўленнях."
 
 msgid ""
 "In Settings, choose which users or groups can sign in. Set session limits, "
@@ -865,22 +496,80 @@ msgstr ""
 "Ustalujcie miežy sieansaŭ, ŭklučycie abo vyklučycie klijent braŭziera, a "
 "taksama vybierycie kodeki dla vašaj nałady."
 
+msgid "Install and make it yours"
+msgstr "Ustalujcie i zrabicie svaim"
+
+msgid "Installed PC, board & VM images"
+msgstr "Усталяваныя іміж ПК, платы і VM"
+
+msgid "Installed disk · XFS"
+msgstr "Усталяваны дыск · XFS"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"Усталяваныя сістэмы выкарыстоўваюць стрыжаныя змяшчальныя запасы, "
+"абгрунтаваныя на даступнай RAM. Падтрыманыя машыны прапануюць профілі "
+"энергаспажывання для цішэйшага працы, збалансаванага выкарыстання або "
+"прадукцыйнасці."
+
+msgid "Installed virtual disk"
+msgstr "Ustalavany virtualny dysk"
+
+msgid "I’m not sure"
+msgstr "JA nie ŭpeŭnieny"
+
 msgid "Keep source and destination side by side"
 msgstr "Trymajcie krynicu i miesca razmiaščennia pobač"
 
 msgid "Keep two windows in view"
 msgstr "Trymajcie dva akny ŭ poli zroku"
 
+msgid ""
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
+msgstr ""
+"List i sciabło abjadnany ŭ adnu biespierapynnuju viektarnuju siłuetnuju "
+"fihuru; pieršapačatkovy kruhły emblemny elemient zachavany."
+
 msgid "Learn about browser extensions"
 msgstr "Dasledujcie dadatki braŭziera"
+
+msgid "Less noise.<br>More Linux."
+msgstr "Менш шуму.<br>Больш Linux."
+
+msgid "Live / installer ISOs"
+msgstr "ISO-файлы для працы ў рэальным часе / усталявальнікі"
+
+msgid "Live desktop / installer"
+msgstr "Pracoŭnaja panel u realnym časie / ustalavalnik"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"Шукайце папярэдне зробленыя выявы для ПК, UEFI віртуальных машын і Raspberry "
+"Pi 3–5 у дампах выпуску. Выявы плат Dragon Q6A-класу і SpacemiT K1 "
+"эксперыментальныя. Праверце кіраўніцтва па прыладзе і даступныя рэсурсы для "
+"вашага выпуску."
+
+msgid "Made to feel at home."
+msgstr "Sprajektavana tak, kab adčuvać siabie jak doma."
+
+msgid "Main navigation"
+msgstr "Asnoŭnaja navihacyja"
 
 msgid "Manage memory and power"
 msgstr "Kiravannie pamiaciu i siłkavanniem"
 
 msgid "Manage shows current and available versions alongside download sizes."
 msgstr ""
-"Kiravannie prajhravanniami: biahučyja i dastupnyja viersii razam z pamierami"
-" spampoŭki."
+"Kiravannie prajhravanniami: biahučyja i dastupnyja viersii razam z pamierami "
+"spampoŭki."
 
 msgid ""
 "Manage shows installed software and available updates. Review versions and "
@@ -893,8 +582,28 @@ msgstr ""
 msgid "Manage updates"
 msgstr "Kiravannie abnaŭlenniami"
 
+msgid "Match the guest configuration, not the browser"
+msgstr "Zviarnicie ŭvahu na kanfihuracyju hosta, a nie na braŭzier"
+
 msgid "Match video formats to your hardware"
 msgstr "Zviarnicie ŭvahu na vidy videa da vašaj aparatyi"
+
+msgid "Most modern PCs and laptops"
+msgstr "Bolšasć sučasnych PK i noŭtbukaŭ"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
+msgstr ""
+"Перамяшчайцеся паміж лакальнымі папках, USB-назапашвальнікамі і сеткавымі "
+"раздзеламі ў файлавай менеджэры з раздзеленымі праглядамі, папярэднімі "
+"выглядамі і інструментамі архівавання."
+
+msgid "No languages found."
+msgstr "Jaziki nie znachany."
+
+msgid "Not sure where to start?"
+msgstr "Nie ŭpeŭnienyja, z čaho pačać?"
 
 msgid ""
 "Offers for the same app can appear together on one page. See the repository "
@@ -905,15 +614,43 @@ msgstr ""
 "staroncy. Hladzicie repazitaryj abo Flatpak u dalokich miescach, vybierycie "
 "žadanuju prapanovu i zachavajcie pieravažny krynicu dla hetaj prahramy."
 
+msgid "Older releases"
+msgstr "Starejšyja vypuski"
+
+msgid ""
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
+msgstr ""
+"На Linux <code>uname -m</code> паказвае архітэктуру бягучага ядра. Для плат "
+"на базе Arm праверце фірмвер запуску і выкарыстоўвайце відэарыкл, спецыфічны "
+"для платы, калі ён даступны."
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"На Linux запусціце uname -m. На Windows адкрыйце Налада → Сістэма → Аб "
+"праграме → Тып сістэмы. Платы ARM і RISC-V патрабуюць сумяшчальнага "
+"фірмверу; адзіная ЦП не дастаткова. Калі не ўпэўнены, праверце кіраўніцтва "
+"па апаратным абсталяванні праекта перад загрузкай."
+
 msgid ""
 "Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
 "and adjust their scale in Settings. Appearance controls the dark and light "
 "styles and lets you choose a background."
 msgstr ""
-"Adkryjcie Sietku, Bluetooth, Huł ci Elektrapravodnasć u paneli. Razmiascicie"
-" manitory i naładzicie ich masštab u Naładach. Vizualnyja elemienty "
+"Adkryjcie Sietku, Bluetooth, Huł ci Elektrapravodnasć u paneli. Razmiascicie "
+"manitory i naładzicie ich masštab u Naładach. Vizualnyja elemienty "
 "kiravannia kantralujuć styli ciomnaha i svietłaha vyhladu i dazvalajuć "
 "vybrać fon."
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr "Adkryjcie Prahramnaje zabiespiačennie i nacisnicie Abnavić, kab pravieryć krynicy ŭručnuju padčas vyprabavannia UFLinux. Aŭtamatyčnaja pravierka adnaŭlajecca na ŭstalavanaj sistemie, kali jana ŭklučana ŭ Naładach."
 
 msgid ""
 "Open System Information to inspect the processor, graphics, storage, and "
@@ -925,27 +662,91 @@ msgstr ""
 "vykarystannie resursaŭ i pracujučyja pracesy."
 
 msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
 msgstr ""
 "Adkryjcie papku ŭ inšaj vkładcy, inšym paneli abo terminale z mieniu "
 "kontiekstu papki."
+
+msgid "Open a shared folder from Files"
+msgstr "Адкрыйце спалучаную папку з Files"
+
+msgid "Open installed apps from Files"
+msgstr "Adkrycca ŭstanavlenyja prahramy z Fajłaŭ"
 
 msgid "Organize files in one window"
 msgstr "Arhanizujcie fajły ŭ adnoj voknie"
 
 msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
 msgstr ""
 "Arhanizujcie fajły, ustalujcie i abnaŭlajcie prahramnaje zabiespiačennie, a "
 "taksama dasledujcie prahramy dla nastolnaha stała UFLinux."
 
+msgid "Original source"
+msgstr "Aryhinalny krynica"
+
+msgid "Other hardware / I’m not sure"
+msgstr "Inšaje abstalavannie / JA nie ŭpeŭnieny"
+
+msgid "Overview"
+msgstr "Ahlad"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr "Ahdad vyviečaje Fajły i Nałady na adnym stołie i pustym stołie paboka"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"Ahdad vyviečaje adkrytyja akna i miniatury stoła. Peryciagnijcie akno na "
+"miniaturu, kab pieranieści jaho."
+
+msgid "PC or laptop"
+msgstr "PK abo noŭtbuk"
+
 msgid "PCs, virtual machines, and boards"
 msgstr "PK, virtualnyja mašyny i płaty"
 
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
+msgstr ""
+"Двойчы падзяліце два ўкладкі F3, каб сартаваць фотаздымкі, перамяшчаць "
+"загрузкі або капіраваць файлы на дыск у адным акне. Выкарыстоўвайце слупкі "
+"Мілера, каб следаваць іерархіі папак без страчвання ўяўлення пра іх бацьку."
+
 msgid "Pick a prebuilt image"
 msgstr "Adborcie hatovuju vyjavu"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "Pila праглядае становішча акна перад тым, як пасадзіць яго."
+
+msgid "Prepare your media"
+msgstr "Padrychtujcie miedyja"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Nacisnicie Super+S abo nacisnicie Pošuk, kab znajsci prahramy i fajly ŭ tym "
+"ža indeksie, što i fajly. Fiĺtravać vyniki pa prahramach ci fajlach, i "
+"vykarystoŭvać klavišy sa strelkami, kab ubačyć padrabiaznasci pierad "
+"adkrycciom vyniku."
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Праглядзьце выбраны файл з клавішай Space, адзначце папкі, якія часта "
+"наведваеце, і ўкажыце асобныя файлы з зоркай. Пераглядайце архівы ZIP, TAR і "
+"7z як папкі і выдаляйце іх з Files."
 
 msgid "Preview and organize files"
 msgstr "Prahladzicie i arhanizujcie fajły"
@@ -953,11 +754,20 @@ msgstr "Prahladzicie i arhanizujcie fajły"
 msgid "Preview files and work inside archives"
 msgstr "Prahladajcie fajły i pracoŭvajcie ŭ archivach"
 
+msgid "Print Screen opens the capture overlay."
+msgstr "Print Screen адкрывае пералік на фоне зробленага сэмпліроўвання."
+
 msgid "Read about memory compression"
 msgstr "Čytajcie pra sciskannie pamiaci"
 
+msgid "Read about software updates"
+msgstr "Pračytać ab abnaŭleńniach prahram"
+
 msgid "Read about updates and packages"
 msgstr "Čytajcie pra abnaŭlenni i pakiety"
+
+msgid "Read documentation"
+msgstr "Čytajcie dakumientacyju"
 
 msgid "Read the Files guide"
 msgstr "Čytaj kiraŭnictva pa fajłach"
@@ -974,21 +784,33 @@ msgstr "Čytaj kiraŭnictva pa braŭziery"
 msgid "Read the desktop guide"
 msgstr "Čytaj kiraŭnictva pa pracoŭnaj paneli"
 
+msgid "Read the first-boot guide"
+msgstr "Pračytać daŭčnik pieršaha zapusku"
+
 msgid "Read the installation guide"
 msgstr "Čytaj kiraŭnictva pa ŭstalavanni"
 
 msgid "Read the screen capture guide"
 msgstr "Čytaj kiraŭnictva pa zachopie ekrana"
 
+msgid "Read the setup guide"
+msgstr "Čytaj kiraŭnictva pa naładžvanni"
+
+msgid "Read the upgrade guide"
+msgstr "Pračytać daŭčnik abnaŭleńnia"
+
 msgid "Ready for browsing and email"
 msgstr "Hatova da braŭziernych prahladaŭ i elektronnaj pošty"
+
+msgid "Recommended image"
+msgstr "Rekamiendavanaja vyjavy"
 
 msgid "Record a walkthrough"
 msgstr "Zapisvaj prachodžannie"
 
 msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
 "you choose audio and quality."
 msgstr ""
 "Zapisvaj adlustravannie abo vybranuju zonu, zatym vykarystaj tajmier paneli "
@@ -998,14 +820,76 @@ msgstr ""
 msgid "Release downloads"
 msgstr "Zahruzki vypuskaŭ"
 
+msgid "Release information from GitHub"
+msgstr "Інфармацыя аб выпуску з GitHub"
+
+msgid "Release notes"
+msgstr "Notycy vypuskaŭ"
+
+msgid "Remote Desktop"
+msgstr "Addaleny pracoŭny stoł"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "Канфігурацыя Remote Desktop у UFLinux Наладах"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr ""
+"Remote Desktop адключаны пры новай усталёўцы і можа быць уключаны ў Наладах."
+
+msgid "Report an issue"
+msgstr "Pradstavić pamyłku"
+
 msgid "Review the configuration"
 msgstr "Pravieryć kanfihuracyju"
+
+msgid "Saved release information"
+msgstr "Sačatanyja danyja vypuskaŭ"
 
 msgid "Screenshots and screen recording"
 msgstr "Sejšoty ekranaŭ i zapisy ekranaŭ"
 
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"Пошук у Start, заціснуць праграмы, якія вы найчасцей выкарыстоўваеце, і "
+"наведаць кнопку панэлі задач, каб праглядзець яе акны. Гадзіннік адкрывае "
+"каляндар і цэнтр паведамленняў."
+
+msgid "Search from the taskbar"
+msgstr "Pošuk u panieli zadanniaŭ"
+
+msgid "Search languages"
+msgstr "Pahładzieć jaziki"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"Pošuk vyviečaje prahramy nad fajłami i vyviečaje dzei dla vybranaha vyńiku."
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"Паглядзіце, як UFLinux нарошчае на Alpine Linux, кіруе праграмным "
+"забеспячэннем і адаптоўвае налады памяці і сілкавання да вашай камп'ютарнай "
+"машыны."
+
+msgid "See more in the file list"
+msgstr "Pačać bolš ŭ spisie fajłaŭ"
+
 msgid "See supported devices"
 msgstr "Pahladzicie padtrymanyja pryłady"
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"Глядзіце на UFLinux працоўны стол, праграмы, захоп экрана, Remote Desktop, "
+"опцыі абсталявання і фундацыю Alpine Linux."
 
 msgid "See the desktop"
 msgstr "Hladzicie na pracoŭny stoł"
@@ -1016,8 +900,38 @@ msgstr "Hladzicie, što robić kampjutar"
 msgid "See where an app comes from"
 msgstr "Hladzicie, adkul pachodzić prahrama"
 
+msgid "Select a file and press Space to open the preview."
+msgstr "Abierci fajł i nacisni Space, kab adkryć pieradprastrah."
+
+msgid "Select language"
+msgstr "Vybierycie movu"
+
+msgid "Select several desktop icons to move them together."
+msgstr "Vybrać niekalki ikony na stołi, kab pieranieści ich razam."
+
 msgid "Select the server type before entering the address."
 msgstr "Vybierycie typ sierviera pierad uvodam adrasa."
+
+msgid "Set up a preinstalled computer"
+msgstr "Nastavić pieredustahavany kamputar"
+
+msgid "Set your language and region"
+msgstr "Nastavić svaju mову i rehion"
+
+msgid "Single-board computer"
+msgstr "Kompjutar na asnovie odnaj płaty"
+
+msgid "Skip to content"
+msgstr "Pierajdzicie da zmiestu"
+
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
+msgstr ""
+"Прицісніце акно да макета, перацягнуўшы яго ўверх адлюстравання або "
+"націснуўшы Super+Z. Выберыце загадзя вызначаны макет або стварыце свой "
+"уласны макет, затым наладзьце прамежкі паміж акнамі."
 
 msgid ""
 "Software keeps the last catalog it downloaded from each source. If a "
@@ -1028,8 +942,14 @@ msgstr ""
 "kožnaha krynicy. Kali repazitary nie moža abnavicca, vy ŭsio jašče možacie "
 "prahladać jaho pamiaročanyja spisy i bačyć status abnaŭlennia."
 
+msgid "Source and attribution"
+msgstr "Krynica i atrymannie"
+
 msgid "Start a private session"
 msgstr "Pačać pryvatnuju siesiju"
+
+msgid "Start again"
+msgstr "Pačać znoŭ"
 
 msgid "Start menu and pinned apps on the taskbar."
 msgstr "Mieniu zapusku i zacisnutyja prahramy na paneli zadač."
@@ -1040,6 +960,18 @@ msgstr "Mieniu zapusku i panel zadač"
 msgid "Start with fewer distractions"
 msgstr "Zapuskać z mienšaj kolkasciu razdražnienniaŭ"
 
+msgid "Store"
+msgstr "Krama"
+
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
+msgstr ""
+"Pieramknicca z adzinocaha stoła na dynamyčnyja stoły u Nałady → Stoł. "
+"Adkrycca Ahdad z Super+Tab i peryciagnicca akna miž stołami. Pila źmova "
+"adzinocaje pustaje stoł gotavym u dynamyčnym režymie."
+
 msgid "System Information guide"
 msgstr "Instrukcyja pa infarmacyi sistemy"
 
@@ -1048,6 +980,15 @@ msgstr "Infarmacyja sistemy pakazvaje ahlad biahučaj mašyny."
 
 msgid "Take a screenshot without leaving the desktop"
 msgstr "Zrabić skrynšot, nie vychodziačy z pracoŭnaj paneli"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "Pošuk na paneli zadań vyviečaje prahramы i fajł"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr "Dziakuj ludziam za spravu i jaje hrafičnuju pradmietnuju častku."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "Staronka «Prahramy» ŭ Fajłach UFLinux pakazvaje ŭstalavanyja prahramy"
 
 msgid "The Connect to Server dialog with address and login fields"
 msgstr "Dyjałoh «Złučycca z siervieram» z polami adrasa i ŭvachodu"
@@ -1059,6 +1000,24 @@ msgid "The Network menu shows connection controls and a shortcut to Settings."
 msgstr ""
 "Mieniu «Sietka» pakazvaje kantrolnyja elemienty złučennia i karotkuju "
 "spasyłku na «Nałada»."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "Выбаршчык плайынгу Pila з выдзеленай пазіцыяй акна"
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"Служба Remote Desktop запускае асобную сеанс Pila для кожнага карыстальніка. "
+"Выкарыстайце навучаны кліент RDP або альтэрнатыўны кліент браўзера, каб "
+"адкрыць яе з іншага прылады."
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "Меню Start і панэль задач на дыстаўце UFLinux"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "Ekran pryvitańnia UFLinux Setup z vybirakom mовы interfejsu"
 
 msgid "The UFLinux Web Browser in its default dark appearance"
 msgstr "Vieb-braŭzier UFLinux u jaho standartnym ciomnym vyhladzie"
@@ -1079,15 +1038,31 @@ msgstr "Panel zadač UFLinux z adkrytym mieniu Sietka"
 
 msgid ""
 "The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
-"Filtr kodeka abmiažoŭvaje vidy videa, prapanavanyja na sajtach, u zaležnasci"
-" ad dastupnaha aparatnaha dekodavannia. Padtrymanyja sajty mohuć vybrać "
+"Filtr kodeka abmiažoŭvaje vidy videa, prapanavanyja na sajtach, u zaležnasci "
+"ad dastupnaha aparatnaha dekodavannia. Padtrymanyja sajty mohuć vybrać "
 "format, jaki mašyna moža dekodavać aparatna."
 
 msgid ""
-"The graphical installer guides you through setup from the live session."
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
+msgstr ""
+"Бягучая матрыца зборкі правярае ISO x86_64 у BIOS і UEFI і выкарыстоўвае "
+"архітэктурна асобныя тэсты запуску і ўсталёўкі для астатніх ISO. Імгнеты "
+"прылад маюць асобную дачыненасць да праверкі."
+
+msgid ""
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"Pradvyznačanaja haryzantaĺnaja raskładka chavaje knopku bakavoj paneli. Kab "
+"pakazać jaje, uklučycie naładu browser.uflinux.showSidebarButton na staroncy "
+"about:config."
+
+msgid "The graphical installer guides you through setup from the live session."
 msgstr "Hrafičny instalatar kiruje vam praz nałada z biasplonnaj sieansy."
 
 msgid "The system underneath"
@@ -1100,8 +1075,14 @@ msgstr ""
 "Tekstura taksama zjaŭlajecca ŭ skrynšotach pracoŭnaha stała UFLinux. "
 "Varyjanty tekstury zachoŭvajuć adnolkavuju licenziju."
 
+msgid "This image matches your selected device and architecture."
+msgstr "Hetaje vyjavu adpaviadaje vybranamu vam pryładzie i architektury."
+
 msgid "This release has no image for your selection."
 msgstr "U hetaj viersii niama vyjavy dla vašaha vybaru."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "Try vybranyja ikony na stołie UFLinux"
 
 msgid "Try UFLinux"
 msgstr "Pasprabujcie UFLinux"
@@ -1119,11 +1100,30 @@ msgstr "Pasprabujcie pracoŭnaje stała ŭ realnym režymie na PK"
 msgid "UFLinux Files"
 msgstr "UFLinux Fajły"
 
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr ""
+"UFLinux Files pakazuje fahrafiju ŭ paneli pieradprastraha pabok jaje ŭkładki"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr "UFLinux Файлы з папкай Home, бакавой панэллю і кантроламі прагляду"
+
 msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
 msgstr "UFLinux Nala ŭ skrynšotie ekrana z kantrołami ekrana, akna i učastka"
 
 msgid "UFLinux Software"
 msgstr "UFLinux Prahramnaje zabiespiačennie"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
+msgstr ""
+"UFLinux Праграмнае забеспячэнне зводзіць наладжаныя рэпазітары APK і Flatpak "
+"рэтахлы адзін у каталог. Выберыце даступны крыніцу на старонцы праграмы і "
+"праверце абнаўленні ў раздзеле Кіраванне."
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr "UFLinux Праграма, якая паказвае старонку Discover і катэгорыі праграм"
 
 msgid "UFLinux Software showing two example application updates"
 msgstr "UFLinux Prahrama, jakaja pakazvaje dva prykłady abnaŭlenniaŭ prahram"
@@ -1136,84 +1136,44 @@ msgstr ""
 msgid "UFLinux Web Browser"
 msgstr "UFLinux Veb-braŭzier"
 
-msgid "Use quick settings"
-msgstr "Vykarystaj chutkija nałady"
-
-msgid "Window tiling and displays"
-msgstr "Płanšyvannie akon i dysplei"
-
-msgid "Check for updates in the live session"
-msgstr "Praŭkryć abnaŭleńni ŭ žyvoj sesii"
-
-msgid "Choose a display language on first boot."
-msgstr "Abierci mову interfejsu pry pieršym zapusie."
+msgid ""
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux Пары вэб-браўзераў Firefox ESR з uBlock Origin і HTTPS-толькі "
+"рэжымам. Hylki абслугоўвае электронную пошту, тады як Text Editor, Papers і "
+"Loupe абслугоўваюць тэкст, PDF-файлы і выявы."
 
 msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
 msgstr ""
-"Abierci mову interfejsu, rehijanalnyja formaty i klaviaturnuju składku ŭ "
-"Naładah. Mieniu zapusku pakazuje pierakładzieniaja nazvy i apisy ŭbudavanych "
-"prahram, kali jany dostupnyja."
-
-msgid "Get system packages and apps from one repository"
-msgstr "Atrymać systemnyja pakety i prahramy z adnaho repazytorija"
+"UFLinux выкарыстоўвае Alpine Linux, сервісы OpenRC і APK для базавай "
+"сістэмы. Праект публікуе падпісаныя пакеты сістэмы і праграм, а графічныя "
+"абнаўленні даступныя праз UFLinux Праграму."
 
 msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"Adkryć Prahramy i abierci Abnaŭleńnie, kab prakańčyć źdroby ručnym sposabam, "
-"paki što vy prabujeце UFlinux. Aŭtamatyčnaja prakańčka ŭznawialajecca ŭ "
-"ustahavanej systemie, kali ŭklučana ŭ Preferencijach."
-
-msgid "Read about software updates"
-msgstr "Pračytać ab abnaŭleńniach prahram"
-
-msgid "Read the first-boot guide"
-msgstr "Pračytać daŭčnik pieršaha zapusku"
-
-msgid "Read the upgrade guide"
-msgstr "Pračytać daŭčnik abnaŭleńnia"
-
-msgid "See more in the file list"
-msgstr "Pačać bolš ŭ spisie fajłaŭ"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "Abierci fajł i nacisni Space, kab adkryć pieradprastrah."
-
-msgid "Set up a preinstalled computer"
-msgstr "Nastavić pieredustahavany kamputar"
-
-msgid "Set your language and region"
-msgstr "Nastavić svaju mову i rehion"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "Ekran pryvitańnia UFLinux Setup z vybirakom mовы interfejsu"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"UFLinux Files pakazuje fahrafiju ŭ paneli pieradprastraha pabok jaje ŭkładki"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
-msgstr ""
-"UFLinux Setup adkryvaicca na ŭzhorach uraździeńniaŭ i kamputarach, "
-"padgotavlenych z OEM-ustahavakaj. Vładalnik abieraje svaju mову, prabuje "
-"klaviaturu i stvoriaje ŭlić. Setup moža zakunčycca offline."
+msgstr "Ustanoŭka UFLinux adkryvajecca na vobrazach pryład i kampjutarach, padrychtavanych z dapamohaj OEM-ustanoŭki. Ułasnik abiraje movu, praviervaje kłavijaturu i stvaraje ŭlikovy zapis. Ustanoŭka moža zaviaršycca biez internet-złučennia."
+
+msgid "UFLinux contributors"
+msgstr "UFLinux ŭdzielniki"
 
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
-msgstr ""
-"UFLinux vydaje prahramy, systemnyja pakety, GPU-drajvary i jadrany ŭ adnym "
-"pierapisanym APKv3 repazytoriji. Prakańčyć daŭčnik abnaŭleńnia pierad tym, "
-"jak pieranieści istniejučuju ustahavku na jaho."
+msgstr "UFLinux publikuje prahramy, sistemnyja pakiety, drajviery GPU i jadra ŭ adnym padpisanym repazitoryi APKv3. Pierad pierachodam isnujučaj ustanoŭki na jaho, pračytajcie kiraŭnictva pa abnaŭlenni."
+
+msgid "Unavailable in this release"
+msgstr "Niedastupna ŭ hetym vypusku"
+
+msgid "Use Start and taskbar Search"
+msgstr "Vykarystoŭvać pošuk u panieli zadač"
 
 msgid ""
 "Use View and sort to resize icons independently in the grid, list, and "
@@ -1227,172 +1187,69 @@ msgstr ""
 "pieradprastraha lub prava klavišaju myšy na lahalmym elemente, kab stvoryć "
 "skracieńnie na nastolnaj systemie."
 
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"Выкарыстай жывую ISO для сумяшчальнага камп'ютара або VM усталявальніка. "
+"Выкарыстай спецыяльную здымку дыска для ўсталяванага прынтару або VM UEFI."
+
+msgid "Use quick settings"
+msgstr "Vykarystaj chutkija nałady"
+
 msgid "Use the desktop in your language"
 msgstr "Vykarystajcie nastolnaju systemu ŭ svajej mовie"
 
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"Vylučycie, jakija eliemienty kiravannia panielliu zadanniaŭ buduć pakazvacca "
-"i jak buduć kiravać virtuaĺnymi pracoŭnymi stalami."
+msgid "Verification & installation guide"
+msgstr "Instrukcyja pa praviercy i ŭstalavanni"
 
-msgid "Configure the desktop"
-msgstr "Nastaŭlienni pracoŭnaha stala"
+msgid "Verify before writing"
+msgstr "Praviercie pierad napisanniem"
 
 msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"Nastaŭlienni pracoŭnaha stala z panielliu zadanniaŭ, pošukam fajlaŭ i "
-"kiravanniem virtuaĺnym pracoŭnym stalom"
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr "Praviercie svajoj dełajni UFLinux i vykonvaj instrukcyi pa ŭstalavanni dla vašaha pryłady i viersii."
 
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Adkryć ab' jekt \"Prahliad\" klavišaj Super+Tab i pieraciahnuć vokny pamiž "
-"pracoŭnymi stalami. Pila trymaje pusty pracoŭny stol hatovym. U Nastaŭlienni "
-"→ Pracoŭny stol vy možacie vybrać adzin pracoŭny stol, zmianić kiravaĺnyja "
-"eliemienty panieli zadanniaŭ abo naladžvaje efiekty ruchu."
+msgid "Virtual machine"
+msgstr "Virtualnaja mašyna"
 
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Nacisnicie Super+S abo nacisnicie Pošuk, kab znajsci prahramy i fajly ŭ tym "
-"ža indeksie, što i fajly. Fiĺtravać vyniki pa prahramach ci fajlach, i "
-"vykarystoŭvać klavišy sa strelkami, kab ubačyć padrabiaznasci pierad "
-"adkrycciom vyniku."
+msgid "Where will you run it?"
+msgstr "Dzie vy budziecie jaje zapuskać?"
 
-msgid "Search from the taskbar"
-msgstr "Pošuk u panieli zadanniaŭ"
+msgid "Which board do you have?"
+msgstr "Jakaja płata u vas josć?"
 
-msgid "Use Start and taskbar Search"
-msgstr "Vykarystoŭvać pošuk u panieli zadač"
+msgid "Which guest architecture?"
+msgstr "Jakaja architektura hosta?"
+
+msgid "Which processor does it use?"
+msgstr "Jaki pracesar jana vykarystoŭvaje?"
+
+msgid "Window tiling and displays"
+msgstr "Płanšyvannie akon i dysplei"
 
 msgid "Work across virtual desktops"
 msgstr "Praca pamiž virtuaĺnymi pracoŭnymi stalami"
 
-msgid ""
-"In Settings → Desktop, you can choose a single desktop, change the taskbar "
-"controls, or adjust motion effects."
-msgstr ""
-"U Nastaŭlienni → Pracoŭny stol vy možacie vybrać adzin pracoŭny stol, zmianić"
-" kiravaĺnyja eliemienty panieli zadanniaŭ abo naladžvaje efiekty ruchu."
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready."
-msgstr ""
-"Adkryć ab' jekt \"Prahliad\" klavišaj Super+Tab i pieraciahnuć vokny pamiž "
-"pracoŭnymi stalami. Pila trymaje pusty pracoŭny stol hatovym."
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"Abiarycie pole abo ikonu pošuku, pakażycie abo schvajcie Ahdad i vybiarycie, "
-"jakija prahramy buduć vyviečanyja na paneli zadań."
-
-msgid "Choose your desktop controls"
-msgstr "Abiarycie kiertunki dla vašaj nastolnaj systemy"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr "Ahdad vyviečaje Fajły i Nałady na adnym stołie i pustym stołie paboka"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"Ahdad vyviečaje adkrytyja akna i miniatury stoła. Peryciagnijcie akno na "
-"miniaturu, kab pieranieści jaho."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"Pošuk vyviečaje prahramy nad fajłami i vyviečaje dzei dla vybranaha vyńiku."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr "Pošuk na paneli zadań vyviečaje prahramы i fajł"
-
-msgid "Adjust the browser toolbar"
-msgstr "Nastavicca panel instrumentaŭ braŭzera"
-
-msgid "Arrange and pin apps"
-msgstr "Aranžavać i pryklapliacca prahramy"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "Aranžavać skraščennia na vašym stołie i paneli zadań"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"Abadva pravydy ŭstanovki vykarystajucca sietkovyja kantaroly z Naładaŭ, "
-"ŭključajučy schavany Wi-Fi, rukavuju adresacyju i WireGuard. Asobietyja "
-"ŭstanovki zachavajucca zapisanyja ziačy, a vlasnik nastavlaje sietku pry "
-"pieršym zapusku piaslia OEM-ŭstanovki."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"Vybierycca Prahramy na bakaŭoj paneli, kab ahladacca i zapuskacca "
-"ŭstanavlenyja prahramy. Peryciagnicca prahramu na stoł ab panel zadań, kab "
-"jana była blizka."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr ""
-"Vybiareć Prahramy na bakaŭaj paneli kab ahladzieć ustałavanyja prahramy."
-
-msgid "Connect during installation or first boot"
-msgstr "Piačycca pry ŭstanovce ab pieršym zapusku"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"Peryciagnicca prahramy z Pačać ab Fajłaŭ, kab stvarycca skraščennia na "
-"stołie, ab upuscca jaju miž zapuskaličami na paneli zadań, kab jaje "
-"pryklapliacca. Vybierycca niekalki ikon na stołie, kab pieranieści jich "
-"razam."
-
-msgid "Open installed apps from Files"
-msgstr "Adkrycca ŭstanavlenyja prahramy z Fajłaŭ"
-
-msgid "Select several desktop icons to move them together."
-msgstr "Vybrać niekalki ikony na stołi, kab pieranieści ich razam."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"Pieramknicca z adzinocaha stoła na dynamyčnyja stoły u Nałady → Stoł. "
-"Adkrycca Ahdad z Super+Tab i peryciagnicca akna miž stołami. Pila źmova "
-"adzinocaje pustaje stoł gotavym u dynamyčnym režymie."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr "Staronka «Prahramy» ŭ Fajłach UFLinux pakazvaje ŭstalavanyja prahramy"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"Pradvyznačanaja haryzantaĺnaja raskładka chavaje knopku bakavoj paneli. Kab "
-"pakazać jaje, uklučycie naładu browser.uflinux.showSidebarButton na staroncy "
-"about:config."
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "Try vybranyja ikony na stołie UFLinux"
-
 msgid "XFS on thin LVM"
 msgstr "XFS na thin LVM"
+
+msgid "YOUR MATCH"
+msgstr "VAŠY SUPADZIENNIE"
+
+msgid "Your hardware. Your Linux."
+msgstr "Ваша апаратура. Ваш Linux."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin уключаны. Рэжым HTTPS-толькі спачатку паспрабуе бяспечную "
+"злучэнне і запытае вас перад адкрыццём сайта, які падтрымлівае толькі HTTP."
+
+msgid "{count} languages"
+msgstr "{count} jaziki"
+
+msgid "← Back"
+msgstr "← Nazad"

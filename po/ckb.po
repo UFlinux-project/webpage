@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "1 language"
+msgstr "1 زمان"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "ئارمی ٦٤-بیت (ARM64)، وەک Cortex-A53، A55، A72 و A76."
 
@@ -18,20 +21,14 @@ msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
-"کۆمپیوتەرەکانی ٦٤-بیتی ئینتێل و AMD، وەک Intel Core 2 Duo، Core i3/i5/i7/i9،"
-" AMD Athlon 64 و Ryzen."
+"کۆمپیوتەرەکانی ٦٤-بیتی ئینتێل و AMD، وەک Intel Core 2 Duo، Core i3/i5/i7/i9، "
+"AMD Athlon 64 و Ryzen."
 
 msgid "A LITTLE GUIDANCE"
 msgstr "کەمێک ڕێنمایی"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "دێسکتۆپێک بۆ کاری ڕۆژانە"
 
 msgid "A good first boot."
 msgstr "یەکەم بووتێکی باش."
@@ -43,28 +40,41 @@ msgid ""
 "A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
 "underneath."
 msgstr ""
-"دێسکتۆپێکی کەمترین ئەلپاین لینوکس. لە ڕووکەشەوە ئاشنا. لە ژێرەوە بە شێوەیەکی"
-" نوێکەرەوە سادەیە."
+"دێسکتۆپێکی کەمترین ئەلپاین لینوکس. لە ڕووکەشەوە ئاشنا. لە ژێرەوە بە شێوەیەکی "
+"نوێکەرەوە سادەیە."
 
 msgid "A small system. Room for your ideas."
 msgstr "سیستەمێکی بچووک. شوێن بۆ بیرۆکەکانت."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your way."
-" Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "ئامرازباری وێبگەڕ ڕێکبخە"
+
+msgid "All features"
+msgstr "هەموو تایبەتمەندییەکان"
 
 msgid "All images"
 msgstr "هەموو وێنەکان"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "ئەلپاین لینوکس، OpenRC، و APK"
+
 msgid "Another board / I’m not sure"
 msgstr "بۆردێکی دیکە / دڵنیا نیم"
 
-msgid "Appearance"
-msgstr ""
+msgid "Apps and software"
+msgstr "ئەپلیکەیشنەکان و سۆفتوێر"
+
+msgid "Architecture and boot coverage"
+msgstr "تەلارسازی و داپۆشینی بووت"
 
 msgid "Architecture help"
 msgstr "یارمەتی تەلارسازی"
+
+msgid "Arrange and pin apps"
+msgstr "ڕێکخستن و پینکردنی ئەپەکان"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "کورتە ڕێگاکان لەسەر ڕوومیز و باری ئەرکی خۆت ڕێکبخە"
 
 msgid "Artwork & licenses"
 msgstr "کارە هونەرییەکان و مۆڵەتەکان"
@@ -72,16 +82,16 @@ msgstr "کارە هونەرییەکان و مۆڵەتەکان"
 msgid "Artwork and licenses"
 msgstr "کارە هونەرییەکان و مۆڵەتەکان"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "ناساندنی هونەر و مۆڵەتەکان بۆ ماڵپەڕی UFlinux."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "ناساندنی هونەر و مۆڵەتەکان بۆ ماڵپەڕی UFLinux."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "گەڕانەوە بۆ لاپەڕە"
 
 msgid ""
-"Back up the target drive. Writing an image replaces its contents. Disk images"
-" must be decompressed from Zstandard first. Confirm the exact device and "
-"follow the release guide; Secure Boot signatures are not supplied."
+"Back up the target drive. Writing an image replaces its contents. Disk "
+"images must be decompressed from Zstandard first. Confirm the exact device "
+"and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
 "پشتگیری درایڤی ئامانج بکە. نووسینی وێنەیەک ناوەڕۆکەکەی جێگۆڕکێ دەکات. دەبێت "
 "سەرەتا وێنەکانی دیسک لە Zstandard کراپەکراو بکرێنەوە. ئامێری ورد پشتڕاست "
@@ -89,26 +99,67 @@ msgstr ""
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
-"compatible firmware. Review the release documentation and verify the checksum"
-" before use."
+"compatible firmware. Review the release documentation and verify the "
+"checksum before use."
 msgstr ""
 "وێنەکانی بۆرد فایلەکانی بووتی تایبەت بە ئامێر لەخۆدەگرن. ISOە گشتییەکان "
 "پێویستیان بە فیرموێری گونجاو هەیە. بەڵگەنامەی بڵاوکردنەوە پێداچوونەوە بکە و "
 "پێش بەکارهێنان چێکسەم بپشتڕاست بکەرەوە."
 
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"ISOیەکی گونجاو بووت بکە بۆ تاقیکردنەوەی دێسکتۆپ پێش هەڵبژاردنی دیسک. "
+"دامەزرێنەر ڕێگەت پێدەدات زمان، کیبۆرد، حساب و گرووپە نەرمەکاڵاییەکانی "
+"ئارەزوومەند دابنێیت پێش پێداچوونەوە بە گۆڕانکارییەکان."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"هەردوو ڕێکاری دامەزراندن کۆنترۆڵەکانی تۆڕ لە ڕێکخستنەکان بەکار دەهێنن. "
+"ئەوانە Wi-Fi ـی شاراوە، ڕێکخستنی دەستیی ناونیشانەکان و WireGuard دەگرنەوە. "
+"دامەزراندنی کەسی پەیوەندییە پاشەکەوتکراوەکان دەپارێزێت. دوای دامەزراندنی "
+"OEM، خاوەنەکە لە یەکەم دەستپێکردندا تۆڕەکە ڕێک دەخات."
+
 msgid "Browse all images"
 msgstr "گەڕان لە هەموو وێنەکان"
+
+msgid "Browse and find files"
+msgstr "گەڕان و دۆزینەوەی فایلەکان"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "گەڕان لە لیستە کەشکراوەکان کاتێک سەرچاوەکە ئۆفلاینە"
 
 msgid "Browse downloads"
 msgstr "گەڕان لە داگرتنەکان"
 
-msgid "Built in the open."
-msgstr "لە کراوەدا دروستکراوە."
+msgid "Browse published packages"
+msgstr "گەڕان لە پاکێجە بڵاوکراوەکان"
+
+msgid "Browse the web Store"
+msgstr "گەڕان لە فرۆشگای وێب"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"گەڕان بکە بە بنکەی Firefox ESR، uBlock Origin، و ڕێکخستنەکانی تایبەتمەندی "
+"پاراستن کە لە سەرەتاوە ڕێکخراون."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"گەڕان بکە بە تابەکان، پانێلە دابەشکراوەکان، یان ستوونەکانی Miller. درایڤە "
+"ناوخۆییەکان بکەرەوە و لە Filesەوە ببەستەرەوە بە هاوبەشی تۆڕ."
+
+msgid "Built in the open."
+msgstr "لە کراوەدا دروستکراوە."
 
 msgid "Built on shared work."
 msgstr "لەسەر کاری هاوبەش دروستکراوە."
@@ -117,13 +168,70 @@ msgid "CPU architecture examples"
 msgstr "نموونەکانی تەلارسازی CPU"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "بەشداران"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"شاشە، پەنجەرە، یان ناوچەیەک لە مێزی کار وەربگرە و ڤیدیۆ لەسەر هاردوێر بە "
+"ئینکۆدەرێکی پشتگیریکراو تۆمار بکە."
+
+msgid "Change settings from the taskbar"
+msgstr "ڕێکخستنەکان لە تاسکبارەوە بگۆڕە"
 
 msgid "Check firmware requirements first"
 msgstr "سەرەتا مەرجەکانی فێرموێر بپشکنە"
 
+msgid "Check for updates in the live session"
+msgstr "پشکنینی نوێکردنەوە لە دانوستاندنەکە"
+
+msgid "Check recording requirements"
+msgstr "مەرجەکانی تۆمارکردن بپشکنە"
+
 msgid "Check the target architecture."
 msgstr "تەلارسازی ئامانج بپشکنە."
+
+msgid "Check versions and download sizes"
+msgstr "وەشانەکان و قەبارەکانی داگرتن بپشکنە"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"نەرمەواڵەکان لە لایەباردا هەڵبژێرە بۆ گەڕان و دەستپێکردنی ئەپەکانی دامەزراو. "
+"ئەپێک ڕاکێشە بۆ ڕوومیز یان باری ئەرک بۆ ئەوەی لە دەستگەیشتن بێت."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr ""
+"نەرمەواڵەکان لە لاپەڕەکەدا هەڵبژێرە بۆ گەڕان لە نێو ئەپە دامەزراوەکاندا."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"لە ئۆڤەرلەیدا Screen، Window، یان Area هەڵبژێرە. دواکەوتنێک دابنێ ئەگەر "
+"پێویست بێت سەرەتا مێنیویەک بکەیتەوە. ئامرازەکە دەتوانێت لە فۆلدەرێکدا "
+"پاشەکەوت بکات و وێنەی شاشەکە بکۆپی بکات بۆ کلیپبۆرد."
+
+msgid "Choose a display language on first boot."
+msgstr "زمانی نیشاندان هەڵبژێرە لە کاتی یەکەم دەستپێکردنەوە."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"خانە یان ئایکۆنی گەڕان هەڵبژێرە، دیمەنی گشتی پیشان بدە یان بیشارەوە و دیاری "
+"بکە کام بەرنامەی کارا لە شریتی ئەرک پیشان بدرێت."
+
+msgid "Choose a source on the app page"
+msgstr "سەرچاوەیەک لە پەڕەی ئەپەکە هەڵبژێرە"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"وێنەیەک بۆ PC، ماشینێکی ڤیرتووئاڵ، یان یەکێک لە بۆردە لیستکراوەکان هەڵبژێرە."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
@@ -132,31 +240,102 @@ msgstr ""
 "بە وریایی هەڵبژێرە. داگرتنەکەت پشتڕاست بکەرەوە. شوێن ڕێنماییەکانی ئامێرەکەت "
 "بکەوە."
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "ئەو هاردوێرە هەڵبژێرە کە UFlinux لەسەر جێبەجێ دەکەیت."
+msgid "Choose screenshot options"
+msgstr "هەڵبژاردنەکانی وێنەی شاشە هەڵبژێرە"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "ئەو هاردوێرە هەڵبژێرە کە UFLinux لەسەر جێبەجێ دەکەیت."
 
 msgid "Choose the right image"
 msgstr "وێنەی گونجاو هەڵبژێرە"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"هەڵبژێرە کە کام کۆنتڕۆڵی شاشەکە نیشان بدرێت و چۆن کارپێکردنی سەرنجڕاکێشی "
+"سەرنجڕاکشان بەڕێوەدەچێت."
+
+msgid "Choose who can connect"
+msgstr "هەڵبژێرە کێ دەتوانێت پەیوەندی بکات"
+
+msgid "Choose your desktop controls"
+msgstr "کۆنترۆڵەکانی ڕوومێزەکەت هەڵبژێرە"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"هەڵبژێرە زمانی نیشاندان، شێوازی ناوچەیی، و نەخشەسازی کیبۆرد لە هەڵبژاردەکان. "
+"دەستپێکردن ناوی وەرگێڕدراو و نووسراوەکانی ئەپلیکەیشنە کۆکراوەکان نیشان دەدات "
+"کاتێک کە دابین کراون."
+
+msgid "Choose your hardware to see available images."
+msgstr "هاردوێرەکەت هەڵبژێرە بۆ ئەوەی وێنە بەردەستەکان ببینیت."
+
 msgid "Choose your image"
 msgstr "وێنەکەت هەڵبژێرە"
+
+msgid "Compare device images"
+msgstr "وێنەکانی ئامێرەکان بەراورد بکە"
+
+msgid "Configure the desktop"
+msgstr "ڕێکخستنی سەرەوەی ڕوونما"
+
+msgid "Connect drives and shares"
+msgstr "درایڤەکان و شەیەرەکان پەیوەند بکە"
+
+msgid "Connect during installation or first boot"
+msgstr "لە کاتی دامەزراندن یان بووتی یەکەم پەیوەندیبە"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"پەیوەند بە شەیەرەکانی SMB، NFS، SFTP، WebDAV، یان FTP بکە و لە دیدی تۆڕەوە "
+"دووبارە پەیوەند بکەوە. درایڤەکانی USB لە لایەنی تەنیشتدا دەردەکەون لەگەڵ "
+"کۆنترۆڵەکانی ئەنماونت و ئێجێکت."
+
+msgid "Connect to a session"
+msgstr "پەیوەندی بە سێشنێکەوە بکە"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"لە کلایەنتێکی RDP یان براوزەرەوە پەیوەندی بە UFLinux ئامێرەکەتەوە بکە. هەر "
+"بەکارهێنەرێک کە چووەتە ناو سیستەمەکە، سێشنێکی دێسکتۆپی تایبەت وەردەگرێت."
+
+msgid "Current language"
+msgstr "زمانی ئێستا"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "UFLINUX دابەزێنە"
 
-msgid "Dark"
-msgstr ""
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "والپێپەری Dark Ivy: گەڵا تاریک لەگەڵ دڵۆپەکانی ئاو"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"ڕێکخستنەکانی سەرەوەی مێزی کار لەگەڵ پەردەى ئەرکەکان، دۆزینەوەی فۆڕمەکان، "
+"کۆنتڕۆڵی سەرەوەی مێزە یەخەیەکە"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"UFLinux بدۆزەرەوە، دێسکتۆپێکی مینیمالی Alpine Linux. وێنەکان بۆ PC، ئامێرە "
+"مجازییەکان و بۆردە هەڵبژێردراوەکان دابەزێنە."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"لە UFLinux Software دا بدۆزەرەوە. بەردەستبوونی کاتالۆگ پەیوەندی بە "
+"سەرچاوەکان و ئارکیتێکچەرەکەتەوە هەیە."
 
 msgid "Documentation"
 msgstr "بەڵگەنامەسازی"
@@ -166,311 +345,45 @@ msgstr "داگرتن"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"SHA256SUMS بۆ ISOەکان، یان .sha256 sidecar بۆ وێنەکانی دیسک، لە هەمان "
+"بڵاوکردنەوە دابەزێنە. تۆمارەکەی دابەزاندنەکەت بپشکنە و پشتڕاستکردنەوەی "
+"artifact-ی GitHub ی بپشکنە."
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, with"
-" checksum links and an image selection wizard."
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
+"with checksum links and an image selection wizard."
 msgstr ""
-"ISO و وێنەکانی دیسکی UFlinux دابەزێنە. بەپێی ئارکیتێکچەر و ئامێر هەڵبژێرە، "
+"ISO و وێنەکانی دیسکی UFLinux دابەزێنە. بەپێی ئارکیتێکچەر و ئامێر هەڵبژێرە، "
 "لەگەڵ بەستەرەکانی checksum و جادووگەرێکی هەڵبژاردنی وێنە."
 
 msgid "Downloads"
 msgstr "داگرتنەکان"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"ئەپێک لە دەستپێک یان پەڕگەکان ڕاکێشە بۆ دروستکردنی کورتە ڕێگای ڕوومیز، یان "
+"بیخە نێوان دەستپێکەرەکانی باری ئەرک بۆ پینکردنی. چەند ئایکۆنی ڕوومێز "
+"هەڵبژێرە بۆ گواستنەوەیان بەیەکەوە."
 
 msgid "Experimental"
 msgstr "تاقیکاری"
 
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr ""
-
-msgid "Find my image"
-msgstr "وێنەکەم بدۆزەرەوە"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "وێنەی گونجاو بدۆزەرەوە، یان ڕاستەوخۆ بڕۆ بۆ لیستی تەواو."
-
-msgid "Find your image"
-msgstr "وێنەکەت بدۆزەرەوە"
+"وێنەی تاقیکاری. پلان بکە کۆنسۆڵێکی زنجیرەیی لەسەر SpacemiT K1 بەکاربهێنیت."
 
 msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A "
-"consistent dark theme ties it all together."
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
 msgstr ""
-
-msgid "GET STARTED"
-msgstr "دەستپێبکە"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "ISOی گشتی · فیرموێری گونجاو پێویستە"
-
-msgid "Get started"
-msgstr "دەستپێک"
-
-msgid "Getting started"
-msgstr "دەستپێکردن"
-
-msgid "Hard drives and SSDs"
-msgstr "هارد درایڤەکان و SSDەکان"
-
-msgid "How to check your architecture"
-msgstr "چۆن تەلارسازییەکەت پشکنین بکەیت"
-
-msgid "How would you like to start?"
-msgstr "دەتەوێت چۆن دەست پێبکەیت؟"
-
-msgid "IMAGE SELECTOR"
-msgstr "هەڵبژێرەری وێنە"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. Read"
-" the documentation for partition requirements, login details, account setup "
-"and updates."
-msgstr ""
-"دامەزراندنی ISO و یەکەم بووتکردن لەگەڵ وێنەی بۆرد پرۆسێدورە جیاوازەکانیان "
-"هەیە. بۆ مەرجەکانی پارتیشن، وردەکارییەکانی چوونەژوورەوە، ڕێکخستنی حساب و "
-"نوێکردنەوەکان، بەڵگەنامەکە بخوێنەوە."
-
-msgid "Install and make it yours"
-msgstr "دامەزرێنە و بیکە هی خۆت"
-
-msgid "Installed PC, board & VM images"
-msgstr "وێنەکانی PC، بۆرد و VMی دامەزراو"
-
-msgid "Installed disk · F2FS"
-msgstr "دیسکی دامەزراو · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "دیسکی دامەزراو · XFS"
-
-msgid "Installed virtual disk"
-msgstr "دیسکی مجازیی دامەزراو"
-
-msgid "I’m not sure"
-msgstr "دڵنیا نیم"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original circular"
-" badge retained."
-msgstr ""
-"گەڵا و قەد بە یەک سیلوێتی ڤێکتۆری بەردەوام تێکەڵ کران؛ نیشانەی بازنەیی ڕەسەن"
-" پارێزراوە."
-
-msgid "Less noise.<br>More Linux."
-msgstr "کەمتر دەنگ.<br>زیاتر لینوکس."
-
-msgid "Live / installer ISOs"
-msgstr "ISOەکانی Live / installer"
-
-msgid "Live desktop / installer"
-msgstr "مێزی کاری زیندوو / دامەزرێنەر"
-
-msgid "Made to feel at home."
-msgstr "دروستکراوە بۆ ئەوەی هەست بە ماڵوایەتی بکەیت."
-
-msgid "Main navigation"
-msgstr "ناڤیگەیشنی سەرەکی"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "ڕێکخستنی میوان بگونجێنە، نەک براوزەر"
-
-msgid "Most modern PCs and laptops"
-msgstr "زۆربەی کۆمپیوتەرە نوێیەکان و لاپتۆپەکان"
-
-msgid "Not sure where to start?"
-msgstr "دڵنیا نیت لەوەی لە کوێ دەست بکەیت؟"
-
-msgid "Older releases"
-msgstr "دەرچوونە کۆنترەکان"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"لە لینوکسدا، <code>uname -m</code> تەلارسازی کێرنەڵی کارا ڕاپۆرت دەکات. بۆ "
-"بۆردەکانی ئارم، فیرموێری بووت بپشکنە و ئەگەر بەردەست بێت، وێنەیەکی تایبەت بە"
-" بۆرد بەکاربهێنە."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"لەسەر لینوکس، uname -m جێبەجێ بکە. لەسەر ویندۆز، Settings → System → About →"
-" System type بکەرەوە. بۆردەکانی ARM و RISC-V پێویستیان بە فیرموێری گونجاو "
-"هەیە؛ تەنها CPUی گونجاو بەس نییە. ئەگەر دڵنیا نیت، پێش داگرتن ڕێنمایی "
-"کەرەستەی پرۆژەکە بپشکنە."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "سەرچاوەی ڕەسەن"
-
-msgid "Other hardware / I’m not sure"
-msgstr "کەرەستەی تر / دڵنیا نیم"
-
-msgid "Overview"
-msgstr "پوختە"
-
-msgid "PC or laptop"
-msgstr "PC یان لاپتۆپ"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "میدیاکانت ئامادە بکە"
-
-msgid "Read documentation"
-msgstr "بەڵگەنامەکان بخوێنەوە"
-
-msgid "Read the setup guide"
-msgstr "ڕێنمایی ڕێکخستن بخوێنەوە"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "وێنەی پێشنیارکراو"
-
-msgid "Release information from GitHub"
-msgstr "زانیاریی بڵاوکردنەوە لە GitHub"
-
-msgid "Release notes"
-msgstr "تێبینییەکانی بڵاوکردنەوە"
-
-msgid "Report an issue"
-msgstr "کێشەیەک ڕاپۆرت بکە"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "زانیاریی بڵاوکردنەوەی پاشەکەوتکراو"
-
-msgid "Select language"
-msgstr "زمان هەڵبژێرە"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "کۆمپیوتەری تاک-بۆرد"
-
-msgid "Skip to content"
-msgstr "بڕۆ بۆ ناوەڕۆک"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "سەرچاوە و ناساندن"
-
-msgid "Start again"
-msgstr "دووبارە دەست پێبکە"
-
-msgid "Store"
-msgstr "هەڵگرتن"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr "سوپاس بۆ ئەو کەسانەی لە پشت پرۆژەکە و هونەرەکەی دان."
-
-msgid "This image matches your selected device and architecture."
-msgstr "ئەم وێنەیە لەگەڵ ئامێر و ئارکیتێکچەری هەڵبژێردراوت دەگونجێت."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux بەشداربووان"
-
-msgid "USB drives and SD cards"
-msgstr "درایڤەکانی USB و کارتەکانی SD"
-
-msgid "Unavailable in this release"
-msgstr "لەم دەرچوونەدا بەردەست نییە"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"ISOی live بۆ کۆمپیوتەرێکی گونجاو یان VMی دامەزرێنەر بەکاربهێنە. وێنەی دیسکی "
-"دامەزراوی تایبەت بۆ بۆردێکی لیستکراو یان VMی UEFI بەکاربهێنە."
-
-msgid "Verification & installation guide"
-msgstr "ڕێنمایی پشتڕاستکردنەوە و دامەزراندن"
-
-msgid "Verify before writing"
-msgstr "پێش نووسین پشتڕاست بکەرەوە"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"داگرتنی UFlinux خۆت پشتڕاست بکەرەوە و ڕێنماییەکانی دامەزراندن بۆ ئامێر و "
-"دەرچوونی خۆت شوێن بکەوە."
-
-msgid "Virtual machine"
-msgstr "ماشینی مجازی"
-
-msgid "Where will you run it?"
-msgstr "لە کوێ جێبەجێی دەکەیت؟"
-
-msgid "Which board do you have?"
-msgstr "کام بۆردت هەیە؟"
-
-msgid "Which guest architecture?"
-msgstr "کام ئارکیتێکچەری میوان؟"
-
-msgid "Which processor does it use?"
-msgstr "کام پرۆسێسەر بەکاردەهێنێت؟"
-
-msgid "YOUR MATCH"
-msgstr "یارییەکەت"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "هاردوێرەکەت. لینوکسەکەت."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← بگەڕێوە"
-
-
-msgid "1 language"
-msgstr "1 زمان"
-
-msgid "Back to the page"
-msgstr "گەڕانەوە بۆ لاپەڕە"
-
-msgid "Browse and find files"
-msgstr "گەڕان و دۆزینەوەی فایلەکان"
-
-msgid "Current language"
-msgstr "زمانی ئێستا"
+"وێنەی تاقیکاری. زنجیرەی بووتی Dragon Q6A ی ئێستا هێشتا پێویستی بە "
+"پشتڕاستکردنەوەی فیزیکی هەیە."
 
 msgid "Explore UFLinux Files"
 msgstr "گەڕان لە UFLinux فایلەکاندا"
@@ -484,72 +397,378 @@ msgstr "گەڕان لە UFLinux وێب براوزەردا"
 msgid "Explore UFLinux features"
 msgstr "گەڕان لە UFLinux تایبەتمەندییەکاندا"
 
+msgid "Explore features"
+msgstr "تایبەتمەندییەکان بپشکنە"
+
+msgid "Features"
+msgstr "تایبەتمەندییەکان"
+
+msgid "Files puts folders, drives, and search within reach."
+msgstr "فایلەکان فۆڵدەرەکان، درایڤەکان و گەڕان لە دەسترسدا دادەنێن."
+
 msgid "Find and install an app"
 msgstr "دۆزینەوە و دامەزراندنی ئەپێک"
+
+msgid "Find and preview open apps"
+msgstr "ئەپە کراوەکان بدۆزەرەوە و پێشبینی بکە"
+
+msgid ""
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
+msgstr ""
+"ئەپ و فایلەکان لە تاسکبارەوە بدۆزەرەوە، پەنجەرەکان لەتەنیشت یەک ڕێکبخە، و "
+"بگەوە بە Wi-Fi یان دەنگ بەبێ ئەوەی کارەکەت بەجێبهێڵیت."
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr ""
+"ئەپەکان بدۆزەرەوە، پەنجەرەکان بەڕێوەبەرە، و ڕێکخستنە ڕۆژانەکان لە تاسکبارێکی "
+"ئاشنا لەسەر مێزی کاری Pila Wayland بگۆڕە."
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr ""
+"ئەپەکان بدۆزەرەوە، APK یەک هەڵبژێرە یان Flatpak سەرچاوە ئەگەر بەردەست بێت، و "
+"ببینە چی دەگۆڕێت پێش ئەوەی نوێ بکەیتەوە."
+
+msgid "Find my image"
+msgstr "وێنەکەم بدۆزەرەوە"
+
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
+msgstr ""
+"وردەکارییەکانی پرۆسێسەر، گرافیک و هەڵگرتن لە زانیاریی سیستەمدا بدۆزەرەوە. "
+"Mission Center بەکاربهێنە بۆ ئەوەی ببینیت کام ئەپەکان CPU یان بیرگە "
+"بەکاردەهێنن لە کاتی ڕاستەقینەدا."
+
+msgid "Find the right image, or go straight to the complete list."
+msgstr "وێنەی گونجاو بدۆزەرەوە، یان ڕاستەوخۆ بڕۆ بۆ لیستی تەواو."
+
+msgid "Find your image"
+msgstr "وێنەکەت بدۆزەرەوە"
+
+msgid "GET STARTED"
+msgstr "دەستپێبکە"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "ISOی گشتی · فیرموێری گونجاو پێویستە"
+
+msgid "Get started"
+msgstr "دەستپێک"
+
+msgid "Get system packages and apps from one repository"
+msgstr "بەشە سیستەمەکان و ئەپلیکەیشنەکان لە گەڕانگەی یەکەوە بەدەست بهێنە"
+
+msgid "Get to know your computer"
+msgstr "لەگەڵ کۆمپیوتەرەکەت ئاشنا ببە"
+
+msgid "Getting started"
+msgstr "دەستپێکردن"
+
+msgid "How to check your architecture"
+msgstr "چۆن تەلارسازییەکەت پشکنین بکەیت"
+
+msgid "How would you like to start?"
+msgstr "دەتەوێت چۆن دەست پێبکەیت؟"
+
+msgid "IMAGE SELECTOR"
+msgstr "هەڵبژێرەری وێنە"
+
+msgid ""
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
+msgstr ""
+"دامەزراندنی ISO و یەکەم بووتکردن لەگەڵ وێنەی بۆرد پرۆسێدورە جیاوازەکانیان "
+"هەیە. بۆ مەرجەکانی پارتیشن، وردەکارییەکانی چوونەژوورەوە، ڕێکخستنی حساب و "
+"نوێکردنەوەکان، بەڵگەنامەکە بخوێنەوە."
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"لە ڕێکخستنەکاندا، هەڵبژێرە کام بەکارهێنەران یان گرووپەکان دەتوانن "
+"چوونەژوورەوە بکەن. سنوورەکانی سێشن دابنێ، کلایەنتی براوزەر ڕووناک یان کوێر "
+"بکەرەوە، و کۆدەکەکان بۆ ڕێکخستنەکەت هەڵبژێرە."
+
+msgid "Install and make it yours"
+msgstr "دامەزرێنە و بیکە هی خۆت"
+
+msgid "Installed PC, board & VM images"
+msgstr "وێنەکانی PC، بۆرد و VMی دامەزراو"
+
+msgid "Installed disk · XFS"
+msgstr "دیسکی دامەزراو · XFS"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"سیستەمە دامەزراوەکان سوێپی پەستێنراو بەکاردەهێنن کە لەسەر بنەمای RAMی "
+"بەردەستە. ئامێرە پشتگیریکراوەکان پرۆفایلەکانی وزە پێشکەش دەکەن بۆ کارکردنی "
+"هێمنتر، بەکارهێنانی هاوسەنگ، یان کارایی."
+
+msgid "Installed virtual disk"
+msgstr "دیسکی مجازیی دامەزراو"
+
+msgid "I’m not sure"
+msgstr "دڵنیا نیم"
+
+msgid "Keep source and destination side by side"
+msgstr "سەرچاوە و شوێنی مەبەست لەتەنیشت یەک بپارێزە"
+
+msgid "Keep two windows in view"
+msgstr "دوو پەنجەرە لە بینیندا بپارێزە"
+
+msgid ""
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
+msgstr ""
+"گەڵا و قەد بە یەک سیلوێتی ڤێکتۆری بەردەوام تێکەڵ کران؛ نیشانەی بازنەیی ڕەسەن "
+"پارێزراوە."
+
+msgid "Learn about browser extensions"
+msgstr "لەبارەی درێژکراوەکانی براوزەر فێرببە"
+
+msgid "Less noise.<br>More Linux."
+msgstr "کەمتر دەنگ.<br>زیاتر لینوکس."
+
+msgid "Live / installer ISOs"
+msgstr "ISOەکانی Live / installer"
+
+msgid "Live desktop / installer"
+msgstr "مێزی کاری زیندوو / دامەزرێنەر"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"لە داگرتنەکانی بڵاوکردنەوەدا بگەڕێ بۆ وێنە پێشدروستکراوەکان بۆ PC، UEFI "
+"ئامێرە مجازییەکان، و Raspberry Pi 3–5. وێنەکانی بۆردی Dragon Q6A-class و "
+"SpacemiT K1 تاقیکاریین. ڕێنمایی ئامێر و سەرچاوە بەردەستەکان بۆ "
+"بڵاوکردنەوەکەت بپشکنە."
+
+msgid "Made to feel at home."
+msgstr "دروستکراوە بۆ ئەوەی هەست بە ماڵوایەتی بکەیت."
+
+msgid "Main navigation"
+msgstr "ناڤیگەیشنی سەرەکی"
+
+msgid "Manage memory and power"
+msgstr "بەڕێوەبردنی بیرگە و وزە"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr ""
+"بەڕێوەبردنی نمایشکردنی وەشانە ئێستاکان و بەردەستەکان لەگەڵ قەبارەکانی داگرتن."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"بەڕێوەبردنی نمایشکردنی سۆفتوێری دامەزراو و نوێکردنەوە بەردەستەکان. "
+"پێداچوونەوە بە وەشانەکان و قەبارەکان، نوێکردنەوە بە تاکەکەسی یان پێکەوە، و "
+"شوێنکەوتنی پێشکەوتن لە ئەرکەکاندا."
+
+msgid "Manage updates"
+msgstr "بەڕێوەبردنی نوێکردنەوەکان"
+
+msgid "Match the guest configuration, not the browser"
+msgstr "ڕێکخستنی میوان بگونجێنە، نەک براوزەر"
+
+msgid "Match video formats to your hardware"
+msgstr "فۆرماتەکانی ڤیدیۆ بگونجێنە لەگەڵ هاردوێرەکەت"
+
+msgid "Most modern PCs and laptops"
+msgstr "زۆربەی کۆمپیوتەرە نوێیەکان و لاپتۆپەکان"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
+msgstr ""
+"جووڵەکردن لە نێوان فۆلدەرە ناوخۆییەکان، درایڤەکانی USB، و هاوبەشکردنەکانی "
+"تۆڕ لە بەڕێوەبەرێکی فایلدا کە دیدگا جیاکراوەکان، پێشبینینەکان، و ئامرازەکانی "
+"ئەرشیف هەیە."
 
 msgid "No languages found."
 msgstr "هیچ زمانێک نەدۆزرایەوە."
 
-msgid "Remote Desktop"
-msgstr "ڕیمۆت دێسکتۆپ"
+msgid "Not sure where to start?"
+msgstr "دڵنیا نیت لەوەی لە کوێ دەست بکەیت؟"
 
-msgid "Remote Desktop configuration in UFLinux Settings"
-msgstr "ڕێکخستنی ڕیمۆت دێسکتۆپ لە UFLinux Settings"
-
-msgid "Search languages"
-msgstr "زمانەکانی گەڕان"
-
-msgid "Start menu and taskbar"
-msgstr "مێنیوی دەستپێک و تاسکبار"
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "هەڵبژێرەری ڕێکخستنی پیلا لەگەڵ شوێنی پەنجەرەی تیشکدراو"
-
-msgid "The Start menu and taskbar on the UFLinux desktop"
-msgstr "مێنوی دەستپێک و تاسکبار لەسەر UFLinux مێزی کار"
-
-msgid "The UFLinux graphical installer welcome screen"
-msgstr "شاشەی پێشوازیی دامەزرێنەری گرافیکی UFLinux"
-
-msgid "The UFLinux taskbar with the Network menu open"
-msgstr "باری ئەرکە UFLinux لەگەڵ مێنیوی تۆڕ کراوە"
-
-msgid "UFLinux Files"
-msgstr "UFLinux فایلەکان"
-
-msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
 msgstr ""
-"UFLinux سەروپۆشی وێنەگرتنی شاشە لەگەڵ کۆنترۆڵەکانی شاشە، پەنجەرە و ناوچە"
+"پێشنیارەکان بۆ هەمان ئەپ دەتوانن پێکەوە لەسەر یەک لاپەڕە دەربکەون. سەیری "
+"کۆگای فایلەکان یان Flatpak دوور بکە، پێشنیارەکەی کە دەتەوێت هەڵبژێرە، و "
+"سەرچاوەیەکی پەسەندکراو بۆ ئەو ئەپە بهێڵەوە."
 
-msgid "UFLinux Software"
-msgstr "UFLinux سۆفتوێر واژوو دەکات"
+msgid "Older releases"
+msgstr "دەرچوونە کۆنترەکان"
 
-msgid "UFLinux Software showing the Discover page and application categories"
-msgstr "UFLinux سۆفتوێر کە لاپەڕەی Discover و پۆلەکانی ئەپلیکەیشن نیشان دەدات"
+msgid ""
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
+msgstr ""
+"لە لینوکسدا، <code>uname -m</code> تەلارسازی کێرنەڵی کارا ڕاپۆرت دەکات. بۆ "
+"بۆردەکانی ئارم، فیرموێری بووت بپشکنە و ئەگەر بەردەست بێت، وێنەیەکی تایبەت بە "
+"بۆرد بەکاربهێنە."
 
-msgid "UFLinux Software showing two example application updates"
-msgstr "UFLinux سۆفتوێر کە دوو نموونەی نوێکردنەوەی ئەپلیکەیشن نیشان دەدات"
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"لەسەر لینوکس، uname -m جێبەجێ بکە. لەسەر ویندۆز، Settings → System → About → "
+"System type بکەرەوە. بۆردەکانی ARM و RISC-V پێویستیان بە فیرموێری گونجاو "
+"هەیە؛ تەنها CPUی گونجاو بەس نییە. ئەگەر دڵنیا نیت، پێش داگرتن ڕێنمایی "
+"کەرەستەی پرۆژەکە بپشکنە."
 
-msgid "UFLinux System Information showing the hardware overview"
-msgstr "UFLinux زانیاریی سیستەم کە پێداچوونەوەی گشتیی هاردوێر نیشان دەدات"
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"لە پانێلەکەوە Network، Bluetooth، Sound، یان Power بکەرەوە. مۆنیتۆرەکان "
+"ڕێکبخە و پێوەرەکەیان لە Settingsدا ڕێکبخە. Appearance شێوازە تاریک و "
+"ڕووناکەکان کۆنترۆڵ دەکات و ڕێگەت پێدەدات پاشبنەمایەک هەڵبژێریت."
 
-msgid "UFLinux Web Browser"
-msgstr "UFLinux براوزەری وێب"
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"نەرمەواڵەکان بکەرەوە و نوێکردنەوە هەڵبژێرە بۆ ئەوەی سەرچاوەکان بە دەست بە "
+"شێوەیەکی دەستی پشکنین بکەیت لە کاتێکدا UFLinux تاقی دەکەیتەوە. پشکنینی خۆکار "
+"دووبارە دەبێتەوە لە سیستەمێکی دامەزراو کاتێک لە ئارەزووەکان چالاک بکرێت."
 
-msgid "{count} languages"
-msgstr "{count} زمانەکان"
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"System Information بکەرەوە بۆ پشکنینی پرۆسێسەر، گرافیک، هەڵگرتن، و سیستەمی "
+"کارپێکردن. Mission Center بەکارهێنانی ڕەسوورەکان لە کاتی ڕاستەقینە و "
+"پرۆسێسەکانی کارا نیشان دەدات."
 
-msgid "A desktop for everyday work"
-msgstr "دێسکتۆپێک بۆ کاری ڕۆژانە"
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr ""
+"فۆلدەرێک لە تابێکی تر، پانێلێکی تر، یان تێرمیناڵێک لە مێنیوی چوارچێوەی ئەو "
+"فۆلدەرەوە بکەرەوە."
 
-msgid "All features"
-msgstr "هەموو تایبەتمەندییەکان"
+msgid "Open a shared folder from Files"
+msgstr "فۆلدەرێکی هاوبەش لە Files بکەرەوە"
 
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "ئەلپاین لینوکس، OpenRC، و APK"
+msgid "Open installed apps from Files"
+msgstr "ئەپەکانی دامەزراو لە پەڕگەکاندا بکەرەوە"
 
-msgid "Apps and software"
-msgstr "ئەپلیکەیشنەکان و سۆفتوێر"
+msgid "Organize files in one window"
+msgstr "فایلەکان لە پەنجەرەیەکدا ڕێکبخە"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"فایلەکان ڕێکبخە، سۆفتوێر دابمەزرێنە و نوێ بکەرەوە، و گەڕان بکە لە UFLinux "
+"ئەپەکانی مێز."
+
+msgid "Original source"
+msgstr "سەرچاوەی ڕەسەن"
+
+msgid "Other hardware / I’m not sure"
+msgstr "کەرەستەی تر / دڵنیا نیم"
+
+msgid "Overview"
+msgstr "پوختە"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"دیمەنی گشتی، پەڕگەکان و ڕێکخستنەکان لە یەک ڕوومێزدا و ڕوومێزێکی بەتاڵ لە "
+"تەنیشتی پیشان دەدات"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"دیمەنی گشتی پەنجەرە کراوەکان و وێنۆچکەکانی ڕوومێزەکان پیشان دەدات. پەنجەرەکە "
+"بۆ سەر وێنۆچکەیەک ڕابکێشە تا بیگوازیتەوە."
+
+msgid "PC or laptop"
+msgstr "PC یان لاپتۆپ"
+
+msgid "PCs, virtual machines, and boards"
+msgstr "PCیەکان، ئامێرە مجازییەکان و بۆردەکان"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
+msgstr ""
+"دوو تاب بە F3 یەکبخە بۆ ڕیزکردنی وێنەکان، جووڵاندنی داگرتنەکان، یان "
+"کۆپیکردنی فایلەکان بۆ درایڤێک لە یەک پەنجەرەدا. ستوونەکانی Miller بەکاربهێنە "
+"بۆ شوێنکەوتنی پلەبەندی فۆڵدەرەکان بەبێ ئەوەی باوکی فۆڵدەرەکە لە چاوت لەدەست "
+"بچێت."
+
+msgid "Pick a prebuilt image"
+msgstr "وێنەیەکی پێشدروستکراو هەڵبژێرە"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "Pila پێشوەخت شوێنی پەنجەرەکە پێش ئەوەی دایبنێیت پێشنمایش دەکات."
+
+msgid "Prepare your media"
+msgstr "میدیاکانت ئامادە بکە"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"بەپێچەوانەوە، بۆ دۆزینەوەی بەرنامەکان و فۆڕمەکان لە هەمان ڕێژەی کە لەلایەن "
+"فۆڕمەکانیشەوە بەکاردەهێنرێت، فشار بێنە لەسەر Super+S یان لەسەر گەڕان "
+"بکەرەوە. ئەنجامەکانت بفڵتەر بکە بۆ ئەپلیکەیشنەکان یان فایەلەکان، وە "
+"بەکاربهێنە کیبۆردەکانی هێڵ بۆ بینینی وردەکاریەکان پێش کردنەوەی ئەنجامێک."
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"فایلێکی هەڵبژێردراو بە Space پێشنمایش بکە، فۆڵدەرەکانی کە زۆر سەردانی دەکەیت "
+"وەک بوکمارک تۆمار بکە، و فایلە تاکەکان بە ئەستێرە نیشان بکە. ئەرشیڤەکانی "
+"ZIP، TAR و 7z وەک فۆڵدەر بپشکنە و لە Files دەریانبهێنە."
+
+msgid "Preview and organize files"
+msgstr "فایلەکان پێشنمایش بکە و ڕێکبخە"
+
+msgid "Preview files and work inside archives"
+msgstr "فایلەکان پێشنمایش بکە و لە ناو ئەرشیڤەکاندا کار بکە"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Print Screen تۆپڵەی گرتن دەکاتەوە."
+
+msgid "Read about memory compression"
+msgstr "دەربارەی پەستانکردنی بیرگە بخوێنەوە"
+
+msgid "Read about software updates"
+msgstr "دەربارەی نوێکردنەوەی بەرنامە بخوێنەوە"
+
+msgid "Read about updates and packages"
+msgstr "دەربارەی نوێکردنەوەکان و پاکێجەکان بخوێنەوە"
+
+msgid "Read documentation"
+msgstr "بەڵگەنامەکان بخوێنەوە"
 
 msgid "Read the Files guide"
 msgstr "ڕێنمایی فایلەکان بخوێنەوە"
@@ -566,21 +785,33 @@ msgstr "ڕێنمایی براوزەر بخوێنەوە"
 msgid "Read the desktop guide"
 msgstr "ڕێنمایی دێسکتۆپ بخوێنەوە"
 
+msgid "Read the first-boot guide"
+msgstr "ڕێنمایی یەکەم دەستپێکردنەوە بخوێنەوە"
+
 msgid "Read the installation guide"
 msgstr "ڕێنمایی دامەزراندن بخوێنەوە"
 
 msgid "Read the screen capture guide"
 msgstr "ڕێنمایی وێنەگرتنی شاشە بخوێنەوە"
 
+msgid "Read the setup guide"
+msgstr "ڕێنمایی ڕێکخستن بخوێنەوە"
+
+msgid "Read the upgrade guide"
+msgstr "ڕێنمایی نوێکردنەوە بخوێنەوە"
+
 msgid "Ready for browsing and email"
 msgstr "ئامادەیە بۆ گەڕان لەسەر ئینتەرنێت و ئیمەیل"
+
+msgid "Recommended image"
+msgstr "وێنەی پێشنیارکراو"
 
 msgid "Record a walkthrough"
 msgstr "ڕێبەرێکی هەنگاو بە هەنگاو تۆمار بکە"
 
 msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
 "you choose audio and quality."
 msgstr ""
 "پیشاندان یان ناوچەیەکی هەڵبژێردراو تۆمار بکە، پاشان کاتژمێری تاسکبار "
@@ -588,355 +819,20 @@ msgstr ""
 "پشتبەستنی تۆمارکردن بەردەستە یان نا، و ڕێگەت پێدەدات دەنگ و کوالیتی "
 "هەڵبژێریت."
 
-msgid "Get to know your computer"
-msgstr "لەگەڵ کۆمپیوتەرەکەت ئاشنا ببە"
-
-msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr ""
-"لە ڕێکخستنەکاندا، هەڵبژێرە کام بەکارهێنەران یان گرووپەکان دەتوانن "
-"چوونەژوورەوە بکەن. سنوورەکانی سێشن دابنێ، کلایەنتی براوزەر ڕووناک یان کوێر "
-"بکەرەوە، و کۆدەکەکان بۆ ڕێکخستنەکەت هەڵبژێرە."
-
-msgid "Choose a source on the app page"
-msgstr "سەرچاوەیەک لە پەڕەی ئەپەکە هەڵبژێرە"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr ""
-"وێنەیەک بۆ PC، ماشینێکی ڤیرتووئاڵ، یان یەکێک لە بۆردە لیستکراوەکان هەڵبژێرە."
-
-msgid "Choose screenshot options"
-msgstr "هەڵبژاردنەکانی وێنەی شاشە هەڵبژێرە"
-
-msgid "Choose who can connect"
-msgstr "هەڵبژێرە کێ دەتوانێت پەیوەندی بکات"
-
-msgid "Choose your hardware to see available images."
-msgstr "هاردوێرەکەت هەڵبژێرە بۆ ئەوەی وێنە بەردەستەکان ببینیت."
-
-msgid "Compare device images"
-msgstr "وێنەکانی ئامێرەکان بەراورد بکە"
-
-msgid "Connect drives and shares"
-msgstr "درایڤەکان و شەیەرەکان پەیوەند بکە"
-
-msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"پەیوەند بە شەیەرەکانی SMB، NFS، SFTP، WebDAV، یان FTP بکە و لە دیدی تۆڕەوە "
-"دووبارە پەیوەند بکەوە. درایڤەکانی USB لە لایەنی تەنیشتدا دەردەکەون لەگەڵ "
-"کۆنترۆڵەکانی ئەنماونت و ئێجێکت."
-
-msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
-msgstr ""
-"سیستەمە دامەزراوەکان سوێپی پەستێنراو بەکاردەهێنن کە لەسەر بنەمای RAMی "
-"بەردەستە. ئامێرە پشتگیریکراوەکان پرۆفایلەکانی وزە پێشکەش دەکەن بۆ کارکردنی "
-"هێمنتر، بەکارهێنانی هاوسەنگ، یان کارایی."
-
-msgid "Keep source and destination side by side"
-msgstr "سەرچاوە و شوێنی مەبەست لەتەنیشت یەک بپارێزە"
-
-msgid "Keep two windows in view"
-msgstr "دوو پەنجەرە لە بینیندا بپارێزە"
-
-msgid "Learn about browser extensions"
-msgstr "لەبارەی درێژکراوەکانی براوزەر فێرببە"
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"لە داگرتنەکانی بڵاوکردنەوەدا بگەڕێ بۆ وێنە پێشدروستکراوەکان بۆ PC، UEFI "
-"ئامێرە مجازییەکان، و Raspberry Pi 3–5. وێنەکانی بۆردی Dragon Q6A-class و "
-"SpacemiT K1 تاقیکاریین. ڕێنمایی ئامێر و سەرچاوە بەردەستەکان بۆ "
-"بڵاوکردنەوەکەت بپشکنە."
-
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr ""
-"گەڕان بکە بە بنکەی Firefox ESR، uBlock Origin، و ڕێکخستنەکانی تایبەتمەندی "
-"پاراستن کە لە سەرەتاوە ڕێکخراون."
-
-msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
-msgstr ""
-"گەڕان بکە بە تابەکان، پانێلە دابەشکراوەکان، یان ستوونەکانی Miller. درایڤە "
-"ناوخۆییەکان بکەرەوە و لە Filesەوە ببەستەرەوە بە هاوبەشی تۆڕ."
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr ""
-"شاشە، پەنجەرە، یان ناوچەیەک لە مێزی کار وەربگرە و ڤیدیۆ لەسەر هاردوێر بە "
-"ئینکۆدەرێکی پشتگیریکراو تۆمار بکە."
-
-msgid "Change settings from the taskbar"
-msgstr "ڕێکخستنەکان لە تاسکبارەوە بگۆڕە"
-
-msgid "Check recording requirements"
-msgstr "مەرجەکانی تۆمارکردن بپشکنە"
-
-msgid "Check versions and download sizes"
-msgstr "وەشانەکان و قەبارەکانی داگرتن بپشکنە"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"لە ئۆڤەرلەیدا Screen، Window، یان Area هەڵبژێرە. دواکەوتنێک دابنێ ئەگەر "
-"پێویست بێت سەرەتا مێنیویەک بکەیتەوە. ئامرازەکە دەتوانێت لە فۆلدەرێکدا "
-"پاشەکەوت بکات و وێنەی شاشەکە بکۆپی بکات بۆ کلیپبۆرد."
-
-msgid "PCs, virtual machines, and boards"
-msgstr "PCیەکان، ئامێرە مجازییەکان و بۆردەکان"
-
-msgid ""
-"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
-msgstr ""
-"دوو تاب بە F3 یەکبخە بۆ ڕیزکردنی وێنەکان، جووڵاندنی داگرتنەکان، یان "
-"کۆپیکردنی فایلەکان بۆ درایڤێک لە یەک پەنجەرەدا. ستوونەکانی Miller بەکاربهێنە"
-" بۆ شوێنکەوتنی پلەبەندی فۆڵدەرەکان بەبێ ئەوەی باوکی فۆڵدەرەکە لە چاوت لەدەست"
-" بچێت."
-
-msgid "Pick a prebuilt image"
-msgstr "وێنەیەکی پێشدروستکراو هەڵبژێرە"
-
-msgid "Pila previews the window position before you drop it."
-msgstr "Pila پێشوەخت شوێنی پەنجەرەکە پێش ئەوەی دایبنێیت پێشنمایش دەکات."
-
-msgid ""
-"Preview a selected file with Space, bookmark folders you visit often, and "
-"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
-"extract them from Files."
-msgstr ""
-"فایلێکی هەڵبژێردراو بە Space پێشنمایش بکە، فۆڵدەرەکانی کە زۆر سەردانی دەکەیت"
-" وەک بوکمارک تۆمار بکە، و فایلە تاکەکان بە ئەستێرە نیشان بکە. ئەرشیڤەکانی "
-"ZIP، TAR و 7z وەک فۆڵدەر بپشکنە و لە Files دەریانبهێنە."
-
-msgid "Preview and organize files"
-msgstr "فایلەکان پێشنمایش بکە و ڕێکبخە"
-
-msgid "Preview files and work inside archives"
-msgstr "فایلەکان پێشنمایش بکە و لە ناو ئەرشیڤەکاندا کار بکە"
-
-msgid "Print Screen opens the capture overlay."
-msgstr "Print Screen تۆپڵەی گرتن دەکاتەوە."
-
-msgid "Read about memory compression"
-msgstr "دەربارەی پەستانکردنی بیرگە بخوێنەوە"
-
-msgid "Read about updates and packages"
-msgstr "دەربارەی نوێکردنەوەکان و پاکێجەکان بخوێنەوە"
-
-msgid "Features"
-msgstr "تایبەتمەندییەکان"
-
-msgid "Files puts folders, drives, and search within reach."
-msgstr "فایلەکان فۆڵدەرەکان، درایڤەکان و گەڕان لە دەسترسدا دادەنێن."
-
-msgid "Find and preview open apps"
-msgstr "ئەپە کراوەکان بدۆزەرەوە و پێشبینی بکە"
-
-msgid ""
-"Find apps and files from the taskbar, arrange windows side by side, and get "
-"to Wi-Fi or sound without leaving your work."
-msgstr ""
-"ئەپ و فایلەکان لە تاسکبارەوە بدۆزەرەوە، پەنجەرەکان لەتەنیشت یەک ڕێکبخە، و "
-"بگەوە بە Wi-Fi یان دەنگ بەبێ ئەوەی کارەکەت بەجێبهێڵیت."
-
-msgid ""
-"Find apps, manage windows, and change everyday settings from a familiar "
-"taskbar on the Pila Wayland desktop."
-msgstr ""
-"ئەپەکان بدۆزەرەوە، پەنجەرەکان بەڕێوەبەرە، و ڕێکخستنە ڕۆژانەکان لە تاسکبارێکی"
-" ئاشنا لەسەر مێزی کاری Pila Wayland بگۆڕە."
-
-msgid ""
-"Find apps, pick an APK or Flatpak source where available, and see what will "
-"change before you update."
-msgstr ""
-"ئەپەکان بدۆزەرەوە، APK یەک هەڵبژێرە یان Flatpak سەرچاوە ئەگەر بەردەست بێت، و"
-" ببینە چی دەگۆڕێت پێش ئەوەی نوێ بکەیتەوە."
-
-msgid ""
-"Find processor, graphics, and storage details in System Information. Use "
-"Mission Center to see which apps are using CPU or memory in real time."
-msgstr ""
-"وردەکارییەکانی پرۆسێسەر، گرافیک و هەڵگرتن لە زانیاریی سیستەمدا بدۆزەرەوە. "
-"Mission Center بەکاربهێنە بۆ ئەوەی ببینیت کام ئەپەکان CPU یان بیرگە "
-"بەکاردەهێنن لە کاتی ڕاستەقینەدا."
-
-msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
-msgstr ""
-"لە پانێلەکەوە Network، Bluetooth، Sound، یان Power بکەرەوە. مۆنیتۆرەکان "
-"ڕێکبخە و پێوەرەکەیان لە Settingsدا ڕێکبخە. Appearance شێوازە تاریک و "
-"ڕووناکەکان کۆنترۆڵ دەکات و ڕێگەت پێدەدات پاشبنەمایەک هەڵبژێریت."
-
-msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
-msgstr ""
-"System Information بکەرەوە بۆ پشکنینی پرۆسێسەر، گرافیک، هەڵگرتن، و سیستەمی "
-"کارپێکردن. Mission Center بەکارهێنانی ڕەسوورەکان لە کاتی ڕاستەقینە و "
-"پرۆسێسەکانی کارا نیشان دەدات."
-
-msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
-msgstr ""
-"فۆلدەرێک لە تابێکی تر، پانێلێکی تر، یان تێرمیناڵێک لە مێنیوی چوارچێوەی ئەو "
-"فۆلدەرەوە بکەرەوە."
-
-msgid "Open a shared folder from Files"
-msgstr "فۆلدەرێکی هاوبەش لە Files بکەرەوە"
-
-msgid "Organize files in one window"
-msgstr "فایلەکان لە پەنجەرەیەکدا ڕێکبخە"
-
-msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
-msgstr ""
-"فایلەکان ڕێکبخە، سۆفتوێر دابمەزرێنە و نوێ بکەرەوە، و گەڕان بکە لە UFLinux "
-"ئەپەکانی مێز."
-
-msgid "Architecture and boot coverage"
-msgstr "تەلارسازی و داپۆشینی بووت"
-
-msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
-msgstr ""
-"ISOیەکی گونجاو بووت بکە بۆ تاقیکردنەوەی دێسکتۆپ پێش هەڵبژاردنی دیسک. "
-"دامەزرێنەر ڕێگەت پێدەدات زمان، کیبۆرد، حساب و گرووپە نەرمەکاڵاییەکانی "
-"ئارەزوومەند دابنێیت پێش پێداچوونەوە بە گۆڕانکارییەکان."
-
-msgid "Browse cached listings when a source is offline"
-msgstr "گەڕان لە لیستە کەشکراوەکان کاتێک سەرچاوەکە ئۆفلاینە"
-
-msgid "Browse published packages"
-msgstr "گەڕان لە پاکێجە بڵاوکراوەکان"
-
-msgid "Browse the web Store"
-msgstr "گەڕان لە فرۆشگای وێب"
-
-msgid "Connect to a session"
-msgstr "پەیوەندی بە سێشنێکەوە بکە"
-
-msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
-msgstr ""
-"لە کلایەنتێکی RDP یان براوزەرەوە پەیوەندی بە UFLinux ئامێرەکەتەوە بکە. هەر "
-"بەکارهێنەرێک کە چووەتە ناو سیستەمەکە، سێشنێکی دێسکتۆپی تایبەت وەردەگرێت."
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
-msgstr ""
-"UFlinux بدۆزەرەوە، دێسکتۆپێکی مینیمالی Alpine Linux. وێنەکان بۆ PC، ئامێرە "
-"مجازییەکان و بۆردە هەڵبژێردراوەکان دابەزێنە."
-
-msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
-msgstr ""
-"لە UFLinux Software دا بدۆزەرەوە. بەردەستبوونی کاتالۆگ پەیوەندی بە "
-"سەرچاوەکان و ئارکیتێکچەرەکەتەوە هەیە."
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
-msgstr ""
-"SHA256SUMS بۆ ISOەکان، یان .sha256 sidecar بۆ وێنەکانی دیسک، لە هەمان "
-"بڵاوکردنەوە دابەزێنە. تۆمارەکەی دابەزاندنەکەت بپشکنە و پشتڕاستکردنەوەی "
-"artifact-ی GitHub ی بپشکنە."
-
-msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
-msgstr ""
-"وێنەی تاقیکاری. پلان بکە کۆنسۆڵێکی زنجیرەیی لەسەر SpacemiT K1 بەکاربهێنیت."
-
-msgid ""
-"Experimental image. The current Dragon Q6A boot chain still needs physical "
-"validation."
-msgstr ""
-"وێنەی تاقیکاری. زنجیرەی بووتی Dragon Q6A ی ئێستا هێشتا پێویستی بە "
-"پشتڕاستکردنەوەی فیزیکی هەیە."
-
-msgid "Explore features"
-msgstr "تایبەتمەندییەکان بپشکنە"
-
-msgid "Manage memory and power"
-msgstr "بەڕێوەبردنی بیرگە و وزە"
-
-msgid "Manage shows current and available versions alongside download sizes."
-msgstr ""
-"بەڕێوەبردنی نمایشکردنی وەشانە ئێستاکان و بەردەستەکان لەگەڵ قەبارەکانی "
-"داگرتن."
-
-msgid ""
-"Manage shows installed software and available updates. Review versions and "
-"sizes, update individually or together, and follow progress in Tasks."
-msgstr ""
-"بەڕێوەبردنی نمایشکردنی سۆفتوێری دامەزراو و نوێکردنەوە بەردەستەکان. "
-"پێداچوونەوە بە وەشانەکان و قەبارەکان، نوێکردنەوە بە تاکەکەسی یان پێکەوە، و "
-"شوێنکەوتنی پێشکەوتن لە ئەرکەکاندا."
-
-msgid "Manage updates"
-msgstr "بەڕێوەبردنی نوێکردنەوەکان"
-
-msgid "Match video formats to your hardware"
-msgstr "فۆرماتەکانی ڤیدیۆ بگونجێنە لەگەڵ هاردوێرەکەت"
-
-msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
-msgstr ""
-"جووڵەکردن لە نێوان فۆلدەرە ناوخۆییەکان، درایڤەکانی USB، و هاوبەشکردنەکانی "
-"تۆڕ لە بەڕێوەبەرێکی فایلدا کە دیدگا جیاکراوەکان، پێشبینینەکان، و ئامرازەکانی"
-" ئەرشیف هەیە."
-
-msgid ""
-"Offers for the same app can appear together on one page. See the repository "
-"or Flatpak remote, select the offer you want, and keep a preferred source "
-"for that app."
-msgstr ""
-"پێشنیارەکان بۆ هەمان ئەپ دەتوانن پێکەوە لەسەر یەک لاپەڕە دەربکەون. سەیری "
-"کۆگای فایلەکان یان Flatpak دوور بکە، پێشنیارەکەی کە دەتەوێت هەڵبژێرە، و "
-"سەرچاوەیەکی پەسەندکراو بۆ ئەو ئەپە بهێڵەوە."
-
-msgid "Window tiling and displays"
-msgstr "تایلکردنی ویندۆز و پیشانگەکان"
-
-msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
-msgstr ""
-"uBlock Origin لەخۆگیراوە. دۆخی تەنها HTTPS سەرەتا هەوڵی پەیوەندییەکی ئارام "
-"دەدات و پێش کردنەوەی ماڵپەڕێک کە تەنها HTTP پشتگیری دەکات، لە تۆ داوا دەکات."
-
 msgid "Release downloads"
 msgstr "بڵاوکردنەوەی داگرتنەکان"
+
+msgid "Release information from GitHub"
+msgstr "زانیاریی بڵاوکردنەوە لە GitHub"
+
+msgid "Release notes"
+msgstr "تێبینییەکانی بڵاوکردنەوە"
+
+msgid "Remote Desktop"
+msgstr "ڕیمۆت دێسکتۆپ"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "ڕێکخستنی ڕیمۆت دێسکتۆپ لە UFLinux Settings"
 
 msgid ""
 "Remote Desktop is off on a fresh install and can be enabled in Settings."
@@ -944,8 +840,14 @@ msgstr ""
 "Remote Desktop لە دامەزراندنێکی نوێدا کوژابووەتەوە و دەتوانرێت لە "
 "ڕێکخستنەکاندا چالاک بکرێت."
 
+msgid "Report an issue"
+msgstr "کێشەیەک ڕاپۆرت بکە"
+
 msgid "Review the configuration"
 msgstr "پێداچوونەوە بە ڕێکخستنەکان بکە"
+
+msgid "Saved release information"
+msgstr "زانیاریی بڵاوکردنەوەی پاشەکەوتکراو"
 
 msgid "Screenshots and screen recording"
 msgstr "وێنەی شاشە و تۆمارکردنی شاشە"
@@ -959,12 +861,28 @@ msgstr ""
 "ماوسەکە بخە سەر دوگمەیەکی تاسکبار بۆ پێشبینینی پەنجەرەکانی. کاتژمێرەکە "
 "ڕۆژانامە و ناوەندی ئاگادارکردنەوە دەکاتەوە."
 
+msgid "Search from the taskbar"
+msgstr "لە پەڕەی کارەکان بگەڕە"
+
+msgid "Search languages"
+msgstr "زمانەکانی گەڕان"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"گەڕان بەرنامە گونجاوەکان لە سەرووی پەڕگەکان و کردارەکانی ئەنجامی هەڵبژێردراو "
+"پیشان دەدات."
+
 msgid ""
 "See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
 "and power settings to your machine."
 msgstr ""
 "ببینە چۆن UFLinux لەسەر Alpine Linux دروست دەکرێت، نەرمامێر بەڕێوە دەبات، و "
 "ڕێکخستنەکانی بیرگە و وزە بەپێی ئامێرەکەت دەگونجێنێت."
+
+msgid "See more in the file list"
+msgstr "زیاتر ببینە لە لیستی فێرکردن"
 
 msgid "See supported devices"
 msgstr "ئامێرە پشتگیریکراوەکان ببینە"
@@ -985,13 +903,34 @@ msgstr "ببینە ئامێرەکە چی دەکات"
 msgid "See where an app comes from"
 msgstr "ببینە ئەپێک لە کوێوە دێت"
 
+msgid "Select a file and press Space to open the preview."
+msgstr "بۆ کردنەوەی پێشبینیەکە، فۆڕمێک هەڵبژێرە و کلیکی فۆڕمەکە بکە"
+
+msgid "Select language"
+msgstr "زمان هەڵبژێرە"
+
+msgid "Select several desktop icons to move them together."
+msgstr "چەند ئایکۆنی ڕوومێز دیاری بکە بۆ گواستنەوەیان بەیەکەوە."
+
 msgid "Select the server type before entering the address."
 msgstr "پێش ئەوەی ناونیشانەکە بنووسیت، جۆری سێرڤەر هەڵبژێرە."
 
+msgid "Set up a preinstalled computer"
+msgstr "ڕێکخستنی کۆمپیوتەرێکی پێش_نەخراوە"
+
+msgid "Set your language and region"
+msgstr "دیاریکردنی زمان و ناوچەکەت"
+
+msgid "Single-board computer"
+msgstr "کۆمپیوتەری تاک-بۆرد"
+
+msgid "Skip to content"
+msgstr "بڕۆ بۆ ناوەڕۆک"
+
 msgid ""
 "Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
 "پەنجەرەیەک بە ڕاکێشانی بۆ سەرەوەی پیشانگە یان پەستانکردنی Super+Z بە "
 "ڕێکخستنێک ببەستە. پێشوەختەیەک هەڵبژێرە یان ڕێکخستنی خۆت دروست بکە، پاشان "
@@ -1006,36 +945,35 @@ msgstr ""
 "کۆگایەک نەتوانێت نوێ ببێتەوە، هێشتا دەتوانیت لیستەکانی کەشکراوی بپشکنیت و "
 "دۆخی نوێبوونەوە ببینیت."
 
+msgid "Source and attribution"
+msgstr "سەرچاوە و ناساندن"
+
 msgid "Start a private session"
 msgstr "دانیشتنێکی تایبەت دەست پێبکە"
+
+msgid "Start again"
+msgstr "دووبارە دەست پێبکە"
 
 msgid "Start menu and pinned apps on the taskbar."
 msgstr "مێنیوی دەستپێک و ئەپە جێگیرکراوەکان لەسەر تاسکبار."
 
+msgid "Start menu and taskbar"
+msgstr "مێنیوی دەستپێک و تاسکبار"
+
 msgid "Start with fewer distractions"
 msgstr "بە کەمتر سەرقاڵکەر دەست پێبکە"
 
-msgid ""
-"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
-"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
-"PDFs, and images."
-msgstr ""
-"UFLinux وێب براوزەر Firefox ESR لەگەڵ uBlock Origin و دۆخی HTTPS-Only "
-"یەکدەخات. Hylki مامەڵەی ئیمەیڵ دەکات، لە کاتێکدا Text Editor، Papers و Loupe"
-" دەق، PDF و وێنەکان دەگرنەوە."
+msgid "Store"
+msgstr "هەڵگرتن"
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
 msgstr ""
-"UFLinux Alpine Linux، خزمەتگوزارییەکانی OpenRC و APK بۆ سیستەمی بنەڕەتی "
-"بەکاردەهێنێت. پرۆژەکە پاکێجەکانی سیستەم و ئەپلیکەیشنی واژووکراو بڵاو "
-"دەکاتەوە، لەگەڵ نوێکردنەوە گرافیکییەکان کە لە ڕێگەی UFLinux Software "
-"بەردەستن."
-
-msgid "Use quick settings"
-msgstr "ڕێکخستنە خێراکان بەکاربهێنە"
+"لە ڕوومێزی تاکەوە بگۆڕە بۆ ڕوومیزە داینامیکییەکان لە ڕێکخستنەکان → ڕوومیز. "
+"پوختە بکەرەوە بە Super+Tab و پەنجەرەکان لە نێوان ڕوومیزەکاندا ڕاکێشە. Pila "
+"یەک ڕوومیزی بەتاڵ ئامادە دەگرێت لە ڕێکخراوی داینامیک."
 
 msgid "System Information guide"
 msgstr "ڕێنمایی زانیاری سیستەم"
@@ -1045,6 +983,17 @@ msgstr "زانیاری سیستەم پێداچوونەوەیەکی گشتی بۆ
 
 msgid "Take a screenshot without leaving the desktop"
 msgstr "وێنەیەکی شاشە وەربگرە بەبێ ئەوەی مێزی کار بەجێبهێڵیت"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "گەڕان لە شریتی ئەرک بەرنامە گونجاوەکان و پەڕگەیەک پیشان دەدات"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr "سوپاس بۆ ئەو کەسانەی لە پشت پرۆژەکە و هونەرەکەی دان."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr ""
+"پەڕەی نەرمەواڵەکان لە پەڕگەکانی UFLinux کە ئەپلیکەیشنەکانی دامەزراوە پیشان "
+"دەدات"
 
 msgid "The Connect to Server dialog with address and login fields"
 msgstr "دیالۆگی پەیوەستبوون بە سێرڤەر لەگەڵ خانەکانی ناونیشان و تۆمارکردن"
@@ -1056,30 +1005,44 @@ msgid "The Network menu shows connection controls and a shortcut to Settings."
 msgstr ""
 "مێنیوی تۆڕ کۆنترۆڵەکانی پەیوەندی و کورتهێڵێک بۆ ڕێکخستنەکان پیشان دەدات."
 
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "هەڵبژێرەری ڕێکخستنی پیلا لەگەڵ شوێنی پەنجەرەی تیشکدراو"
+
 msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
 "device."
 msgstr ""
 "خزمەتگوزاری مێزی کاری دوور بۆ هەر بەکارهێنەرێک سێشنێکی جیاوازی Pila دەست "
 "پێدەکات. کلایەنتێکی ڕەسەنی RDP یان کلایەنتی براوزەری ئارەزوومەندانە "
 "بەکاربهێنە بۆ کردنەوەی لە ئامێرێکی تر."
 
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "مێنوی دەستپێک و تاسکبار لەسەر UFLinux مێزی کار"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "پانی سەرەکی دامەزراندنی UFLinux لەگەڵ هەڵبژێرەری زمان پیشاندەری"
+
 msgid "The UFLinux Web Browser in its default dark appearance"
 msgstr "UFLinux براوزەری وێب لە دەرکەوتنی تاریکی ڕێکخستنی بنەڕەتیدا"
 
 msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
 msgstr ""
-"UFLinux براوزەری وێب ڕیبونێکی ئامرازی کۆمپاکت و تابە ئاسۆییەکان "
-"بەکاردەهێنێت."
+"UFLinux براوزەری وێب ڕیبونێکی ئامرازی کۆمپاکت و تابە ئاسۆییەکان بەکاردەهێنێت."
 
 msgid "The UFLinux desktop"
 msgstr "UFLinux مێزی کار"
 
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "شاشەی پێشوازیی دامەزرێنەری گرافیکی UFLinux"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "باری ئەرکە UFLinux لەگەڵ مێنیوی تۆڕ کراوە"
+
 msgid ""
 "The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
 "فلتەری کۆدێک سنوور دەخاتە سەر ئەو فۆرماتانەی ڤیدیۆ کە بۆ ماڵپەڕەکان پێشکەش "
 "دەکرێن، لەسەر بنەمای شیکردنەوەی هاردوێری بەردەست. ماڵپەڕە پشتگیریکراوەکان "
@@ -1087,15 +1050,21 @@ msgstr ""
 
 msgid ""
 "The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
 msgstr ""
-"ماتریکسی بیلدی ئێستا x86_64 ISOەکان لە BIOS و UEFI دەپشکنێت و بۆ ئەو ISOانەی"
-" تر تاقیکردنەوەکانی بووت و دامەزراندنی تایبەت بە ئارکیتێکچەر بەکاردەهێنێت. "
+"ماتریکسی بیلدی ئێستا x86_64 ISOەکان لە BIOS و UEFI دەپشکنێت و بۆ ئەو ISOانەی "
+"تر تاقیکردنەوەکانی بووت و دامەزراندنی تایبەت بە ئارکیتێکچەر بەکاردەهێنێت. "
 "وێنەکانی ئامێر پۆشراوی جیاوازی پشتڕاستکردنەوەیان هەیە."
 
 msgid ""
-"The graphical installer guides you through setup from the live session."
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"لە ڕیزبەندیی ئاسۆیی بنەڕەتیدا دوگمەی بەشی تەنیشت شاراوەیە. بۆ پیشاندانی، لە "
+"about:config ڕێکخستنی browser.uflinux.showSidebarButton چالاک بکە."
+
+msgid "The graphical installer guides you through setup from the live session."
 msgstr "دامەزرێنەری گرافیکی تۆ لە دانانەوە لە سێشنی لایڤەوە ڕێنمایی دەکات."
 
 msgid "The system underneath"
@@ -1108,8 +1077,14 @@ msgstr ""
 "والپێپەر هەروەها لە وێنەگرتنەکانی شاشەی UFLinux دێتە پێشەوە. وەشانە "
 "لێکدراوەکانی والپێپەر هەمان مۆڵەت دەپارێزن."
 
+msgid "This image matches your selected device and architecture."
+msgstr "ئەم وێنەیە لەگەڵ ئامێر و ئارکیتێکچەری هەڵبژێردراوت دەگونجێت."
+
 msgid "This release has no image for your selection."
 msgstr "ئەم بڵاوکراوەیە هیچ وێنەیەکی بۆ هەڵبژاردەکەت نییە."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "سێ ئایکۆنی هەڵبژێردراو لەسەر ڕوومیزی UFLinux"
 
 msgid "Try UFLinux"
 msgstr "UFLinux تاقی بکەرەوە"
@@ -1118,126 +1093,95 @@ msgid ""
 "Try a live desktop, install on a PC, or start with a prebuilt image for a "
 "virtual machine or a listed board."
 msgstr ""
-"دێسکتۆپی لایڤ تاقی بکەرەوە، لەسەر PC دامەزرێنە، یان بە وێنەیەکی پێشدروستکراو"
-" بۆ ئامێری مەجازی یان بۆ بۆردێکی لیستکراو دەست پێبکە."
+"دێسکتۆپی لایڤ تاقی بکەرەوە، لەسەر PC دامەزرێنە، یان بە وێنەیەکی پێشدروستکراو "
+"بۆ ئامێری مەجازی یان بۆ بۆردێکی لیستکراو دەست پێبکە."
 
 msgid "Try the live desktop on a PC"
 msgstr "دێسکتۆپی لایڤ لەسەر PC تاقی بکەرەوە"
 
-msgid "UFLinux Files with the Home folder, sidebar, and view controls"
-msgstr ""
-"UFLinux فایلەکان لەگەڵ فۆلدەری Home، لایەنی لاتەنیشت، و کۆنترۆڵەکانی بینین"
-
-msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
-msgstr ""
-"UFLinux سۆفتوێر کۆگاکانی APKی ڕێکخراو و Flatpak دوورەکان لە یەک کاتالۆگدا "
-"کۆدەکاتەوە. سەرچاوەیەکی بەردەست لە پەڕەی ئەپێک هەڵبژێرە و لە ژێر Manageدا "
-"بگەڕێ بۆ نوێکردنەوەکان."
-
-msgid "Check for updates in the live session"
-msgstr "پشکنینی نوێکردنەوە لە دانوستاندنەکە"
-
-msgid "Choose a display language on first boot."
-msgstr "زمانی نیشاندان هەڵبژێرە لە کاتی یەکەم دەستپێکردنەوە."
-
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"هەڵبژێرە کە کام کۆنتڕۆڵی شاشەکە نیشان بدرێت و چۆن کارپێکردنی سەرنجڕاکێشی "
-"سەرنجڕاکشان بەڕێوەدەچێت."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"هەڵبژێرە زمانی نیشاندان، شێوازی ناوچەیی، و نەخشەسازی کیبۆرد لە هەڵبژاردەکان. "
-"دەستپێکردن ناوی وەرگێڕدراو و نووسراوەکانی ئەپلیکەیشنە کۆکراوەکان نیشان دەدات "
-"کاتێک کە دابین کراون."
-
-msgid "Configure the desktop"
-msgstr "ڕێکخستنی سەرەوەی ڕوونما"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"ڕێکخستنەکانی سەرەوەی مێزی کار لەگەڵ پەردەى ئەرکەکان، دۆزینەوەی فۆڕمەکان، "
-"کۆنتڕۆڵی سەرەوەی مێزە یەخەیەکە"
-
-msgid "Get system packages and apps from one repository"
-msgstr "بەشە سیستەمەکان و ئەپلیکەیشنەکان لە گەڕانگەی یەکەوە بەدەست بهێنە"
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"بە بەکارھێنانی Super+Tab سەرنجدانەکە بکە و پەنجەرەکان هەڵبگرە لە نێوان "
-"سەرنجدانەکاندا. پیلا سەرنج دەداتە سەر ڕووکاری کارەکەت لە ڕێساکان -> دەفتەری "
-"کار، دەتوانیت دەفتەری کاری تاک هەڵبژێریت، کۆنتڕۆڵی شاشەی ئەرکەکان بگۆڕیت، یان"
-" کاریگەریەکانی جوڵە ڕێکبخەیت."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"بەپێچەوانەوە، بۆ دۆزینەوەی بەرنامەکان و فۆڕمەکان لە هەمان ڕێژەی کە لەلایەن "
-"فۆڕمەکانیشەوە بەکاردەهێنرێت، فشار بێنە لەسەر Super+S یان لەسەر گەڕان بکەرەوە."
-" ئەنجامەکانت بفڵتەر بکە بۆ ئەپلیکەیشنەکان یان فایەلەکان، وە بەکاربهێنە "
-"کیبۆردەکانی هێڵ بۆ بینینی وردەکاریەکان پێش کردنەوەی ئەنجامێک."
-
-msgid "Read about software updates"
-msgstr "دەربارەی نوێکردنەوەی بەرنامە بخوێنەوە"
-
-msgid "Read the first-boot guide"
-msgstr "ڕێنمایی یەکەم دەستپێکردنەوە بخوێنەوە"
-
-msgid "Read the upgrade guide"
-msgstr "ڕێنمایی نوێکردنەوە بخوێنەوە"
-
-msgid "Search from the taskbar"
-msgstr "لە پەڕەی کارەکان بگەڕە"
-
-msgid "See more in the file list"
-msgstr "زیاتر ببینە لە لیستی فێرکردن"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "بۆ کردنەوەی پێشبینیەکە، فۆڕمێک هەڵبژێرە و کلیکی فۆڕمەکە بکە"
-
-msgid "Set up a preinstalled computer"
-msgstr "ڕێکخستنی کۆمپیوتەرێکی پێش_نەخراوە"
-
-msgid "Set your language and region"
-msgstr "دیاریکردنی زمان و ناوچەکەت"
+msgid "UFLinux Files"
+msgstr "UFLinux فایلەکان"
 
 msgid "UFLinux Files showing a photo in the preview pane beside its folder"
 msgstr ""
 "فۆڕمەکانی UFLinux کە وێنەیەک نیشان دەدەن لە پەنجەرەی پێشبینیکردندا لە نزیکی "
 "دۆسیەکە"
 
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr ""
+"UFLinux فایلەکان لەگەڵ فۆلدەری Home، لایەنی لاتەنیشت، و کۆنترۆڵەکانی بینین"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux سەروپۆشی وێنەگرتنی شاشە لەگەڵ کۆنترۆڵەکانی شاشە، پەنجەرە و ناوچە"
+
+msgid "UFLinux Software"
+msgstr "UFLinux سۆفتوێر واژوو دەکات"
+
 msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
+msgstr ""
+"UFLinux سۆفتوێر کۆگاکانی APKی ڕێکخراو و Flatpak دوورەکان لە یەک کاتالۆگدا "
+"کۆدەکاتەوە. سەرچاوەیەکی بەردەست لە پەڕەی ئەپێک هەڵبژێرە و لە ژێر Manageدا "
+"بگەڕێ بۆ نوێکردنەوەکان."
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr "UFLinux سۆفتوێر کە لاپەڕەی Discover و پۆلەکانی ئەپلیکەیشن نیشان دەدات"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr "UFLinux سۆفتوێر کە دوو نموونەی نوێکردنەوەی ئەپلیکەیشن نیشان دەدات"
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr "UFLinux زانیاریی سیستەم کە پێداچوونەوەی گشتیی هاردوێر نیشان دەدات"
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux براوزەری وێب"
+
+msgid ""
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux وێب براوزەر Firefox ESR لەگەڵ uBlock Origin و دۆخی HTTPS-Only "
+"یەکدەخات. Hylki مامەڵەی ئیمەیڵ دەکات، لە کاتێکدا Text Editor، Papers و Loupe "
+"دەق، PDF و وێنەکان دەگرنەوە."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux Alpine Linux، خزمەتگوزارییەکانی OpenRC و APK بۆ سیستەمی بنەڕەتی "
+"بەکاردەهێنێت. پرۆژەکە پاکێجەکانی سیستەم و ئەپلیکەیشنی واژووکراو بڵاو "
+"دەکاتەوە، لەگەڵ نوێکردنەوە گرافیکییەکان کە لە ڕێگەی UFLinux Software "
+"بەردەستن."
+
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
 msgstr ""
-"UFlinux Setup لەسەر وێنەی ئامێر و کۆمپیوتەرەکان دەکرێتەوە کە ئامادەکراون "
+"UFLinux Setup لەسەر وێنەی ئامێر و کۆمپیوتەرەکان دەکرێتەوە کە ئامادەکراون "
 "لەگەڵ دابینکردنی OEM. خاوەنەکە زمانی خۆی هەڵدەبژێرێت، کیبۆردەکە تاقی "
 "دەکاتەوە، وە حسابێک دروست دەکات. دەتوانرێت ڕێکخستنەکە تەواو بکرێت لەدەرەوەی "
 "ئینتەرنێت."
 
+msgid "UFLinux contributors"
+msgstr "UFLinux بەشداربووان"
+
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"UFlinux بڵاوکردنەوەی ئەپلیکەیشنەکان، پەڕەکی سیستەم، درایوەکانی GPU، و "
+"UFLinux بڵاوکردنەوەی ئەپلیکەیشنەکان، پەڕەکی سیستەم، درایوەکانی GPU، و "
 "کەرنەڵەکان لە یەک APKv3 ڕیپۆزیتۆری ئیمزاکراودا. پێش گواستنەوەی دابەزاندنی "
 "ئێستا بۆ ناو ئەم ڕێنماییە تاقی بکەەوە"
+
+msgid "Unavailable in this release"
+msgstr "لەم دەرچوونەدا بەردەست نییە"
 
 msgid "Use Start and taskbar Search"
 msgstr "دەست پێکردن و گەڕان بەدوای ناودا بەکاربهێنە"
@@ -1254,130 +1198,71 @@ msgstr ""
 "پێشبینیکردن یان کلیک کردن بە ڕاست لەسەر شتێکی ناوخۆیی بۆ دروستکردنی کورتە "
 "ڕێگەی سەر ڕوونما."
 
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"ISOی live بۆ کۆمپیوتەرێکی گونجاو یان VMی دامەزرێنەر بەکاربهێنە. وێنەی دیسکی "
+"دامەزراوی تایبەت بۆ بۆردێکی لیستکراو یان VMی UEFI بەکاربهێنە."
+
+msgid "Use quick settings"
+msgstr "ڕێکخستنە خێراکان بەکاربهێنە"
+
 msgid "Use the desktop in your language"
 msgstr "سەرنجدان بە زمانەکەت بەکاربهێنه"
+
+msgid "Verification & installation guide"
+msgstr "ڕێنمایی پشتڕاستکردنەوە و دامەزراندن"
+
+msgid "Verify before writing"
+msgstr "پێش نووسین پشتڕاست بکەرەوە"
+
+msgid ""
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr ""
+"داگرتنی UFLinux خۆت پشتڕاست بکەرەوە و ڕێنماییەکانی دامەزراندن بۆ ئامێر و "
+"دەرچوونی خۆت شوێن بکەوە."
+
+msgid "Virtual machine"
+msgstr "ماشینی مجازی"
+
+msgid "Where will you run it?"
+msgstr "لە کوێ جێبەجێی دەکەیت؟"
+
+msgid "Which board do you have?"
+msgstr "کام بۆردت هەیە؟"
+
+msgid "Which guest architecture?"
+msgstr "کام ئارکیتێکچەری میوان؟"
+
+msgid "Which processor does it use?"
+msgstr "کام پرۆسێسەر بەکاردەهێنێت؟"
+
+msgid "Window tiling and displays"
+msgstr "تایلکردنی ویندۆز و پیشانگەکان"
 
 msgid "Work across virtual desktops"
 msgstr "کارکردن لە نێوان سەرنجەکان"
 
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"نەرمەواڵەکان بکەرەوە و نوێکردنەوە هەڵبژێرە بۆ ئەوەی سەرچاوەکان بە دەست بە "
-"شێوەیەکی دەستی پشکنین بکەیت لە کاتێکدا UFlinux تاقی دەکەیتەوە. پشکنینی خۆکار "
-"دووبارە دەبێتەوە لە سیستەمێکی دامەزراو کاتێک لە ئارەزووەکان چالاک بکرێت."
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "پانی سەرەکی دامەزراندنی UFLinux لەگەڵ هەڵبژێرەری زمان پیشاندەری"
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"خانە یان ئایکۆنی گەڕان هەڵبژێرە، دیمەنی گشتی پیشان بدە یان بیشارەوە و دیاری "
-"بکە کام بەرنامەی کارا لە شریتی ئەرک پیشان بدرێت."
-
-msgid "Choose your desktop controls"
-msgstr "کۆنترۆڵەکانی ڕوومێزەکەت هەڵبژێرە"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"دیمەنی گشتی، پەڕگەکان و ڕێکخستنەکان لە یەک ڕوومێزدا و ڕوومێزێکی بەتاڵ لە "
-"تەنیشتی پیشان دەدات"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"دیمەنی گشتی پەنجەرە کراوەکان و وێنۆچکەکانی ڕوومێزەکان پیشان دەدات. پەنجەرەکە "
-"بۆ سەر وێنۆچکەیەک ڕابکێشە تا بیگوازیتەوە."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"گەڕان بەرنامە گونجاوەکان لە سەرووی پەڕگەکان و کردارەکانی ئەنجامی هەڵبژێردراو "
-"پیشان دەدات."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr "گەڕان لە شریتی ئەرک بەرنامە گونجاوەکان و پەڕگەیەک پیشان دەدات"
-
-msgid "Adjust the browser toolbar"
-msgstr "ئامرازباری وێبگەڕ ڕێکبخە"
-
-msgid "Arrange and pin apps"
-msgstr "ڕێکخستن و پینکردنی ئەپەکان"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "کورتە ڕێگاکان لەسەر ڕوومیز و باری ئەرکی خۆت ڕێکبخە"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"هەردوو ڕێکاری دامەزراندن کۆنترۆڵەکانی تۆڕ لە ڕێکخستنەکان بەکار دەهێنن. ئەوانە"
-" Wi-Fi ـی شاراوە، ڕێکخستنی دەستیی ناونیشانەکان و WireGuard دەگرنەوە. "
-"دامەزراندنی کەسی پەیوەندییە پاشەکەوتکراوەکان دەپارێزێت. دوای دامەزراندنی OEM،"
-" خاوەنەکە لە یەکەم دەستپێکردندا تۆڕەکە ڕێک دەخات."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"نەرمەواڵەکان لە لایەباردا هەڵبژێرە بۆ گەڕان و دەستپێکردنی ئەپەکانی دامەزراو. "
-"ئەپێک ڕاکێشە بۆ ڕوومیز یان باری ئەرک بۆ ئەوەی لە دەستگەیشتن بێت."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr ""
-"نەرمەواڵەکان لە لاپەڕەکەدا هەڵبژێرە بۆ گەڕان لە نێو ئەپە دامەزراوەکاندا."
-
-msgid "Connect during installation or first boot"
-msgstr "لە کاتی دامەزراندن یان بووتی یەکەم پەیوەندیبە"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"ئەپێک لە دەستپێک یان پەڕگەکان ڕاکێشە بۆ دروستکردنی کورتە ڕێگای ڕوومیز، یان "
-"بیخە نێوان دەستپێکەرەکانی باری ئەرک بۆ پینکردنی. چەند ئایکۆنی ڕوومێز هەڵبژێرە"
-" بۆ گواستنەوەیان بەیەکەوە."
-
-msgid "Open installed apps from Files"
-msgstr "ئەپەکانی دامەزراو لە پەڕگەکاندا بکەرەوە"
-
-msgid "Select several desktop icons to move them together."
-msgstr "چەند ئایکۆنی ڕوومێز دیاری بکە بۆ گواستنەوەیان بەیەکەوە."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"لە ڕوومێزی تاکەوە بگۆڕە بۆ ڕوومیزە داینامیکییەکان لە ڕێکخستنەکان → ڕوومیز. "
-"پوختە بکەرەوە بە Super+Tab و پەنجەرەکان لە نێوان ڕوومیزەکاندا ڕاکێشە. Pila "
-"یەک ڕوومیزی بەتاڵ ئامادە دەگرێت لە ڕێکخراوی داینامیک."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr ""
-"پەڕەی نەرمەواڵەکان لە پەڕگەکانی UFlinux کە ئەپلیکەیشنەکانی دامەزراوە پیشان "
-"دەدات"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"لە ڕیزبەندیی ئاسۆیی بنەڕەتیدا دوگمەی بەشی تەنیشت شاراوەیە. بۆ پیشاندانی، لە "
-"about:config ڕێکخستنی browser.uflinux.showSidebarButton چالاک بکە."
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "سێ ئایکۆنی هەڵبژێردراو لەسەر ڕوومیزی UFlinux"
-
 msgid "XFS on thin LVM"
 msgstr "XFS لەسەر LVMی تەنک"
+
+msgid "YOUR MATCH"
+msgstr "یارییەکەت"
+
+msgid "Your hardware. Your Linux."
+msgstr "هاردوێرەکەت. لینوکسەکەت."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin لەخۆگیراوە. دۆخی تەنها HTTPS سەرەتا هەوڵی پەیوەندییەکی ئارام "
+"دەدات و پێش کردنەوەی ماڵپەڕێک کە تەنها HTTP پشتگیری دەکات، لە تۆ داوا دەکات."
+
+msgid "{count} languages"
+msgstr "{count} زمانەکان"
+
+msgid "← Back"
+msgstr "← بگەڕێوە"

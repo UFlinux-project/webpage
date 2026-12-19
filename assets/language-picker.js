@@ -56,7 +56,7 @@ if (picker) {
         .then(response => response.ok ? response.json() : fallback).catch(() => fallback);
       const anchorPath = picker.dataset.languageAnchors;
       const routes = Promise.all([
-        readJSON("/assets/language-routes.json", []),
+        readJSON("/language-routes.json", []),
         anchorPath && source.hash ? readJSON(anchorPath, {}) : {},
       ]).then(([paths, anchorRoutes]) => {
         const available = new Set(paths);

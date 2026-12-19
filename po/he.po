@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n == 2 ? 1 : 2);\n"
 
+msgid "1 language"
+msgstr "1 שפה"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "Arm 64-בת (ARM64), כגון Cortex-A53, A55, A72 ו-A76."
 
@@ -24,14 +27,8 @@ msgstr ""
 msgid "A LITTLE GUIDANCE"
 msgstr "קצת הדרכה"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "שולחן עבודה לעבודה יומיומית"
 
 msgid "A good first boot."
 msgstr "התחלה טובה ראשונה."
@@ -40,8 +37,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "שולחן עבודה Alpine Linux מינימלי"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "שולחן עבודה Alpine Linux מינימלי. מוכר למראהו החיצוני. פשוט באופן מעורר "
 "התרעננות בפנים."
@@ -49,22 +46,35 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "מערכת קטנה. מקום לרעיונות שלך."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "התאמת סרגל הכלים של הדפדפן"
+
+msgid "All features"
+msgstr "כל התכונות"
 
 msgid "All images"
 msgstr "כל התמונות"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC ו-APK"
+
 msgid "Another board / I’m not sure"
 msgstr "לוח אחר / אני לא בטוח"
 
-msgid "Appearance"
-msgstr "מראה"
+msgid "Apps and software"
+msgstr "אפליקציות ותוכנות"
+
+msgid "Architecture and boot coverage"
+msgstr "ארכיטקטורה ושליטה בהתחלה"
 
 msgid "Architecture help"
 msgstr "עזרה בארכיטקטורה"
+
+msgid "Arrange and pin apps"
+msgstr "סידור וקיבוע יישומים"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "סידור קיצורי דרך על שולחן העבודה ושורת המשימות שלך"
 
 msgid "Artwork & licenses"
 msgstr "עיצוב גרפי ורישיונות"
@@ -72,19 +82,19 @@ msgstr "עיצוב גרפי ורישיונות"
 msgid "Artwork and licenses"
 msgstr "עיצוב גרפי ורישיונות"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "אחריות על עיצוב הגרפי ורישיונות עבור אתר UFlinux."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "אחריות על עיצוב הגרפי ורישיונות עבור אתר UFLinux."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "חזרה לדף"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
 "images must be decompressed from Zstandard first. Confirm the exact device "
 "and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
-"יצירת גיבוי לכונן היעד. כתיבת תמונה מחליפה את תוכנו. צריך להפשיר תמונות דיסק"
-" באמצעות Zstandard תחילה. אישור את המכשיר המדויק ופעל לפי מדריך השחרור; "
+"יצירת גיבוי לכונן היעד. כתיבת תמונה מחליפה את תוכנו. צריך להפשיר תמונות דיסק "
+"באמצעות Zstandard תחילה. אישור את המכשיר המדויק ופעל לפי מדריך השחרור; "
 "חתימות Secure Boot אינן מסופקות."
 
 msgid ""
@@ -95,392 +105,35 @@ msgstr ""
 "תמונות שבב מכילות קבצי התחלה ספציפיים למכשיר. ISO כלליים דורשים פרמטר עדכני "
 "התואם. בדוק את המסמכי השחרור ובדוק את שומה הסקנץ' לפני השימוש."
 
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"התחלה עם ISO התואם כדי לנסות את הדסקטופ לפני בחירת דיסק. היישום מאפשר להגדיר "
+"את השפה, המקלדת, החשבון וקבוצות התוכנה האופציונליות לפני בדיקת השינויים."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"שתי זרימות ההגדרה משתמשות בשליטי הרשת מהגדרות, כולל Wi-Fi נסתר, כתובות "
+"ידניות ו-WireGuard. התקנות אישיות שומרות על חיבורים שמורים, בעוד שהבעלים "
+"מתאים את הרשת בהפעלה הראשונה לאחר התקנת OEM."
+
 msgid "Browse all images"
 msgstr "סרוק את כל התמונות"
 
+msgid "Browse and find files"
+msgstr "סרוק ומצא קבצים"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "סרוק רשימות מוקלטות כאשר המקור אינו מחובר"
+
 msgid "Browse downloads"
 msgstr "סרוק הורדות"
-
-msgid "Built in the open."
-msgstr "בנוי בחופשיות."
-
-msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
-msgstr ""
-
-msgid "Built on shared work."
-msgstr "בנוי על עבודה משותפת."
-
-msgid "CPU architecture examples"
-msgstr "דוגמאות ארכיטקטורת CPU"
-
-msgid "CREDITS"
-msgstr "CREDITS"
-
-msgid "Check firmware requirements first"
-msgstr "בדוק תחילה דרישות הפירמיום"
-
-msgid "Check the target architecture."
-msgstr "בדוק את הארכיטקטורה היעדית."
-
-msgid ""
-"Choose carefully. Verify your download. Follow the documentation for your "
-"device."
-msgstr "בחר בזהירות. בדוק את ההורדה שלך. פעל לפי המסמכים עבור המכשיר שלך."
-
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "בחר את החומרה שעליה תריץ UFlinux."
-
-msgid "Choose the right image"
-msgstr "בחר את התמונה הנכונה"
-
-msgid "Choose your image"
-msgstr "בחר את התמונה שלך"
-
-msgid "DOWNLOAD UFLINUX"
-msgstr "הורדת UFLINUX"
-
-# Matched against installed GNOME translation catalogs.
-msgid "Dark"
-msgstr "כהה"
-
-msgid "Dark Ivy wallpaper: dark leaves with water droplets"
-msgstr "תמונת רצפה Dark Ivy: עלים כהים עם טיפות מים"
-
-msgid "Different hardware.<br>Same quiet confidence."
-msgstr ""
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
-msgstr ""
-
-msgid "Documentation"
-msgstr "תיעוד"
-
-msgid "Download"
-msgstr "הורדה"
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
-msgstr ""
-
-msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
-"with checksum links and an image selection wizard."
-msgstr ""
-"הורד את UFlinux ISO ותמונות דיסק. בחרו לפי ארכיטקטורה ומכשיר, עם קישורי שומה"
-" ומדריך בחירת תמונה."
-
-msgid "Downloads"
-msgstr "הורדות"
-
-msgid "Everything in its place."
-msgstr ""
-
-msgid "Experimental"
-msgstr "ניסיוני"
-
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "מצאו את התמונה שלי"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "מצאו את התמונה הנכונה, או עברו ישר לרשימת המלאה."
-
-msgid "Find your image"
-msgstr "מצאו את התמונה שלכם"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "התחילו"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "נדרש ISO כללי · פרמטור תואם"
-
-msgid "Get started"
-msgstr "התחילו"
-
-msgid "Getting started"
-msgstr "התחלה"
-
-msgid "Hard drives and SSDs"
-msgstr "כוננים קשיחים ו-SSD"
-
-msgid "How to check your architecture"
-msgstr "איך לבדוק את הארכיטקטורה שלך"
-
-msgid "How would you like to start?"
-msgstr "איך תרצה להתחיל?"
-
-msgid "IMAGE SELECTOR"
-msgstr "מבחר איימג'"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"התקנת ISO וההתחלה הראשונה עם דיסק-איימג' משתמשים בשיטות שונות. קרא את "
-"המסמכים לגבי דרישות פריטציה, פרטי כניסה, הגדרת חשבון ועדכונים."
-
-msgid "Install and make it yours"
-msgstr "התקן והעשה לזה שלך"
-
-msgid "Installed PC, board & VM images"
-msgstr "דיסקים מותקנים, דיסק-איימג'ים של מעבד ו-VM"
-
-msgid "Installed disk · F2FS"
-msgstr "דיסק מותקן · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "דיסק מותקן · XFS"
-
-msgid "Installed virtual disk"
-msgstr "דיסק וירטואלי מותקן"
-
-msgid "I’m not sure"
-msgstr "אני לא בטוח"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr "העלה והגבעול התמזגו לסילואטה וקטורית רציפה אחת; תג עגול מקורי נשמר."
-
-msgid "Less noise.<br>More Linux."
-msgstr "פחות רעש.<br>יותר לינוקס."
-
-msgid "Live / installer ISOs"
-msgstr "ISOים לליד / להתקנה"
-
-msgid "Live desktop / installer"
-msgstr "שולחן עבודה ליד / התקנה"
-
-msgid "Made to feel at home."
-msgstr "עוצבו כך שיהיו כמו בבית."
-
-msgid "Main navigation"
-msgstr "ניווט ראשי"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "התאמת ההגדרה של האורח, לא של הדפדפן"
-
-msgid "Most modern PCs and laptops"
-msgstr "רוב מחשבים ניידים ומחשבים עתירי טכנולוגיה מודרניים"
-
-msgid "Not sure where to start?"
-msgstr "אינך בטוח מאיפה להתחיל?"
-
-msgid "Older releases"
-msgstr "גרסאות ישנות יותר"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"ב-Linux, <code>uname -m</code> מדווח על ארכיטקטורת הליבת המפעילה. עבור לוחות"
-" Arm, בדוק את פרמטרי התחלה ושימוש בתמונה ספציפית ללוח כאשר זמינה."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"ב-Linux, ירוצו uname -m. ב-Windows, פתחו Settings → System → About → סוג "
-"המערכת. ללוחות ARM ו-RISC-V נדרשים תוכנת עדכון התואמת; CPU שתואמת אינה "
-"מספיקה. אם אינכם בטוחים, בדקו את מדריך החומרה של הפרויקט לפני הורדה."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "מקור מקורי"
-
-msgid "Other hardware / I’m not sure"
-msgstr "חומרה אחרת / אני לא בטוח"
-
-msgid "Overview"
-msgstr "סקירה"
-
-msgid "PC or laptop"
-msgstr "PC או לפטופ"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "הכינו את המדיה שלכם"
-
-msgid "Read documentation"
-msgstr "קראו תיעוד"
-
-msgid "Read the setup guide"
-msgstr "קרא את מדריך ההגדרה"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "תמונה מומלצת"
-
-msgid "Release information from GitHub"
-msgstr "מידע על השחרור מגהצ'אן"
-
-msgid "Release notes"
-msgstr "הערות שחרור"
-
-msgid "Report an issue"
-msgstr "דווח על בעיה"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "מידע שחרור שמור"
-
-msgid "Select language"
-msgstr "בחר שפה"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "מחשב לוח בודד"
-
-msgid "Skip to content"
-msgstr "עבור לתוכן"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "מקור וזכאות"
-
-msgid "Start again"
-msgstr "התחיל שוב"
-
-msgid "Store"
-msgstr "חנות"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr "תודה לאנשים שמאחורי הפרויקט ועיצוביו האמנותיים."
-
-msgid "This image matches your selected device and architecture."
-msgstr "התמונה הזו תואמת למכשיר ולארכיטקטורה שבחרת."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux תורמים"
-
-msgid "USB drives and SD cards"
-msgstr "כונני USB וכרטיסי SD"
-
-msgid "Unavailable in this release"
-msgstr "לא זמין בגרסה זו"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"השתמש ב-live ISO עבור מחשב התואם או VM של התקנה. השתמש בתמונה הדיסק המותקן "
-"המיוחדת עבור לוח מופיע או VM UEFI."
-
-msgid "Verification & installation guide"
-msgstr "מדריך אימות והתקנה"
-
-msgid "Verify before writing"
-msgstr "בדוק לפני כתיבה"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"בדוק את הורדתך UFlinux ועקוב אחר ההוראות להתקנה עבור המכשיר והגרסה שלך."
-
-msgid "Virtual machine"
-msgstr "מחשב וירטואלי"
-
-msgid "Where will you run it?"
-msgstr "היכן תפעיל אותו?"
-
-msgid "Which board do you have?"
-msgstr "באיזו ברדק יש לך?"
-
-msgid "Which guest architecture?"
-msgstr "באיזו ארכיטקטורת אורח?"
-
-msgid "Which processor does it use?"
-msgstr "באיזה מעבד הוא משתמש?"
-
-msgid "YOUR MATCH"
-msgstr "המשחק שלך"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "הציוד שלך. ה-Linux שלך."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← חזרה"
-
-msgid "Remote Desktop"
-msgstr "שולחן עבודה מרוחק"
-
-msgid "1 language"
-msgstr "1 שפה"
-
-msgid "Back to the page"
-msgstr "חזרה לדף"
-
-msgid "Current language"
-msgstr "השפה הנוכחית"
-
-msgid "No languages found."
-msgstr "לא נמצאו שפות."
-
-msgid "Search languages"
-msgstr "חיפוש שפות"
-
-msgid "{count} languages"
-msgstr "{count} שפות"
-
-
-msgid "A desktop for everyday work"
-msgstr "שולחן עבודה לעבודה יומיומית"
-
-msgid "All features"
-msgstr "כל התכונות"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC ו-APK"
 
 msgid "Browse published packages"
 msgstr "סרוק חבילות פורסמות"
@@ -501,6 +154,18 @@ msgstr ""
 "סרוק עם תיבות עגולות, חלקים מפוצלים או עמודות Miller. פתח דיסקים מקומיים "
 "והתחבר לשיתוף רשת מתוך Files."
 
+msgid "Built in the open."
+msgstr "בנוי בחופשיות."
+
+msgid "Built on shared work."
+msgstr "בנוי על עבודה משותפת."
+
+msgid "CPU architecture examples"
+msgstr "דוגמאות ארכיטקטורת CPU"
+
+msgid "CREDITS"
+msgstr "קרדיטים"
+
 msgid ""
 "Capture a screen, window, or region from the desktop and record video on "
 "hardware with a supported encoder."
@@ -509,73 +174,188 @@ msgstr "לזהם מסך, חלון או אזור מהדסקטופ ולצלם וי
 msgid "Change settings from the taskbar"
 msgstr "שנה הגדרות מהשולחן העבודה"
 
+msgid "Check firmware requirements first"
+msgstr "בדוק תחילה דרישות הפירמיום"
+
+msgid "Check for updates in the live session"
+msgstr "בדיקת עדכונים במפגש החי"
+
 msgid "Check recording requirements"
 msgstr "בדוק דרישות הקלטה"
 
-msgid "Read the Files guide"
-msgstr "קרא את מדריך הקבצים"
+msgid "Check the target architecture."
+msgstr "בדוק את הארכיטקטורה היעדית."
 
-msgid "Read the Remote Desktop guide"
-msgstr "קרא את מדריך הדסקטופ מרוחק"
-
-msgid "Read the Software centre guide"
-msgstr "קרא את מדריך המרכז התוכנה"
-
-msgid "Read the browser guide"
-msgstr "קרא את מדריך הדפדפן"
-
-msgid "Read the desktop guide"
-msgstr "קרא את מדריך המחשבון"
-
-msgid "Read the installation guide"
-msgstr "קרא את מדריך ההתקנה"
-
-msgid "Read the screen capture guide"
-msgstr "קרא את מדריך ללכוד מסך"
-
-msgid "Ready for browsing and email"
-msgstr "מוכן לגלישה ולשליחת דוא\"ל"
-
-msgid "Record a walkthrough"
-msgstr "הקליט סיור"
+msgid "Check versions and download sizes"
+msgstr "בדוק את הגרסאות וגודלי ההורדה"
 
 msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
-"you choose audio and quality."
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
 msgstr ""
-"הקליט את המסך או אזור נבחר, לאחר מכן השתמש בטיימר של לוח המשימות כדי לעצור "
-"או להשהות. ההגדרות מראות אם בסיס ההקלטה זמין ומאפשרות לבחור אודיו ואיכות."
+"בחר ביישומים בסרגל הצד כדי לעיין ולהפעיל יישומים מותקנים. גרור יישום לשולחן "
+"העבודה או לשורת המשימות כדי לשמור אותו בהישג יד."
 
-msgid "Start menu and pinned apps on the taskbar."
-msgstr "תפריט התחל והאפליקציות המובנות במקום על דשבורד המשימות."
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "בחר ביישומים בסרגל הצד כדי לעיין ביישומים המותקנים."
 
-msgid "Start menu and taskbar"
-msgstr "תפריט התחל ודשבורד המשימות"
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"בחר מסך, חלון או אזור ב-overlay. הקצה עיכוב אם צריך לפתוח תפריט קודם. הכלי "
+"יכול לשמור לתיקייה ולהעתיק את תמונת הסריקה ל-clipboard."
 
-msgid "Start with fewer distractions"
-msgstr "התחיל עם פחות הפרעות"
+msgid "Choose a display language on first boot."
+msgstr "בחירת שפת תצוגה בהפעלה הראשונה."
 
-msgid "System Information guide"
-msgstr "מדריך מידע המערכת"
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"בחר תיבת חיפוש או סמל, הצג או הסתר את הסקירה, ובחר אילו יישומים פעילים "
+"יופיעו בשורת המשימות."
 
-msgid "System Information shows an overview of the current machine."
-msgstr "מידע המערכת מציג סקירה של המחשב הנוכחי."
+msgid "Choose a source on the app page"
+msgstr "בחר מקור בעמוד האפליקציה"
 
-msgid "Take a screenshot without leaving the desktop"
-msgstr "צלם תמונה ממסך ללא יציאה מהדסקטופ"
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr "בחר תמונה עבור PC, מכונת וירטואלית או אחת מהשרטטים המופיעים בסדרה."
 
-msgid "The Connect to Server dialog with address and login fields"
-msgstr "דיאלוג \"התחבר למסוף\" עם שדות כתובת ולאימות"
+msgid ""
+"Choose carefully. Verify your download. Follow the documentation for your "
+"device."
+msgstr "בחר בזהירות. בדוק את ההורדה שלך. פעל לפי המסמכים עבור המכשיר שלך."
 
-msgid "The Files context menu with actions for a selected folder"
-msgstr "תפריט הרקע \"קבצים\" עם פעולות עבור תיקייה נבחרה"
+msgid "Choose screenshot options"
+msgstr "בחר אפשרויות תמונת סריקה"
 
-msgid "The Network menu shows connection controls and a shortcut to Settings."
-msgstr "תפריט הרשת מציג בקרות חיבור וקיצור ל\"הגדרות\"."
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "בחר את החומרה שעליה תריץ UFLinux."
 
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "מבחר טילינג Pila עם מיקום חלון מודגש"
+msgid "Choose the right image"
+msgstr "בחר את התמונה הנכונה"
+
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"בחירת אילו בקרות שורת המשימות להציג וכיצד ניהול שולחנות עבודה וירטואליים "
+"מתבצע."
+
+msgid "Choose who can connect"
+msgstr "בחר מי יכול לחבר"
+
+msgid "Choose your desktop controls"
+msgstr "בחר את בקרות שולחן העבודה שלך"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"בחר את שפת התצוגה, פורמטים אזוריים ופריסת המקלדת בהגדרות. התחלה מציגה את "
+"השמות והתיאורים המתורגמים של יישומים מצורפים כשהם זמינים."
+
+msgid "Choose your hardware to see available images."
+msgstr "בחר את החומרה שלך כדי לראות את התמונות הזמינות."
+
+msgid "Choose your image"
+msgstr "בחר את התמונה שלך"
+
+msgid "Compare device images"
+msgstr "השוו תמונות מכשירים"
+
+msgid "Configure the desktop"
+msgstr "הגדרת שולחן העבודה"
+
+msgid "Connect drives and shares"
+msgstr "חבר כוננים וחלקאות"
+
+msgid "Connect during installation or first boot"
+msgstr "התחבר במהלך ההתקנה או בהפעלה הראשונה"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"חבר לחלקאות SMB, NFS, SFTP, WebDAV או FTP וחבר מחדש מהתצוגה של רשת. כונני "
+"USB מופיעים בצד שמאל עם שלטי פתיחה והוצאה."
+
+msgid "Connect to a session"
+msgstr "חבר לסשן"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"חבר למכשיר שלך UFLinux ממשתמש RDP או דפדפן. כל משתמש המזדגג מקבל סשן שולחן "
+"עבודה פרטי."
+
+msgid "Current language"
+msgstr "השפה הנוכחית"
+
+msgid "DOWNLOAD UFLINUX"
+msgstr "הורדת UFLINUX"
+
+msgid "Dark Ivy wallpaper: dark leaves with water droplets"
+msgstr "תמונת רצפה Dark Ivy: עלים כהים עם טיפות מים"
+
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
+msgstr ""
+"הגדרות שולחן עבודה עם שורת משימות, חיפוש קבצים ובקרות שולחן עבודה וירטואלי"
+
+msgid ""
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
+msgstr ""
+"גלה UFLinux, שולחן עבודה אלפאיני לינוקס מינימליסטי. הורד תמונות למחשבים "
+"ניידים, מכונות וירטואליות ושרטוטים נבחרים."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr "גלה ב-UFLinux Software. זמינות הקטלוג תלויה במקורות ובארכיטקטורה שלך."
+
+msgid "Documentation"
+msgstr "תיעוד"
+
+msgid "Download"
+msgstr "הורדה"
+
+msgid ""
+"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
+msgstr ""
+"הורד SHA256SUMS עבור ISOs, או .sha256 sidecar עבור תמונות דיסק, מהשחרור "
+"אותו. בדוק את הפריט להורדה שלך ובדוק את אישור ה-GitHub שלו."
+
+msgid ""
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
+"with checksum links and an image selection wizard."
+msgstr ""
+"הורד את UFLinux ISO ותמונות דיסק. בחרו לפי ארכיטקטורה ומכשיר, עם קישורי שומה "
+"ומדריך בחירת תמונה."
+
+msgid "Downloads"
+msgstr "הורדות"
+
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
+msgstr ""
+"גרור יישום מהתחלה או מקבצים כדי ליצור קיצור דרך לשולחן העבודה, או שחרר אותו "
+"בין מפעילי שורת המשימות כדי לקבוע אותו. בחר מספר סמלים על שולחן העבודה כדי "
+"להזיז אותם יחד."
+
+msgid "Experimental"
+msgstr "ניסיוני"
 
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr "תמונה ניסיונית. תכננו להשתמש בקונסולה סדרתית ב-SpacemiT K1."
@@ -610,102 +390,109 @@ msgstr "קבצים מציג פנקסים, כוננים ומאפשר חיפוש �
 msgid "Find and install an app"
 msgstr "מצאו והתקינו אפליקציה"
 
-msgid "Release downloads"
-msgstr "הורדות של שחרור"
+msgid "Find and preview open apps"
+msgstr "מצאו וצפו בפעילויות פתוחות"
 
 msgid ""
-"Remote Desktop is off on a fresh install and can be enabled in Settings."
-msgstr "רמדו דסקטופ כבוי במדורף התקנה חדש וניתן להפעיל אותו בהגדרות."
-
-msgid "Review the configuration"
-msgstr "בחן את ההגדרות"
-
-msgid "Screenshots and screen recording"
-msgstr "צילומי מסך ותיעוד מסך"
-
-msgid ""
-"Search from Start, pin the apps you use most, and hover over a taskbar "
-"button to preview its windows. The clock opens a calendar and notification "
-"centre."
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
 msgstr ""
-"חיפוש מתחיל, הקפד על האפליקציות שבהן אתה משתמש הכי הרבה, והעביר את העכבר מעל"
-" כפתור בדשבורד לקבלת תצוגה מוקדמת של חלונותיו. השעון פותח לוח שנה ומרכז "
-"התראות."
+"מצא אפליקציות וקבצים משורת המשימות, סדר חלונות זה לצד זה, וגש ל-Wi-Fi או "
+"לסאונד בלי לעזוב את העבודה שלך."
 
 msgid ""
-"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
-"and power settings to your machine."
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
 msgstr ""
-"ראה כיצד UFLinux מבוסס על אלפיני לינוקס, מנהל תוכנות, ומתאים את הגדרות "
-"זיכרון ואנרגיה למחשב שלך."
-
-msgid "See supported devices"
-msgstr "ראה מכשירים תומכים"
-
-msgid "Check versions and download sizes"
-msgstr "בדוק את הגרסאות וגודלי ההורדה"
+"מצאו אפליקציות, ניהלו חלונות ושנו הגדרות יומיומיות משורת משימות מוכרת על "
+"שולחן העבודה Pila Wayland."
 
 msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
 msgstr ""
-"בחר מסך, חלון או אזור ב-overlay. הקצה עיכוב אם צריך לפתוח תפריט קודם. הכלי "
-"יכול לשמור לתיקייה ולהעתיק את תמונת הסריקה ל-clipboard."
+"מצאו אפליקציות, בחרו APK או מקור Flatpak כשזמין, וראו מה ישתנה לפני עדכון."
 
-msgid "Choose a source on the app page"
-msgstr "בחר מקור בעמוד האפליקציה"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr "בחר תמונה עבור PC, מכונת וירטואלית או אחת מהשרטטים המופיעים בסדרה."
-
-msgid "Choose screenshot options"
-msgstr "בחר אפשרויות תמונת סריקה"
-
-msgid "Choose who can connect"
-msgstr "בחר מי יכול לחבר"
-
-msgid "Choose your hardware to see available images."
-msgstr "בחר את החומרה שלך כדי לראות את התמונות הזמינות."
+msgid "Find my image"
+msgstr "מצאו את התמונה שלי"
 
 msgid ""
-"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
-"options, and Alpine Linux foundation."
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
 msgstr ""
-"ראה את הדסקטופ UFLinux, האפליקציות, לכידת מסך, Remote Desktop, אפשרויות "
-"חומרה ומיזם Alpine Linux."
+"מצאו פרטים על מעבד, גרפיקה ואחסון ב-מערכת המידע. השתמשו במרכז משימות כדי "
+"לראות אילו אפליקציות משתמשות במעבד או בזיכרון בזמן אמת."
 
-msgid "See the desktop"
-msgstr "ראה את הדסקטופ"
+msgid "Find the right image, or go straight to the complete list."
+msgstr "מצאו את התמונה הנכונה, או עברו ישר לרשימת המלאה."
 
-msgid "See what the machine is doing"
-msgstr "ראה מה המחשב עושה"
+msgid "Find your image"
+msgstr "מצאו את התמונה שלכם"
 
-msgid "See where an app comes from"
-msgstr "ראה מאין מגיעה אפליקציה"
+msgid "GET STARTED"
+msgstr "התחילו"
 
-msgid "Select the server type before entering the address."
-msgstr "בחר את סוג השרת לפני הזנת הכתובת."
+msgid "Generic ISO · compatible firmware required"
+msgstr "נדרש ISO כללי · פרמטור תואם"
+
+msgid "Get started"
+msgstr "התחילו"
+
+msgid "Get system packages and apps from one repository"
+msgstr "קבלת חבילות מערכת ויישומים ממאגר אחד"
+
+msgid "Get to know your computer"
+msgstr "הכירו את המחשב שלכם"
+
+msgid "Getting started"
+msgstr "התחלה"
+
+msgid "How to check your architecture"
+msgstr "איך לבדוק את הארכיטקטורה שלך"
+
+msgid "How would you like to start?"
+msgstr "איך תרצה להתחיל?"
+
+msgid "IMAGE SELECTOR"
+msgstr "מבחר איימג'"
 
 msgid ""
-"Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
 msgstr ""
-"הצמד את חלון לתצורה על ידי גרירתו לראש המסך או לחיצה על Super+Z. בחר תצורה "
-"מראש או עצב את התצורה שלך בעצמך, לאחר מכן התאם את הפערים בין החלונות."
+"התקנת ISO וההתחלה הראשונה עם דיסק-איימג' משתמשים בשיטות שונות. קרא את "
+"המסמכים לגבי דרישות פריטציה, פרטי כניסה, הגדרת חשבון ועדכונים."
 
 msgid ""
-"Software keeps the last catalog it downloaded from each source. If a "
-"repository cannot refresh, you can still browse its cached listings and see "
-"the refresh status."
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
 msgstr ""
-"התוכנה שומרת את הקטלוג האחרון שהורידה מכל מקור. אם רפרקס לא יכול להחייאה, "
-"עדיין ניתן לצפות ברשימות המוקלדות שלו ולראות את מצב ההחייאה."
+"בהגדרות, בחר אילו משתמשים או קבוצות יכולים להתחבר. קבע מגבלות סשן, הדליק או "
+"כיבה את לקוח הדפדפן, ובחר קודקסים עבור ההגדרה שלך."
 
-msgid "Start a private session"
-msgstr "התחיל סשן פרטי"
+msgid "Install and make it yours"
+msgstr "התקן והעשה לזה שלך"
+
+msgid "Installed PC, board & VM images"
+msgstr "דיסקים מותקנים, דיסק-איימג'ים של מעבד ו-VM"
+
+msgid "Installed disk · XFS"
+msgstr "דיסק מותקן · XFS"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"מערכות מותקנות משתמשות ב-swap מקובע על בסיס RAM הזמינה. מכונות תומכות מציעות "
+"פרופילי כוח לתפעול שקט יותר, שימוש מאוזן או ביצועים."
+
+msgid "Installed virtual disk"
+msgstr "דיסק וירטואלי מותקן"
+
+msgid "I’m not sure"
+msgstr "אני לא בטוח"
 
 msgid "Keep source and destination side by side"
 msgstr "שמרו את הצד המקורי ואת הצד היעד זה לצד זה"
@@ -713,16 +500,183 @@ msgstr "שמרו את הצד המקורי ואת הצד היעד זה לצד ז�
 msgid "Keep two windows in view"
 msgstr "שמרו שתי חלונות בתצוגה"
 
+msgid ""
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
+msgstr "העלה והגבעול התמזגו לסילואטה וקטורית רציפה אחת; תג עגול מקורי נשמר."
+
 msgid "Learn about browser extensions"
 msgstr "למדו על תוספי דפדפן"
+
+msgid "Less noise.<br>More Linux."
+msgstr "פחות רעש.<br>יותר לינוקס."
+
+msgid "Live / installer ISOs"
+msgstr "ISOים לליד / להתקנה"
+
+msgid "Live desktop / installer"
+msgstr "שולחן עבודה ליד / התקנה"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"חפש תמונות מוכנות מראש עבור מחשבים, UEFI מכונות וירטואליות, ו-Raspberry Pi 3–"
+"5 בהורדות הגרסה. תמונות המערכת של Dragon Q6A-class ו-SpacemiT K1 הן "
+"ניסיוניות. בדוק את מדריך המכשיר ואת הנכסים הזמינים עבור הגרסה שלך."
+
+msgid "Made to feel at home."
+msgstr "עוצבו כך שיהיו כמו בבית."
+
+msgid "Main navigation"
+msgstr "ניווט ראשי"
+
+msgid "Manage memory and power"
+msgstr "ניהול זיכרון וחשמל"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr "ניהול גרסאות עכשוויות וזמינות יחד עם גודלי הורדה."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"ניהול תוכנת מותקנת ועדכונים זמינים. בדיקת גרסאות וגודלים, עדכון באופן בודד "
+"או משולב, ועקיבה אחר התקדמות במשימות."
+
+msgid "Manage updates"
+msgstr "ניהול עדכונים"
+
+msgid "Match the guest configuration, not the browser"
+msgstr "התאמת ההגדרה של האורח, לא של הדפדפן"
+
+msgid "Match video formats to your hardware"
+msgstr "התאמת פורמטי וידאו לציוד שלך"
+
+msgid "Most modern PCs and laptops"
+msgstr "רוב מחשבים ניידים ומחשבים עתירי טכנולוגיה מודרניים"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
+msgstr ""
+"ניווט בין תיקיות מקומיות, כוננים USB ושיתופי רשת במנהל קבצים עם צפיות "
+"מפוצלות, הצגות מבטיחות וכלי ארכיון."
+
+msgid "No languages found."
+msgstr "לא נמצאו שפות."
+
+msgid "Not sure where to start?"
+msgstr "אינך בטוח מאיפה להתחיל?"
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"הצעות עבור אותה אפליקציה יכולות להופיע יחד בעמוד אחד. עיין ברפוזיטורי או "
+"ב-Flatpak remote, בחר את ההצעה שאתה רוצה, ושמור מקור מועדף עבור אותה "
+"אפליקציה."
+
+msgid "Older releases"
+msgstr "גרסאות ישנות יותר"
+
+msgid ""
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
+msgstr ""
+"ב-Linux, <code>uname -m</code> מדווח על ארכיטקטורת הליבת המפעילה. עבור לוחות "
+"Arm, בדוק את פרמטרי התחלה ושימוש בתמונה ספציפית ללוח כאשר זמינה."
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"ב-Linux, ירוצו uname -m. ב-Windows, פתחו Settings → System → About → סוג "
+"המערכת. ללוחות ARM ו-RISC-V נדרשים תוכנת עדכון התואמת; CPU שתואמת אינה "
+"מספיקה. אם אינכם בטוחים, בדקו את מדריך החומרה של הפרויקט לפני הורדה."
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"פתחו Network, Bluetooth, Sound או Power מהלוח. סדרו את המסכים ותאימו את "
+"המידות שלהם ב-Settings. עיצוב משפיע על סגנונות החשיכה והאור ומאפשר לבחור רקע."
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"פתח תוכנה ובחר רענון כדי לבדוק את המקורות ידנית בזמן שאתה מנסה את UFLinux. "
+"בדיקות אוטומטיות יחודשו במערכת מותקנת כשהן מופעלות בהעדפות."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"פתחו System Information כדי לבדוק את המעבד, הגרפיקה, אחסון ואת מערכת ההפעלה. "
+"Mission Center מציג שימוש בכוחות במצב חי ותהליכים פועלים."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr "פתחו תיקייה באפטא אחר, בפאן אחר או בטרמינל מהתפריט ההקשר שלה."
+
+msgid "Open a shared folder from Files"
+msgstr "פתחו תיקייה משותפת מ-Files"
+
+msgid "Open installed apps from Files"
+msgstr "פתיחת יישומים מותקנים מקבצים"
+
+msgid "Organize files in one window"
+msgstr "ארגנו קבצים בחלון אחד"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"ארגנו קבצים, התקינו ועדכנו תוכנה, והתחקו אחר האפליקציות של UFLinux על שולחן "
+"העבודה."
+
+msgid "Original source"
+msgstr "מקור מקורי"
+
+msgid "Other hardware / I’m not sure"
+msgstr "חומרה אחרת / אני לא בטוח"
+
+msgid "Overview"
+msgstr "סקירה"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"הסקירה מציגה את הקבצים וההגדרות בשולחן עבודה אחד ושולחן עבודה ריק לצידו"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"הסקירה מציגה חלונות פתוחים ותמונות ממוזערות של שולחנות עבודה. גרור חלון "
+"לתמונה ממוזערת כדי להעביר אותו."
+
+msgid "PC or laptop"
+msgstr "PC או לפטופ"
 
 msgid "PCs, virtual machines, and boards"
 msgstr "מחשבים, מכונות וירטואליות ושרתים"
 
 msgid ""
 "Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
 msgstr ""
 "שילבו שתי תיבות באמצעות F3 כדי לסדר תמונות, להזיז הורדות או להעתיק קבצים "
 "למדיה באחת וערה. השתמשו בגליונות מילר כדי לעקוב אחר היררכיית תיקיות מבלי "
@@ -733,6 +687,18 @@ msgstr "בחרו תמונה מוכנה מראש"
 
 msgid "Pila previews the window position before you drop it."
 msgstr "Pila מציגה את מיקום החלון לפני שתשים אותו."
+
+msgid "Prepare your media"
+msgstr "הכינו את המדיה שלכם"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"לחץ Super+S או לחץ על חיפוש כדי למצוא יישומים וקבצים באותו אינדקס המשמש על "
+"ידי קבצים. סינון תוצאות ליישומים או קבצים, והשתמש במקשי החצים כדי לראות "
+"פרטים לפני פתיחת תוצאה."
 
 msgid ""
 "Preview a selected file with Space, bookmark folders you visit often, and "
@@ -755,172 +721,297 @@ msgstr "Print Screen פותח את סוגרת הקלטה."
 msgid "Read about memory compression"
 msgstr "קראו על קיצור זיכרון"
 
+msgid "Read about software updates"
+msgstr "קריאה על עדכוני תוכנה"
+
 msgid "Read about updates and packages"
 msgstr "קראו על עדכונים וחבילות"
 
+msgid "Read documentation"
+msgstr "קראו תיעוד"
+
+msgid "Read the Files guide"
+msgstr "קרא את מדריך הקבצים"
+
+msgid "Read the Remote Desktop guide"
+msgstr "קרא את מדריך הדסקטופ מרוחק"
+
+msgid "Read the Software centre guide"
+msgstr "קרא את מדריך המרכז התוכנה"
+
+msgid "Read the browser guide"
+msgstr "קרא את מדריך הדפדפן"
+
+msgid "Read the desktop guide"
+msgstr "קרא את מדריך המחשבון"
+
+msgid "Read the first-boot guide"
+msgstr "קריאת מדריך ההפעלה הראשונה"
+
+msgid "Read the installation guide"
+msgstr "קרא את מדריך ההתקנה"
+
+msgid "Read the screen capture guide"
+msgstr "קרא את מדריך ללכוד מסך"
+
+msgid "Read the setup guide"
+msgstr "קרא את מדריך ההגדרה"
+
+msgid "Read the upgrade guide"
+msgstr "קריאת מדריך השדרוג"
+
+msgid "Ready for browsing and email"
+msgstr "מוכן לגלישה ולשליחת דוא\"ל"
+
+msgid "Recommended image"
+msgstr "תמונה מומלצת"
+
+msgid "Record a walkthrough"
+msgstr "הקליט סיור"
+
 msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
 msgstr ""
-"בהגדרות, בחר אילו משתמשים או קבוצות יכולים להתחבר. קבע מגבלות סשן, הדליק או "
-"כיבה את לקוח הדפדפן, ובחר קודקסים עבור ההגדרה שלך."
+"הקליט את המסך או אזור נבחר, לאחר מכן השתמש בטיימר של לוח המשימות כדי לעצור "
+"או להשהות. ההגדרות מראות אם בסיס ההקלטה זמין ומאפשרות לבחור אודיו ואיכות."
+
+msgid "Release downloads"
+msgstr "הורדות של שחרור"
+
+msgid "Release information from GitHub"
+msgstr "מידע על השחרור מגהצ'אן"
+
+msgid "Release notes"
+msgstr "הערות שחרור"
+
+msgid "Remote Desktop"
+msgstr "שולחן עבודה מרוחק"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "תצורת Remote Desktop ב-UFLinux Settings"
 
 msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr "רמדו דסקטופ כבוי במדורף התקנה חדש וניתן להפעיל אותו בהגדרות."
+
+msgid "Report an issue"
+msgstr "דווח על בעיה"
+
+msgid "Review the configuration"
+msgstr "בחן את ההגדרות"
+
+msgid "Saved release information"
+msgstr "מידע שחרור שמור"
+
+msgid "Screenshots and screen recording"
+msgstr "צילומי מסך ותיעוד מסך"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
 msgstr ""
-"מערכות מותקנות משתמשות ב-swap מקובע על בסיס RAM הזמינה. מכונות תומכות מציעות"
-" פרופילי כוח לתפעול שקט יותר, שימוש מאוזן או ביצועים."
+"חיפוש מתחיל, הקפד על האפליקציות שבהן אתה משתמש הכי הרבה, והעביר את העכבר מעל "
+"כפתור בדשבורד לקבלת תצוגה מוקדמת של חלונותיו. השעון פותח לוח שנה ומרכז "
+"התראות."
 
-msgid "Find and preview open apps"
-msgstr "מצאו וצפו בפעילויות פתוחות"
+msgid "Search from the taskbar"
+msgstr "חיפוש משורת המשימות"
+
+msgid "Search languages"
+msgstr "חיפוש שפות"
 
 msgid ""
-"Find apps, manage windows, and change everyday settings from a familiar "
-"taskbar on the Pila Wayland desktop."
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr "החיפוש מציג יישומים תואמים מעל קבצים ומציג פעולות עבור התוצאה הנבחרת."
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
 msgstr ""
-"מצאו אפליקציות, ניהלו חלונות ושנו הגדרות יומיומיות משורת משימות מוכרת על "
-"שולחן העבודה Pila Wayland."
+"ראה כיצד UFLinux מבוסס על אלפיני לינוקס, מנהל תוכנות, ומתאים את הגדרות "
+"זיכרון ואנרגיה למחשב שלך."
+
+msgid "See more in the file list"
+msgstr "ראו עוד ברשימת הקבצים"
+
+msgid "See supported devices"
+msgstr "ראה מכשירים תומכים"
 
 msgid ""
-"Find apps, pick an APK or Flatpak source where available, and see what will "
-"change before you update."
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
 msgstr ""
-"מצאו אפליקציות, בחרו APK או מקור Flatpak כשזמין, וראו מה ישתנה לפני עדכון."
+"ראה את הדסקטופ UFLinux, האפליקציות, לכידת מסך, Remote Desktop, אפשרויות "
+"חומרה ומיזם Alpine Linux."
+
+msgid "See the desktop"
+msgstr "ראה את הדסקטופ"
+
+msgid "See what the machine is doing"
+msgstr "ראה מה המחשב עושה"
+
+msgid "See where an app comes from"
+msgstr "ראה מאין מגיעה אפליקציה"
+
+msgid "Select a file and press Space to open the preview."
+msgstr "בחר קובץ ולחץ רווח כדי לפתוח תצוגה מקדימה."
+
+msgid "Select language"
+msgstr "בחר שפה"
+
+msgid "Select several desktop icons to move them together."
+msgstr "בחר מספר אייקוני שולחן עבודה כדי להזיז אותם יחד."
+
+msgid "Select the server type before entering the address."
+msgstr "בחר את סוג השרת לפני הזנת הכתובת."
+
+msgid "Set up a preinstalled computer"
+msgstr "הגדרת מחשב מותקן מראש"
+
+msgid "Set your language and region"
+msgstr "הגדרת השפה והאזור שלך"
+
+msgid "Single-board computer"
+msgstr "מחשב לוח בודד"
+
+msgid "Skip to content"
+msgstr "עבור לתוכן"
 
 msgid ""
-"Find processor, graphics, and storage details in System Information. Use "
-"Mission Center to see which apps are using CPU or memory in real time."
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
-"מצאו פרטים על מעבד, גרפיקה ואחסון ב-מערכת המידע. השתמשו במרכז משימות כדי "
-"לראות אילו אפליקציות משתמשות במעבד או בזיכרון בזמן אמת."
-
-msgid "Get to know your computer"
-msgstr "הכירו את המחשב שלכם"
-
-msgid "Compare device images"
-msgstr "השוו תמונות מכשירים"
-
-msgid "Connect drives and shares"
-msgstr "חבר כוננים וחלקאות"
+"הצמד את חלון לתצורה על ידי גרירתו לראש המסך או לחיצה על Super+Z. בחר תצורה "
+"מראש או עצב את התצורה שלך בעצמך, לאחר מכן התאם את הפערים בין החלונות."
 
 msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
 msgstr ""
-"חבר לחלקאות SMB, NFS, SFTP, WebDAV או FTP וחבר מחדש מהתצוגה של רשת. כונני "
-"USB מופיעים בצד שמאל עם שלטי פתיחה והוצאה."
+"התוכנה שומרת את הקטלוג האחרון שהורידה מכל מקור. אם רפרקס לא יכול להחייאה, "
+"עדיין ניתן לצפות ברשימות המוקלדות שלו ולראות את מצב ההחייאה."
 
-msgid "Connect to a session"
-msgstr "חבר לסשן"
+msgid "Source and attribution"
+msgstr "מקור וזכאות"
+
+msgid "Start a private session"
+msgstr "התחיל סשן פרטי"
+
+msgid "Start again"
+msgstr "התחיל שוב"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "תפריט התחל והאפליקציות המובנות במקום על דשבורד המשימות."
+
+msgid "Start menu and taskbar"
+msgstr "תפריט התחל ודשבורד המשימות"
+
+msgid "Start with fewer distractions"
+msgstr "התחיל עם פחות הפרעות"
+
+msgid "Store"
+msgstr "חנות"
 
 msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
 msgstr ""
-"חבר למכשיר שלך UFLinux ממשתמש RDP או דפדפן. כל משתמש המזדגג מקבל סשן שולחן "
-"עבודה פרטי."
+"החלף משולחן עבודה יחיד לשולחנות עבודה דינמיים בהגדרות → שולחן עבודה. פתח "
+"סקירה עם Super+Tab וגרור חלונות בין שולחנות עבודה. Pila שומר שולחן עבודה ריק "
+"אחד מוכן במצב דינמי."
+
+msgid "System Information guide"
+msgstr "מדריך מידע המערכת"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "מידע המערכת מציג סקירה של המחשב הנוכחי."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "צלם תמונה ממסך ללא יציאה מהדסקטופ"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "חיפוש בשורת המשימות המציג יישומים תואמי וקובץ"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr "תודה לאנשים שמאחורי הפרויקט ועיצוביו האמנותיים."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "דף היישומים בקבצי UFLinux המציג יישומים מותקנים"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "דיאלוג \"התחבר למסוף\" עם שדות כתובת ולאימות"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "תפריט הרקע \"קבצים\" עם פעולות עבור תיקייה נבחרה"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr "תפריט הרשת מציג בקרות חיבור וקיצור ל\"הגדרות\"."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "מבחר טילינג Pila עם מיקום חלון מודגש"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
+"device."
 msgstr ""
-"גלה UFlinux, שולחן עבודה אלפאיני לינוקס מינימליסטי. הורד תמונות למחשבים "
-"ניידים, מכונות וירטואליות ושרטוטים נבחרים."
+"שירות Remote Desktop מפעיל סשן Pila נפרד לכל משתמש. השתמש בקונסולת RDP "
+"מובנית או בקונסולת הדפדפן האופציונלית כדי לפתוח אותו ממכשיר אחר."
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "תפריט ההתחלה ודשבור של המחשבון UFLinux"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "מסך הבית של הגדרות UFLinux עם בורר שפת התצוגה"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "דפדפן UFLinux ברקע בצבע כהה הרגיל שלו"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr "דפדפן UFLinux משתמש בדשבורת תפריטים קומפקטית ובתיבות אופקיות."
+
+msgid "The UFLinux desktop"
+msgstr "המחשבון UFLinux"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "מסך ברכה של התוכנית ההתקנה הגרפית של UFLinux"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "דשבור של המחשבון UFLinux עם תפריט הרשת פתוח"
 
 msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
-"הורד SHA256SUMS עבור ISOs, או .sha256 sidecar עבור תמונות דיסק, מהשחרור "
-"אותו. בדוק את הפריט להורדה שלך ובדוק את אישור ה-GitHub שלו."
+"מנגנון הסינון codec מגביל את פורמטי הווידאו המוצגים באתרים בהתבסס על קידוד "
+"חומרה זמין. אתרים תומכים יכולים לבחור פורמט שמכונה יכולה לקודד בו בחומרה."
 
 msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
 msgstr ""
-"פתחו Network, Bluetooth, Sound או Power מהלוח. סדרו את המסכים ותאימו את "
-"המידות שלהם ב-Settings. עיצוב משפיע על סגנונות החשיכה והאור ומאפשר לבחור "
-"רקע."
+"מטריצת הבילד הנוכחית בודקת ISOs של x86_64 ב-BIOS וב-UEFI ומשתמשת במבחני "
+"אתחול והתקנה ספציפיים לארכיטקטורה עבור שאר ה-ISOs. לתמונות המכשיר יש כיסוי "
+"אימות נפרד."
 
 msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
 msgstr ""
-"פתחו System Information כדי לבדוק את המעבד, הגרפיקה, אחסון ואת מערכת ההפעלה."
-" Mission Center מציג שימוש בכוחות במצב חי ותהליכים פועלים."
+"הפריסה האופקית ברירת המחדל שומרת על כפתור סרגל הצד מוסתר. אפשר אותו "
+"מ-about:config עם העדפת browser.uflinux.showSidebarButton."
 
-msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
-msgstr "פתחו תיקייה באפטא אחר, בפאן אחר או בטרמינל מהתפריט ההקשר שלה."
-
-msgid "Open a shared folder from Files"
-msgstr "פתחו תיקייה משותפת מ-Files"
-
-msgid "Organize files in one window"
-msgstr "ארגנו קבצים בחלון אחד"
-
-msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
-msgstr ""
-"ארגנו קבצים, התקינו ועדכנו תוכנה, והתחקו אחר האפליקציות של UFLinux על שולחן "
-"העבודה."
-
-msgid "Apps and software"
-msgstr "אפליקציות ותוכנות"
-
-msgid "Architecture and boot coverage"
-msgstr "ארכיטקטורה ושליטה בהתחלה"
-
-msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
-msgstr ""
-"התחלה עם ISO התואם כדי לנסות את הדסקטופ לפני בחירת דיסק. היישום מאפשר להגדיר"
-" את השפה, המקלדת, החשבון וקבוצות התוכנה האופציונליות לפני בדיקת השינויים."
-
-msgid "Browse and find files"
-msgstr "סרוק ומצא קבצים"
-
-msgid "Browse cached listings when a source is offline"
-msgstr "סרוק רשימות מוקלטות כאשר המקור אינו מחובר"
-
-msgid "Manage memory and power"
-msgstr "ניהול זיכרון וחשמל"
-
-msgid "Manage shows current and available versions alongside download sizes."
-msgstr "ניהול גרסאות עכשוויות וזמינות יחד עם גודלי הורדה."
-
-msgid ""
-"Manage shows installed software and available updates. Review versions and "
-"sizes, update individually or together, and follow progress in Tasks."
-msgstr ""
-"ניהול תוכנת מותקנת ועדכונים זמינים. בדיקת גרסאות וגודלים, עדכון באופן בודד "
-"או משולב, ועקיבה אחר התקדמות במשימות."
-
-msgid "Manage updates"
-msgstr "ניהול עדכונים"
-
-msgid "Match video formats to your hardware"
-msgstr "התאמת פורמטי וידאו לציוד שלך"
-
-msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
-msgstr ""
-"ניווט בין תיקיות מקומיות, כוננים USB ושיתופי רשת במנהל קבצים עם צפיות "
-"מפוצלות, הצגות מבטיחות וכלי ארכיון."
-
-msgid "Window tiling and displays"
-msgstr "סידור ומראות חלונות"
+msgid "The graphical installer guides you through setup from the live session."
+msgstr "התוכנית ההתקנה הגרפית מובילה אותך דרך ההגדרה מהסשן החי."
 
 msgid "The system underneath"
 msgstr "המערכת שמתחת"
@@ -932,8 +1023,14 @@ msgstr ""
 "הדף תמונה מופיע גם בסריקות מסך של הדסקטופ UFLinux. גרסאות דף התמונה שומרות "
 "על אותה רישיון."
 
+msgid "This image matches your selected device and architecture."
+msgstr "התמונה הזו תואמת למכשיר ולארכיטקטורה שבחרת."
+
 msgid "This release has no image for your selection."
 msgstr "לשחרור זה אין תמונה לבחירה שלך."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "שלושה סמלים נבחרים על שולחן העבודה של UFLinux"
 
 msgid "Try UFLinux"
 msgstr "נסה UFLinux"
@@ -951,6 +1048,9 @@ msgstr "נסה את הדסקטופ החי במחשב"
 msgid "UFLinux Files"
 msgstr "UFLinux קבצים"
 
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr "קבצי UFLinux מציגים תמונה בחלונית התצוגה המקדימה ליד התיקייה שלה"
+
 msgid "UFLinux Files with the Home folder, sidebar, and view controls"
 msgstr "UFLinux קבצים עם תיקייה Home, צד שמאל ובקרי הצגה"
 
@@ -961,9 +1061,9 @@ msgid "UFLinux Software"
 msgstr "UFLinux תוכנה"
 
 msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
 msgstr ""
 "UFLinux תוכנה מקשרת את רשתות APK המאורגנות ואת Flatpak רמקולים לקטלוג אחד. "
 "בחר מקור זמין בעמוד אפליקציה ובדוק עדכונים תחת ניהול."
@@ -990,202 +1090,36 @@ msgstr ""
 "PDFs ותמונות."
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux משתמשת ב-Alpine Linux, שירותי OpenRC ו-APK כמערכת הבסיסית. הפרויקט "
 "מפרסם חבילות מערכת ואפליקציות חתומות, עם עדכונים גרפיים זמינים דרך UFLinux "
 "תוכנה."
 
-msgid "Use quick settings"
-msgstr "השתמש בהגדרות מהירות"
-
 msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
-"device."
-msgstr ""
-"שירות Remote Desktop מפעיל סשן Pila נפרד לכל משתמש. השתמש בקונסולת RDP "
-"מובנית או בקונסולת הדפדפן האופציונלית כדי לפתוח אותו ממכשיר אחר."
-
-msgid "The Start menu and taskbar on the UFLinux desktop"
-msgstr "תפריט ההתחלה ודשבור של המחשבון UFLinux"
-
-msgid "The UFLinux Web Browser in its default dark appearance"
-msgstr "דפדפן UFLinux ברקע בצבע כהה הרגיל שלו"
-
-msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
-msgstr "דפדפן UFLinux משתמש בדשבורת תפריטים קומפקטית ובתיבות אופקיות."
-
-msgid "The UFLinux desktop"
-msgstr "המחשבון UFLinux"
-
-msgid "The UFLinux graphical installer welcome screen"
-msgstr "מסך ברכה של התוכנית ההתקנה הגרפית של UFLinux"
-
-msgid "The UFLinux taskbar with the Network menu open"
-msgstr "דשבור של המחשבון UFLinux עם תפריט הרשת פתוח"
-
-msgid ""
-"The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
-msgstr ""
-"מנגנון הסינון codec מגביל את פורמטי הווידאו המוצגים באתרים בהתבסס על קידוד "
-"חומרה זמין. אתרים תומכים יכולים לבחור פורמט שמכונה יכולה לקודד בו בחומרה."
-
-msgid ""
-"The graphical installer guides you through setup from the live session."
-msgstr "התוכנית ההתקנה הגרפית מובילה אותך דרך ההגדרה מהסשן החי."
-
-
-msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
-msgstr ""
-"uBlock Origin כלול. מצב HTTPS-Only מנסה תחילה חיבור מאובטח ומבקש את אישורך "
-"לפני פתיחת אתר שתומך רק ב-HTTP."
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"חפש תמונות מוכנות מראש עבור מחשבים, UEFI מכונות וירטואליות, ו-Raspberry Pi "
-"3–5 בהורדות הגרסה. תמונות המערכת של Dragon Q6A-class ו-SpacemiT K1 הן "
-"ניסיוניות. בדוק את מדריך המכשיר ואת הנכסים הזמינים עבור הגרסה שלך."
-
-
-msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
-msgstr "גלה ב-UFLinux Software. זמינות הקטלוג תלויה במקורות ובארכיטקטורה שלך."
-
-msgid ""
-"Find apps and files from the taskbar, arrange windows side by side, and get "
-"to Wi-Fi or sound without leaving your work."
-msgstr ""
-"מצא אפליקציות וקבצים משורת המשימות, סדר חלונות זה לצד זה, וגש ל-Wi-Fi או "
-"לסאונד בלי לעזוב את העבודה שלך."
-
-msgid ""
-"Offers for the same app can appear together on one page. See the repository "
-"or Flatpak remote, select the offer you want, and keep a preferred source "
-"for that app."
-msgstr ""
-"הצעות עבור אותה אפליקציה יכולות להופיע יחד בעמוד אחד. עיין ברפוזיטורי או "
-"ב-Flatpak remote, בחר את ההצעה שאתה רוצה, ושמור מקור מועדף עבור אותה "
-"אפליקציה."
-
-msgid "Remote Desktop configuration in UFLinux Settings"
-msgstr "תצורת Remote Desktop ב-UFLinux Settings"
-
-msgid ""
-"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
-msgstr ""
-"מטריצת הבילד הנוכחית בודקת ISOs של x86_64 ב-BIOS וב-UEFI ומשתמשת במבחני "
-"אתחול והתקנה ספציפיים לארכיטקטורה עבור שאר ה-ISOs. לתמונות המכשיר יש כיסוי "
-"אימות נפרד."
-
-msgid "Check for updates in the live session"
-msgstr "בדיקת עדכונים במפגש החי"
-
-msgid "Choose a display language on first boot."
-msgstr "בחירת שפת תצוגה בהפעלה הראשונה."
-
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"בחירת אילו בקרות שורת המשימות להציג וכיצד ניהול שולחנות עבודה וירטואליים "
-"מתבצע."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"בחר את שפת התצוגה, פורמטים אזוריים ופריסת המקלדת בהגדרות. התחלה מציגה את "
-"השמות והתיאורים המתורגמים של יישומים מצורפים כשהם זמינים."
-
-msgid "Configure the desktop"
-msgstr "הגדרת שולחן העבודה"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"הגדרות שולחן עבודה עם שורת משימות, חיפוש קבצים ובקרות שולחן עבודה וירטואלי"
-
-msgid "Get system packages and apps from one repository"
-msgstr "קבלת חבילות מערכת ויישומים ממאגר אחד"
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"פתח תוכנה ובחר רענון כדי לבדוק את המקורות ידנית בזמן שאתה מנסה את UFlinux. "
-"בדיקות אוטומטיות יחודשו במערכת מותקנת כשהן מופעלות בהעדפות."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"לחץ Super+S או לחץ על חיפוש כדי למצוא יישומים וקבצים באותו אינדקס המשמש על "
-"ידי קבצים. סינון תוצאות ליישומים או קבצים, והשתמש במקשי החצים כדי לראות פרטים"
-" לפני פתיחת תוצאה."
-
-msgid "Read about software updates"
-msgstr "קריאה על עדכוני תוכנה"
-
-msgid "Read the first-boot guide"
-msgstr "קריאת מדריך ההפעלה הראשונה"
-
-msgid "Read the upgrade guide"
-msgstr "קריאת מדריך השדרוג"
-
-msgid "Search from the taskbar"
-msgstr "חיפוש משורת המשימות"
-
-msgid "See more in the file list"
-msgstr "ראו עוד ברשימת הקבצים"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "בחר קובץ ולחץ רווח כדי לפתוח תצוגה מקדימה."
-
-msgid "Set up a preinstalled computer"
-msgstr "הגדרת מחשב מותקן מראש"
-
-msgid "Set your language and region"
-msgstr "הגדרת השפה והאזור שלך"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "מסך הבית של הגדרות UFlinux עם בורר שפת התצוגה"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr "קבצי UFlinux מציגים תמונה בחלונית התצוגה המקדימה ליד התיקייה שלה"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
 msgstr ""
-"הגדרות UFlinux נפתחות על תמונות מכשירים ומחשבים שהוכנו עם התקנת OEM. הבעלים "
+"הגדרות UFLinux נפתחות על תמונות מכשירים ומחשבים שהוכנו עם התקנת OEM. הבעלים "
 "בוחר את השפה שלו, בודק את המקלדת ויוצר חשבון. ההגדרה יכולה להסתיים במצב לא "
 "מקוון."
 
+msgid "UFLinux contributors"
+msgstr "UFLinux תורמים"
+
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"UFlinux מפרסמת יישומים, חבילות מערכת, דרייבי GPU וגרעינים במאגר APKv3 חתום "
+"UFLinux מפרסמת יישומים, חבילות מערכת, דרייבי GPU וגרעינים במאגר APKv3 חתום "
 "אחד. בדוק את מדריך השדרוג לפני העברת התקנה קיימת אליו."
+
+msgid "Unavailable in this release"
+msgstr "לא זמין בגרסה זו"
 
 msgid "Use Start and taskbar Search"
 msgstr "השתמש בהתחלה ובחיפוש בשורת המשימות"
@@ -1197,138 +1131,76 @@ msgid ""
 "desktop shortcut."
 msgstr ""
 "השתמש בתצוגה ובמיון כדי לשנות את גודל הסמלים באופן עצמאי ברשת, ברשימה "
-"ובעמודות. קבצים מקומיים יכולים להציג פריימים של וידאו, דפים ראשונים של PDF או"
-" עטיפות אלבום מוטמעות. לחץ על רווח לתצוגה מקדימה או לחץ לחיצה ימנית על פריט "
-"מקומי כדי ליצור קיצור דרך לשולחן העבודה."
+"ובעמודות. קבצים מקומיים יכולים להציג פריימים של וידאו, דפים ראשונים של PDF "
+"או עטיפות אלבום מוטמעות. לחץ על רווח לתצוגה מקדימה או לחץ לחיצה ימנית על "
+"פריט מקומי כדי ליצור קיצור דרך לשולחן העבודה."
+
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"השתמש ב-live ISO עבור מחשב התואם או VM של התקנה. השתמש בתמונה הדיסק המותקן "
+"המיוחדת עבור לוח מופיע או VM UEFI."
+
+msgid "Use quick settings"
+msgstr "השתמש בהגדרות מהירות"
 
 msgid "Use the desktop in your language"
 msgstr "השתמש בשולחן העבודה בשפה שלך"
 
+msgid "Verification & installation guide"
+msgstr "מדריך אימות והתקנה"
+
+msgid "Verify before writing"
+msgstr "בדוק לפני כתיבה"
+
+msgid ""
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr ""
+"בדוק את הורדתך UFLinux ועקוב אחר ההוראות להתקנה עבור המכשיר והגרסה שלך."
+
+msgid "Virtual machine"
+msgstr "מחשב וירטואלי"
+
+msgid "Where will you run it?"
+msgstr "היכן תפעיל אותו?"
+
+msgid "Which board do you have?"
+msgstr "באיזו ברדק יש לך?"
+
+msgid "Which guest architecture?"
+msgstr "באיזו ארכיטקטורת אורח?"
+
+msgid "Which processor does it use?"
+msgstr "באיזה מעבד הוא משתמש?"
+
+msgid "Window tiling and displays"
+msgstr "סידור ומראות חלונות"
+
 msgid "Work across virtual desktops"
 msgstr "עבוד על פני שולחנות עבודה וירטואליים"
 
-msgid ""
-"In Settings → Desktop, you can choose a single desktop, change the taskbar "
-"controls, or adjust motion effects."
-msgstr ""
-"בהגדרות → שולחן עבודה, ניתן לבחור שולחן עבודה בודד, לשנות את בקרות שורת "
-"המשימות או להתאים אפקטי תנועה."
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready."
-msgstr ""
-"פתח סקירה עם Super+Tab וגרור חלונות בין שולחנות עבודה. Pila שומר שולחן עבודה "
-"ריק מוכן."
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"פתח סקירה עם Super+Tab וגרור חלונות בין שולחנות עבודה. Pila שומר שולחן עבודה "
-"ריק מוכן. בהגדרות → שולחן עבודה, ניתן לבחור שולחן עבודה בודד, לשנות את בקרות "
-"שורת המשימות או להתאים אפקטי תנועה."
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"בחר תיבת חיפוש או סמל, הצג או הסתר את הסקירה, ובחר אילו יישומים פעילים יופיעו"
-" בשורת המשימות."
-
-msgid "Choose your desktop controls"
-msgstr "בחר את בקרות שולחן העבודה שלך"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"הסקירה מציגה את הקבצים וההגדרות בשולחן עבודה אחד ושולחן עבודה ריק לצידו"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"הסקירה מציגה חלונות פתוחים ותמונות ממוזערות של שולחנות עבודה. גרור חלון "
-"לתמונה ממוזערת כדי להעביר אותו."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr "החיפוש מציג יישומים תואמים מעל קבצים ומציג פעולות עבור התוצאה הנבחרת."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr "חיפוש בשורת המשימות המציג יישומים תואמי וקובץ"
-
-msgid "Adjust the browser toolbar"
-msgstr "התאמת סרגל הכלים של הדפדפן"
-
-msgid "Arrange and pin apps"
-msgstr "סידור וקיבוע יישומים"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "סידור קיצורי דרך על שולחן העבודה ושורת המשימות שלך"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"שתי זרימות ההגדרה משתמשות בשליטי הרשת מהגדרות, כולל Wi-Fi נסתר, כתובות ידניות"
-" ו-WireGuard. התקנות אישיות שומרות על חיבורים שמורים, בעוד שהבעלים מתאים את "
-"הרשת בהפעלה הראשונה לאחר התקנת OEM."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"בחר ביישומים בסרגל הצד כדי לעיין ולהפעיל יישומים מותקנים. גרור יישום לשולחן "
-"העבודה או לשורת המשימות כדי לשמור אותו בהישג יד."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr "בחר ביישומים בסרגל הצד כדי לעיין ביישומים המותקנים."
-
-msgid "Connect during installation or first boot"
-msgstr "התחבר במהלך ההתקנה או בהפעלה הראשונה"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"גרור יישום מהתחלה או מקבצים כדי ליצור קיצור דרך לשולחן העבודה, או שחרר אותו "
-"בין מפעילי שורת המשימות כדי לקבוע אותו. בחר מספר סמלים על שולחן העבודה כדי "
-"להזיז אותם יחד."
-
-msgid "Open installed apps from Files"
-msgstr "פתיחת יישומים מותקנים מקבצים"
-
-msgid "Select several desktop icons to move them together."
-msgstr "בחר מספר אייקוני שולחן עבודה כדי להזיז אותם יחד."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"החלף משולחן עבודה יחיד לשולחנות עבודה דינמיים בהגדרות → שולחן עבודה. פתח "
-"סקירה עם Super+Tab וגרור חלונות בין שולחנות עבודה. Pila שומר שולחן עבודה ריק "
-"אחד מוכן במצב דינמי."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr "דף היישומים בקבצי UFlinux המציג יישומים מותקנים"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"הפריסה האופקית ברירת המחדל שומרת על כפתור סרגל הצד מוסתר. אפשר אותו "
-"מ-about:config עם העדפת browser.uflinux.showSidebarButton."
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "שלושה סמלים נבחרים על שולחן העבודה של UFLinux"
-
 msgid "XFS on thin LVM"
 msgstr "XFS על LVM דק"
+
+msgid "YOUR MATCH"
+msgstr "המשחק שלך"
+
+msgid "Your hardware. Your Linux."
+msgstr "הציוד שלך. ה-Linux שלך."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin כלול. מצב HTTPS-Only מנסה תחילה חיבור מאובטח ומבקש את אישורך "
+"לפני פתיחת אתר שתומך רק ב-HTTP."
+
+msgid "{count} languages"
+msgstr "{count} שפות"
+
+msgid "← Back"
+msgstr "← חזרה"
+
+# Matched against installed GNOME translation catalogs.

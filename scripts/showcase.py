@@ -237,7 +237,7 @@ def feature_details(t, docs):
         ),
         'devices': (Section(
             t('Set up a preinstalled computer'),
-            t('UFlinux Setup opens on device images and computers prepared with OEM installation. The owner chooses their language, tests the keyboard, and creates an account. Setup can finish offline.'),
+            t('UFLinux Setup opens on device images and computers prepared with OEM installation. The owner chooses their language, tests the keyboard, and creates an account. Setup can finish offline.'),
             t('Read the first-boot guide'), docs + 'first-boot/',
             Figure('oobe-welcome', t('The UFLinux Setup welcome screen with the display language selector'),
                    t('Choose a display language on first boot.'))),
@@ -247,11 +247,11 @@ def feature_details(t, docs):
                 t('Read the installation guide'), docs + 'installing/'),),
         'system': (Section(
             t('Get system packages and apps from one repository'),
-            t('UFlinux publishes applications, system packages, GPU drivers, and kernels in one signed APKv3 repository. Check the upgrade guide before moving an existing installation to it.'),
+            t('UFLinux publishes applications, system packages, GPU drivers, and kernels in one signed APKv3 repository. Check the upgrade guide before moving an existing installation to it.'),
             t('Read the upgrade guide'), docs + 'updating/'),),
         'apps/software': (Section(
             t('Check for updates in the live session'),
-            t('Open Software and choose Refresh to check the sources manually while you are trying UFlinux. Automatic checks resume on an installed system when enabled in Preferences.'),
+            t('Open Software and choose Refresh to check the sources manually while you are trying UFLinux. Automatic checks resume on an installed system when enabled in Preferences.'),
             t('Read about software updates'), docs + 'desktop/software/'),),
         'apps/files': (Section(
             t('See more in the file list'),

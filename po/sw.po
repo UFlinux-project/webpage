@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "1 language"
+msgstr "Lugha 1"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "Arm ya biti 64 (ARM64), kama Cortex-A53, A55, A72 na A76."
 
@@ -18,20 +21,14 @@ msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
-"Kompyuta za PC za Intel na AMD za biti 64, kama Intel Core 2 Duo, Core "
-"i3/i5/i7/i9, AMD Athlon 64 na Ryzen."
+"Kompyuta za PC za Intel na AMD za biti 64, kama Intel Core 2 Duo, Core i3/i5/"
+"i7/i9, AMD Athlon 64 na Ryzen."
 
 msgid "A LITTLE GUIDANCE"
 msgstr "MAELEKEZO MADOGO"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "Kompyuta ya mezani kwa kazi za kila siku"
 
 msgid "A good first boot."
 msgstr "Uanzishaji mzuri wa kwanza."
@@ -40,8 +37,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "Kompyuta ya mezani ya Alpine Linux ya kiwango cha chini"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "Kompyuta ya mezani ya Alpine Linux ya kiwango cha chini. Inafahamika kwa "
 "uso. Ni rahisi kwa njia inayofresha ndani yake."
@@ -49,22 +46,35 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Mfumo mdogo. Nafasi kwa mawazo yako."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "Rekebisha vifaa vya kivinjari"
+
+msgid "All features"
+msgstr "Vipengele vyote"
 
 msgid "All images"
 msgstr "Picha zote"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC, na APK"
+
 msgid "Another board / I’m not sure"
 msgstr "Bodi nyingine / Sijui"
 
-msgid "Appearance"
-msgstr ""
+msgid "Apps and software"
+msgstr "Programu na programu-jalizi"
+
+msgid "Architecture and boot coverage"
+msgstr "Usanifu na ufikiaji wa boot"
 
 msgid "Architecture help"
 msgstr "Msaada wa usanifu"
+
+msgid "Arrange and pin apps"
+msgstr "Panga na kufunga programu"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "Panga njia za haraka kwenye desktop na taskbar yako"
 
 msgid "Artwork & licenses"
 msgstr "Kazi za sanaa na leseni"
@@ -72,11 +82,11 @@ msgstr "Kazi za sanaa na leseni"
 msgid "Artwork and licenses"
 msgstr "Kazi za sanaa na leseni"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "Uthibitishaji wa kazi za sanaa na leseni kwa tovuti ya UFlinux."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "Uthibitishaji wa kazi za sanaa na leseni kwa tovuti ya UFLinux."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "Rudi kwenye ukurasa"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
@@ -94,22 +104,66 @@ msgid ""
 "checksum before use."
 msgstr ""
 "Picha za bodi zina faili za boot maalum kwa kifaa. ISO za jumla zinahitaji "
-"firmware inayolingana. Angalia nyaraka za toleo na thibitisha checksum kabla"
-" ya matumizi."
+"firmware inayolingana. Angalia nyaraka za toleo na thibitisha checksum kabla "
+"ya matumizi."
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Anzisha ISO inayolingana ili kujaribu desktop kabla ya kuchagua diski. "
+"Programu ya usakinishaji inakuwezesha kuweka lugha, kibodi, akaunti, na "
+"makundi ya programu-jalizi ya hiari kabla ya kukagua mabadiliko."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"Mchakato wote wa kuweka hutumia vidhibiti vya Mtandao kutoka Mipangilio, "
+"ikiwa ni pamoja na Wi-Fi iliyofichwa, anuwai ya mkono, na WireGuard. Uwekaji "
+"wa kibinafsi unahifadhi muunganisho uliohifadhiwa, wakati mwenyeji anapanga "
+"mtandao kwenye boot ya kwanza baada ya uwekaji wa OEM."
 
 msgid "Browse all images"
 msgstr "Chunguza picha zote"
 
+msgid "Browse and find files"
+msgstr "Chunguza na tafuta faili"
+
+msgid "Browse cached listings when a source is offline"
+msgstr ""
+"Chunguza orodha zilizohifadhiwa kwenye cache wakati chanzo liko nje ya "
+"mtandao"
+
 msgid "Browse downloads"
 msgstr "Chunguza upakuaji"
 
-msgid "Built in the open."
-msgstr "Imejengwa wazi."
+msgid "Browse published packages"
+msgstr "Chunguza paketi zilizochapishwa"
+
+msgid "Browse the web Store"
+msgstr "Chunguza Duka la Mtandao"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"Chunguza kwa msingi wa Firefox ESR, uBlock Origin, na mipangilio ya faragha "
+"iliyoimarishwa tayari."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Chunguza kwa tabu, vipande vilivyogawanyika, au safu za Miller. Fungua "
+"viendeshi vya ndani na uunganike na sehemu inayoshirikiwa ya mtandao kutoka "
+"Faili."
+
+msgid "Built in the open."
+msgstr "Imejengwa wazi."
 
 msgid "Built on shared work."
 msgstr "Imejengwa juu ya kazi inayoshirikiwa."
@@ -118,46 +172,173 @@ msgid "CPU architecture examples"
 msgstr "Mifano ya usanifu wa CPU"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "SHUKRANI"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Chukua skrini, dirisha, au eneo kutoka mezani na rekodi video kwenye vifaa "
+"vyenye encoder inayoungwa mkono."
+
+msgid "Change settings from the taskbar"
+msgstr "Badilisha mipangilio kutoka kwenye bamba la kazi"
 
 msgid "Check firmware requirements first"
 msgstr "Angalia mahitaji ya firmware kwanza"
 
+msgid "Check for updates in the live session"
+msgstr "Angalia masasisho katika kipindi cha moja kwa moja"
+
+msgid "Check recording requirements"
+msgstr "Angalia mahitaji ya urekodi"
+
 msgid "Check the target architecture."
 msgstr "Angalia usanifu unaolengwa."
+
+msgid "Check versions and download sizes"
+msgstr "Angalia toleo na ukubwa wa upakuaji"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"Chagua Programu kwenye upande wa pembeni kutafuta na kuanzisha programu "
+"zilizowekwa. Buruta programu kwenye desktop au taskbar kuishikilia ndani ya "
+"kufikia."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "Chagua Programu kwenye upande ili kutazama programu zilizosakinishwa."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Chagua Skrini, Dirisha, au Eneo katika overlay. Weka kuchelewa ikiwa "
+"unahitaji kufungua menyu kwanza. Zana inaweza kuhifadhi katika folda na "
+"kunakili picha ya skrini kwenye clipboard."
+
+msgid "Choose a display language on first boot."
+msgstr "Chagua lugha yaonyesha wakati wa kuanza kwa mara ya kwanza."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"Chagua kisanduku cha utafutaji au ikoni, uonyeshe au ufiche muhtasari, na "
+"uchague programu zinazoendeshwa zinazoonekana kwenye taskbar."
+
+msgid "Choose a source on the app page"
+msgstr "Chagua chanzo kwenye ukurasa wa app"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"Chagua picha kwa PC, mashine pepe, au mojawapo ya bodi zilizo orodheshwa."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
 "device."
 msgstr ""
-"Chagua kwa uangalifu. Thibitisha upakuaji wako. Fuata nyaraka za kifaa "
-"chako."
+"Chagua kwa uangalifu. Thibitisha upakuaji wako. Fuata nyaraka za kifaa chako."
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "Chagua vifaa utakavyoendesha UFlinux juu yake."
+msgid "Choose screenshot options"
+msgstr "Chagua chaguo za picha ya skrini"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "Chagua vifaa utakavyoendesha UFLinux juu yake."
 
 msgid "Choose the right image"
 msgstr "Chagua picha sahihi"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"Chagua ni vidhibiti gani vya taskbar vitayoonyeshwa na jinsi desktops "
+"virtual zinavyoshughulikiwa."
+
+msgid "Choose who can connect"
+msgstr "Chagua ni nani anaweza kuunganisha"
+
+msgid "Choose your desktop controls"
+msgstr "Chagua vidhibiti vyako vya desktop"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"Chagua lugha yako yaonyesha, maumbo ya kikanda, na mpangilio wa kibodi "
+"katika Mipangilio. Anza inaonyesha majina na maelezo ya programu "
+"zilizounganishwa wakati vinapatikana."
+
+msgid "Choose your hardware to see available images."
+msgstr "Chagua vifaa vyako ili kuona picha zinazopatikana."
+
 msgid "Choose your image"
 msgstr "Chagua picha yako"
+
+msgid "Compare device images"
+msgstr "Linganisha picha za kifaa"
+
+msgid "Configure the desktop"
+msgstr "Sanidi desktop"
+
+msgid "Connect drives and shares"
+msgstr "Unganisha viendeshi na sehemu zinazoshirikiwa"
+
+msgid "Connect during installation or first boot"
+msgstr "Ungana wakati wa uwekaji au boot ya kwanza"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Unganisha kwenye sehemu zinazoshirikiwa za SMB, NFS, SFTP, WebDAV, au FTP na "
+"uunganishe upya kutoka kwenye mtazamo wa Mtandao. Viendeshi vya USB "
+"huonekana kwenye kando ya skrini pamoja na vidhibiti vya kuondoa na kutoa."
+
+msgid "Connect to a session"
+msgstr "Unganisha kwenye seseni"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Unganisha kwenye kompyuta yako UFLinux kutoka kwa kliendi wa RDP au "
+"kivinjari. Kila mtumiaji aliyesajiliwa hupata seseni ya desktop ya faragha."
+
+msgid "Current language"
+msgstr "Lugha ya sasa"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "PAKUA UFLINUX"
 
-msgid "Dark"
-msgstr ""
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "Picha ya ukuta ya Dark Ivy: majani meusi yenye matone ya maji"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"Mipangilio ya desktop na taskbar, utafutaji wa faili, na vidhibiti vya "
+"desktops virtual"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"Gundua UFLinux, desktop ya Alpine Linux ya kiwango cha chini. Pakua picha "
+"kwa PC, mashine pepe na bodi zilizochaguliwa."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"Gundua katika UFLinux Software. Upatikanaji wa katalogi unategemea vyanzo "
+"vyako na usanifu wako."
 
 msgid "Documentation"
 msgstr "Nyaraka"
@@ -167,333 +348,37 @@ msgstr "Pakua"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"Pakua SHA256SUMS kwa ISOs, au .sha256 sidecar kwa picha za diski, kutoka "
+"toleo hilo hilo. Angalia kiingilio cha upakuaji wako na thibitisha "
+"uthibitisho wa artifact yake kwenye GitHub."
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
-"Pakua UFlinux ISO na picha za diski. Chagua kwa usanifu na kifaa, pamoja na "
+"Pakua UFLinux ISO na picha za diski. Chagua kwa usanifu na kifaa, pamoja na "
 "viungo vya checksum na mshauri wa uteuzi wa picha."
 
 msgid "Downloads"
 msgstr "Upakuaji"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"Buruta programu kutoka Anza au Faili kuunda njia ya haraka ya desktop, au "
+"uishike kati ya vifaa vya kuanzisha vya taskbar kuifunga. Chagua aikoni "
+"kadhaa za desktop kuhamisha pamoja."
 
 msgid "Experimental"
 msgstr "Jaribio"
 
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "Tafuta picha yangu"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "Tafuta picha sahihi, au nenda moja kwa moja kwenye orodha kamili."
-
-msgid "Find your image"
-msgstr "Tafuta picha yako"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "ANZA"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "ISO ya jumla · firmware inayooana inahitajika"
-
-msgid "Get started"
-msgstr "Anza"
-
-msgid "Getting started"
-msgstr "Kuanza"
-
-msgid "Hard drives and SSDs"
-msgstr "Driva ngumu na SSD"
-
-msgid "How to check your architecture"
-msgstr "Jinsi ya kukagua usanifu wako"
-
-msgid "How would you like to start?"
-msgstr "Unataka kuanza vipi?"
-
-msgid "IMAGE SELECTOR"
-msgstr "CHAGUZI YA Picha"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"Usakinishaji wa ISO na uanzishaji wa kwanza wa picha ya bodi hufuata "
-"taratibu tofauti. Soma nyaraka kuhusu mahitaji ya sehemu, maelezo ya "
-"kuingia, usanidi wa akaunti na masasisho."
-
-msgid "Install and make it yours"
-msgstr "Sakinisha na ufanye iwe yako"
-
-msgid "Installed PC, board & VM images"
-msgstr "Picha zilizosakinishwa za PC, bodi na VM"
-
-msgid "Installed disk · F2FS"
-msgstr "Diski iliyosakinishwa · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "Diski iliyosakinishwa · XFS"
-
-msgid "Installed virtual disk"
-msgstr "Diski pepe iliyosakinishwa"
-
-msgid "I’m not sure"
-msgstr "Sijui kwa uhakika"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr ""
-"Jani na shina yameunganishwa kuwa silhouette moja ya vector inayoendelea; "
-"alama ya awali ya duara imesimamiwa."
-
-msgid "Less noise.<br>More Linux."
-msgstr "Kelele kidogo.<br>Linux zaidi."
-
-msgid "Live / installer ISOs"
-msgstr "ISO za Live / za usakinishaji"
-
-msgid "Live desktop / installer"
-msgstr "Desktop ya Live / usakinishaji"
-
-msgid "Made to feel at home."
-msgstr "Imeundwa ili ujisikie kama nyumbani."
-
-msgid "Main navigation"
-msgstr "Urambazaji mkuu"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "Linganisha usanidi wa mgeni, si kivinjari"
-
-msgid "Most modern PCs and laptops"
-msgstr "Kompyuta nyingi za kisasa na kompyuta ndogo"
-
-msgid "Not sure where to start?"
-msgstr "Hujui unapoanza?"
-
-msgid "Older releases"
-msgstr "Toleo za zamani"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"Kwenye Linux, <code>uname -m</code> hutoa taarifa kuhusu usanifu wa kernel "
-"inayofanya kazi. Kwa bodi za Arm, angalia firmware ya uanzishaji na tumia "
-"picha maalum kwa bodi inapopatikana."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"Kwenye Linux, endesha uname -m. Kwenye Windows, fungua Mipangilio → Mfumo → "
-"Kuhusu → Aina ya mfumo. Bodi za ARM na RISC-V zinahitaji firmware "
-"inayolingana; CPU inayolingana haiitoshi. Ukishakosa uhakika, angalia "
-"mwongozo wa vifaa vya mradi kabla ya kupakua."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "Chanzo cha awali"
-
-msgid "Other hardware / I’m not sure"
-msgstr "Vifaa vingine / Sijui"
-
-msgid "Overview"
-msgstr "Muhtasari"
-
-msgid "PC or laptop"
-msgstr "PC au kompyuta ndogo"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "Andaa media yako"
-
-msgid "Read documentation"
-msgstr "Soma nyaraka"
-
-msgid "Read the setup guide"
-msgstr "Soma mwongozo wa Usanidi"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "Picha Inayopendekezwa"
-
-msgid "Release information from GitHub"
-msgstr "Toa taarifa kutoka GitHub"
-
-msgid "Release notes"
-msgstr "Maelezo ya toleo"
-
-msgid "Report an issue"
-msgstr "Ripoti tatizo"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "Taarifa za toleo zilizohifadhiwa"
-
-msgid "Select language"
-msgstr "Chagua lugha"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "Kompyuta ya bodi moja"
-
-msgid "Skip to content"
-msgstr "Pita hadi maudhui"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "Chanzo na utambulisho wa chanzo"
-
-msgid "Start again"
-msgstr "Anza tena"
-
-msgid "Store"
-msgstr "Hifadhi"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr "Asante kwa watu waliyo nyuma ya mradi na sanaa yake."
-
-msgid "This image matches your selected device and architecture."
-msgstr "Picha hii inalingana na kifaa na usanifu uliochaguliwa wako."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux washiriki"
-
-msgid "USB drives and SD cards"
-msgstr "Driva za USB na kadi za SD"
-
-msgid "Unavailable in this release"
-msgstr "Haiapatikani katika toleo hili"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"Tumia ISO ya live kwa kompyuta inayooana au VM ya usakinishaji. Tumia picha "
-"maalum ya diski iliyosakinishwa kwa bodi iliyoorodheshwa au VM ya UEFI."
-
-msgid "Verification & installation guide"
-msgstr "Mwongozo wa uthibitishaji na usakinishaji"
-
-msgid "Verify before writing"
-msgstr "Thibitisha kabla ya kuandika"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"Thibitisha upakuaji wako UFlinux na ufuate maagizo ya usakinishaji kwa kifaa"
-" chako na toleo lako."
-
-msgid "Virtual machine"
-msgstr "Mashine pepe"
-
-msgid "Where will you run it?"
-msgstr "Utaiendesha wapi?"
-
-msgid "Which board do you have?"
-msgstr "Una bodi gani?"
-
-msgid "Which guest architecture?"
-msgstr "Muundo gani wa mgeni?"
-
-msgid "Which processor does it use?"
-msgstr "Inatumia processor gani?"
-
-msgid "YOUR MATCH"
-msgstr "USAWAZI WAKO"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "Vifaa vyako. Linux yako."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← Kurudi"
-
-msgid "1 language"
-msgstr "Lugha 1"
-
-msgid "Back to the page"
-msgstr "Rudi kwenye ukurasa"
-
-msgid "Current language"
-msgstr "Lugha ya sasa"
-
-msgid "No languages found."
-msgstr "Hakuna lugha zilizopatikana."
-
-msgid "Search languages"
-msgstr "Tafuta lugha"
-
-msgid "{count} languages"
-msgstr "Lugha {count}"
-
-
-msgid "Remote Desktop"
-msgstr "Meza ya Mbali"
-
-msgid "A desktop for everyday work"
-msgstr "Kompyuta ya mezani kwa kazi za kila siku"
-
-msgid "All features"
-msgstr "Vipengele vyote"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC, na APK"
-
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
-msgstr ""
-"Picha ya jaribio. Panga kutumia konso ya mfululizo kwenye SpacemiT K1."
+msgstr "Picha ya jaribio. Panga kutumia konso ya mfululizo kwenye SpacemiT K1."
 
 msgid ""
 "Experimental image. The current Dragon Q6A boot chain still needs physical "
@@ -526,149 +411,6 @@ msgstr "Faili huweka folda, diski, na utafutaji ndani ya uwezo wa kufikiwa."
 msgid "Find and install an app"
 msgstr "Pata na usakinishe programu"
 
-msgid "Browse published packages"
-msgstr "Chunguza paketi zilizochapishwa"
-
-msgid "Browse the web Store"
-msgstr "Chunguza Duka la Mtandao"
-
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr ""
-"Chunguza kwa msingi wa Firefox ESR, uBlock Origin, na mipangilio ya faragha "
-"iliyoimarishwa tayari."
-
-msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
-msgstr ""
-"Chunguza kwa tabu, vipande vilivyogawanyika, au safu za Miller. Fungua "
-"viendeshi vya ndani na uunganike na sehemu inayoshirikiwa ya mtandao kutoka "
-"Faili."
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr ""
-"Chukua skrini, dirisha, au eneo kutoka mezani na rekodi video kwenye vifaa "
-"vyenye encoder inayoungwa mkono."
-
-msgid "Change settings from the taskbar"
-msgstr "Badilisha mipangilio kutoka kwenye bamba la kazi"
-
-msgid "Check recording requirements"
-msgstr "Angalia mahitaji ya urekodi"
-
-msgid "Check versions and download sizes"
-msgstr "Angalia toleo na ukubwa wa upakuaji"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"Chagua Skrini, Dirisha, au Eneo katika overlay. Weka kuchelewa ikiwa "
-"unahitaji kufungua menyu kwanza. Zana inaweza kuhifadhi katika folda na "
-"kunakili picha ya skrini kwenye clipboard."
-
-msgid "Choose a source on the app page"
-msgstr "Chagua chanzo kwenye ukurasa wa app"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr ""
-"Chagua picha kwa PC, mashine pepe, au mojawapo ya bodi zilizo orodheshwa."
-
-msgid "Choose screenshot options"
-msgstr "Chagua chaguo za picha ya skrini"
-
-msgid "Choose who can connect"
-msgstr "Chagua ni nani anaweza kuunganisha"
-
-msgid "Choose your hardware to see available images."
-msgstr "Chagua vifaa vyako ili kuona picha zinazopatikana."
-
-msgid "Keep source and destination side by side"
-msgstr "Weka chanzo na lengo pamoja"
-
-msgid "Keep two windows in view"
-msgstr "Weka madirisha mawili wazi"
-
-msgid "Learn about browser extensions"
-msgstr "Jifunze kuhusu viambatisho vya kivinjari"
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"Tafuta picha zilizojengwa awali kwa kompyuta, UEFI mashine pepe, na "
-"Raspberry Pi 3–5 katika upakuaji wa toleo. Picha za bodi za Dragon Q6A-class"
-" na SpacemiT K1 ni za majaribio. Angalia mwongozo wa kifaa na rasilimali "
-"zinazopatikana kwa toleo lako."
-
-msgid "PCs, virtual machines, and boards"
-msgstr "Kompyuta za kibinafsi, mashine pepe, na bodi"
-
-msgid ""
-"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
-msgstr ""
-"Uunganishe tabu mbili kwa F3 ili kupanga picha, kuhamisha upakuaji, au "
-"kunakili faili kwenye drive katika dirisha moja. Tumia safu za Miller "
-"kufuatilia muundo wa folda bila kupoteza mtazamo wa folda mama yake."
-
-msgid "Pick a prebuilt image"
-msgstr "Chagua picha iliyotengenezwa awali"
-
-msgid "Pila previews the window position before you drop it."
-msgstr ""
-"Pila hutoa onyesho la mapema la nafasi ya dirisha kabla huwezi kuudondosha."
-
-msgid ""
-"Preview a selected file with Space, bookmark folders you visit often, and "
-"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
-"extract them from Files."
-msgstr ""
-"Tazama faili iliyochaguliwa kwa Space, weka alama za folda unazozitembelea "
-"mara kwa mara, na weka nyota kwenye faili binafsi. Chunguza hifadhidata za "
-"ZIP, TAR, na 7z kama folda na zitolee kutoka kwa Faili."
-
-msgid "Preview and organize files"
-msgstr "Tazama na panga faili"
-
-msgid "Preview files and work inside archives"
-msgstr "Tazama faili na kufanya kazi ndani ya hifadhidata"
-
-msgid "Print Screen opens the capture overlay."
-msgstr "Print Screen hufungua tabaka la kukamata."
-
-msgid "Read about memory compression"
-msgstr "Soma kuhusu ukandamizaji wa kumbukumbu"
-
-msgid "Read about updates and packages"
-msgstr "Soma kuhusu masasisho na paketi"
-
-msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr ""
-"Katika Mipangilio, chagua watumiaji au makundi gani yanaweza kuingia. Weka "
-"mipaka ya sesheni, uwezeshe au uzime klijenti wa kivinjari, na uchague "
-"codecs kwa usanidi wako."
-
-msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
-msgstr ""
-"Mifumo iliyosakinishwa hutumia swap iliyobanwa kulingana na RAM "
-"inayopatikana. Mashine zinazoungwa mkono hutoa profaili za nguvu kwa "
-"utendakazi tulivu zaidi, matumizi yenye usawa, au utendaji."
-
 msgid "Find and preview open apps"
 msgstr "Tafuta na angalia mapema programu zilizofunguliwa"
 
@@ -693,6 +435,9 @@ msgstr ""
 "Tafuta programu, chagua APK au Flatpak chanzo pale kinapopatikana, na ona "
 "kitakachobadilika kabla ya kusasisha."
 
+msgid "Find my image"
+msgstr "Tafuta picha yangu"
+
 msgid ""
 "Find processor, graphics, and storage details in System Information. Use "
 "Mission Center to see which apps are using CPU or memory in real time."
@@ -701,117 +446,121 @@ msgstr ""
 "Tumia Kituo cha Kazi ili kuona ni programu zipi zinazotumia CPU au "
 "kumbukumbu kwa wakati halisi."
 
+msgid "Find the right image, or go straight to the complete list."
+msgstr "Tafuta picha sahihi, au nenda moja kwa moja kwenye orodha kamili."
+
+msgid "Find your image"
+msgstr "Tafuta picha yako"
+
+msgid "GET STARTED"
+msgstr "ANZA"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "ISO ya jumla · firmware inayooana inahitajika"
+
+msgid "Get started"
+msgstr "Anza"
+
+msgid "Get system packages and apps from one repository"
+msgstr "Pata pakiti za mfumo na programu kutoka hifadhi moja"
+
 msgid "Get to know your computer"
 msgstr "Jifunze kompyuta yako"
 
-msgid "Apps and software"
-msgstr "Programu na programu-jalizi"
+msgid "Getting started"
+msgstr "Kuanza"
 
-msgid "Architecture and boot coverage"
-msgstr "Usanifu na ufikiaji wa boot"
+msgid "How to check your architecture"
+msgstr "Jinsi ya kukagua usanifu wako"
 
-msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
-msgstr ""
-"Anzisha ISO inayolingana ili kujaribu desktop kabla ya kuchagua diski. "
-"Programu ya usakinishaji inakuwezesha kuweka lugha, kibodi, akaunti, na "
-"makundi ya programu-jalizi ya hiari kabla ya kukagua mabadiliko."
+msgid "How would you like to start?"
+msgstr "Unataka kuanza vipi?"
 
-msgid "Browse and find files"
-msgstr "Chunguza na tafuta faili"
-
-msgid "Browse cached listings when a source is offline"
-msgstr ""
-"Chunguza orodha zilizohifadhiwa kwenye cache wakati chanzo liko nje ya "
-"mtandao"
+msgid "IMAGE SELECTOR"
+msgstr "CHAGUZI YA Picha"
 
 msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
 msgstr ""
-"Fungua Mtandao, Bluetooth, Sauti, au Nguvu kutoka kwenye paneli. Panga "
-"monito na rekebisha ukubwa wao katika Mipangilio. Muonekano huudhibiti "
-"mitindo ya giza na angavu na kukuruhusu kuchagua usuli."
+"Usakinishaji wa ISO na uanzishaji wa kwanza wa picha ya bodi hufuata "
+"taratibu tofauti. Soma nyaraka kuhusu mahitaji ya sehemu, maelezo ya "
+"kuingia, usanidi wa akaunti na masasisho."
 
 msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
 msgstr ""
-"Fungua Taarifa za Mfumo ili kukagua kichakataji, picha, hifadhi, na mfumo wa"
-" uendeshaji. Mission Center inaonyesha matumizi ya rasilimali ya wakati "
-"halisi na michakato inayoendelea."
+"Katika Mipangilio, chagua watumiaji au makundi gani yanaweza kuingia. Weka "
+"mipaka ya sesheni, uwezeshe au uzime klijenti wa kivinjari, na uchague "
+"codecs kwa usanidi wako."
+
+msgid "Install and make it yours"
+msgstr "Sakinisha na ufanye iwe yako"
+
+msgid "Installed PC, board & VM images"
+msgstr "Picha zilizosakinishwa za PC, bodi na VM"
+
+msgid "Installed disk · XFS"
+msgstr "Diski iliyosakinishwa · XFS"
 
 msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
 msgstr ""
-"Fungua folda katika tabu nyingine, paneli nyingine, au terminal kutoka "
-"kwenye menyu ya muktadha wake."
+"Mifumo iliyosakinishwa hutumia swap iliyobanwa kulingana na RAM "
+"inayopatikana. Mashine zinazoungwa mkono hutoa profaili za nguvu kwa "
+"utendakazi tulivu zaidi, matumizi yenye usawa, au utendaji."
 
-msgid "Open a shared folder from Files"
-msgstr "Fungua folda inayoshirikiwa kutoka Faili"
+msgid "Installed virtual disk"
+msgstr "Diski pepe iliyosakinishwa"
 
-msgid "Organize files in one window"
-msgstr "Panga faili katika dirisha moja"
+msgid "I’m not sure"
+msgstr "Sijui kwa uhakika"
+
+msgid "Keep source and destination side by side"
+msgstr "Weka chanzo na lengo pamoja"
+
+msgid "Keep two windows in view"
+msgstr "Weka madirisha mawili wazi"
 
 msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
 msgstr ""
-"Panga faili, sakinisha na sasisha programu, na chunguza programu za desktop "
-"UFLinux."
+"Jani na shina yameunganishwa kuwa silhouette moja ya vector inayoendelea; "
+"alama ya awali ya duara imesimamiwa."
 
-msgid "Compare device images"
-msgstr "Linganisha picha za kifaa"
+msgid "Learn about browser extensions"
+msgstr "Jifunze kuhusu viambatisho vya kivinjari"
 
-msgid "Connect drives and shares"
-msgstr "Unganisha viendeshi na sehemu zinazoshirikiwa"
+msgid "Less noise.<br>More Linux."
+msgstr "Kelele kidogo.<br>Linux zaidi."
+
+msgid "Live / installer ISOs"
+msgstr "ISO za Live / za usakinishaji"
+
+msgid "Live desktop / installer"
+msgstr "Desktop ya Live / usakinishaji"
 
 msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
 msgstr ""
-"Unganisha kwenye sehemu zinazoshirikiwa za SMB, NFS, SFTP, WebDAV, au FTP na"
-" uunganishe upya kutoka kwenye mtazamo wa Mtandao. Viendeshi vya USB "
-"huonekana kwenye kando ya skrini pamoja na vidhibiti vya kuondoa na kutoa."
+"Tafuta picha zilizojengwa awali kwa kompyuta, UEFI mashine pepe, na "
+"Raspberry Pi 3–5 katika upakuaji wa toleo. Picha za bodi za Dragon Q6A-class "
+"na SpacemiT K1 ni za majaribio. Angalia mwongozo wa kifaa na rasilimali "
+"zinazopatikana kwa toleo lako."
 
-msgid "Connect to a session"
-msgstr "Unganisha kwenye seseni"
+msgid "Made to feel at home."
+msgstr "Imeundwa ili ujisikie kama nyumbani."
 
-msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
-msgstr ""
-"Unganisha kwenye kompyuta yako UFLinux kutoka kwa kliendi wa RDP au "
-"kivinjari. Kila mtumiaji aliyesajiliwa hupata seseni ya desktop ya faragha."
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
-msgstr ""
-"Gundua UFlinux, desktop ya Alpine Linux ya kiwango cha chini. Pakua picha "
-"kwa PC, mashine pepe na bodi zilizochaguliwa."
-
-msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
-msgstr ""
-"Gundua katika UFLinux Software. Upatikanaji wa katalogi unategemea vyanzo "
-"vyako na usanifu wako."
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
-msgstr ""
-"Pakua SHA256SUMS kwa ISOs, au .sha256 sidecar kwa picha za diski, kutoka "
-"toleo hilo hilo. Angalia kiingilio cha upakuaji wako na thibitisha "
-"uthibitisho wa artifact yake kwenye GitHub."
+msgid "Main navigation"
+msgstr "Urambazaji mkuu"
 
 msgid "Manage memory and power"
 msgstr "Usimamizi wa kumbukumbu na nguvu"
@@ -832,16 +581,28 @@ msgstr ""
 msgid "Manage updates"
 msgstr "Usimamizi wa masasisho"
 
+msgid "Match the guest configuration, not the browser"
+msgstr "Linganisha usanidi wa mgeni, si kivinjari"
+
 msgid "Match video formats to your hardware"
 msgstr "Linganisha miundo ya video na vifaa vyako"
 
+msgid "Most modern PCs and laptops"
+msgstr "Kompyuta nyingi za kisasa na kompyuta ndogo"
+
 msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
 msgstr ""
 "Hamisha kati ya folda za ndani, viendeshi vya USB, na sehemu za kushiriki "
 "mtandao katika msimamizi wa faili wenye maoni yaliyogawanywa, mionekano ya "
 "awali, na zana za hifadhi."
+
+msgid "No languages found."
+msgstr "Hakuna lugha zilizopatikana."
+
+msgid "Not sure where to start?"
+msgstr "Hujui unapoanza?"
 
 msgid ""
 "Offers for the same app can appear together on one page. See the repository "
@@ -851,6 +612,165 @@ msgstr ""
 "Ofa kwa programu hiyo hiyo zinaweza kuonekana pamoja kwenye ukurasa mmoja. "
 "Angalia hifadhidata au Flatpak mbali, chagua ofa unayotaka, na uhifadhi "
 "chanzo unachopendelea kwa programu hiyo."
+
+msgid "Older releases"
+msgstr "Toleo za zamani"
+
+msgid ""
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
+msgstr ""
+"Kwenye Linux, <code>uname -m</code> hutoa taarifa kuhusu usanifu wa kernel "
+"inayofanya kazi. Kwa bodi za Arm, angalia firmware ya uanzishaji na tumia "
+"picha maalum kwa bodi inapopatikana."
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"Kwenye Linux, endesha uname -m. Kwenye Windows, fungua Mipangilio → Mfumo → "
+"Kuhusu → Aina ya mfumo. Bodi za ARM na RISC-V zinahitaji firmware "
+"inayolingana; CPU inayolingana haiitoshi. Ukishakosa uhakika, angalia "
+"mwongozo wa vifaa vya mradi kabla ya kupakua."
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"Fungua Mtandao, Bluetooth, Sauti, au Nguvu kutoka kwenye paneli. Panga "
+"monito na rekebisha ukubwa wao katika Mipangilio. Muonekano huudhibiti "
+"mitindo ya giza na angavu na kukuruhusu kuchagua usuli."
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"Fungua Programu na uchague Sasa ili kuangalia vyanzo kwa mikono wakati "
+"unajaribu UFLinux. Angalio la otomatiki linaendelea kwenye mfumo uliowekwa "
+"wakati linawezeshwa katika Mapendeleo."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Fungua Taarifa za Mfumo ili kukagua kichakataji, picha, hifadhi, na mfumo wa "
+"uendeshaji. Mission Center inaonyesha matumizi ya rasilimali ya wakati "
+"halisi na michakato inayoendelea."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr ""
+"Fungua folda katika tabu nyingine, paneli nyingine, au terminal kutoka "
+"kwenye menyu ya muktadha wake."
+
+msgid "Open a shared folder from Files"
+msgstr "Fungua folda inayoshirikiwa kutoka Faili"
+
+msgid "Open installed apps from Files"
+msgstr "Fungua programu zilizowekwa kutoka Faili"
+
+msgid "Organize files in one window"
+msgstr "Panga faili katika dirisha moja"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"Panga faili, sakinisha na sasisha programu, na chunguza programu za desktop "
+"UFLinux."
+
+msgid "Original source"
+msgstr "Chanzo cha awali"
+
+msgid "Other hardware / I’m not sure"
+msgstr "Vifaa vingine / Sijui"
+
+msgid "Overview"
+msgstr "Muhtasari"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"Maelezo ya jumla kuonyesha Files na Mipangilio juu ya desktop moja na "
+"desktop tupu karibu nayo"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"Overview inaonyesha madirisha wazi na desktop thumbnails. Drag dirisha juu "
+"ya thumbnail kuhamisha."
+
+msgid "PC or laptop"
+msgstr "PC au kompyuta ndogo"
+
+msgid "PCs, virtual machines, and boards"
+msgstr "Kompyuta za kibinafsi, mashine pepe, na bodi"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
+msgstr ""
+"Uunganishe tabu mbili kwa F3 ili kupanga picha, kuhamisha upakuaji, au "
+"kunakili faili kwenye drive katika dirisha moja. Tumia safu za Miller "
+"kufuatilia muundo wa folda bila kupoteza mtazamo wa folda mama yake."
+
+msgid "Pick a prebuilt image"
+msgstr "Chagua picha iliyotengenezwa awali"
+
+msgid "Pila previews the window position before you drop it."
+msgstr ""
+"Pila hutoa onyesho la mapema la nafasi ya dirisha kabla huwezi kuudondosha."
+
+msgid "Prepare your media"
+msgstr "Andaa media yako"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Bonyeza Super+S au bonyeza Tafuta ili kupata programu na faili katika "
+"faharasa ileile inayotumika na Faili. Chuja matokeo hadi programu au faili, "
+"na tumia vitufe vya mshale kuona maelezo kabla ya kufungua matokeo."
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Tazama faili iliyochaguliwa kwa Space, weka alama za folda unazozitembelea "
+"mara kwa mara, na weka nyota kwenye faili binafsi. Chunguza hifadhidata za "
+"ZIP, TAR, na 7z kama folda na zitolee kutoka kwa Faili."
+
+msgid "Preview and organize files"
+msgstr "Tazama na panga faili"
+
+msgid "Preview files and work inside archives"
+msgstr "Tazama faili na kufanya kazi ndani ya hifadhidata"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Print Screen hufungua tabaka la kukamata."
+
+msgid "Read about memory compression"
+msgstr "Soma kuhusu ukandamizaji wa kumbukumbu"
+
+msgid "Read about software updates"
+msgstr "Soma kuhusu masasisho ya programu"
+
+msgid "Read about updates and packages"
+msgstr "Soma kuhusu masasisho na paketi"
+
+msgid "Read documentation"
+msgstr "Soma nyaraka"
 
 msgid "Read the Files guide"
 msgstr "Soma mwongozo wa Faili"
@@ -867,29 +787,50 @@ msgstr "Soma mwongozo wa Kivinjari"
 msgid "Read the desktop guide"
 msgstr "Soma mwongozo wa Desktop"
 
+msgid "Read the first-boot guide"
+msgstr "Soma mwongozo wa kuanza kwa mara ya kwanza"
+
 msgid "Read the installation guide"
 msgstr "Soma mwongozo wa Usakinishaji"
 
 msgid "Read the screen capture guide"
 msgstr "Soma mwongozo wa Kunasa Skrini"
 
+msgid "Read the setup guide"
+msgstr "Soma mwongozo wa Usanidi"
+
+msgid "Read the upgrade guide"
+msgstr "Soma mwongozo wa kusasisha"
+
 msgid "Ready for browsing and email"
 msgstr "Tayari kwa Kuvinjari na Barua Pepe"
+
+msgid "Recommended image"
+msgstr "Picha Inayopendekezwa"
 
 msgid "Record a walkthrough"
 msgstr "Rekodi miongozo ya hatua kwa hatua"
 
 msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
 "you choose audio and quality."
 msgstr ""
-"Rekodi onyesho au eneo lililochaguliwa, kisha tumia kipima muda cha bamba la"
-" kazi kuacha au kusitisha. Mipangilio inaonyesha ikiwa sehemu ya nyuma ya "
+"Rekodi onyesho au eneo lililochaguliwa, kisha tumia kipima muda cha bamba la "
+"kazi kuacha au kusitisha. Mipangilio inaonyesha ikiwa sehemu ya nyuma ya "
 "urekodi inapatikana na inakuwezesha kuchagua sauti na ubora."
 
 msgid "Release downloads"
 msgstr "Toa upakuaji"
+
+msgid "Release information from GitHub"
+msgstr "Toa taarifa kutoka GitHub"
+
+msgid "Release notes"
+msgstr "Maelezo ya toleo"
+
+msgid "Remote Desktop"
+msgstr "Meza ya Mbali"
 
 msgid "Remote Desktop configuration in UFLinux Settings"
 msgstr "Usanidi wa Remote Desktop katika UFLinux Mipangilio"
@@ -900,8 +841,14 @@ msgstr ""
 "Remote Desktop imezimwa katika usakinishaji mpya na inaweza kuwashwa katika "
 "Mipangilio."
 
+msgid "Report an issue"
+msgstr "Ripoti tatizo"
+
 msgid "Review the configuration"
 msgstr "Angalia usanidi"
+
+msgid "Saved release information"
+msgstr "Taarifa za toleo zilizohifadhiwa"
 
 msgid "Screenshots and screen recording"
 msgstr "Picha za skrini na kurekodi skrini"
@@ -911,9 +858,22 @@ msgid ""
 "button to preview its windows. The clock opens a calendar and notification "
 "centre."
 msgstr ""
-"Tafuta kutoka Start, funga programu unazotumia zaidi, na uweke kidole juu ya"
-" kitufe cha bar ya kazi ili kuona mapema madirisha yake. Saa hufungua "
-"kalenda na kituo cha arifa."
+"Tafuta kutoka Start, funga programu unazotumia zaidi, na uweke kidole juu ya "
+"kitufe cha bar ya kazi ili kuona mapema madirisha yake. Saa hufungua kalenda "
+"na kituo cha arifa."
+
+msgid "Search from the taskbar"
+msgstr "Tafuta kutoka taskbar"
+
+msgid "Search languages"
+msgstr "Tafuta lugha"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"Utafutaji unaorodhesha programu zinazofanana juu ya faili na huonyesha hatua "
+"kwa matokeo yaliyochaguliwa."
 
 msgid ""
 "See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
@@ -923,18 +883,78 @@ msgstr ""
 "inabadilisha mipangilio ya kumbukumbu na nishati ili iendane na kompyuta "
 "yako."
 
+msgid "See more in the file list"
+msgstr "Ona zaidi katika orodha ya faili"
+
 msgid "See supported devices"
 msgstr "Ona vifaa vinavyoungwa mkono"
 
-msgid "Window tiling and displays"
-msgstr "Uwekaji matofali ya madirisha na maonyesho"
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"Tazama UFLinux desktop, programu, picha ya skrini, Remote Desktop, chaguo za "
+"vifaa, na msingi wa Alpine Linux."
+
+msgid "See the desktop"
+msgstr "Tazama desktop"
+
+msgid "See what the machine is doing"
+msgstr "Tazama kinachofanya mashine"
+
+msgid "See where an app comes from"
+msgstr "Tazama programu inatoka wapi"
+
+msgid "Select a file and press Space to open the preview."
+msgstr "Chagua faili na bonyeza Space kufungua muonekano wa awali."
+
+msgid "Select language"
+msgstr "Chagua lugha"
+
+msgid "Select several desktop icons to move them together."
+msgstr "Chagua ikoni kadhaa za desktop kuzisogeza pamoja."
+
+msgid "Select the server type before entering the address."
+msgstr "Chagua aina ya seva kabla ya kuingiza anwani."
+
+msgid "Set up a preinstalled computer"
+msgstr "Sanidi kompyuta iliyowekwa mapema"
+
+msgid "Set your language and region"
+msgstr "Weka lugha yako na eneo"
+
+msgid "Single-board computer"
+msgstr "Kompyuta ya bodi moja"
+
+msgid "Skip to content"
+msgstr "Pita hadi maudhui"
 
 msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
-"uBlock Origin imejumuishwa. Hali ya HTTPS pekee hujaribu muunganisho salama "
-"kwanza na kukuhubiri kabla ya kufungua tovuti inayounga mkono tu HTTP."
+"Funga dirisha kwenye mpangilio kwa kuivuta juu ya skrini au kubonyeza "
+"Super+Z. Chagua mpangilio uliowekwa awali au ubuni mpangilio wako mwenyewe, "
+"kisha rekebisha nafasi kati ya madirisha."
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"Programu huhifadhi katalogi ya mwisho iliyopakua kutoka kila chanzo. Ikiwa "
+"hifadhidata haiwezi kusasishwa, bado unaweza kutazama orodha zake "
+"zilizohifadhiwa kwenye cache na kuona hali ya usasishaji."
+
+msgid "Source and attribution"
+msgstr "Chanzo na utambulisho wa chanzo"
+
+msgid "Start a private session"
+msgstr "Anzisha seansi ya faragha"
+
+msgid "Start again"
+msgstr "Anza tena"
 
 msgid "Start menu and pinned apps on the taskbar."
 msgstr "Menyu ya Anza na programu zilizofungwa kwenye bamba la kazi."
@@ -945,6 +965,18 @@ msgstr "Menyu ya Anza na bamba la kazi"
 msgid "Start with fewer distractions"
 msgstr "Anza ukiwa na usumbufu mdogo"
 
+msgid "Store"
+msgstr "Hifadhi"
+
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
+msgstr ""
+"Badilisha kutoka desktop moja hadi desktops zinazobadilika kwenye Mipangilio "
+"→ Desktop. Fungua Muhtasari na Super+Tab na uburuta dirisha kati ya "
+"desktops. Pila inahifadhi desktop moja tupu tayari katika hali ya kubadilika."
+
 msgid "System Information guide"
 msgstr "Mwongozo wa Taarifa za Mfumo"
 
@@ -953,6 +985,17 @@ msgstr "Taarifa za Mfumo huonyesha muhtasari wa kompyuta ya sasa."
 
 msgid "Take a screenshot without leaving the desktop"
 msgstr "Chukua picha ya skrini bila kuondoka kwenye meza ya kazi"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "Taskbar Kutafuta kuonyesha makubaliano apps na faili"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr "Asante kwa watu waliyo nyuma ya mradi na sanaa yake."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr ""
+"Ukurasa wa Programu katika Faili za UFLinux unaonyesha programu "
+"zilizosakinishwa"
 
 msgid "The Connect to Server dialog with address and login fields"
 msgstr "Dirisha la Mawasiliano na Seva lenye viungo vya anwani na kuingia"
@@ -971,98 +1014,8 @@ msgstr ""
 "iliyobainishwa"
 
 msgid ""
-"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
-"options, and Alpine Linux foundation."
-msgstr ""
-"Tazama UFLinux desktop, programu, picha ya skrini, Remote Desktop, chaguo za"
-" vifaa, na msingi wa Alpine Linux."
-
-msgid "See the desktop"
-msgstr "Tazama desktop"
-
-msgid "See what the machine is doing"
-msgstr "Tazama kinachofanya mashine"
-
-msgid "See where an app comes from"
-msgstr "Tazama programu inatoka wapi"
-
-msgid "Select the server type before entering the address."
-msgstr "Chagua aina ya seva kabla ya kuingiza anwani."
-
-msgid ""
-"Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
-msgstr ""
-"Funga dirisha kwenye mpangilio kwa kuivuta juu ya skrini au kubonyeza "
-"Super+Z. Chagua mpangilio uliowekwa awali au ubuni mpangilio wako mwenyewe, "
-"kisha rekebisha nafasi kati ya madirisha."
-
-msgid ""
-"Software keeps the last catalog it downloaded from each source. If a "
-"repository cannot refresh, you can still browse its cached listings and see "
-"the refresh status."
-msgstr ""
-"Programu huhifadhi katalogi ya mwisho iliyopakua kutoka kila chanzo. Ikiwa "
-"hifadhidata haiwezi kusasishwa, bado unaweza kutazama orodha zake "
-"zilizohifadhiwa kwenye cache na kuona hali ya usasishaji."
-
-msgid "Start a private session"
-msgstr "Anzisha seansi ya faragha"
-
-msgid "The system underneath"
-msgstr "Mfumo ulio chini"
-
-msgid ""
-"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
-"derivatives retain the same license."
-msgstr ""
-"Kipengele cha ukuta pia kinaonekana katika picha za skrini za UFLinux "
-"desktop. Vipengele vya kipengele cha ukuta huhifadhi leseni ile ile."
-
-msgid "This release has no image for your selection."
-msgstr "Toleo hili halina picha kwa uchaguzi wako."
-
-msgid "Try UFLinux"
-msgstr "Jaribu UFLinux"
-
-msgid ""
-"Try a live desktop, install on a PC, or start with a prebuilt image for a "
-"virtual machine or a listed board."
-msgstr ""
-"Jaribu desktop ya moja kwa moja, usakinishe kwenye PC, au anza na picha "
-"iliyotengenezwa awali kwa mashine pepe au bodi iliyoorodheshwa."
-
-msgid "Try the live desktop on a PC"
-msgstr "Jaribu desktop ya moja kwa moja kwenye PC"
-
-msgid "UFLinux Files"
-msgstr "UFLinux Faili"
-
-msgid "UFLinux Files with the Home folder, sidebar, and view controls"
-msgstr ""
-"UFLinux Faili pamoja na folda ya Home, upau wa kando, na vidhibiti vya kuona"
-
-msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
-msgstr ""
-"UFLinux Onyesho la kunasa skrini lenye vidhibiti vya skrini, dirisha, na "
-"eneo"
-
-msgid "UFLinux Software"
-msgstr "UFLinux Programu"
-
-msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
-msgstr ""
-"UFLinux Programu huleta hifadhidata za APK zilizosanidiwa na vitufe vya "
-"mbali vya Flatpak katika katalogi moja. Chagua chanzo kilichopo kwenye "
-"ukurasa wa programu na angalia masasisho chini ya Usimamizi."
-
-msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
 "device."
 msgstr ""
 "Huduma ya Remote Desktop huanzisha sesheni tofauti ya Pila kwa kila "
@@ -1071,6 +1024,10 @@ msgstr ""
 
 msgid "The Start menu and taskbar on the UFLinux desktop"
 msgstr "Menyu ya Anza na bamba la kazi kwenye UFLinux desktop"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr ""
+"Kipande cha kukaribisha cha UFLinux Setup na chaguzi ya lugha yaonyesha"
 
 msgid "The UFLinux Web Browser in its default dark appearance"
 msgstr "UFLinux Kivinjari cha wavuti katika muonekano wake wa giza wa awali"
@@ -1091,27 +1048,93 @@ msgstr "UFLinux bamba la kazi likiwa na menyu ya Mtandao imefunguliwa"
 
 msgid ""
 "The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
 "Chujio cha codec hupunguza maumbo ya video yanayotangazwa kwa tovuti "
-"kulingana na uchambuzi wa maudhui kwa vifaa uliopo. Tovuti zinazoungwa mkono"
-" zinaweza kuchagua muundo ambao mashine inaweza kuchambua kwa vifaa."
+"kulingana na uchambuzi wa maudhui kwa vifaa uliopo. Tovuti zinazoungwa mkono "
+"zinaweza kuchagua muundo ambao mashine inaweza kuchambua kwa vifaa."
 
 msgid ""
 "The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
 msgstr ""
 "Matriki ya toleo la sasa hukagua x86_64 ISOs katika BIOS na UEFI na hutumia "
 "majaribio ya kuanzisha na usakinishaji maalum kwa usanifu wa kiufundi kwa "
 "ISO nyingine. Picha za vifaa zina ufunikaji tofauti wa uthibitishaji."
 
 msgid ""
-"The graphical installer guides you through setup from the live session."
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"Mpangilio wa kawaida wa mlalo unaficha kitufe cha upande. Uwezesha kutoka "
+"about:config kwa kutumia sifa ya browser.uflinux.showSidebarButton."
+
+msgid "The graphical installer guides you through setup from the live session."
 msgstr ""
 "Usakinishaji wa kigrafiki unakuongoza kupitia usanidi kutoka kwenye sesheni "
 "ya live."
+
+msgid "The system underneath"
+msgstr "Mfumo ulio chini"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr ""
+"Kipengele cha ukuta pia kinaonekana katika picha za skrini za UFLinux "
+"desktop. Vipengele vya kipengele cha ukuta huhifadhi leseni ile ile."
+
+msgid "This image matches your selected device and architecture."
+msgstr "Picha hii inalingana na kifaa na usanifu uliochaguliwa wako."
+
+msgid "This release has no image for your selection."
+msgstr "Toleo hili halina picha kwa uchaguzi wako."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "Aikoni tatu zilizochaguliwa kwenye desktop ya UFLinux"
+
+msgid "Try UFLinux"
+msgstr "Jaribu UFLinux"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr ""
+"Jaribu desktop ya moja kwa moja, usakinishe kwenye PC, au anza na picha "
+"iliyotengenezwa awali kwa mashine pepe au bodi iliyoorodheshwa."
+
+msgid "Try the live desktop on a PC"
+msgstr "Jaribu desktop ya moja kwa moja kwenye PC"
+
+msgid "UFLinux Files"
+msgstr "UFLinux Faili"
+
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr ""
+"Faili za UFLinux zikiwa na picha katika sehemu ya muonekano wa awali karibu "
+"na folda yake"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr ""
+"UFLinux Faili pamoja na folda ya Home, upau wa kando, na vidhibiti vya kuona"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux Onyesho la kunasa skrini lenye vidhibiti vya skrini, dirisha, na eneo"
+
+msgid "UFLinux Software"
+msgstr "UFLinux Programu"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
+msgstr ""
+"UFLinux Programu huleta hifadhidata za APK zilizosanidiwa na vitufe vya "
+"mbali vya Flatpak katika katalogi moja. Chagua chanzo kilichopo kwenye "
+"ukurasa wa programu na angalia masasisho chini ya Usimamizi."
 
 msgid "UFLinux Software showing the Discover page and application categories"
 msgstr ""
@@ -1136,129 +1159,37 @@ msgstr ""
 "Maandishi, Papers, na Loupe hushughulikia maandishi, PDF, na picha."
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux hutumia Alpine Linux, huduma za OpenRC, na APK kwa mfumo wa msingi. "
 "Mradi huo huachia pakiti za mfumo na programu zilizosainiwa, huku masasisho "
 "ya grafiki yakipatikana kupitia UFLinux Programu."
 
-msgid "Use quick settings"
-msgstr "Tumia mipangilio ya haraka"
-
-msgid "Check for updates in the live session"
-msgstr "Angalia masasisho katika kipindi cha moja kwa moja"
-
-msgid "Choose a display language on first boot."
-msgstr "Chagua lugha yaonyesha wakati wa kuanza kwa mara ya kwanza."
-
 msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"Chagua ni vidhibiti gani vya taskbar vitayoonyeshwa na jinsi desktops virtual"
-" zinavyoshughulikiwa."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"Chagua lugha yako yaonyesha, maumbo ya kikanda, na mpangilio wa kibodi katika"
-" Mipangilio. Anza inaonyesha majina na maelezo ya programu zilizounganishwa "
-"wakati vinapatikana."
-
-msgid "Configure the desktop"
-msgstr "Sanidi desktop"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"Mipangilio ya desktop na taskbar, utafutaji wa faili, na vidhibiti vya "
-"desktops virtual"
-
-msgid "Get system packages and apps from one repository"
-msgstr "Pata pakiti za mfumo na programu kutoka hifadhi moja"
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Fungua Muhtasari na Super+Tab na buruta dirisha kati ya desktops. Pila "
-"inahifadhi desktop tupu tayari. Katika Mipangilio → Desktop, unaweza kuchagua"
-" desktop moja, kubadilisha vidhibiti vya taskbar, au kurekebisha athari za "
-"mwendo."
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"Fungua Programu na uchague Sasa ili kuangalia vyanzo kwa mikono wakati "
-"unajaribu UFlinux. Angalio la otomatiki linaendelea kwenye mfumo uliowekwa "
-"wakati linawezeshwa katika Mapendeleo."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Bonyeza Super+S au bonyeza Tafuta ili kupata programu na faili katika "
-"faharasa ileile inayotumika na Faili. Chuja matokeo hadi programu au faili, "
-"na tumia vitufe vya mshale kuona maelezo kabla ya kufungua matokeo."
-
-msgid "Read about software updates"
-msgstr "Soma kuhusu masasisho ya programu"
-
-msgid "Read the first-boot guide"
-msgstr "Soma mwongozo wa kuanza kwa mara ya kwanza"
-
-msgid "Read the upgrade guide"
-msgstr "Soma mwongozo wa kusasisha"
-
-msgid "Search from the taskbar"
-msgstr "Tafuta kutoka taskbar"
-
-msgid "See more in the file list"
-msgstr "Ona zaidi katika orodha ya faili"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "Chagua faili na bonyeza Space kufungua muonekano wa awali."
-
-msgid "Set up a preinstalled computer"
-msgstr "Sanidi kompyuta iliyowekwa mapema"
-
-msgid "Set your language and region"
-msgstr "Weka lugha yako na eneo"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr ""
-"Kipande cha kukaribisha cha UFLinux Setup na chaguzi ya lugha yaonyesha"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"Faili za UFLinux zikiwa na picha katika sehemu ya muonekano wa awali karibu "
-"na folda yake"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
 msgstr ""
-"UFlinux Setup hufunguka kwenye taswira za kifaa na kompyuta zilizotayarishwa "
+"UFLinux Setup hufunguka kwenye taswira za kifaa na kompyuta zilizotayarishwa "
 "na OEM installation. Mwenyeji anachagua lugha yake, anajaribu kibodi, na "
 "anaunda akaunti. Setup inaweza kumaliza nje ya mtandao."
 
+msgid "UFLinux contributors"
+msgstr "UFLinux washiriki"
+
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"UFlinux inatoa programu, paketi za mfumo, driva za GPU, na kernels katika "
+"UFLinux inatoa programu, paketi za mfumo, driva za GPU, na kernels katika "
 "hazina moja ya APKv3 iliyosainiwa. Angalia mwongozo wa kuboresha kabla ya "
 "kuhamisha usanidi uliopo kwake."
+
+msgid "Unavailable in this release"
+msgstr "Haiapatikani katika toleo hili"
 
 msgid "Use Start and taskbar Search"
 msgstr "Tumia Anza na Utafutaji wa Taskbar"
@@ -1271,122 +1202,75 @@ msgid ""
 msgstr ""
 "Tumia Muonekano na mpangilio kubadilisha ukubwa wa ishara kwa kujitegemea "
 "katika gridi, orodha, na nguzo. Faili za ndani zinaweza kuonyesha fremu za "
-"video, kurasa za kwanza za PDF, au sanaa ya albamu iliyosongwa. Bonyeza Space"
-" kwa kichanganuzi au bonyeza kulia kwenye kitu cha ndani kuunda shurti ya "
-"desktop."
+"video, kurasa za kwanza za PDF, au sanaa ya albamu iliyosongwa. Bonyeza "
+"Space kwa kichanganuzi au bonyeza kulia kwenye kitu cha ndani kuunda shurti "
+"ya desktop."
+
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"Tumia ISO ya live kwa kompyuta inayooana au VM ya usakinishaji. Tumia picha "
+"maalum ya diski iliyosakinishwa kwa bodi iliyoorodheshwa au VM ya UEFI."
+
+msgid "Use quick settings"
+msgstr "Tumia mipangilio ya haraka"
 
 msgid "Use the desktop in your language"
 msgstr "Tumia desktop kwa lugha yako"
 
+msgid "Verification & installation guide"
+msgstr "Mwongozo wa uthibitishaji na usakinishaji"
+
+msgid "Verify before writing"
+msgstr "Thibitisha kabla ya kuandika"
+
+msgid ""
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr ""
+"Thibitisha upakuaji wako UFLinux na ufuate maagizo ya usakinishaji kwa kifaa "
+"chako na toleo lako."
+
+msgid "Virtual machine"
+msgstr "Mashine pepe"
+
+msgid "Where will you run it?"
+msgstr "Utaiendesha wapi?"
+
+msgid "Which board do you have?"
+msgstr "Una bodi gani?"
+
+msgid "Which guest architecture?"
+msgstr "Muundo gani wa mgeni?"
+
+msgid "Which processor does it use?"
+msgstr "Inatumia processor gani?"
+
+msgid "Window tiling and displays"
+msgstr "Uwekaji matofali ya madirisha na maonyesho"
+
 msgid "Work across virtual desktops"
 msgstr "Fanya kazi kwenye desktops virtual"
 
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"Chagua kisanduku cha utafutaji au ikoni, uonyeshe au ufiche muhtasari, na "
-"uchague programu zinazoendeshwa zinazoonekana kwenye taskbar."
-
-msgid "Choose your desktop controls"
-msgstr "Chagua vidhibiti vyako vya desktop"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"Maelezo ya jumla kuonyesha Files na Mipangilio juu ya desktop moja na desktop"
-" tupu karibu nayo"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"Overview inaonyesha madirisha wazi na desktop thumbnails. Drag dirisha juu ya"
-" thumbnail kuhamisha."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"Utafutaji unaorodhesha programu zinazofanana juu ya faili na huonyesha hatua "
-"kwa matokeo yaliyochaguliwa."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr "Taskbar Kutafuta kuonyesha makubaliano apps na faili"
-
-msgid "Adjust the browser toolbar"
-msgstr "Rekebisha vifaa vya kivinjari"
-
-msgid "Arrange and pin apps"
-msgstr "Panga na kufunga programu"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "Panga njia za haraka kwenye desktop na taskbar yako"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"Mchakato wote wa kuweka hutumia vidhibiti vya Mtandao kutoka Mipangilio, "
-"ikiwa ni pamoja na Wi-Fi iliyofichwa, anuwai ya mkono, na WireGuard. Uwekaji "
-"wa kibinafsi unahifadhi muunganisho uliohifadhiwa, wakati mwenyeji anapanga "
-"mtandao kwenye boot ya kwanza baada ya uwekaji wa OEM."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"Chagua Programu kwenye upande wa pembeni kutafuta na kuanzisha programu "
-"zilizowekwa. Buruta programu kwenye desktop au taskbar kuishikilia ndani ya "
-"kufikia."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr "Chagua Programu kwenye upande ili kutazama programu zilizosakinishwa."
-
-msgid "Connect during installation or first boot"
-msgstr "Ungana wakati wa uwekaji au boot ya kwanza"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"Buruta programu kutoka Anza au Faili kuunda njia ya haraka ya desktop, au "
-"uishike kati ya vifaa vya kuanzisha vya taskbar kuifunga. Chagua aikoni "
-"kadhaa za desktop kuhamisha pamoja."
-
-msgid "Open installed apps from Files"
-msgstr "Fungua programu zilizowekwa kutoka Faili"
-
-msgid "Select several desktop icons to move them together."
-msgstr "Chagua ikoni kadhaa za desktop kuzisogeza pamoja."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"Badilisha kutoka desktop moja hadi desktops zinazobadilika kwenye Mipangilio "
-"→ Desktop. Fungua Muhtasari na Super+Tab na uburuta dirisha kati ya desktops."
-" Pila inahifadhi desktop moja tupu tayari katika hali ya kubadilika."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr ""
-"Ukurasa wa Programu katika Faili za UFlinux unaonyesha programu "
-"zilizosakinishwa"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"Mpangilio wa kawaida wa mlalo unaficha kitufe cha upande. Uwezesha kutoka "
-"about:config kwa kutumia sifa ya browser.uflinux.showSidebarButton."
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "Aikoni tatu zilizochaguliwa kwenye desktop ya UFLinux"
-
 msgid "XFS on thin LVM"
 msgstr "XFS kwenye thin LVM"
+
+msgid "YOUR MATCH"
+msgstr "USAWAZI WAKO"
+
+msgid "Your hardware. Your Linux."
+msgstr "Vifaa vyako. Linux yako."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin imejumuishwa. Hali ya HTTPS pekee hujaribu muunganisho salama "
+"kwanza na kukuhubiri kabla ya kufungua tovuti inayounga mkono tu HTTP."
+
+msgid "{count} languages"
+msgstr "Lugha {count}"
+
+msgid "← Back"
+msgstr "← Kurudi"

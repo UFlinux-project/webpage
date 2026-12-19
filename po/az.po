@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "1 language"
+msgstr "1 dil"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64-bit Arm (ARM64), məsələn, Cortex-A53, A55, A72 və A76."
 
@@ -18,20 +21,14 @@ msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
-"64-bit Intel və AMD kompüterləri, məsələn, Intel Core 2 Duo, Core "
-"i3/i5/i7/i9, AMD Athlon 64 və Ryzen."
+"64-bit Intel və AMD kompüterləri, məsələn, Intel Core 2 Duo, Core i3/i5/i7/"
+"i9, AMD Athlon 64 və Ryzen."
 
 msgid "A LITTLE GUIDANCE"
 msgstr "BİRAZ İRŞAD"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "Gündəlik iş üçün masaüstü"
 
 msgid "A good first boot."
 msgstr "Yaxşı ilk qurulma."
@@ -40,8 +37,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "Minimal Alpine Linux masaüstü"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "Minimal Alpine Linux masaüstü. Zahirən tanış. Daxildə təzələyici dərəcədə "
 "sadə."
@@ -49,22 +46,35 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Kiçik sistem. İdeyalarınız üçün yer."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "Brauzer alət panelini tənzimləyin"
+
+msgid "All features"
+msgstr "Bütün funksiyalar"
 
 msgid "All images"
 msgstr "Bütün şəkillər"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC və APK"
+
 msgid "Another board / I’m not sure"
 msgstr "Başqa lövhə / əmin deyiləm"
 
-msgid "Appearance"
-msgstr "Görünüş"
+msgid "Apps and software"
+msgstr "Tətbiqlər və proqram təminatı"
+
+msgid "Architecture and boot coverage"
+msgstr "Arxitektura və başladılma örtüyü"
 
 msgid "Architecture help"
 msgstr "Arxitektura köməyi"
+
+msgid "Arrange and pin apps"
+msgstr "Tətbiqləri düzəldin və bərkidin"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "Masaüstündə və tapşırıq panelində qısayolları düzəldin"
 
 msgid "Artwork & licenses"
 msgstr "İllüstrasiyalar və lisenziyalar"
@@ -72,12 +82,12 @@ msgstr "İllüstrasiyalar və lisenziyalar"
 msgid "Artwork and licenses"
 msgstr "İllüstrasiyalar və lisenziyalar"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
+msgid "Artwork attribution and licenses for the UFLinux website."
 msgstr ""
-"UFlinux veb-sayt üçün illüstrasiyaların atribusiya edilməsi və lisenziyalar."
+"UFLinux veb-sayt üçün illüstrasiyaların atribusiya edilməsi və lisenziyalar."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "Səhifəyə qayıt"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
@@ -86,8 +96,7 @@ msgid ""
 msgstr ""
 "Hədəf diski ehtiyat nüsxələyin. İmaj yazmaq onun məzmununu əvəz edir. Disk "
 "imajları əvvəlcə Zstandard-dan dekompresiya edilməlidir. Dəqiq cihazı "
-"təsdiqləyin və buraxılış təlimatına əməl edin; Secure Boot imzaları "
-"verilmir."
+"təsdiqləyin və buraxılış təlimatına əməl edin; Secure Boot imzaları verilmir."
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
@@ -98,19 +107,61 @@ msgstr ""
 "uyğun firmware tələb edir. Buraxılış sənədlərini nəzərdən keçirin və "
 "istifadədən əvvəl checksumı yoxlayın."
 
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Disk seçməzdən əvvəl masaüstünü sınaqdan keçirmək üçün uyğun ISO ilə "
+"başladın. Installer dəyişiklikləri nəzərdən keçirməzdən əvvəl dil, "
+"klaviatura, hesab və isteğe bağlı proqram təminatı qruplarını təyin etməyə "
+"imkan verir."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"Hər iki quraşdırma axını Ayarlar-dan Şəbəkə nəzarətindən istifadə edir, "
+"gizli Wi-Fi, əl ilə ünvanlama və WireGuard daxil olmaqla. Şəxsi "
+"quraşdırmalar saxlanmış bağlantıları saxlayır, sahib isə OEM "
+"quraşdırmasından sonra ilk yükləmə zamanı şəbəkəni konfiqurasiya edir."
+
 msgid "Browse all images"
 msgstr "Bütün imajları gəzinti edin"
+
+msgid "Browse and find files"
+msgstr "Faylları gəzinti edib tapın"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Mənbə offline olduqda ehtiyatda saxlanılan siyahılara gəzinti edin"
 
 msgid "Browse downloads"
 msgstr "Yükləmələri gəz"
 
-msgid "Built in the open."
-msgstr "Açıq şəkildə daxil edilmişdir."
+msgid "Browse published packages"
+msgstr "Nəşr olunmuş paketləri gəz"
+
+msgid "Browse the web Store"
+msgstr "Veb Mağazanı gəz"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"Firefox ESR əsası, uBlock Origin və privasiya parametrləri ilkin olaraq "
+"konfiqurasiya edilmiş şəkildə gəz."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Sekmentlər, bölünmüş panellər və ya Miller sütunları ilə gəz. Yerli diskləri "
+"aç və Fayllar bölməsindən şəbəkə paylaşımına qoşul."
+
+msgid "Built in the open."
+msgstr "Açıq şəkildə daxil edilmişdir."
 
 msgid "Built on shared work."
 msgstr "Ümumi iş əsasında qurulmuşdur."
@@ -119,13 +170,69 @@ msgid "CPU architecture examples"
 msgstr "CPU arxitekturası nümunələri"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "KREDİTLƏR"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Masaüstündən ekranı, pəncərəni və ya sahəni götür və dəstəklənən kodlayıcı "
+"ilə aparatda video yaz."
+
+msgid "Change settings from the taskbar"
+msgstr "Parametrləri tapşırıqlar panelindən dəyiş"
 
 msgid "Check firmware requirements first"
 msgstr "Əvvəlcə proqram təminatı tələblərini yoxla"
 
+msgid "Check for updates in the live session"
+msgstr "Canlı sessiyada yeniləmələri yoxlayın"
+
+msgid "Check recording requirements"
+msgstr "Yazı tələblərini yoxla"
+
 msgid "Check the target architecture."
 msgstr "Hədəf arxitekturunu yoxlayın."
+
+msgid "Check versions and download sizes"
+msgstr "Versiyaları və yükləmə ölçülərini yoxlayın"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"Yüklənmiş tətbiqləri gözətlemek və başlatmaq üçün yan paneldə Tətbiqləri "
+"seçin. Tətbiqi masaüstünə və ya tapşırıq panelinə sürükləyərək onu əlçatan "
+"saxlayın."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "Quraşdırılmış tətbiqləri gözəlləmək üçün yan paneldə Tətbiqləri seçin."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Overlay-də Ekran, Pəncərə və ya Sahə seçin. Əgər əvvəlcə menyunu açmağınız "
+"lazımdırsa, gecikmə təyin edin. Alət qovluğa yadda saxlaya və ekran "
+"görüntüsünü klipboarda köçürə bilər."
+
+msgid "Choose a display language on first boot."
+msgstr "Birinci yüklənmədə ekran dilini seçin."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"Axtarış qutusu və ya simvol seçin, Ümumi baxışı göstərin və ya gizlədin və "
+"tapşırıq panelində hansı işləyən tətbiqlərin görünəcəyini seçin."
+
+msgid "Choose a source on the app page"
+msgstr "Tətbiq səhifəsində mənbə seçin"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr "PC, virtual maşın və ya siyahıdakı lövhələrdən biri üçün şəkil seçin."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
@@ -133,32 +240,102 @@ msgid ""
 msgstr ""
 "Diqqətlə seçin. Yükləmənizi yoxlayın. Cihazınız üçün sənədlərə əməl edin."
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "UFlinux onda işlədəcəyiniz aparatı seçin."
+msgid "Choose screenshot options"
+msgstr "Ekran görüntüsü seçimlərini seçin"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "UFLinux onda işlədəcəyiniz aparatı seçin."
 
 msgid "Choose the right image"
 msgstr "Doğru şəki seçin"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"Hansı iş çubuğu idarələrinin göstəriləcəyini və virtual masaların necə idarə "
+"olunacağını seçin."
+
+msgid "Choose who can connect"
+msgstr "Kimin qoşula biləcəyini seçin"
+
+msgid "Choose your desktop controls"
+msgstr "Masaüstü idarəetmə elementlərinizi seçin"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"Ayarlar menyusunda ekran dilinizi, regional formatları və klaviatura "
+"düzülüşünü seçin. Başlanğıc menyu, mövcud olduqda, daxil edilmiş tətbiqlərin "
+"tərcümə olunmuş adlarını və təsvirlərini göstərir."
+
+msgid "Choose your hardware to see available images."
+msgstr "Mövcud şəkilləri görmək üçün aparatınızı seçin."
+
 msgid "Choose your image"
 msgstr "Şəkinizi seçin"
+
+msgid "Compare device images"
+msgstr "Cihaz obrazlarını müqayisə edin"
+
+msgid "Configure the desktop"
+msgstr "Masaüstü qur"
+
+msgid "Connect drives and shares"
+msgstr "Drivləri və paylaşımları birləşdirin"
+
+msgid "Connect during installation or first boot"
+msgstr "Quraşdırma və ya ilk yükləmə zamanı qoşulun"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"SMB, NFS, SFTP, WebDAV və ya FTP paylaşımlarına birləşin və Şəbəkə "
+"görünüşündən yenidən birləşin. USB drivləri yan paneldə unmount və eject "
+"idarəetmələri ilə görünür."
+
+msgid "Connect to a session"
+msgstr "Seansa birləşin"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"RDP kliyenti və ya brauzerdən UFLinux maşınıza birləşin. Hər daxil olmuş "
+"istifadəçi şəxsi masaüstü seansı alır."
+
+msgid "Current language"
+msgstr "Hazırkı dil"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "UFLINUX YÜKLƏYİN"
 
-# Matched against installed GNOME translation catalogs.
-msgid "Dark"
-msgstr "Qaranlıq"
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "Tünd Ivy fon rəsmi: su damcıları olan tünd yarpaqlar"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"İş çubuğu, fayl axtarışı və virtual masa üstü idarəetmə ilə iş masası "
+"qurğuları"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"Minimal Alpine Linux masaüstü olan UFLinux-i kəşf edin. PC-lər, virtual "
+"maşınlar və seçilmiş lövhələr üçün obrazları yükləyin."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"UFLinux Proqram təminatında kəşf edin. Kataloq mövcudluğu mənbələrinizdən və "
+"arxitekturunuzdan asılıdır."
 
 msgid "Documentation"
 msgstr "Sənədlər"
@@ -168,331 +345,34 @@ msgstr "Yüklə"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"Eyni buraxılışdan ISO-lar üçün SHA256SUMS və ya disk obrazları üçün .sha256 "
+"sidecar faylını yükləyin. Yükləməniz üçün qeydi yoxlayın və onun GitHub "
+"artefakt attestasiyasını təsdiqləyin."
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
-"UFlinux ISO və disk obrazlarını yükləyin. Arxitektura və cihaz üzrə seçim "
+"UFLinux ISO və disk obrazlarını yükləyin. Arxitektura və cihaz üzrə seçim "
 "edin; checksum linkləri və obraz seçimi sorğuçusu ilə."
 
 msgid "Downloads"
 msgstr "Yüklənən fayllar"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"Masaüstü qısayolu yaratmaq üçün Başlat və ya Fayllardan tətbiqi sürükləyin "
+"və ya onu tapşırıq paneli başlatıcıları arasında buraxaraq bərkidin. Bir "
+"neçə masaüstü ikonunu seçərək onları birlikdə daşıyın."
 
 msgid "Experimental"
 msgstr "Eksperimental"
-
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "Mənim şəklimi tap"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "Doğru şəkli tap, yaxud birbaşa tam siyahıya keç"
-
-msgid "Find your image"
-msgstr "Sənin şəklini tap"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "BAŞLAYIN"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "Ümumi ISO · uyğun proqram təminatı tələb olunur"
-
-msgid "Get started"
-msgstr "Başlayın"
-
-msgid "Getting started"
-msgstr "Başlamaq"
-
-msgid "Hard drives and SSDs"
-msgstr "Hard disklər və SSD-lər"
-
-msgid "How to check your architecture"
-msgstr "Arxitekturanızı necə yoxlamaq olar"
-
-msgid "How would you like to start?"
-msgstr "Necə başlamaq istəyirsiniz?"
-
-msgid "IMAGE SELECTOR"
-msgstr "İMAJ SEÇİCİSİ"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"ISO quraşdırması və board-image ilə ilk başlatma fərqli prosedurlara uyğun "
-"aparılır. Bölmə tələbləri, giriş məlumatları, hesabın qurulması və "
-"yeniləmələr üçün sənədləri oxuyun."
-
-msgid "Install and make it yours"
-msgstr "Quraşdırın və özünüzə məxsus etdirin"
-
-msgid "Installed PC, board & VM images"
-msgstr "Quraşdırılmış PC, board və VM imajları"
-
-msgid "Installed disk · F2FS"
-msgstr "Quraşdırılmış disk · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "Quraşdırılmış disk · XFS"
-
-msgid "Installed virtual disk"
-msgstr "Quraşdırılmış virtual disk"
-
-msgid "I’m not sure"
-msgstr "Əmin deyiləm"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr ""
-"Yarpaq və gövdə bir davamlı vektor siluetinə birləşdirilib; orijinal dairəvi"
-" nişan saxlanılıb."
-
-msgid "Less noise.<br>More Linux."
-msgstr "Az səs-küy.<br>Daha çox Linux."
-
-msgid "Live / installer ISOs"
-msgstr "Live / quraşdırıcı ISO-ları"
-
-msgid "Live desktop / installer"
-msgstr "Live masaüstü / quraşdırıcı"
-
-msgid "Made to feel at home."
-msgstr "Özünüzü evdə kimi hiss etmək üçün hazırlanıb."
-
-msgid "Main navigation"
-msgstr "Əsas navigasiya"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "Brauzeri deyil, qonaq konfiqurasiyasını uyğunlaşdır"
-
-msgid "Most modern PCs and laptops"
-msgstr "Ən müasir PC-lər və noutbuklar"
-
-msgid "Not sure where to start?"
-msgstr "Haradan başlamaq lazım olduğunu bilmirsiniz?"
-
-msgid "Older releases"
-msgstr "Köhnərək versiyalar"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"Linux-da <code>uname -m</code> işləyən kernelin arxitekturasını bildirir. "
-"Arm lövhələri üçün başlanğıc firmware-ini yoxlayın və mövcud olduqda lövhəyə"
-" xas imajdan istifadə edin."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"Linux-da uname -m əmrini icra edin. Windows-da Parametrlər → Sistem → "
-"Haqqında → Sistem növü açın. ARM və RISC-V lövhələrinə uyğun firmware tələb "
-"olunur; uyğun CPU kifayət deyil. Əmin deyilsinizsə, yükləməzdən əvvəl "
-"layihənin aparat rəhbərini yoxlayın."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "İlkin mənbə"
-
-msgid "Other hardware / I’m not sure"
-msgstr "Digər aparat / Əmin deyiləm"
-
-msgid "Overview"
-msgstr "Ümumi baxış"
-
-msgid "PC or laptop"
-msgstr "PC və ya noutbuk"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "Media materiallarınızı hazırlayın"
-
-msgid "Read documentation"
-msgstr "Sənədləri oxuyun"
-
-msgid "Read the setup guide"
-msgstr "Konfiqurasiya təlimatı"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "Tövsiyə olunan şəkil"
-
-msgid "Release information from GitHub"
-msgstr "GitHub-dan buraxılış məlumatlarını götür"
-
-msgid "Release notes"
-msgstr "Buraxılış qeydləri"
-
-msgid "Report an issue"
-msgstr "Problemi bildir"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "Saxlanmış buraxılış məlumatları"
-
-msgid "Select language"
-msgstr "Dil seçin"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "Tək lövhəli kompüter"
-
-msgid "Skip to content"
-msgstr "Məzmunə keç"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "Mənbə və atribusiya"
-
-msgid "Start again"
-msgstr "Yenidən başla"
-
-msgid "Store"
-msgstr "Mağaza"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
-"Layihənin və onun vizual dizaynının arxasındakı insanlara təşəkkür edirik."
-
-msgid "This image matches your selected device and architecture."
-msgstr "Bu şəkil seçdiyiniz cihaz və arxitektura uyğundur."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux töhfəçilər"
-
-msgid "USB drives and SD cards"
-msgstr "USB diskləri və SD kartlar"
-
-msgid "Unavailable in this release"
-msgstr "Bu buraxılışda mövcud deyil"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"Uyğun kompüter üçün live ISO və ya quraşdırıcı VM-dən istifadə edin. "
-"Siyahıda göstərilən lövhə və ya UEFI VM üçün xüsusi quraşdırılmış disk "
-"obrazından istifadə edin."
-
-msgid "Verification & installation guide"
-msgstr "Yoxlama və quraşdırma təlimatı"
-
-msgid "Verify before writing"
-msgstr "Yazmazdan əvvəl yoxlayın"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"UFlinux Yükləmənizi yoxlayın və cihazınız və versiya üçün quraşdırma "
-"təlimatlarına əməl edin."
-
-msgid "Virtual machine"
-msgstr "Virtual maşın"
-
-msgid "Where will you run it?"
-msgstr "Onu harada işə salacaqsınız?"
-
-msgid "Which board do you have?"
-msgstr "Sizdə hansı lövhə var?"
-
-msgid "Which guest architecture?"
-msgstr "Hansı qonaq arxitekturası?"
-
-msgid "Which processor does it use?"
-msgstr "O, hansı prosessordan istifadə edir?"
-
-msgid "YOUR MATCH"
-msgstr "SİZİN UYĞUNLUĞUNUZ"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "Sizin aparatınız. Sizin Linuxunuz."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← Geri"
-
-msgid "Remote Desktop"
-msgstr "Uzaq Masaüstü"
-
-msgid "1 language"
-msgstr "1 dil"
-
-msgid "Back to the page"
-msgstr "Səhifəyə qayıt"
-
-msgid "Current language"
-msgstr "Hazırkı dil"
-
-msgid "No languages found."
-msgstr "Dil tapılmadı."
-
-msgid "Search languages"
-msgstr "Dilləri axtar"
-
-msgid "{count} languages"
-msgstr "{count} dil"
-
-
-msgid "A desktop for everyday work"
-msgstr "Gündəlik iş üçün masaüstü"
-
-msgid "All features"
-msgstr "Bütün funksiyalar"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC və APK"
 
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr ""
@@ -530,104 +410,6 @@ msgstr "Fayllar qovluqları, sürücüləri və axtarışı əlçatan edir."
 msgid "Find and install an app"
 msgstr "Tətbiqi tapın və quraşdırın"
 
-msgid "Keep source and destination side by side"
-msgstr "Mənbə və təyinat sahələrini yan-yana saxla"
-
-msgid "Keep two windows in view"
-msgstr "İki pəncərəni ekranda saxla"
-
-msgid "Learn about browser extensions"
-msgstr "Brauzer əlavələri haqqında öyrənin"
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"Release yükləmələrində PC-lər, UEFI virtual maşınlar və Raspberry Pi 3–5 "
-"üçün əvvəlcədən hazırlanmış imajları axtarın. Dragon Q6A sinfi və SpacemiT "
-"K1 lövhəsi imajları eksperimentaldir. Sizin release üçün cihaz təlimatını və"
-" mövcud aktivləri yoxlayın."
-
-msgid "Browse published packages"
-msgstr "Nəşr olunmuş paketləri gəz"
-
-msgid "Browse the web Store"
-msgstr "Veb Mağazanı gəz"
-
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr ""
-"Firefox ESR əsası, uBlock Origin və privasiya parametrləri ilkin olaraq "
-"konfiqurasiya edilmiş şəkildə gəz."
-
-msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
-msgstr ""
-"Sekmentlər, bölünmüş panellər və ya Miller sütunları ilə gəz. Yerli diskləri"
-" aç və Fayllar bölməsindən şəbəkə paylaşımına qoşul."
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr ""
-"Masaüstündən ekranı, pəncərəni və ya sahəni götür və dəstəklənən kodlayıcı "
-"ilə aparatda video yaz."
-
-msgid "Change settings from the taskbar"
-msgstr "Parametrləri tapşırıqlar panelindən dəyiş"
-
-msgid "Check recording requirements"
-msgstr "Yazı tələblərini yoxla"
-
-msgid "Check versions and download sizes"
-msgstr "Versiyaları və yükləmə ölçülərini yoxlayın"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"Overlay-də Ekran, Pəncərə və ya Sahə seçin. Əgər əvvəlcə menyunu açmağınız "
-"lazımdırsa, gecikmə təyin edin. Alət qovluğa yadda saxlaya və ekran "
-"görüntüsünü klipboarda köçürə bilər."
-
-msgid "Choose a source on the app page"
-msgstr "Tətbiq səhifəsində mənbə seçin"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr "PC, virtual maşın və ya siyahıdakı lövhələrdən biri üçün şəkil seçin."
-
-msgid "Choose screenshot options"
-msgstr "Ekran görüntüsü seçimlərini seçin"
-
-msgid "Choose who can connect"
-msgstr "Kimin qoşula biləcəyini seçin"
-
-msgid "Choose your hardware to see available images."
-msgstr "Mövcud şəkilləri görmək üçün aparatınızı seçin."
-
-msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr ""
-"Parametrlərdə hansı istifadəçilərin və ya qrupların giriş edə biləcəyini "
-"seçin. Seans məhdudiyyətlərini təyin edin, brauzer clientini açın və ya "
-"söndürün, həmçinin quruluşunuz üçün kodekləri seçin."
-
-msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
-msgstr ""
-"Quraşdırılmış sistemlər mövcud RAM-ə əsaslanan sıxılmış swapdan istifadə "
-"edir. Dəstəklənən maşınlar daha sakit işləmə, balanslaşdırılmış istifadə və "
-"ya performans üçün güc profilləri təqdim edir."
-
 msgid "Find and preview open apps"
 msgstr "Açıq tətbiqləri tap və onlara nəzər sal"
 
@@ -652,6 +434,9 @@ msgstr ""
 "Tətbiqləri tap, mövcud olduqda APK və ya Flatpak mənbəni seç və yeniləmədən "
 "əvvəl nənin dəyişəcəyini gör"
 
+msgid "Find my image"
+msgstr "Mənim şəklimi tap"
+
 msgid ""
 "Find processor, graphics, and storage details in System Information. Use "
 "Mission Center to see which apps are using CPU or memory in real time."
@@ -660,159 +445,121 @@ msgstr ""
 "vaxtda hansı tətbiqlərin CPU və ya yaddaşı istifadə etdiyini görmək üçün "
 "Mission Center-dan istifadə et"
 
+msgid "Find the right image, or go straight to the complete list."
+msgstr "Doğru şəkli tap, yaxud birbaşa tam siyahıya keç"
+
+msgid "Find your image"
+msgstr "Sənin şəklini tap"
+
+msgid "GET STARTED"
+msgstr "BAŞLAYIN"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "Ümumi ISO · uyğun proqram təminatı tələb olunur"
+
+msgid "Get started"
+msgstr "Başlayın"
+
+msgid "Get system packages and apps from one repository"
+msgstr "Sistem paketlərini və tətbiqləri bir anbarından alın"
+
 msgid "Get to know your computer"
 msgstr "Kompüterinlə tanış ol"
 
-msgid "Compare device images"
-msgstr "Cihaz obrazlarını müqayisə edin"
+msgid "Getting started"
+msgstr "Başlamaq"
 
-msgid "Connect drives and shares"
-msgstr "Drivləri və paylaşımları birləşdirin"
+msgid "How to check your architecture"
+msgstr "Arxitekturanızı necə yoxlamaq olar"
 
-msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"SMB, NFS, SFTP, WebDAV və ya FTP paylaşımlarına birləşin və Şəbəkə "
-"görünüşündən yenidən birləşin. USB drivləri yan paneldə unmount və eject "
-"idarəetmələri ilə görünür."
+msgid "How would you like to start?"
+msgstr "Necə başlamaq istəyirsiniz?"
 
-msgid "Connect to a session"
-msgstr "Seansa birləşin"
+msgid "IMAGE SELECTOR"
+msgstr "İMAJ SEÇİCİSİ"
 
 msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
 msgstr ""
-"RDP kliyenti və ya brauzerdən UFLinux maşınıza birləşin. Hər daxil olmuş "
-"istifadəçi şəxsi masaüstü seansı alır."
+"ISO quraşdırması və board-image ilə ilk başlatma fərqli prosedurlara uyğun "
+"aparılır. Bölmə tələbləri, giriş məlumatları, hesabın qurulması və "
+"yeniləmələr üçün sənədləri oxuyun."
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
 msgstr ""
-"Minimal Alpine Linux masaüstü olan UFlinux-i kəşf edin. PC-lər, virtual "
-"maşınlar və seçilmiş lövhələr üçün obrazları yükləyin."
+"Parametrlərdə hansı istifadəçilərin və ya qrupların giriş edə biləcəyini "
+"seçin. Seans məhdudiyyətlərini təyin edin, brauzer clientini açın və ya "
+"söndürün, həmçinin quruluşunuz üçün kodekləri seçin."
+
+msgid "Install and make it yours"
+msgstr "Quraşdırın və özünüzə məxsus etdirin"
+
+msgid "Installed PC, board & VM images"
+msgstr "Quraşdırılmış PC, board və VM imajları"
+
+msgid "Installed disk · XFS"
+msgstr "Quraşdırılmış disk · XFS"
 
 msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
 msgstr ""
-"UFLinux Proqram təminatında kəşf edin. Kataloq mövcudluğu mənbələrinizdən və"
-" arxitekturunuzdan asılıdır."
+"Quraşdırılmış sistemlər mövcud RAM-ə əsaslanan sıxılmış swapdan istifadə "
+"edir. Dəstəklənən maşınlar daha sakit işləmə, balanslaşdırılmış istifadə və "
+"ya performans üçün güc profilləri təqdim edir."
+
+msgid "Installed virtual disk"
+msgstr "Quraşdırılmış virtual disk"
+
+msgid "I’m not sure"
+msgstr "Əmin deyiləm"
+
+msgid "Keep source and destination side by side"
+msgstr "Mənbə və təyinat sahələrini yan-yana saxla"
+
+msgid "Keep two windows in view"
+msgstr "İki pəncərəni ekranda saxla"
 
 msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
 msgstr ""
-"Eyni buraxılışdan ISO-lar üçün SHA256SUMS və ya disk obrazları üçün .sha256 "
-"sidecar faylını yükləyin. Yükləməniz üçün qeydi yoxlayın və onun GitHub "
-"artefakt attestasiyasını təsdiqləyin."
+"Yarpaq və gövdə bir davamlı vektor siluetinə birləşdirilib; orijinal dairəvi "
+"nişan saxlanılıb."
 
-msgid "PCs, virtual machines, and boards"
-msgstr "PC-lər, virtual maşınlar və lövhələr"
+msgid "Learn about browser extensions"
+msgstr "Brauzer əlavələri haqqında öyrənin"
+
+msgid "Less noise.<br>More Linux."
+msgstr "Az səs-küy.<br>Daha çox Linux."
+
+msgid "Live / installer ISOs"
+msgstr "Live / quraşdırıcı ISO-ları"
+
+msgid "Live desktop / installer"
+msgstr "Live masaüstü / quraşdırıcı"
 
 msgid ""
-"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
 msgstr ""
-"Fotoşəkilləri sortlaşdırmaq, yükləmələri yerləşdirmək və ya faylları bir "
-"pəncərədə diska köçürmək üçün iki zərfi F3 ilə cütləşdirin. Qovluq "
-"iyerarxiyasını onun atasını itirmədən izləmək üçün Miller sütunlarından "
-"istifadə edin."
+"Release yükləmələrində PC-lər, UEFI virtual maşınlar və Raspberry Pi 3–5 "
+"üçün əvvəlcədən hazırlanmış imajları axtarın. Dragon Q6A sinfi və SpacemiT "
+"K1 lövhəsi imajları eksperimentaldir. Sizin release üçün cihaz təlimatını və "
+"mövcud aktivləri yoxlayın."
 
-msgid "Pick a prebuilt image"
-msgstr "Əvvəlcədən hazırlanmış imaj seçin"
+msgid "Made to feel at home."
+msgstr "Özünüzü evdə kimi hiss etmək üçün hazırlanıb."
 
-msgid "Pila previews the window position before you drop it."
-msgstr "Pila pəncərəni buraxmazdan əvvəl onun mövqeyini önizləyir."
-
-msgid ""
-"Preview a selected file with Space, bookmark folders you visit often, and "
-"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
-"extract them from Files."
-msgstr ""
-"Seçilmiş faylı Boşluq düyməsi ilə önizləyin, tez-tez ziyarət etdiyiniz "
-"qovluqlara işarə əlavə edin və ayrı-ayrı fayllara ulduz əlavə edin. ZIP, TAR"
-" və 7z arxivlərini qovluq kimi gəzin və onları Fayllardan çıxarın."
-
-msgid "Preview and organize files"
-msgstr "Faylları önizləyin və təşkil edin"
-
-msgid "Preview files and work inside archives"
-msgstr "Faylları önizləyin və arxivlərin daxilində işləyin"
-
-msgid "Print Screen opens the capture overlay."
-msgstr "Print Screen tutma üst qatını açır."
-
-msgid "Read about memory compression"
-msgstr "Yaddaş sıxılması haqqında oxuyun"
-
-msgid "Read about updates and packages"
-msgstr "Yeniləmələr və paketlər haqqında oxuyun"
-
-msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
-msgstr ""
-"Paneldən Şəbəkə, Bluetooth, Səs və ya Enerji açın. Monitorları yerləşdirin "
-"və Parametrlərdə onların miqyasını tənzimləyin. Görünüş tünd və aydın "
-"üslubları idarə edir və fon seçməyə imkan verir."
-
-msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
-msgstr ""
-"Prosesor, qrafika, yaddaş və əməliyyat sistemini yoxlamaq üçün Sistem "
-"Məlumatları açın. Mission Center real vaxt rejimində resurs istifadəsini və "
-"işləyən prosesləri göstərir."
-
-msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
-msgstr ""
-"Başqa zərfdə, digər paneldə və ya onun kontekst menyusundan terminalda "
-"qovluq açın."
-
-msgid "Open a shared folder from Files"
-msgstr "Fayllar bölməsindən paylaşılan qovluq açın"
-
-msgid "Organize files in one window"
-msgstr "Faylları bir pəncərədə təşkil edin"
-
-msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
-msgstr ""
-"Faylları təşkil edin, proqram təminatını quraşdırın və yeniləyin, həmçinin "
-"UFLinux masaüstü tətbiqlərini araşdırın."
-
-msgid "Apps and software"
-msgstr "Tətbiqlər və proqram təminatı"
-
-msgid "Architecture and boot coverage"
-msgstr "Arxitektura və başladılma örtüyü"
-
-msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
-msgstr ""
-"Disk seçməzdən əvvəl masaüstünü sınaqdan keçirmək üçün uyğun ISO ilə "
-"başladın. Installer dəyişiklikləri nəzərdən keçirməzdən əvvəl dil, "
-"klaviatura, hesab və isteğe bağlı proqram təminatı qruplarını təyin etməyə "
-"imkan verir."
-
-msgid "Browse and find files"
-msgstr "Faylları gəzinti edib tapın"
-
-msgid "Browse cached listings when a source is offline"
-msgstr "Mənbə offline olduqda ehtiyatda saxlanılan siyahılara gəzinti edin"
+msgid "Main navigation"
+msgstr "Əsas navigasiya"
 
 msgid "Manage memory and power"
 msgstr "Yaddaşı və enerjini idarə et"
@@ -832,15 +579,27 @@ msgstr ""
 msgid "Manage updates"
 msgstr "Yeniləmələri idarə et"
 
+msgid "Match the guest configuration, not the browser"
+msgstr "Brauzeri deyil, qonaq konfiqurasiyasını uyğunlaşdır"
+
 msgid "Match video formats to your hardware"
 msgstr "Video formatlarını aparatınıza uyğunlaşdır"
 
+msgid "Most modern PCs and laptops"
+msgstr "Ən müasir PC-lər və noutbuklar"
+
 msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
 msgstr ""
 "Bölünmüş görünüşlər, önizləmələr və arxiv alətləri olan fayl menecerində "
 "yerli qovluqlar, USB diskləri və şəbəkə paylaşımları arasında keç."
+
+msgid "No languages found."
+msgstr "Dil tapılmadı."
+
+msgid "Not sure where to start?"
+msgstr "Haradan başlamaq lazım olduğunu bilmirsiniz?"
 
 msgid ""
 "Offers for the same app can appear together on one page. See the repository "
@@ -850,6 +609,166 @@ msgstr ""
 "Eyni tətbiq üçün təkliflər bir səhifədə birlikdə görünə bilər. "
 "Repozitoriyaya və ya Flatpak uzaq mənbəyə baxın, istədiyiniz təklifi seçin "
 "və həmin tətbiq üçün üstünlük verilən mənbəni saxlayın."
+
+msgid "Older releases"
+msgstr "Köhnərək versiyalar"
+
+msgid ""
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
+msgstr ""
+"Linux-da <code>uname -m</code> işləyən kernelin arxitekturasını bildirir. "
+"Arm lövhələri üçün başlanğıc firmware-ini yoxlayın və mövcud olduqda lövhəyə "
+"xas imajdan istifadə edin."
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"Linux-da uname -m əmrini icra edin. Windows-da Parametrlər → Sistem → "
+"Haqqında → Sistem növü açın. ARM və RISC-V lövhələrinə uyğun firmware tələb "
+"olunur; uyğun CPU kifayət deyil. Əmin deyilsinizsə, yükləməzdən əvvəl "
+"layihənin aparat rəhbərini yoxlayın."
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"Paneldən Şəbəkə, Bluetooth, Səs və ya Enerji açın. Monitorları yerləşdirin "
+"və Parametrlərdə onların miqyasını tənzimləyin. Görünüş tünd və aydın "
+"üslubları idarə edir və fon seçməyə imkan verir."
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"UFLinux-u sınayarkən mənbələri əl ilə yoxlamaq üçün Proqramları açın və "
+"Yeniləmə düyməsini seçin. Tərcihlərdə aktivləşdirildikdə, avtomatik "
+"yoxlamalar quraşdırılmış sistemdə davam edir."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Prosesor, qrafika, yaddaş və əməliyyat sistemini yoxlamaq üçün Sistem "
+"Məlumatları açın. Mission Center real vaxt rejimində resurs istifadəsini və "
+"işləyən prosesləri göstərir."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr ""
+"Başqa zərfdə, digər paneldə və ya onun kontekst menyusundan terminalda "
+"qovluq açın."
+
+msgid "Open a shared folder from Files"
+msgstr "Fayllar bölməsindən paylaşılan qovluq açın"
+
+msgid "Open installed apps from Files"
+msgstr "Fayllardan yüklənmiş tətbiqləri açın"
+
+msgid "Organize files in one window"
+msgstr "Faylları bir pəncərədə təşkil edin"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"Faylları təşkil edin, proqram təminatını quraşdırın və yeniləyin, həmçinin "
+"UFLinux masaüstü tətbiqlərini araşdırın."
+
+msgid "Original source"
+msgstr "İlkin mənbə"
+
+msgid "Other hardware / I’m not sure"
+msgstr "Digər aparat / Əmin deyiləm"
+
+msgid "Overview"
+msgstr "Ümumi baxış"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"Ümumi baxış bir masaüstündə Fayllar və Ayarları, yanında isə boş masaüstünü "
+"göstərir"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"Ümumi baxış açıq pəncərələri və masaüstü kiçik şəkillərini göstərir. "
+"Pəncərəni başqa masaüstünə köçürmək üçün onu kiçik şəkil üzərinə sürükləyin."
+
+msgid "PC or laptop"
+msgstr "PC və ya noutbuk"
+
+msgid "PCs, virtual machines, and boards"
+msgstr "PC-lər, virtual maşınlar və lövhələr"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
+msgstr ""
+"Fotoşəkilləri sortlaşdırmaq, yükləmələri yerləşdirmək və ya faylları bir "
+"pəncərədə diska köçürmək üçün iki zərfi F3 ilə cütləşdirin. Qovluq "
+"iyerarxiyasını onun atasını itirmədən izləmək üçün Miller sütunlarından "
+"istifadə edin."
+
+msgid "Pick a prebuilt image"
+msgstr "Əvvəlcədən hazırlanmış imaj seçin"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "Pila pəncərəni buraxmazdan əvvəl onun mövqeyini önizləyir."
+
+msgid "Prepare your media"
+msgstr "Media materiallarınızı hazırlayın"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Faylların istifadə etdiyi eyni indeksdə tətbiqləri və faylları tapmaq üçün "
+"Super+S düyməsini basın ya da Axtar düyməsini sıxın. Nəticələrə tətbiqlər və "
+"ya fayllar daxil et və nəticəni açmadan əvvəl ətraflı məlumatları görmək "
+"üçün ox düymələrindən istifadə et."
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Seçilmiş faylı Boşluq düyməsi ilə önizləyin, tez-tez ziyarət etdiyiniz "
+"qovluqlara işarə əlavə edin və ayrı-ayrı fayllara ulduz əlavə edin. ZIP, TAR "
+"və 7z arxivlərini qovluq kimi gəzin və onları Fayllardan çıxarın."
+
+msgid "Preview and organize files"
+msgstr "Faylları önizləyin və təşkil edin"
+
+msgid "Preview files and work inside archives"
+msgstr "Faylları önizləyin və arxivlərin daxilində işləyin"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Print Screen tutma üst qatını açır."
+
+msgid "Read about memory compression"
+msgstr "Yaddaş sıxılması haqqında oxuyun"
+
+msgid "Read about software updates"
+msgstr "Proqram yeniləmələri haqqında oxuyun"
+
+msgid "Read about updates and packages"
+msgstr "Yeniləmələr və paketlər haqqında oxuyun"
+
+msgid "Read documentation"
+msgstr "Sənədləri oxuyun"
 
 msgid "Read the Files guide"
 msgstr "Faylları oxuma təlimatı"
@@ -866,21 +785,33 @@ msgstr "Brauzer təlimatı"
 msgid "Read the desktop guide"
 msgstr "Masaüstü təlimatı"
 
+msgid "Read the first-boot guide"
+msgstr "Birinci yüklənmə bələdçisini oxuyun"
+
 msgid "Read the installation guide"
 msgstr "Quraşdırma təlimatı"
 
 msgid "Read the screen capture guide"
 msgstr "Ekranın görüntüsünü götürmə təlimatı"
 
+msgid "Read the setup guide"
+msgstr "Konfiqurasiya təlimatı"
+
+msgid "Read the upgrade guide"
+msgstr "Yüksəltmə bələdçisini oxuyun"
+
 msgid "Ready for browsing and email"
 msgstr "Brauzinq və e-poçt üçün hazır"
+
+msgid "Recommended image"
+msgstr "Tövsiyə olunan şəkil"
 
 msgid "Record a walkthrough"
 msgstr "Təlimatlı gəzintini yazdırın"
 
 msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
 "you choose audio and quality."
 msgstr ""
 "Ekranı və ya seçilmiş sahəni yazdırın, sonra dayandırmaq və ya dayandırıb "
@@ -888,39 +819,17 @@ msgstr ""
 "edin. Parametrlər yazdırma arxa planının mövcud olub-olmadığını göstərir və "
 "sizə audio və keyfiyyəti seçməyə imkan verir."
 
-msgid "Start menu and pinned apps on the taskbar."
-msgstr "Başlat menyusu və tapşırıqlar panelində bərkidilmiş tətbiqlər."
-
-msgid "Start menu and taskbar"
-msgstr "Başlat menyusu və tapşırıqlar paneli"
-
-msgid "Start with fewer distractions"
-msgstr "Azsaylı yayındırıcılarla başla"
-
-msgid "System Information guide"
-msgstr "Sistem Məlumatları bələdçisi"
-
-msgid "System Information shows an overview of the current machine."
-msgstr "Sistem Məlumatları cari maşının ümumi mənzərəsini göstərir."
-
-msgid "Take a screenshot without leaving the desktop"
-msgstr "İş masasından çıxmadan ekran şəkli çəkin"
-
-msgid "The Connect to Server dialog with address and login fields"
-msgstr "Ünvan və giriş sahələri olan Serverə Qoşul düyaları"
-
-msgid "The Files context menu with actions for a selected folder"
-msgstr "Seçilmiş qovluq üçün əməliyyatlar olan Fayllar kontekst menyusu"
-
-msgid "The Network menu shows connection controls and a shortcut to Settings."
-msgstr ""
-"Şəbəkə menyusu bağlantı idarəetmələrini və Parametrlərə qısayolunu göstərir."
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "Vurğulanmış pəncərə mövqeyi olan Pila plitələşdirmə seçicisi"
-
 msgid "Release downloads"
 msgstr "Yükləmələri burax"
+
+msgid "Release information from GitHub"
+msgstr "GitHub-dan buraxılış məlumatlarını götür"
+
+msgid "Release notes"
+msgstr "Buraxılış qeydləri"
+
+msgid "Remote Desktop"
+msgstr "Uzaq Masaüstü"
 
 msgid "Remote Desktop configuration in UFLinux Settings"
 msgstr "UFLinux Parametrlərdə Uzaq Masaüstü konfiqurasiyası"
@@ -931,8 +840,14 @@ msgstr ""
 "Təzə quraşdırma zamanı Uzaq Masaüstü söndürülüb və Parametrlərdə "
 "aktivləşdirilə bilər."
 
+msgid "Report an issue"
+msgstr "Problemi bildir"
+
 msgid "Review the configuration"
 msgstr "Konfiqurasiyanı nəzərdən keçir"
+
+msgid "Saved release information"
+msgstr "Saxlanmış buraxılış məlumatları"
 
 msgid "Screenshots and screen recording"
 msgstr "Ekran şəkilləri və ekranın yazdırılması"
@@ -946,6 +861,19 @@ msgstr ""
 "paneli düyməsinin üzərinə gətirib saxla ki, onun pəncərələrini əvvəlcədən "
 "görəsən. Saat təqvim və bildiriş mərkəzini açır."
 
+msgid "Search from the taskbar"
+msgstr "İş çubuğundan axtar"
+
+msgid "Search languages"
+msgstr "Dilləri axtar"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"Axtarış uyğun gələn tətbiqləri fayllardan yuxarıda siyahılayır və seçilmiş "
+"nəticə üçün əməliyyatları göstərir."
+
 msgid ""
 "See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
 "and power settings to your machine."
@@ -953,6 +881,9 @@ msgstr ""
 "Görmək üçün bax: UFLinux Alpine Linux-un üzərində necə qurulur, proqram "
 "təminatını necə idarə edir və yaddaş və enerji parametrlərini cihazına necə "
 "uyğunlaşdırır."
+
+msgid "See more in the file list"
+msgstr "Fayl siyahısında daha çox görün"
 
 msgid "See supported devices"
 msgstr "Dəstəklənən cihazlara bax"
@@ -973,18 +904,38 @@ msgstr "Maşının nə etdiyini baxın"
 msgid "See where an app comes from"
 msgstr "Tətbiqin haradan gəldiyini baxın"
 
+msgid "Select a file and press Space to open the preview."
+msgstr "Önizləməni açmaq üçün fayl seçin və Space düyməsini basın."
+
+msgid "Select language"
+msgstr "Dil seçin"
+
+msgid "Select several desktop icons to move them together."
+msgstr "Onları birlikdə daşımaq üçün bir neçə masaüstü nişanını seçin."
+
 msgid "Select the server type before entering the address."
 msgstr "Ünvanı daxil etməzdən əvvəl server növünü seçin."
 
+msgid "Set up a preinstalled computer"
+msgstr "Əvvəlcədən quraşdırılmış kompüter qurun"
+
+msgid "Set your language and region"
+msgstr "Dilinizi və bölgənizi təyin edin"
+
+msgid "Single-board computer"
+msgstr "Tək lövhəli kompüter"
+
+msgid "Skip to content"
+msgstr "Məzmunə keç"
+
 msgid ""
 "Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
-"Pəncərəni displeyin yuxarı hissəsinə sürüşdürməklə və ya Super+Z düymələrinə"
-" basmaqla bir layouta bərkidin. Əvvəlcədən hazırlanmış variant seçin və ya "
-"öz layoutunuzu dizayn edin, sonra pəncərələr arasındakı boşluqları "
-"tənzimləyin."
+"Pəncərəni displeyin yuxarı hissəsinə sürüşdürməklə və ya Super+Z düymələrinə "
+"basmaqla bir layouta bərkidin. Əvvəlcədən hazırlanmış variant seçin və ya öz "
+"layoutunuzu dizayn edin, sonra pəncərələr arasındakı boşluqları tənzimləyin."
 
 msgid ""
 "Software keeps the last catalog it downloaded from each source. If a "
@@ -995,22 +946,72 @@ msgstr ""
 "yenilənə bilmirsə, hələ də onun keşləşdirilmiş siyahılarını gözəzdən keçirə "
 "və yeniləmə statusunu görə bilərsiniz."
 
+msgid "Source and attribution"
+msgstr "Mənbə və atribusiya"
+
 msgid "Start a private session"
 msgstr "Xüsusi sessiya başladın"
 
-msgid "Window tiling and displays"
-msgstr "Pəncərələrin şaquli yerləşdirilməsi və displeylər"
+msgid "Start again"
+msgstr "Yenidən başla"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Başlat menyusu və tapşırıqlar panelində bərkidilmiş tətbiqlər."
+
+msgid "Start menu and taskbar"
+msgstr "Başlat menyusu və tapşırıqlar paneli"
+
+msgid "Start with fewer distractions"
+msgstr "Azsaylı yayındırıcılarla başla"
+
+msgid "Store"
+msgstr "Mağaza"
 
 msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
 msgstr ""
-"uBlock Origin daxildir. HTTPS-Yalnız Rejim əvvəlcə təhlükəsiz əlaqəni "
-"sınayır və yalnız HTTP-ni dəstəkləyən saytı açmazdan əvvəl sizdən soruşur."
+"Ayarlar → Masa Üstü-dən tək masaüstündən dinamik masaüstlərinə keçin. "
+"Super+Tab ilə Ümumi baxışı açın və pəncərələri masaüstləri arasında "
+"sürükləyin. Pila dinamik rejimdə bir boş masaüstü hazır saxlayır."
+
+msgid "System Information guide"
+msgstr "Sistem Məlumatları bələdçisi"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "Sistem Məlumatları cari maşının ümumi mənzərəsini göstərir."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "İş masasından çıxmadan ekran şəkli çəkin"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "Tapşırıq paneli axtarışı uyğun gələn tətbiq və faylı göstərir"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr ""
+"Layihənin və onun vizual dizaynının arxasındakı insanlara təşəkkür edirik."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr ""
+"Quraşdırılmış tətbiqləri göstərən UFLinux Fayllarında Tətbiqlər səhifəsi"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "Ünvan və giriş sahələri olan Serverə Qoşul düyaları"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "Seçilmiş qovluq üçün əməliyyatlar olan Fayllar kontekst menyusu"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr ""
+"Şəbəkə menyusu bağlantı idarəetmələrini və Parametrlərə qısayolunu göstərir."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "Vurğulanmış pəncərə mövqeyi olan Pila plitələşdirmə seçicisi"
 
 msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
 "device."
 msgstr ""
 "Remote Desktop xidməti hər istifadəçi üçün ayrıca Pila sessiyası başladır. "
@@ -1020,13 +1021,15 @@ msgstr ""
 msgid "The Start menu and taskbar on the UFLinux desktop"
 msgstr "UFLinux iş masasındakı Başlat menyusu və tapşırıqlar paneli"
 
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "Ekran dil seçicisi ilə UFLinux Quraşdırma xoş gəldiniz ekranı"
+
 msgid "The UFLinux Web Browser in its default dark appearance"
 msgstr "UFLinux Veb Brauzeri adi tünd görünüşündə"
 
 msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
 msgstr ""
-"UFLinux Veb Brauzeri sıx alətlər panelindən və üfüqi tablardan istifadə "
-"edir."
+"UFLinux Veb Brauzeri sıx alətlər panelindən və üfüqi tablardan istifadə edir."
 
 msgid "The UFLinux desktop"
 msgstr "UFLinux iş masası"
@@ -1039,8 +1042,8 @@ msgstr "Şəbəkə menyusu açıq olan UFLinux tapşırıqlar paneli"
 
 msgid ""
 "The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
 "Kodek filtrəsi saytlara təklif olunan video formatlarını mövcud aparat "
 "dekodlaşdırmasına əsasən məhdudlaşdırır. Dəstəklənən saytlar maşının "
@@ -1048,15 +1051,21 @@ msgstr ""
 
 msgid ""
 "The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
 msgstr ""
 "Cari build matrisi BIOS və UEFI daxilindəki x86_64 ISO-ları yoxlayır və "
 "digər ISO-lar üçün arxitekturaya xas başladılma və quraşdırma testlərindən "
 "istifadə edir. Cihaz imajlarının ayrıca yoxlama əhatəsi var."
 
 msgid ""
-"The graphical installer guides you through setup from the live session."
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"Standart üfüqi yerləşdirmə yan panel düyməsini gizli saxlayır. about:config "
+"vasitəsilə browser.uflinux.showSidebarButton üstünlüyünü aktivləşdirin."
+
+msgid "The graphical installer guides you through setup from the live session."
 msgstr ""
 "Qrafik quraşdırıcı canlı sessiyadan quraşdırma prosesində sizi bələd edir."
 
@@ -1070,8 +1079,14 @@ msgstr ""
 "Şəkil fonu həm də UFLinux iş masasının ekran görüntülərində görünür. Şəkil "
 "fonu törəmələri eyni lisenziyanı saxlayır."
 
+msgid "This image matches your selected device and architecture."
+msgstr "Bu şəkil seçdiyiniz cihaz və arxitektura uyğundur."
+
 msgid "This release has no image for your selection."
 msgstr "Bu buraxılışda seçiminiz üçün heç bir şəkil yoxdur."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "UFLinux masaüstündə üç seçilmiş ikon"
 
 msgid "Try UFLinux"
 msgstr "UFLinux sınağınız"
@@ -1089,6 +1104,9 @@ msgstr "Canlı iş masasını PC-də sınayın"
 msgid "UFLinux Files"
 msgstr "UFLinux Fayllar"
 
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr "Qovluğunun yanında önizləmə panelində foto göstərən UFLinux Fayllar"
+
 msgid "UFLinux Files with the Home folder, sidebar, and view controls"
 msgstr "UFLinux Home qovluğu, yan panel və görünüş idarəetmələri olan fayllar"
 
@@ -1100,9 +1118,9 @@ msgid "UFLinux Software"
 msgstr "UFLinux Proqram təminatı"
 
 msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
 msgstr ""
 "UFLinux Proqram təminatı konfiqurasiya edilmiş APK repozitoriyalarını və "
 "Flatpak uzaq idarəetmələri bir kataloqa birləşdirir. Tətbiq səhifəsində "
@@ -1132,88 +1150,40 @@ msgstr ""
 "mətni, PDF-ləri və şəkilləri əhatə edir."
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux əsas sistem üçün Alpine Linux, OpenRC xidmətlərindən və APK-dən "
 "istifadə edir. Layihə imzalanmış sistem və tətbiq paketlərini nəşr edir; "
 "qrafik yeniləmələr UFLinux Proqram Təminatı vasitəsilə əldə edilə bilər."
 
-msgid "Use quick settings"
-msgstr "Tez parametrlərdən istifadə edin"
-
-msgid "Check for updates in the live session"
-msgstr "Canlı sessiyada yeniləmələri yoxlayın"
-
-msgid "Choose a display language on first boot."
-msgstr "Birinci yüklənmədə ekran dilini seçin."
-
 msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"Ayarlar menyusunda ekran dilinizi, regional formatları və klaviatura "
-"düzülüşünü seçin. Başlanğıc menyu, mövcud olduqda, daxil edilmiş tətbiqlərin "
-"tərcümə olunmuş adlarını və təsvirlərini göstərir."
-
-msgid "Get system packages and apps from one repository"
-msgstr "Sistem paketlərini və tətbiqləri bir anbarından alın"
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"UFlinux-u sınayarkən mənbələri əl ilə yoxlamaq üçün Proqramları açın və "
-"Yeniləmə düyməsini seçin. Tərcihlərdə aktivləşdirildikdə, avtomatik "
-"yoxlamalar quraşdırılmış sistemdə davam edir."
-
-msgid "Read about software updates"
-msgstr "Proqram yeniləmələri haqqında oxuyun"
-
-msgid "Read the first-boot guide"
-msgstr "Birinci yüklənmə bələdçisini oxuyun"
-
-msgid "Read the upgrade guide"
-msgstr "Yüksəltmə bələdçisini oxuyun"
-
-msgid "See more in the file list"
-msgstr "Fayl siyahısında daha çox görün"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "Önizləməni açmaq üçün fayl seçin və Space düyməsini basın."
-
-msgid "Set up a preinstalled computer"
-msgstr "Əvvəlcədən quraşdırılmış kompüter qurun"
-
-msgid "Set your language and region"
-msgstr "Dilinizi və bölgənizi təyin edin"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "Ekran dil seçicisi ilə UFlinux Quraşdırma xoş gəldiniz ekranı"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr "Qovluğunun yanında önizləmə panelində foto göstərən UFlinux Fayllar"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
 msgstr ""
-"UFlinux Quraşdırma, OEM quraşdırması ilə hazırlanmış cihaz şəkillərində və "
+"UFLinux Quraşdırma, OEM quraşdırması ilə hazırlanmış cihaz şəkillərində və "
 "kompüterlərdə açılır. Sahib dili seçir, klaviaturayı test edir və hesab "
 "yaradır. Quraşdırma oflayn tamamlana bilər."
 
+msgid "UFLinux contributors"
+msgstr "UFLinux töhfəçilər"
+
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"UFlinux tətbiqləri, sistem paketləri, GPU sürücüləri və kerneli bir "
+"UFLinux tətbiqləri, sistem paketləri, GPU sürücüləri və kerneli bir "
 "imzalanmış APKv3 anbarında dərc edir. Mövcud quraşdırmanı buna köçürməzdən "
 "əvvəl yüksəltmə bələdçisini yoxlayın."
+
+msgid "Unavailable in this release"
+msgstr "Bu buraxılışda mövcud deyil"
+
+msgid "Use Start and taskbar Search"
+msgstr "Başlanğıc və iş çubuğu axtarışı istifadə et"
 
 msgid ""
 "Use View and sort to resize icons independently in the grid, list, and "
@@ -1227,173 +1197,74 @@ msgstr ""
 "üçün Space basın və ya masaüstü qısayolu yaratmaq üçün yerli elementə sağ "
 "klikləyin."
 
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"Uyğun kompüter üçün live ISO və ya quraşdırıcı VM-dən istifadə edin. "
+"Siyahıda göstərilən lövhə və ya UEFI VM üçün xüsusi quraşdırılmış disk "
+"obrazından istifadə edin."
+
+msgid "Use quick settings"
+msgstr "Tez parametrlərdən istifadə edin"
+
 msgid "Use the desktop in your language"
 msgstr "Masaüstünü öz dilinizdə istifadə edin"
 
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"Hansı iş çubuğu idarələrinin göstəriləcəyini və virtual masaların necə idarə "
-"olunacağını seçin."
+msgid "Verification & installation guide"
+msgstr "Yoxlama və quraşdırma təlimatı"
 
-msgid "Configure the desktop"
-msgstr "Masaüstü qur"
+msgid "Verify before writing"
+msgstr "Yazmazdan əvvəl yoxlayın"
 
 msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
 msgstr ""
-"İş çubuğu, fayl axtarışı və virtual masa üstü idarəetmə ilə iş masası "
-"qurğuları"
+"UFLinux Yükləmənizi yoxlayın və cihazınız və versiya üçün quraşdırma "
+"təlimatlarına əməl edin."
 
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Super+Tab ilə Ümumi Görünüş aç və pəncərələri masaüstün arasında sürüşdür. "
-"Pila boş masaüstü hazır saxlayır. Qurğular → Masaüstü bölməsində siz tək bir "
-"masaüstü seçə, iş çubuğu idarəsini dəyişə və ya hərəkət təsirlərini düzəldə "
-"bilərsiniz."
+msgid "Virtual machine"
+msgstr "Virtual maşın"
 
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Faylların istifadə etdiyi eyni indeksdə tətbiqləri və faylları tapmaq üçün "
-"Super+S düyməsini basın ya da Axtar düyməsini sıxın. Nəticələrə tətbiqlər və "
-"ya fayllar daxil et və nəticəni açmadan əvvəl ətraflı məlumatları görmək üçün"
-" ox düymələrindən istifadə et."
+msgid "Where will you run it?"
+msgstr "Onu harada işə salacaqsınız?"
 
-msgid "Search from the taskbar"
-msgstr "İş çubuğundan axtar"
+msgid "Which board do you have?"
+msgstr "Sizdə hansı lövhə var?"
 
-msgid "Use Start and taskbar Search"
-msgstr "Başlanğıc və iş çubuğu axtarışı istifadə et"
+msgid "Which guest architecture?"
+msgstr "Hansı qonaq arxitekturası?"
+
+msgid "Which processor does it use?"
+msgstr "O, hansı prosessordan istifadə edir?"
+
+msgid "Window tiling and displays"
+msgstr "Pəncərələrin şaquli yerləşdirilməsi və displeylər"
 
 msgid "Work across virtual desktops"
 msgstr "Virtual masaüstün üzərində işlə"
 
-msgid ""
-"In Settings → Desktop, you can choose a single desktop, change the taskbar "
-"controls, or adjust motion effects."
-msgstr ""
-"Qurğular → Masaüstü bölməsində siz tək bir masaüstü seçə, iş çubuğu idarəsini"
-" dəyişə və ya hərəkət təsirlərini düzəldə bilərsiniz."
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready."
-msgstr ""
-"Super+Tab ilə Ümumi Görünüş aç və pəncərələri masaüstün arasında sürüşdür. "
-"Pila boş masaüstü hazır saxlayır."
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"Axtarış qutusu və ya simvol seçin, Ümumi baxışı göstərin və ya gizlədin və "
-"tapşırıq panelində hansı işləyən tətbiqlərin görünəcəyini seçin."
-
-msgid "Choose your desktop controls"
-msgstr "Masaüstü idarəetmə elementlərinizi seçin"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"Ümumi baxış bir masaüstündə Fayllar və Ayarları, yanında isə boş masaüstünü "
-"göstərir"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"Ümumi baxış açıq pəncərələri və masaüstü kiçik şəkillərini göstərir. "
-"Pəncərəni başqa masaüstünə köçürmək üçün onu kiçik şəkil üzərinə sürükləyin."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"Axtarış uyğun gələn tətbiqləri fayllardan yuxarıda siyahılayır və seçilmiş "
-"nəticə üçün əməliyyatları göstərir."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr "Tapşırıq paneli axtarışı uyğun gələn tətbiq və faylı göstərir"
-
-msgid "Adjust the browser toolbar"
-msgstr "Brauzer alət panelini tənzimləyin"
-
-msgid "Arrange and pin apps"
-msgstr "Tətbiqləri düzəldin və bərkidin"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "Masaüstündə və tapşırıq panelində qısayolları düzəldin"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"Hər iki quraşdırma axını Ayarlar-dan Şəbəkə nəzarətindən istifadə edir, gizli"
-" Wi-Fi, əl ilə ünvanlama və WireGuard daxil olmaqla. Şəxsi quraşdırmalar "
-"saxlanmış bağlantıları saxlayır, sahib isə OEM quraşdırmasından sonra ilk "
-"yükləmə zamanı şəbəkəni konfiqurasiya edir."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"Yüklənmiş tətbiqləri gözətlemek və başlatmaq üçün yan paneldə Tətbiqləri "
-"seçin. Tətbiqi masaüstünə və ya tapşırıq panelinə sürükləyərək onu əlçatan "
-"saxlayın."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr "Quraşdırılmış tətbiqləri gözəlləmək üçün yan paneldə Tətbiqləri seçin."
-
-msgid "Connect during installation or first boot"
-msgstr "Quraşdırma və ya ilk yükləmə zamanı qoşulun"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"Masaüstü qısayolu yaratmaq üçün Başlat və ya Fayllardan tətbiqi sürükləyin və"
-" ya onu tapşırıq paneli başlatıcıları arasında buraxaraq bərkidin. Bir neçə "
-"masaüstü ikonunu seçərək onları birlikdə daşıyın."
-
-msgid "Open installed apps from Files"
-msgstr "Fayllardan yüklənmiş tətbiqləri açın"
-
-msgid "Select several desktop icons to move them together."
-msgstr "Onları birlikdə daşımaq üçün bir neçə masaüstü nişanını seçin."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"Ayarlar → Masa Üstü-dən tək masaüstündən dinamik masaüstlərinə keçin. "
-"Super+Tab ilə Ümumi baxışı açın və pəncərələri masaüstləri arasında "
-"sürükləyin. Pila dinamik rejimdə bir boş masaüstü hazır saxlayır."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr ""
-"Quraşdırılmış tətbiqləri göstərən UFlinux Fayllarında Tətbiqlər səhifəsi"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"Standart üfüqi yerləşdirmə yan panel düyməsini gizli saxlayır. about:config "
-"vasitəsilə browser.uflinux.showSidebarButton üstünlüyünü aktivləşdirin."
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "UFLinux masaüstündə üç seçilmiş ikon"
-
 msgid "XFS on thin LVM"
 msgstr "XFS incə LVM üzərində"
+
+msgid "YOUR MATCH"
+msgstr "SİZİN UYĞUNLUĞUNUZ"
+
+msgid "Your hardware. Your Linux."
+msgstr "Sizin aparatınız. Sizin Linuxunuz."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin daxildir. HTTPS-Yalnız Rejim əvvəlcə təhlükəsiz əlaqəni "
+"sınayır və yalnız HTTP-ni dəstəkləyən saytı açmazdan əvvəl sizdən soruşur."
+
+msgid "{count} languages"
+msgstr "{count} dil"
+
+msgid "← Back"
+msgstr "← Geri"
+
+# Matched against installed GNOME translation catalogs.

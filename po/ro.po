@@ -9,7 +9,11 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n == 0 || n != 1 && n % 100 >= 1 && n % 100 <= 19 ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n == 0 || n != 1 && n % 100 "
+">= 1 && n % 100 <= 19 ? 1 : 2);\n"
+
+msgid "1 language"
+msgstr "1 limbaj"
 
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "Arm 64 de biți (ARM64), cum ar fi Cortex-A53, A55, A72 și A76."
@@ -18,20 +22,14 @@ msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
-"PC-uri Intel și AMD 64 de biți, cum ar fi Intel Core 2 Duo, Core "
-"i3/i5/i7/i9, AMD Athlon 64 și Ryzen."
+"PC-uri Intel și AMD 64 de biți, cum ar fi Intel Core 2 Duo, Core i3/i5/i7/"
+"i9, AMD Athlon 64 și Ryzen."
 
 msgid "A LITTLE GUIDANCE"
 msgstr "CÂTEVA INDICAȚII"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "Un desktop pentru munca de zi cu zi"
 
 msgid "A good first boot."
 msgstr "O primă pornire bună."
@@ -40,8 +38,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "Un desktop minimal Alpine Linux"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "Un desktop minimal Alpine Linux. Familiar la suprafață. Simplu într-un mod "
 "revigorant în interior."
@@ -49,22 +47,35 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Un sistem mic. Spațiu pentru ideile tale."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "Ajustați bara de instrumente a browserului"
+
+msgid "All features"
+msgstr "Toate funcțiile"
 
 msgid "All images"
 msgstr "Toate imaginile"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC și APK"
+
 msgid "Another board / I’m not sure"
 msgstr "Un alt board / Nu sunt sigur"
 
-msgid "Appearance"
-msgstr "Aspect"
+msgid "Apps and software"
+msgstr "Aplicații și software"
+
+msgid "Architecture and boot coverage"
+msgstr "Arhitectură și acoperire boot"
 
 msgid "Architecture help"
 msgstr "Ajutor pentru arhitectură"
+
+msgid "Arrange and pin apps"
+msgstr "Aranjați și fixați aplicațiile"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "Aranjați scurtăturile pe birou și pe bara de activități"
 
 msgid "Artwork & licenses"
 msgstr "Materiale grafice & licențe"
@@ -72,12 +83,12 @@ msgstr "Materiale grafice & licențe"
 msgid "Artwork and licenses"
 msgstr "Materiale grafice și licențe"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
+msgid "Artwork attribution and licenses for the UFLinux website."
 msgstr ""
-"Atribuirea materialelor grafice și licențele pentru UFlinux site-ul web."
+"Atribuirea materialelor grafice și licențele pentru UFLinux site-ul web."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "Înapoi la pagina"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
@@ -94,23 +105,65 @@ msgid ""
 "compatible firmware. Review the release documentation and verify the "
 "checksum before use."
 msgstr ""
-"Imaginile board-ului conțin fișiere boot specifice dispozitivului. ISO-urile"
-" generice necesită firmware compatibil. Revizuiește documentația de lansare "
+"Imaginile board-ului conțin fișiere boot specifice dispozitivului. ISO-urile "
+"generice necesită firmware compatibil. Revizuiește documentația de lansare "
 "și verifică checksum-ul înainte de utilizare."
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Pornește o ISO compatibilă pentru a încerca desktop-ul înainte de a alege un "
+"disc. Instalatorul îți permite să setezi limba, tastatura, contul și "
+"grupurile opționale de software înainte de a revizui modificările."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"Ambele fluxuri de configurare utilizează controalele de rețea din "
+"Preferințe, inclusiv Wi-Fi ascuns, adresare manuală și WireGuard. "
+"Instalațiile personale păstrează conexiunile salvate, în timp ce "
+"proprietarul configurează rețeaua la prima pornire după instalarea OEM."
 
 msgid "Browse all images"
 msgstr "Parcurge toate imaginile"
 
+msgid "Browse and find files"
+msgstr "Parcurge și găsește fișiere"
+
+msgid "Browse cached listings when a source is offline"
+msgstr ""
+"Parcurgeți anunțurile stocate în cache atunci când o sursă este offline"
+
 msgid "Browse downloads"
 msgstr "Parcurgeți descărcările"
 
-msgid "Built in the open."
-msgstr "Construit deschis."
+msgid "Browse published packages"
+msgstr "Parcurgeți pachetele publicate"
+
+msgid "Browse the web Store"
+msgstr "Parcurgeți magazinul web"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"Parcurgeți cu o bază Firefox ESR, uBlock Origin și setări de "
+"confidențialitate configurate din fabrică."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Parcurgeți cu taburi, panouri împărțite sau coloane Miller. Deschideți "
+"unitățile locale și conectați-vă la o partajare de rețea din Fișiere."
+
+msgid "Built in the open."
+msgstr "Construit deschis."
 
 msgid "Built on shared work."
 msgstr "Construit pe muncă partajată."
@@ -119,13 +172,73 @@ msgid "CPU architecture examples"
 msgstr "Exemple de arhitectură CPU"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "MULȚUMIRI"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Capturați un ecran, o fereastră sau o regiune de pe desktop și înregistrați "
+"videoclip pe hardware cu un encoder suportat."
+
+msgid "Change settings from the taskbar"
+msgstr "Modificați setările din bara de activități"
 
 msgid "Check firmware requirements first"
 msgstr "Verificați mai întâi cerințele firmware-ului"
 
+msgid "Check for updates in the live session"
+msgstr "Verifică actualizările în sesiunea live"
+
+msgid "Check recording requirements"
+msgstr "Verifică cerințele de înregistrare"
+
 msgid "Check the target architecture."
 msgstr "Verifică arhitectura țintă."
+
+msgid "Check versions and download sizes"
+msgstr "Verifică versiunile și dimensiunile descărcărilor"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"Alegeți Aplicații în bara laterală pentru a răsfoi și a lansa aplicațiile "
+"instalate. Trageți o aplicație pe birou sau pe bara de activități pentru a o "
+"ține la îndemână."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr ""
+"Alegeți Aplicații în panoul lateral pentru a răsfoi aplicațiile instalate."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Alege Ecran, Fereastră sau Zonă în suprapunere. Setează o întârziere dacă "
+"trebuie să deschizi mai întâi un meniu. Instrumentul poate salva într-un "
+"folder și copia captura de ecran în clipboard."
+
+msgid "Choose a display language on first boot."
+msgstr "Alege limba interfeței la prima pornire."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"Alegeți o casetă sau o pictogramă de căutare, afișați sau ascundeți "
+"Prezentare generală și alegeți ce aplicații care rulează apar în bara de "
+"activități."
+
+msgid "Choose a source on the app page"
+msgstr "Alege o sursă pe pagina aplicației"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"Alege o imagine pentru un PC, o mașină virtuală sau una dintre plăcile "
+"enumerate."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
@@ -134,32 +247,102 @@ msgstr ""
 "Alege cu atenție. Verifică descărcarea ta. Urmează documentația pentru "
 "dispozitivul tău."
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "Alege hardware-ul pe care vei rula UFlinux."
+msgid "Choose screenshot options"
+msgstr "Alege opțiunile de captură de ecran"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "Alege hardware-ul pe care vei rula UFLinux."
 
 msgid "Choose the right image"
 msgstr "Alege imaginea potrivită"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"Alege care controale ale barei de activități să fie afișate și cum sunt "
+"gestionate birourile virtuale."
+
+msgid "Choose who can connect"
+msgstr "Alege cine poate se conecta"
+
+msgid "Choose your desktop controls"
+msgstr "Alegeți comenzile desktopului"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"Alege limba interfeței, formatele regionale și așezarea tastaturii în "
+"Preferințe. Meniul Start afișează numele și descrierile traduse ale "
+"aplicațiilor incluse, când sunt disponibile."
+
+msgid "Choose your hardware to see available images."
+msgstr "Alege hardware-ul tău pentru a vedea imaginile disponibile."
+
 msgid "Choose your image"
 msgstr "Alege-ți imaginea"
+
+msgid "Compare device images"
+msgstr "Compară imaginile dispozitivelor"
+
+msgid "Configure the desktop"
+msgstr "Configurează biroul"
+
+msgid "Connect drives and shares"
+msgstr "Conectează unitățile și share-urile"
+
+msgid "Connect during installation or first boot"
+msgstr "Conectați-vă în timpul instalării sau la prima pornire"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Conectează-te la share-uri SMB, NFS, SFTP, WebDAV sau FTP și reconectează-te "
+"din vizualizarea Rețea. Unitățile USB apar în bara laterală cu controalele "
+"de dezmontare și ejectare."
+
+msgid "Connect to a session"
+msgstr "Conectează-te la o sesiune"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Conectează-te la UFLinux mașina ta dintr-un client RDP sau browser. Fiecare "
+"utilizator autentificat primește o sesiune privată de desktop."
+
+msgid "Current language"
+msgstr "Limba curentă"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "DESCARCE UFLINUX"
 
-# Matched against installed GNOME translation catalogs.
-msgid "Dark"
-msgstr "Întunecos"
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "Tapet Dark Ivy: frunze întunecate cu picături de apă"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"Setări ale biroului cu bara de activități, căutare de fișiere și controale "
+"pentru birouri virtuale"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"Descoperă UFLinux, un desktop minimal Alpine Linux. Descarcă imagini pentru "
+"PC-uri, mașini virtuale și plăci selectate."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"Descoperă în UFLinux Software. Disponibilitatea catalogului depinde de "
+"sursele tale și arhitectura ta."
 
 msgid "Documentation"
 msgstr "Documentație"
@@ -169,330 +352,35 @@ msgstr "Descărcați"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"Descarcă SHA256SUMS pentru ISO-uri, sau .sha256 sidecar pentru imagini de "
+"disc, din aceeași versiune. Verifică intrarea pentru descărcarea ta și "
+"validează atestarea artefactului GitHub."
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
-"Descarcă UFlinux ISO și imagini de disc. Alege în funcție de arhitectură și "
+"Descarcă UFLinux ISO și imagini de disc. Alege în funcție de arhitectură și "
 "dispozitiv, cu linkuri către checksum-uri și un asistent de selecție a "
 "imaginilor."
 
 msgid "Downloads"
 msgstr "Descărcări"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"Trageți o aplicație din Start sau Fișiere pentru a crea o scurtătură pe "
+"birou, sau plasați-o între lansatoarele din bara de activități pentru a o "
+"fixa. Selectați mai multe pictograme de pe birou pentru a le muta împreună."
 
 msgid "Experimental"
 msgstr "Experimental"
-
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "Găsește imaginea mea"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "Găsește imaginea potrivită sau mergi direct la lista completă."
-
-msgid "Find your image"
-msgstr "Găsește imaginea ta"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "Începe"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "ISO generic · este necesar firmware compatibil"
-
-msgid "Get started"
-msgstr "Începe"
-
-msgid "Getting started"
-msgstr "Începere"
-
-msgid "Hard drives and SSDs"
-msgstr "Discuri rigide și SSD-uri"
-
-msgid "How to check your architecture"
-msgstr "Cum să verifici arhitectura ta"
-
-msgid "How would you like to start?"
-msgstr "Cum dorești să începi?"
-
-msgid "IMAGE SELECTOR"
-msgstr "SELECȚOR IMAGINE"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"Instalarea ISO și pornirea inițială cu imaginea plăcii urmează proceduri "
-"diferite. Citirea documentației pentru cerințele de partiționare, detaliile "
-"de autentificare, configurarea contului și actualizările."
-
-msgid "Install and make it yours"
-msgstr "Instalează și fă-o a ta"
-
-msgid "Installed PC, board & VM images"
-msgstr "Imagini instalate pentru PC, placă și VM"
-
-msgid "Installed disk · F2FS"
-msgstr "Disc instalat · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "Disc instalat · XFS"
-
-msgid "Installed virtual disk"
-msgstr "Disc virtual instalat"
-
-msgid "I’m not sure"
-msgstr "Nu sunt sigur"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr ""
-"Frunza și tulpina au fost fuzionate într-o singură siluetă vectorială "
-"continuă; sigla circulară originală a fost păstrată."
-
-msgid "Less noise.<br>More Linux."
-msgstr "Mai puțin zgomot.<br>Mai mult Linux."
-
-msgid "Live / installer ISOs"
-msgstr "ISO-uri Live / de instalare"
-
-msgid "Live desktop / installer"
-msgstr "Desktop Live / instalator"
-
-msgid "Made to feel at home."
-msgstr "Creat pentru a te face să te simți acasă."
-
-msgid "Main navigation"
-msgstr "Navigare principală"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "Potrivește configurația gazdă, nu browserul"
-
-msgid "Most modern PCs and laptops"
-msgstr "Majoritatea PC-urilor și laptopurilor moderne"
-
-msgid "Not sure where to start?"
-msgstr "Nu știi de unde să începi?"
-
-msgid "Older releases"
-msgstr "Versiuni mai vechi"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"Pe Linux, <code>uname -m</code> raportează arhitectura kernel-ului în "
-"execuție. Pentru plăcile Arm, verifică firmware-ul de pornire și folosește o"
-" imagine specifică plăcii atunci când este disponibilă."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"Pe Linux, rulează uname -m. Pe Windows, deschide Setări → Sistem → Despre → "
-"Tip de sistem. Plăcile ARM și RISC-V au nevoie de firmware compatibil; o CPU"
-" potrivită nu este suficientă. Dacă ești neliniștit, verifică ghidul "
-"hardware al proiectului înainte de a descărca."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "Sursă originală"
-
-msgid "Other hardware / I’m not sure"
-msgstr "Altă hardware / Nu sunt sigur"
-
-msgid "Overview"
-msgstr "Prezentare generală"
-
-msgid "PC or laptop"
-msgstr "PC sau laptop"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "Prepară media ta"
-
-msgid "Read documentation"
-msgstr "Citește documentația"
-
-msgid "Read the setup guide"
-msgstr "Citirea ghidului de configurare"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "Imagine recomandată"
-
-msgid "Release information from GitHub"
-msgstr "Informații despre lansare de pe GitHub"
-
-msgid "Release notes"
-msgstr "Note de lansare"
-
-msgid "Report an issue"
-msgstr "Raportează o problemă"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "Informații despre lansare salvate"
-
-msgid "Select language"
-msgstr "Selectați limbajul"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "Computer cu placă unică"
-
-msgid "Skip to content"
-msgstr "Saltați la conținut"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "Sursă și atribuire"
-
-msgid "Start again"
-msgstr "Începe din nou"
-
-msgid "Store"
-msgstr "Magazin"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
-"Mulțumiri persoanelor din spatele proiectului și al designului său grafic."
-
-msgid "This image matches your selected device and architecture."
-msgstr ""
-"Această imagine corespunde dispozitivului și arhitecturii tale selectate."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux contribuitori"
-
-msgid "USB drives and SD cards"
-msgstr "Unități USB și carduri SD"
-
-msgid "Unavailable in this release"
-msgstr "Necorespunzător în această versiune"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"Folosiți o ISO live pentru un computer compatibil sau o VM de instalare. "
-"Folosiți imaginea dedicată a discului instalat pentru o placă listată sau o "
-"VM UEFI."
-
-msgid "Verification & installation guide"
-msgstr "Ghid de verificare și instalare"
-
-msgid "Verify before writing"
-msgstr "Verifică înainte de a scrie"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"Verifică UFlinux descărcarea ta și urmează instrucțiunile de instalare "
-"pentru dispozitivul și versiunea ta."
-
-msgid "Virtual machine"
-msgstr "Mașină virtuală"
-
-msgid "Where will you run it?"
-msgstr "Unde vei rula-o?"
-
-msgid "Which board do you have?"
-msgstr "Ce placă ai?"
-
-msgid "Which guest architecture?"
-msgstr "Ce arhitectură guest?"
-
-msgid "Which processor does it use?"
-msgstr "Ce procesor folosește?"
-
-msgid "YOUR MATCH"
-msgstr "POTRIVIREA TA"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "Hardware-ul tău. Linux-ul tău."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← Înapoi"
-
-msgid "Remote Desktop"
-msgstr "Calculator la distanță"
-
-msgid "Back to the page"
-msgstr "Înapoi la pagina"
-
-msgid "Current language"
-msgstr "Limba curentă"
-
-msgid "No languages found."
-msgstr "Nu s-au găsit limbi."
-
-msgid "Search languages"
-msgstr "Căutare limbi"
-
-
-msgid "1 language"
-msgstr "1 limbaj"
-
-msgid "A desktop for everyday work"
-msgstr "Un desktop pentru munca de zi cu zi"
-
-msgid "All features"
-msgstr "Toate funcțiile"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC și APK"
 
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr ""
@@ -530,158 +418,6 @@ msgstr "Fișiere pune la îndemână folderele, unitățile și căutarea."
 msgid "Find and install an app"
 msgstr "Găsește și instalează o aplicație"
 
-msgid "Browse cached listings when a source is offline"
-msgstr ""
-"Parcurgeți anunțurile stocate în cache atunci când o sursă este offline"
-
-msgid "Browse published packages"
-msgstr "Parcurgeți pachetele publicate"
-
-msgid "Browse the web Store"
-msgstr "Parcurgeți magazinul web"
-
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr ""
-"Parcurgeți cu o bază Firefox ESR, uBlock Origin și setări de "
-"confidențialitate configurate din fabrică."
-
-msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
-msgstr ""
-"Parcurgeți cu taburi, panouri împărțite sau coloane Miller. Deschideți "
-"unitățile locale și conectați-vă la o partajare de rețea din Fișiere."
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr ""
-"Capturați un ecran, o fereastră sau o regiune de pe desktop și înregistrați "
-"videoclip pe hardware cu un encoder suportat."
-
-msgid "Change settings from the taskbar"
-msgstr "Modificați setările din bara de activități"
-
-msgid "Keep source and destination side by side"
-msgstr "Păstrează sursa și destinația una lângă alta"
-
-msgid "Keep two windows in view"
-msgstr "Păstrează două ferestre vizibile"
-
-msgid "Learn about browser extensions"
-msgstr "Află despre extensiile browserului"
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"Caută imagini preconstruite pentru PC-uri, UEFI mașini virtuale și Raspberry"
-" Pi 3–5 în descărcările versiunii. Imaginile pentru placa Dragon Q6A-class "
-"și SpacemiT K1 sunt experimentale. Verifică ghidul dispozitivului și "
-"resursele disponibile pentru versiunea ta."
-
-msgid "Check recording requirements"
-msgstr "Verifică cerințele de înregistrare"
-
-msgid "Check versions and download sizes"
-msgstr "Verifică versiunile și dimensiunile descărcărilor"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"Alege Ecran, Fereastră sau Zonă în suprapunere. Setează o întârziere dacă "
-"trebuie să deschizi mai întâi un meniu. Instrumentul poate salva într-un "
-"folder și copia captura de ecran în clipboard."
-
-msgid "Choose a source on the app page"
-msgstr "Alege o sursă pe pagina aplicației"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr ""
-"Alege o imagine pentru un PC, o mașină virtuală sau una dintre plăcile "
-"enumerate."
-
-msgid "Choose screenshot options"
-msgstr "Alege opțiunile de captură de ecran"
-
-msgid "Choose who can connect"
-msgstr "Alege cine poate se conecta"
-
-msgid "Choose your hardware to see available images."
-msgstr "Alege hardware-ul tău pentru a vedea imaginile disponibile."
-
-msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr ""
-"În Setări, alege ce utilizatori sau grupuri pot se autentifica. Setează "
-"limitele sesiunii, activează sau dezactivează clientul browserului și alege "
-"codec-urile pentru configurația ta."
-
-msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
-msgstr ""
-"Sistemele instalate folosesc swap comprimat pe baza RAM-ului disponibil. "
-"Mașinile suportate oferă profile de putere pentru funcționare mai "
-"silențioasă, utilizare echilibrată sau performanță."
-
-msgid "Compare device images"
-msgstr "Compară imaginile dispozitivelor"
-
-msgid "Connect drives and shares"
-msgstr "Conectează unitățile și share-urile"
-
-msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"Conectează-te la share-uri SMB, NFS, SFTP, WebDAV sau FTP și reconectează-te"
-" din vizualizarea Rețea. Unitățile USB apar în bara laterală cu controalele "
-"de dezmontare și ejectare."
-
-msgid "Connect to a session"
-msgstr "Conectează-te la o sesiune"
-
-msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
-msgstr ""
-"Conectează-te la UFLinux mașina ta dintr-un client RDP sau browser. Fiecare "
-"utilizator autentificat primește o sesiune privată de desktop."
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
-msgstr ""
-"Descoperă UFlinux, un desktop minimal Alpine Linux. Descarcă imagini pentru "
-"PC-uri, mașini virtuale și plăci selectate."
-
-msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
-msgstr ""
-"Descoperă în UFLinux Software. Disponibilitatea catalogului depinde de "
-"sursele tale și arhitectura ta."
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
-msgstr ""
-"Descarcă SHA256SUMS pentru ISO-uri, sau .sha256 sidecar pentru imagini de "
-"disc, din aceeași versiune. Verifică intrarea pentru descărcarea ta și "
-"validează atestarea artefactului GitHub."
-
 msgid "Find and preview open apps"
 msgstr "Găsește și vizualizează în avans aplicațiile deschise"
 
@@ -696,15 +432,18 @@ msgid ""
 "Find apps, manage windows, and change everyday settings from a familiar "
 "taskbar on the Pila Wayland desktop."
 msgstr ""
-"Găsește aplicații, gestionează ferestrele și modifică setările zilnice "
-"dintr-o bară de activități familiară de pe desktopul Pila Wayland."
+"Găsește aplicații, gestionează ferestrele și modifică setările zilnice dintr-"
+"o bară de activități familiară de pe desktopul Pila Wayland."
 
 msgid ""
 "Find apps, pick an APK or Flatpak source where available, and see what will "
 "change before you update."
 msgstr ""
-"Găsește aplicații, alege un APK sau Flatpak o sursă dacă este disponibilă și"
-" vezi ce se va schimba înainte de actualizare."
+"Găsește aplicații, alege un APK sau Flatpak o sursă dacă este disponibilă și "
+"vezi ce se va schimba înainte de actualizare."
+
+msgid "Find my image"
+msgstr "Găsește imaginea mea"
 
 msgid ""
 "Find processor, graphics, and storage details in System Information. Use "
@@ -714,27 +453,302 @@ msgstr ""
 "Informații sistem. Folosește Centrul de misiuni pentru a vedea care "
 "aplicații folosesc CPU sau memorie în timp real."
 
+msgid "Find the right image, or go straight to the complete list."
+msgstr "Găsește imaginea potrivită sau mergi direct la lista completă."
+
+msgid "Find your image"
+msgstr "Găsește imaginea ta"
+
+msgid "GET STARTED"
+msgstr "Începe"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "ISO generic · este necesar firmware compatibil"
+
+msgid "Get started"
+msgstr "Începe"
+
+msgid "Get system packages and apps from one repository"
+msgstr "Obține pachetele sistemului și aplicațiile dintr-un singur depozit"
+
 msgid "Get to know your computer"
 msgstr "Cunoaște-ți calculatorul"
+
+msgid "Getting started"
+msgstr "Începere"
+
+msgid "How to check your architecture"
+msgstr "Cum să verifici arhitectura ta"
+
+msgid "How would you like to start?"
+msgstr "Cum dorești să începi?"
+
+msgid "IMAGE SELECTOR"
+msgstr "SELECȚOR IMAGINE"
+
+msgid ""
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
+msgstr ""
+"Instalarea ISO și pornirea inițială cu imaginea plăcii urmează proceduri "
+"diferite. Citirea documentației pentru cerințele de partiționare, detaliile "
+"de autentificare, configurarea contului și actualizările."
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"În Setări, alege ce utilizatori sau grupuri pot se autentifica. Setează "
+"limitele sesiunii, activează sau dezactivează clientul browserului și alege "
+"codec-urile pentru configurația ta."
+
+msgid "Install and make it yours"
+msgstr "Instalează și fă-o a ta"
+
+msgid "Installed PC, board & VM images"
+msgstr "Imagini instalate pentru PC, placă și VM"
+
+msgid "Installed disk · XFS"
+msgstr "Disc instalat · XFS"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"Sistemele instalate folosesc swap comprimat pe baza RAM-ului disponibil. "
+"Mașinile suportate oferă profile de putere pentru funcționare mai "
+"silențioasă, utilizare echilibrată sau performanță."
+
+msgid "Installed virtual disk"
+msgstr "Disc virtual instalat"
+
+msgid "I’m not sure"
+msgstr "Nu sunt sigur"
+
+msgid "Keep source and destination side by side"
+msgstr "Păstrează sursa și destinația una lângă alta"
+
+msgid "Keep two windows in view"
+msgstr "Păstrează două ferestre vizibile"
+
+msgid ""
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
+msgstr ""
+"Frunza și tulpina au fost fuzionate într-o singură siluetă vectorială "
+"continuă; sigla circulară originală a fost păstrată."
+
+msgid "Learn about browser extensions"
+msgstr "Află despre extensiile browserului"
+
+msgid "Less noise.<br>More Linux."
+msgstr "Mai puțin zgomot.<br>Mai mult Linux."
+
+msgid "Live / installer ISOs"
+msgstr "ISO-uri Live / de instalare"
+
+msgid "Live desktop / installer"
+msgstr "Desktop Live / instalator"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"Caută imagini preconstruite pentru PC-uri, UEFI mașini virtuale și Raspberry "
+"Pi 3–5 în descărcările versiunii. Imaginile pentru placa Dragon Q6A-class și "
+"SpacemiT K1 sunt experimentale. Verifică ghidul dispozitivului și resursele "
+"disponibile pentru versiunea ta."
+
+msgid "Made to feel at home."
+msgstr "Creat pentru a te face să te simți acasă."
+
+msgid "Main navigation"
+msgstr "Navigare principală"
+
+msgid "Manage memory and power"
+msgstr "Gestionează memoria și alimentarea"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr ""
+"Gestionează emisiunile: versiunile curente și disponibile, alături de "
+"dimensiunile descărcărilor."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"Gestionează emisiunile: software-ul instalat și actualizările disponibile. "
+"Revizuiește versiunile și dimensiunile, actualizează individual sau împreună "
+"și urmărește progresul în sarcini."
+
+msgid "Manage updates"
+msgstr "Gestionează actualizările"
+
+msgid "Match the guest configuration, not the browser"
+msgstr "Potrivește configurația gazdă, nu browserul"
+
+msgid "Match video formats to your hardware"
+msgstr "Potrivește formatele video cu hardware-ul tău"
+
+msgid "Most modern PCs and laptops"
+msgstr "Majoritatea PC-urilor și laptopurilor moderne"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
+msgstr ""
+"Mută între foldere locale, unități USB și partajări de rețea într-un manager "
+"de fișiere cu vizualizări împărțite, previzualizări și instrumente de "
+"arhivare."
+
+msgid "No languages found."
+msgstr "Nu s-au găsit limbi."
+
+msgid "Not sure where to start?"
+msgstr "Nu știi de unde să începi?"
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"Ofertele pentru aceeași aplicație pot apărea împreună pe o singură pagină. "
+"Consultă repository-ul sau Flatpak remote, selectează oferta dorită și "
+"păstrează o sursă preferată pentru acea aplicație."
+
+msgid "Older releases"
+msgstr "Versiuni mai vechi"
+
+msgid ""
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
+msgstr ""
+"Pe Linux, <code>uname -m</code> raportează arhitectura kernel-ului în "
+"execuție. Pentru plăcile Arm, verifică firmware-ul de pornire și folosește o "
+"imagine specifică plăcii atunci când este disponibilă."
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"Pe Linux, rulează uname -m. Pe Windows, deschide Setări → Sistem → Despre → "
+"Tip de sistem. Plăcile ARM și RISC-V au nevoie de firmware compatibil; o CPU "
+"potrivită nu este suficientă. Dacă ești neliniștit, verifică ghidul hardware "
+"al proiectului înainte de a descărca."
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"Deschide Rețea, Bluetooth, Sunet sau Alimentare din panou. Aranjează "
+"monitoarele și ajustează scala acestora în Setări. Aspectul controlează "
+"stilurile întunecate și luminoase și îți permite să alegi un fundal."
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"Deschide Software și alege Actualizează pentru a verifica sursele manual în "
+"timp ce încerci UFLinux. Verificările automate se reiau pe un sistem "
+"instalat când sunt activate în Preferințe."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Deschide Informații despre sistem pentru a inspecta procesorul, placa "
+"grafică, stocarea și sistemul de operare. Centrul de misiuni afișează "
+"utilizarea în timp real a resurselor și procesele în execuție."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr ""
+"Deschide o folder într-o altă fereastră, în celălalt panou sau din meniul "
+"contextual al acesteia, într-un terminal."
+
+msgid "Open a shared folder from Files"
+msgstr "Deschide un folder partajat din Fișiere"
+
+msgid "Open installed apps from Files"
+msgstr "Deschideți aplicațiile instalate din Fișiere"
+
+msgid "Organize files in one window"
+msgstr "Organizează fișierele într-o singură fereastră"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"Organizează fișierele, instalează și actualizează software-ul și explorează "
+"aplicațiile de pe UFLinux birou."
+
+msgid "Original source"
+msgstr "Sursă originală"
+
+msgid "Other hardware / I’m not sure"
+msgstr "Altă hardware / Nu sunt sigur"
+
+msgid "Overview"
+msgstr "Prezentare generală"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"Prezentare generală care arată Fișiere și Setări pe un desktop și un desktop "
+"gol lângă acesta"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"Prezentare generală afișează ferestrele deschise și miniaturile "
+"desktopului.Trageți o fereastră pe o miniatură pentru a o muta."
+
+msgid "PC or laptop"
+msgstr "PC sau laptop"
 
 msgid "PCs, virtual machines, and boards"
 msgstr "PC-uri, mașini virtuale și plăci"
 
 msgid ""
 "Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
 msgstr ""
-"Asociază două panouri cu F3 pentru a sorta fotografiile, a muta descărcările"
-" sau a copia fișiere pe un disc într-o singură fereastră. Folosește "
-"coloanele Miller pentru a urmări o ierarhie de foldere fără a-ți pierde din "
-"vedere folderul părinte."
+"Asociază două panouri cu F3 pentru a sorta fotografiile, a muta descărcările "
+"sau a copia fișiere pe un disc într-o singură fereastră. Folosește coloanele "
+"Miller pentru a urmări o ierarhie de foldere fără a-ți pierde din vedere "
+"folderul părinte."
 
 msgid "Pick a prebuilt image"
 msgstr "Alege o imagine preconstruită"
 
 msgid "Pila previews the window position before you drop it."
 msgstr "Pila afișează în prealabil poziția ferestrei înainte de a o plasa."
+
+msgid "Prepare your media"
+msgstr "Prepară media ta"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Apasă Super+S sau dă click pe Caută pentru a găsi aplicații și fișiere în "
+"același index folosit de Fișiere. Filtrează rezultatele la aplicații sau "
+"fișiere și folosește tastele săgeată pentru a vedea detaliile înainte de a "
+"deschide un rezultat."
 
 msgid ""
 "Preview a selected file with Space, bookmark folders you visit often, and "
@@ -757,103 +771,14 @@ msgstr "Print Screen deschide suprapunerea de captură."
 msgid "Read about memory compression"
 msgstr "Citește despre compresia memoriei"
 
+msgid "Read about software updates"
+msgstr "Citește despre actualizările software"
+
 msgid "Read about updates and packages"
 msgstr "Citește despre actualizări și pachete"
 
-msgid "Apps and software"
-msgstr "Aplicații și software"
-
-msgid "Architecture and boot coverage"
-msgstr "Arhitectură și acoperire boot"
-
-msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
-msgstr ""
-"Pornește o ISO compatibilă pentru a încerca desktop-ul înainte de a alege un"
-" disc. Instalatorul îți permite să setezi limba, tastatura, contul și "
-"grupurile opționale de software înainte de a revizui modificările."
-
-msgid "Browse and find files"
-msgstr "Parcurge și găsește fișiere"
-
-msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
-msgstr ""
-"Deschide Rețea, Bluetooth, Sunet sau Alimentare din panou. Aranjează "
-"monitoarele și ajustează scala acestora în Setări. Aspectul controlează "
-"stilurile întunecate și luminoase și îți permite să alegi un fundal."
-
-msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
-msgstr ""
-"Deschide Informații despre sistem pentru a inspecta procesorul, placa "
-"grafică, stocarea și sistemul de operare. Centrul de misiuni afișează "
-"utilizarea în timp real a resurselor și procesele în execuție."
-
-msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
-msgstr ""
-"Deschide o folder într-o altă fereastră, în celălalt panou sau din meniul "
-"contextual al acesteia, într-un terminal."
-
-msgid "Open a shared folder from Files"
-msgstr "Deschide un folder partajat din Fișiere"
-
-msgid "Organize files in one window"
-msgstr "Organizează fișierele într-o singură fereastră"
-
-msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
-msgstr ""
-"Organizează fișierele, instalează și actualizează software-ul și explorează "
-"aplicațiile de pe UFLinux birou."
-
-msgid "Manage memory and power"
-msgstr "Gestionează memoria și alimentarea"
-
-msgid "Manage shows current and available versions alongside download sizes."
-msgstr ""
-"Gestionează emisiunile: versiunile curente și disponibile, alături de "
-"dimensiunile descărcărilor."
-
-msgid ""
-"Manage shows installed software and available updates. Review versions and "
-"sizes, update individually or together, and follow progress in Tasks."
-msgstr ""
-"Gestionează emisiunile: software-ul instalat și actualizările disponibile. "
-"Revizuiește versiunile și dimensiunile, actualizează individual sau împreună"
-" și urmărește progresul în sarcini."
-
-msgid "Manage updates"
-msgstr "Gestionează actualizările"
-
-msgid "Match video formats to your hardware"
-msgstr "Potrivește formatele video cu hardware-ul tău"
-
-msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
-msgstr ""
-"Mută între foldere locale, unități USB și partajări de rețea într-un manager"
-" de fișiere cu vizualizări împărțite, previzualizări și instrumente de "
-"arhivare."
-
-msgid ""
-"Offers for the same app can appear together on one page. See the repository "
-"or Flatpak remote, select the offer you want, and keep a preferred source "
-"for that app."
-msgstr ""
-"Ofertele pentru aceeași aplicație pot apărea împreună pe o singură pagină. "
-"Consultă repository-ul sau Flatpak remote, selectează oferta dorită și "
-"păstrează o sursă preferată pentru acea aplicație."
+msgid "Read documentation"
+msgstr "Citește documentația"
 
 msgid "Read the Files guide"
 msgstr "Citirea ghidului Fișiere"
@@ -870,30 +795,50 @@ msgstr "Citirea ghidului browserului"
 msgid "Read the desktop guide"
 msgstr "Citirea ghidului desktopului"
 
+msgid "Read the first-boot guide"
+msgstr "Citește ghidul pentru prima pornire"
+
 msgid "Read the installation guide"
 msgstr "Citirea ghidului de instalare"
 
 msgid "Read the screen capture guide"
 msgstr "Citirea ghidului privind captura ecranului"
 
+msgid "Read the setup guide"
+msgstr "Citirea ghidului de configurare"
+
+msgid "Read the upgrade guide"
+msgstr "Citește ghidul de actualizare"
+
 msgid "Ready for browsing and email"
 msgstr "Gata pentru navigare și e-mail"
+
+msgid "Recommended image"
+msgstr "Imagine recomandată"
 
 msgid "Record a walkthrough"
 msgstr "Înregistrează o demonstrație pas cu pas"
 
 msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
 "you choose audio and quality."
 msgstr ""
 "Înregistrează afișajul sau o zonă selectată, apoi folosește cronometrul din "
-"bara de activități pentru a opri sau a pauza. Setările arată dacă backend-ul"
-" de înregistrare este disponibil și îți permit să alegi sunetul și "
-"calitatea."
+"bara de activități pentru a opri sau a pauza. Setările arată dacă backend-ul "
+"de înregistrare este disponibil și îți permit să alegi sunetul și calitatea."
 
 msgid "Release downloads"
 msgstr "Lansări descărcate"
+
+msgid "Release information from GitHub"
+msgstr "Informații despre lansare de pe GitHub"
+
+msgid "Release notes"
+msgstr "Note de lansare"
+
+msgid "Remote Desktop"
+msgstr "Calculator la distanță"
 
 msgid "Remote Desktop configuration in UFLinux Settings"
 msgstr "Configurarea Desktopului la distanță în UFLinux Setări"
@@ -904,8 +849,14 @@ msgstr ""
 "Desktopul la distanță este dezactivat la o instalare nouă și poate fi "
 "activat în Setări."
 
+msgid "Report an issue"
+msgstr "Raportează o problemă"
+
 msgid "Review the configuration"
 msgstr "Revizuiește configurația"
+
+msgid "Saved release information"
+msgstr "Informații despre lansare salvate"
 
 msgid "Screenshots and screen recording"
 msgstr "Capturi de ecran și înregistrare a ecranului"
@@ -920,6 +871,19 @@ msgstr ""
 "prealabil ferestrele acestuia. Ceasul deschide un calendar și un centru de "
 "notificări."
 
+msgid "Search from the taskbar"
+msgstr "Caută din bara de activități"
+
+msgid "Search languages"
+msgstr "Căutare limbi"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"Căutarea listează aplicațiile care se potrivesc deasupra fișierelor și "
+"afișează acțiunile pentru rezultatul selectat."
+
 msgid ""
 "See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
 "and power settings to your machine."
@@ -927,42 +891,11 @@ msgstr ""
 "Vezi cum UFLinux se bazează pe Alpine Linux, gestionează software-ul și "
 "adaptează setările de memorie și alimentare la calculatorul tău."
 
+msgid "See more in the file list"
+msgstr "Vezi mai multe în lista de fișiere"
+
 msgid "See supported devices"
 msgstr "Vezi dispozitivele suportate"
-
-msgid "Start menu and pinned apps on the taskbar."
-msgstr "Meniul Start și aplicațiile fixate pe bara de activități."
-
-msgid "Start menu and taskbar"
-msgstr "Meniul Start și bara de activități"
-
-msgid "Start with fewer distractions"
-msgstr "Începe cu mai puține distrageri"
-
-msgid "System Information guide"
-msgstr "Ghidul Informații sistem"
-
-msgid "System Information shows an overview of the current machine."
-msgstr ""
-"Informațiile sistem afișează o prezentare generală a calculatorului curent."
-
-msgid "Take a screenshot without leaving the desktop"
-msgstr "Fă o captură de ecran fără a părăsi desktopul"
-
-msgid "The Connect to Server dialog with address and login fields"
-msgstr "Dialogul Conectare la server cu câmpurile adresă și autentificare"
-
-msgid "The Files context menu with actions for a selected folder"
-msgstr "Meniul contextual Fișiere cu acțiuni pentru o folder selectat"
-
-msgid "The Network menu shows connection controls and a shortcut to Settings."
-msgstr ""
-"Meniul Rețea afișează controalele de conectare și un scurtătură către "
-"Setări."
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr ""
-"Selectorul de plasare în șiruri Pila cu o poziție a ferestrei evidențiată"
 
 msgid ""
 "See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
@@ -980,13 +913,34 @@ msgstr "Consultați ce face mașina"
 msgid "See where an app comes from"
 msgstr "Consultați de unde provine o aplicație"
 
+msgid "Select a file and press Space to open the preview."
+msgstr "Selectează un fișier și apasă Space pentru a deschide previzualizarea."
+
+msgid "Select language"
+msgstr "Selectați limbajul"
+
+msgid "Select several desktop icons to move them together."
+msgstr "Selectați mai multe pictograme de pe birou pentru a le muta împreună."
+
 msgid "Select the server type before entering the address."
 msgstr "Selectați tipul serverului înainte de a introduce adresa."
 
+msgid "Set up a preinstalled computer"
+msgstr "Configurează un computer preinstalat"
+
+msgid "Set your language and region"
+msgstr "Setează limba și regiunea"
+
+msgid "Single-board computer"
+msgstr "Computer cu placă unică"
+
+msgid "Skip to content"
+msgstr "Saltați la conținut"
+
 msgid ""
 "Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
 "Fixați o fereastră într-o dispunere trăgând-o în partea de sus a afișajului "
 "sau apăsând Super+Z. Alegeți o predefiniție sau creați propria dispunere, "
@@ -1001,42 +955,95 @@ msgstr ""
 "repository nu poate fi actualizat, puteți totuși să parcurgeți listările "
 "sale stocate în cache și să vedeți starea actualizării."
 
+msgid "Source and attribution"
+msgstr "Sursă și atribuire"
+
 msgid "Start a private session"
 msgstr "Începeți o sesiune privată"
 
-msgid "Window tiling and displays"
-msgstr "Tiling-ul ferestrelor și afișajele"
+msgid "Start again"
+msgstr "Începe din nou"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Meniul Start și aplicațiile fixate pe bara de activități."
+
+msgid "Start menu and taskbar"
+msgstr "Meniul Start și bara de activități"
+
+msgid "Start with fewer distractions"
+msgstr "Începe cu mai puține distrageri"
+
+msgid "Store"
+msgstr "Magazin"
 
 msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
 msgstr ""
-"uBlock Origin este inclus. Modul HTTPS încearcă mai întâi o conexiune "
-"securizată și te întreabă înainte de a deschide un site care suportă doar "
-"HTTP."
+"Comutați de la un singur birou la birouri dinamice în Preferințe → Birou. "
+"Deschideți Prezentare generală cu Super+Tab și trageți ferestrele între "
+"birouri. Pila păstrează un birou gol gata în modul dinamic."
 
-msgid "{count} languages"
-msgstr "{count} limbi"
+msgid "System Information guide"
+msgstr "Ghidul Informații sistem"
+
+msgid "System Information shows an overview of the current machine."
+msgstr ""
+"Informațiile sistem afișează o prezentare generală a calculatorului curent."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "Fă o captură de ecran fără a părăsi desktopul"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr ""
+"Căutarea în bara de activități care afișează aplicații și un fișier potrivite"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr ""
+"Mulțumiri persoanelor din spatele proiectului și al designului său grafic."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "Pagina Aplicații din Fișiere UFLinux care arată aplicațiile instalate"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "Dialogul Conectare la server cu câmpurile adresă și autentificare"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "Meniul contextual Fișiere cu acțiuni pentru o folder selectat"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr ""
+"Meniul Rețea afișează controalele de conectare și un scurtătură către Setări."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr ""
+"Selectorul de plasare în șiruri Pila cu o poziție a ferestrei evidențiată"
 
 msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
 "device."
 msgstr ""
 "Serviciul Desktop la distanță pornește o sesiune Pila separată pentru "
-"fiecare utilizator. Folosiți un client RDP nativ sau clientul opțional bazat"
-" pe browser pentru a-l deschide de pe un alt dispozitiv."
+"fiecare utilizator. Folosiți un client RDP nativ sau clientul opțional bazat "
+"pe browser pentru a-l deschide de pe un alt dispozitiv."
 
 msgid "The Start menu and taskbar on the UFLinux desktop"
 msgstr "Meniul Start și bara de activități pe UFLinux desktop"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr ""
+"Ecranul de bun-venit al Setup-ului UFLinux cu selectorul de limbă a "
+"interfeței"
 
 msgid "The UFLinux Web Browser in its default dark appearance"
 msgstr "UFLinux Navigatorul web în aspectul său întunecat implicit"
 
 msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
 msgstr ""
-"UFLinux Navigatorul web utilizează o bară de instrumente compactă și tab-uri"
-" orizontale."
+"UFLinux Navigatorul web utilizează o bară de instrumente compactă și tab-uri "
+"orizontale."
 
 msgid "The UFLinux desktop"
 msgstr "UFLinux desktop"
@@ -1049,8 +1056,8 @@ msgstr "UFLinux bara de activități cu meniul Rețea deschis"
 
 msgid ""
 "The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
 "Filtrul de codec limitează formatele video afișate site-urilor pe baza "
 "decodării hardware disponibile. Site-urile suportate pot selecta un format "
@@ -1058,8 +1065,8 @@ msgstr ""
 
 msgid ""
 "The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
 msgstr ""
 "Matricea actuală de build verifică x86_64 ISO-urile din BIOS și UEFI și "
 "utilizează teste de pornire și instalare specifice arhitecturii pentru "
@@ -1067,7 +1074,13 @@ msgstr ""
 "separată."
 
 msgid ""
-"The graphical installer guides you through setup from the live session."
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"Aspectul orizontal implicit păstrează butonul din bara laterală ascuns. "
+"Activați-l din about:config cu preferința browser.uflinux.showSidebarButton."
+
+msgid "The graphical installer guides you through setup from the live session."
 msgstr "Instalatorul grafic vă ghidează prin configurare din sesiunea live."
 
 msgid "The system underneath"
@@ -1080,8 +1093,15 @@ msgstr ""
 "Tapetul apare, de asemenea, în capturile de ecran ale UFLinux desktopului. "
 "Derivatele tapetului păstrează aceeași licență."
 
+msgid "This image matches your selected device and architecture."
+msgstr ""
+"Această imagine corespunde dispozitivului și arhitecturii tale selectate."
+
 msgid "This release has no image for your selection."
 msgstr "Această versiune nu are imagine pentru selecția ta."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "Trei pictograme selectate pe biroul UFLinux"
 
 msgid "Try UFLinux"
 msgstr "Încearcă UFLinux"
@@ -1099,20 +1119,27 @@ msgstr "Încearcă desktopul live pe un PC"
 msgid "UFLinux Files"
 msgstr "UFLinux Fișiere"
 
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr ""
+"Fișiere UFLinux afișând o fotografie în panoul de previzualizare lângă "
+"dosarul său"
+
 msgid "UFLinux Files with the Home folder, sidebar, and view controls"
 msgstr ""
-"UFLinux Fișiere cu folderul Home, bara laterală și controalele de "
-"vizualizare"
+"UFLinux Fișiere cu folderul Home, bara laterală și controalele de vizualizare"
 
 msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
 msgstr ""
-"UFLinux Suprapunere de captură de ecran cu controale pentru ecran, fereastră"
-" și zonă"
+"UFLinux Suprapunere de captură de ecran cu controale pentru ecran, fereastră "
+"și zonă"
+
+msgid "UFLinux Software"
+msgstr "Software UFLinux"
 
 msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
 msgstr ""
 "UFLinux Software-ul adună într-un singur catalog repository-urile APK "
 "configurate și Flatpak dispozitivele remote. Selectează o sursă disponibilă "
@@ -1138,140 +1165,42 @@ msgid ""
 "Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
 "PDFs, and images."
 msgstr ""
-"UFLinux Navigatorul web asociază Firefox ESR cu uBlock Origin și Modul "
-"HTTPS-Only. Hylki gestionează e-mailul, în timp ce Editorul de text, Papers "
-"și Loupe acoperă textul, PDF-urile și imaginile."
+"UFLinux Navigatorul web asociază Firefox ESR cu uBlock Origin și Modul HTTPS-"
+"Only. Hylki gestionează e-mailul, în timp ce Editorul de text, Papers și "
+"Loupe acoperă textul, PDF-urile și imaginile."
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux utilizează Alpine Linux, servicii OpenRC și APK pentru sistemul de "
 "bază. Proiectul publică pachete semnate pentru sistem și aplicații, cu "
 "actualizări grafice disponibile prin UFLinux Software."
 
-msgid "Use quick settings"
-msgstr "Folosiți setările rapide"
-
-
-msgid "UFLinux Software"
-msgstr "Software UFLinux"
-
-msgid "Check for updates in the live session"
-msgstr "Verifică actualizările în sesiunea live"
-
-msgid "Choose a display language on first boot."
-msgstr "Alege limba interfeței la prima pornire."
-
 msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"Alege care controale ale barei de activități să fie afișate și cum sunt "
-"gestionate birourile virtuale."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"Alege limba interfeței, formatele regionale și așezarea tastaturii în "
-"Preferințe. Meniul Start afișează numele și descrierile traduse ale "
-"aplicațiilor incluse, când sunt disponibile."
-
-msgid "Configure the desktop"
-msgstr "Configurează biroul"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"Setări ale biroului cu bara de activități, căutare de fișiere și controale "
-"pentru birouri virtuale"
-
-msgid "Get system packages and apps from one repository"
-msgstr "Obține pachetele sistemului și aplicațiile dintr-un singur depozit"
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Deschide Prezentarea generală cu Super+Tab și trage ferestrele între birouri."
-" Pila ține un birou gol pregătit. În Preferințe → Birou, poți alege un singur"
-" birou, schimba controalele barei de activități sau ajusta efectele de "
-"mișcare."
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"Deschide Software și alege Actualizează pentru a verifica sursele manual în "
-"timp ce încerci UFlinux. Verificările automate se reiau pe un sistem instalat"
-" când sunt activate în Preferințe."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Apasă Super+S sau dă click pe Caută pentru a găsi aplicații și fișiere în "
-"același index folosit de Fișiere. Filtrează rezultatele la aplicații sau "
-"fișiere și folosește tastele săgeată pentru a vedea detaliile înainte de a "
-"deschide un rezultat."
-
-msgid "Read about software updates"
-msgstr "Citește despre actualizările software"
-
-msgid "Read the first-boot guide"
-msgstr "Citește ghidul pentru prima pornire"
-
-msgid "Read the upgrade guide"
-msgstr "Citește ghidul de actualizare"
-
-msgid "Search from the taskbar"
-msgstr "Caută din bara de activități"
-
-msgid "See more in the file list"
-msgstr "Vezi mai multe în lista de fișiere"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "Selectează un fișier și apasă Space pentru a deschide previzualizarea."
-
-msgid "Set up a preinstalled computer"
-msgstr "Configurează un computer preinstalat"
-
-msgid "Set your language and region"
-msgstr "Setează limba și regiunea"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr ""
-"Ecranul de bun-venit al Setup-ului UFlinux cu selectorul de limbă a "
-"interfeței"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"Fișiere UFlinux afișând o fotografie în panoul de previzualizare lângă "
-"dosarul său"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
 msgstr ""
-"Setup-ul UFlinux se deschide pe imaginile de dispozitiv și computerele "
+"Setup-ul UFLinux se deschide pe imaginile de dispozitiv și computerele "
 "pregătite cu instalare OEM. Proprietarul își alege limba, testează tastatura "
 "și creează un cont. Setup-ul se poate finaliza offline."
 
+msgid "UFLinux contributors"
+msgstr "UFLinux contribuitori"
+
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"UFlinux publică aplicații, pachete de sistem, drivere GPU și nuclee într-un "
+"UFLinux publică aplicații, pachete de sistem, drivere GPU și nuclee într-un "
 "singur depozit APKv3 semnat. Verificați ghidul de actualizare înainte de a "
 "muta o instalare existentă în acesta."
+
+msgid "Unavailable in this release"
+msgstr "Necorespunzător în această versiune"
 
 msgid "Use Start and taskbar Search"
 msgstr "Folosiți Start și Căutarea din bara de activități"
@@ -1288,119 +1217,75 @@ msgstr ""
 "pentru o previzualizare sau faceți clic dreapta pe un element local pentru a "
 "crea o scurtătură pe desktop."
 
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"Folosiți o ISO live pentru un computer compatibil sau o VM de instalare. "
+"Folosiți imaginea dedicată a discului instalat pentru o placă listată sau o "
+"VM UEFI."
+
+msgid "Use quick settings"
+msgstr "Folosiți setările rapide"
+
 msgid "Use the desktop in your language"
 msgstr "Folosiți desktopul în limba dumneavoastră"
+
+msgid "Verification & installation guide"
+msgstr "Ghid de verificare și instalare"
+
+msgid "Verify before writing"
+msgstr "Verifică înainte de a scrie"
+
+msgid ""
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr ""
+"Verifică UFLinux descărcarea ta și urmează instrucțiunile de instalare "
+"pentru dispozitivul și versiunea ta."
+
+msgid "Virtual machine"
+msgstr "Mașină virtuală"
+
+msgid "Where will you run it?"
+msgstr "Unde vei rula-o?"
+
+msgid "Which board do you have?"
+msgstr "Ce placă ai?"
+
+msgid "Which guest architecture?"
+msgstr "Ce arhitectură guest?"
+
+msgid "Which processor does it use?"
+msgstr "Ce procesor folosește?"
+
+msgid "Window tiling and displays"
+msgstr "Tiling-ul ferestrelor și afișajele"
 
 msgid "Work across virtual desktops"
 msgstr "Lucrați pe mai multe desktopuri virtuale"
 
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"Alegeți o casetă sau o pictogramă de căutare, afișați sau ascundeți "
-"Prezentare generală și alegeți ce aplicații care rulează apar în bara de "
-"activități."
-
-msgid "Choose your desktop controls"
-msgstr "Alegeți comenzile desktopului"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"Prezentare generală care arată Fișiere și Setări pe un desktop și un desktop "
-"gol lângă acesta"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"Prezentare generală afișează ferestrele deschise și miniaturile "
-"desktopului.Trageți o fereastră pe o miniatură pentru a o muta."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"Căutarea listează aplicațiile care se potrivesc deasupra fișierelor și "
-"afișează acțiunile pentru rezultatul selectat."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr ""
-"Căutarea în bara de activități care afișează aplicații și un fișier potrivite"
-
-msgid "Adjust the browser toolbar"
-msgstr "Ajustați bara de instrumente a browserului"
-
-msgid "Arrange and pin apps"
-msgstr "Aranjați și fixați aplicațiile"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "Aranjați scurtăturile pe birou și pe bara de activități"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"Ambele fluxuri de configurare utilizează controalele de rețea din Preferințe,"
-" inclusiv Wi-Fi ascuns, adresare manuală și WireGuard. Instalațiile personale"
-" păstrează conexiunile salvate, în timp ce proprietarul configurează rețeaua "
-"la prima pornire după instalarea OEM."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"Alegeți Aplicații în bara laterală pentru a răsfoi și a lansa aplicațiile "
-"instalate. Trageți o aplicație pe birou sau pe bara de activități pentru a o "
-"ține la îndemână."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr ""
-"Alegeți Aplicații în panoul lateral pentru a răsfoi aplicațiile instalate."
-
-msgid "Connect during installation or first boot"
-msgstr "Conectați-vă în timpul instalării sau la prima pornire"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"Trageți o aplicație din Start sau Fișiere pentru a crea o scurtătură pe "
-"birou, sau plasați-o între lansatoarele din bara de activități pentru a o "
-"fixa. Selectați mai multe pictograme de pe birou pentru a le muta împreună."
-
-msgid "Open installed apps from Files"
-msgstr "Deschideți aplicațiile instalate din Fișiere"
-
-msgid "Select several desktop icons to move them together."
-msgstr "Selectați mai multe pictograme de pe birou pentru a le muta împreună."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"Comutați de la un singur birou la birouri dinamice în Preferințe → Birou. "
-"Deschideți Prezentare generală cu Super+Tab și trageți ferestrele între "
-"birouri. Pila păstrează un birou gol gata în modul dinamic."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr "Pagina Aplicații din Fișiere UFlinux care arată aplicațiile instalate"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"Aspectul orizontal implicit păstrează butonul din bara laterală ascuns. "
-"Activați-l din about:config cu preferința browser.uflinux.showSidebarButton."
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "Trei pictograme selectate pe biroul UFLinux"
-
 msgid "XFS on thin LVM"
 msgstr "XFS pe LVM subțire"
+
+msgid "YOUR MATCH"
+msgstr "POTRIVIREA TA"
+
+msgid "Your hardware. Your Linux."
+msgstr "Hardware-ul tău. Linux-ul tău."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin este inclus. Modul HTTPS încearcă mai întâi o conexiune "
+"securizată și te întreabă înainte de a deschide un site care suportă doar "
+"HTTP."
+
+msgid "{count} languages"
+msgstr "{count} limbi"
+
+msgid "← Back"
+msgstr "← Înapoi"
+
+# Matched against installed GNOME translation catalogs.

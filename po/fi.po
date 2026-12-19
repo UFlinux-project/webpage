@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "1 language"
+msgstr "1 kieli"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64-bittinen Arm (ARM64), kuten Cortex-A53, A55, A72 ja A76."
 
@@ -18,20 +21,14 @@ msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
-"64-bittiset Intel- ja AMD-puhelimet, kuten Intel Core 2 Duo, Core "
-"i3/i5/i7/i9, AMD Athlon 64 ja Ryzen."
+"64-bittiset Intel- ja AMD-puhelimet, kuten Intel Core 2 Duo, Core i3/i5/i7/"
+"i9, AMD Athlon 64 ja Ryzen."
 
 msgid "A LITTLE GUIDANCE"
 msgstr "VÄHÄN OHJAUSTA"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "Työpöytä päivittäiseen työhön"
 
 msgid "A good first boot."
 msgstr "Hyvä ensimmäinen käynnistys."
@@ -40,8 +37,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "Minimialainen Alpine Linux-työpöytä"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "Minimialainen Alpine Linux-työpöytä. Ulkoisesti tuttu, sisällä "
 "uudelleenmielenkiintoinen yksinkertainen."
@@ -49,22 +46,35 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Pieni järjestelmä. Tilaa ideillesi."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "Säädä selaimen työkaluribia"
+
+msgid "All features"
+msgstr "Kaikki ominaisuudet"
 
 msgid "All images"
 msgstr "Kaikki kuvat"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC ja APK"
+
 msgid "Another board / I’m not sure"
 msgstr "Toinen laite / en ole varma"
 
-msgid "Appearance"
-msgstr "Ulkoasu"
+msgid "Apps and software"
+msgstr "Sovellukset ja ohjelmistot"
+
+msgid "Architecture and boot coverage"
+msgstr "Arkkitehtuuri ja käynnistyskattavuus"
 
 msgid "Architecture help"
 msgstr "Arkkitehtuuriohje"
+
+msgid "Arrange and pin apps"
+msgstr "Järjestä ja kiinnitä sovelluksia"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "Järjestä pikakuvakkeita työpöydälläsi ja tehtäväpalkissa"
 
 msgid "Artwork & licenses"
 msgstr "Kuvitukset ja luvat"
@@ -72,11 +82,11 @@ msgstr "Kuvitukset ja luvat"
 msgid "Artwork and licenses"
 msgstr "Kuvitukset ja luvat"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "Kuvituksen omistusoikeudet ja luvat UFlinux-verkkosivustolle."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "Kuvituksen omistusoikeudet ja luvat UFLinux-verkkosivustolle."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "Takaisin sivulle"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
@@ -97,19 +107,61 @@ msgstr ""
 "Generatiiviset ISO:t vaativat yhteensopivan firmwaren. Tarkista "
 "julkaisudokumentaatiot ja varmista checksumma ennen käyttöä."
 
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Käynnistä yhteensopiva ISO kokeaksesi tietokonepöytää ennen kuin valitset "
+"levyä. Asennusohjelma antaa sinun määrittää kieli, näppäimistö, tunnus ja "
+"valinnainen ohjelmistoryhmät ennen muutosten tarkistamista."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"Molemmat asennusprosessit käyttävät Asetusten Verkkotoimintoja, mukaan "
+"lukien piilotettu Wi-Fi, manuaalinen osoitteistus ja WireGuard. "
+"Henkilökohtaiset asennukset säilyttävät tallennetut yhteydet, kun taas "
+"omistaja määrittää verkkoasetukset ensimmäisellä käynnistyksellä OEM-"
+"asennuksen jälkeen."
+
 msgid "Browse all images"
 msgstr "Tarkastele kaikki kuvat"
+
+msgid "Browse and find files"
+msgstr "Tarkastele ja löydä tiedostot"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Tarkastele varastoidut luettelot, kun lähde on offline"
 
 msgid "Browse downloads"
 msgstr "Tarkista lataukset"
 
-msgid "Built in the open."
-msgstr "Luotu avoimessa ympäristössä."
+msgid "Browse published packages"
+msgstr "Tarkista julkaistut paketit"
+
+msgid "Browse the web Store"
+msgstr "Tarkista verkkokauppa"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"Tarkista Firefox ESR:n perustana, uBlock Originilla ja käytettävissä olevina "
+"asetuksina määritetyillä tietosuojasetuksilla."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Tarkista laatikkojen, osittain erillään olevien paneelien tai Miller-rivien "
+"avulla. Avaa paikalliset kiintolevyt ja liitä verkkojakoon Filesistä."
+
+msgid "Built in the open."
+msgstr "Luotu avoimessa ympäristössä."
 
 msgid "Built on shared work."
 msgstr "Luotu yhteisesti tehdyllä työllä."
@@ -118,13 +170,71 @@ msgid "CPU architecture examples"
 msgstr "CPU-arkkitehtuurin esimerkit"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "TEKIJÄT"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Varmista näytön, ikkunan tai alueen kuvaaminen tietokoneen työpöydältä ja "
+"videon tallentaminen laitteistolla tuettulla kuvauskoodilla."
+
+msgid "Change settings from the taskbar"
+msgstr "Muuta asetuksia työpalkista"
 
 msgid "Check firmware requirements first"
 msgstr "Tarkista ensin firmwarevaatimukset"
 
+msgid "Check for updates in the live session"
+msgstr "Tarkista päivitykset live-istunnosta"
+
+msgid "Check recording requirements"
+msgstr "Tarkista tallennusvaatimukset"
+
 msgid "Check the target architecture."
 msgstr "Tarkista kohdearkkitehtuuri."
+
+msgid "Check versions and download sizes"
+msgstr "Tarkista versiot ja latauskoot"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"Valitse Sivellukset sivupalkista selataksesi ja käynnittääksesi asennettuja "
+"sovelluksia. Vedä sovellus työpöydälle tai tehtäväpalkkiin pitääksesi sen "
+"helposti saatavilla."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr ""
+"Valitse Sovellukset sivupaneelista selataksesi asennettuja sovelluksia."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Valitse Overlayissa näyttö, ikkuna tai alue. Aseta viive, jos tarvitset "
+"avata ensin menu. Työkalu voi tallentaa siihen kaappiin ja kopioida "
+"kuvannoksen välilehteen."
+
+msgid "Choose a display language on first boot."
+msgstr "Valitse näytön kieli ensimmäisellä käynnistyksellä."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"Valitse hakukenttä tai -kuvake, näytä tai piilota Yleisnäkymä ja valitse, "
+"mitkä käynnissä olevat sovellukset näkyvät tehtäväpalkissa."
+
+msgid "Choose a source on the app page"
+msgstr "Valitse lähde sovelluksen sivulta"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"Valitse kuva PC:lle, virtuaalilaitteelle tai lueteltujen piireiden yhdelle."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
@@ -133,32 +243,102 @@ msgstr ""
 "Valitse huolellisesti. Tarkista lataus. Noudattaa asiakkaan dokumentaatiota "
 "kohdalla."
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "Valitse laite, jolla käytät UFlinux:ta."
+msgid "Choose screenshot options"
+msgstr "Valitse kuvannoksen valinnat"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "Valitse laite, jolla käytät UFLinux:ta."
 
 msgid "Choose the right image"
 msgstr "Valitse oikea kuva"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"Valitse, mitkä tehtäväpalkin ohjausobjektit näytetään ja miten virtuaalisia "
+"työpöytiä hallitaan."
+
+msgid "Choose who can connect"
+msgstr "Valitse, kuka voi liittyä"
+
+msgid "Choose your desktop controls"
+msgstr "Valitse työpöytäohjaimet"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"Valitse näyttökieli, alueelliset muodot ja näppäimistöasettelu Asetuksissa. "
+"Käynnistä-valikko näyttää niputettujen sovellusten käännetyt nimet ja "
+"kuvaukset, jos ne ovat saatavilla."
+
+msgid "Choose your hardware to see available images."
+msgstr "Valitse laitteesi nähdäksesi saatavilla olevat kuvat."
+
 msgid "Choose your image"
 msgstr "Valitse kuvasi"
+
+msgid "Compare device images"
+msgstr "Verrota laitteiden kuvia"
+
+msgid "Configure the desktop"
+msgstr "Määritä työpöytä"
+
+msgid "Connect drives and shares"
+msgstr "Liitä kiintolevyt ja jakelut"
+
+msgid "Connect during installation or first boot"
+msgstr "Yhdistä asennuksen tai ensimmäisen käynnistyksen aikana"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Liitä SMB-, NFS-, SFTP-, WebDAV- tai FTP-jakeluihin ja liitä uudelleen "
+"verkkoikkunasta. USB-kiintolevyt näkyvät sivupalkissa kytkemisen ja "
+"poistamisen valikoiden kanssa."
+
+msgid "Connect to a session"
+msgstr "Liitä sessioon"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Liitä UFLinux-laite sinulle RDP-clientista tai selaimesta. Jokainen "
+"sisäänkirjautunut käyttäjä saa yksityisen työpöytäsessiota."
+
+msgid "Current language"
+msgstr "Nykyinen kieli"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "LATAA UFLINUX"
 
-# Matched against installed GNOME translation catalogs.
-msgid "Dark"
-msgstr "Tumma"
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "Dark Ivy taustakuva: tummat lehdet vesipisaroilla"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"Työpöytäasetukset, joissa on tehtäväpalkki, tiedostohaku ja virtuaalisen "
+"työpöydän hallinta"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"Tutustu UFLinux:ksi, minimimuotoiniin Alpine Linux-työpöytäversioihin. Lataa "
+"kuvat PC-ohjaimille, virtuaalilaitteille ja valituille piireille."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"Tutustu UFLinux-ohjelmaan. Katalogin saatavuus riippuu lähteistäsi ja "
+"arkkitehtuuristasi."
 
 msgid "Documentation"
 msgstr "Dokumentaatio"
@@ -168,367 +348,35 @@ msgstr "Lataa"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"Lataa SHA256SUMS ISO-tiedostoille tai .sha256-sidecar-diskikuvasiksi samasta "
+"julkaisusta. Tarkista lataustietosi kohdassa ja varmista sen GitHub-artifact-"
+"vahvistus."
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
-"Lataa UFlinux ISO- ja levykuvat. Valitse rakenne- ja laiteperustein, "
+"Lataa UFLinux ISO- ja levykuvat. Valitse rakenne- ja laiteperustein, "
 "käyttäen checksumma-linkkejä ja kuvavalintanäkymän ohjelmaa."
 
 msgid "Downloads"
 msgstr "Lataukset"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"Luo työpöytäpikakuvake vetämällä sovellus Käynnistä-valikosta tai Tiedostot-"
+"sovelluksesta, tai pudota se tehtäväpalkin käynnistimien väliin "
+"kiinnittääksesi sen. Valitse useita työpöytäkuvakkeita siirtääksesi ne "
+"yhdessä."
 
 msgid "Experimental"
 msgstr "Kokeellinen"
-
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "Löydä kuvani"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "Löydä oikea kuva tai siirry suoraan kokonaismuistiinpanoon."
-
-msgid "Find your image"
-msgstr "Löydä kuvasi"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "ALOITA"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "Tarvitaan yleinen ISO · yhteensopiva firmware"
-
-msgid "Get started"
-msgstr "Aloita"
-
-msgid "Getting started"
-msgstr "Aloittaminen"
-
-msgid "Hard drives and SSDs"
-msgstr "Kiintolevyt ja SSD:t"
-
-msgid "How to check your architecture"
-msgstr "Miten tarkistat rakennetasi"
-
-msgid "How would you like to start?"
-msgstr "Miten haluaisit aloittaa?"
-
-msgid "IMAGE SELECTOR"
-msgstr "KUVAVALINTAJÄRJESTELMÄ"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"ISO-asennus ja laitteen kuva-alustan ensimmäinen käynnistys ovat eri "
-"prosedereita. Lue dokumentaatio osioista vaadittavista tiedoista, "
-"tunnustelotiedoista, tilin asetuksista ja päivityksistä."
-
-msgid "Install and make it yours"
-msgstr "Asenna ja tee se omaasi"
-
-msgid "Installed PC, board & VM images"
-msgstr "Asennetut PC-, laite- ja VM-kuvat"
-
-msgid "Installed disk · F2FS"
-msgstr "Asennettu kiintaulu · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "Asennettu kiintaulu · XFS"
-
-msgid "Installed virtual disk"
-msgstr "Asennettu virtuaalilokero"
-
-msgid "I’m not sure"
-msgstr "En ole varma"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr ""
-"Lehti ja juuri yhdistetty yhdeksi jatkuvaksi vektoriluonnoksaksi; "
-"alkuperäinen pyöreä merkki säilytetty."
-
-msgid "Less noise.<br>More Linux."
-msgstr "Vähemmän häiriötä.<br>Enemmän Linuxia."
-
-msgid "Live / installer ISOs"
-msgstr "Live-/asennus-ISO-tiedostot"
-
-msgid "Live desktop / installer"
-msgstr "Live-työpöytä / asennus"
-
-msgid "Made to feel at home."
-msgstr "Tehty tuntevan kodin kaltaiseksi."
-
-msgid "Main navigation"
-msgstr "Päänavigointi"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "Vastaako vieraan konfiguraatio, ei selain"
-
-msgid "Most modern PCs and laptops"
-msgstr "Useimmat modernit PC:t ja kannettavat tietokoneet"
-
-msgid "Not sure where to start?"
-msgstr "Etsitkö varmasti aloituspaikkaa?"
-
-msgid "Older releases"
-msgstr "Vanhemmat julkaisut"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"Linuxissa <code>uname -m</code> ilmoittaa käynnissä olevan kernelin "
-"arkkitehtuurin. Arm-laitteistoille tarkista boot-kiintotekniikka ja käytä "
-"saatavilla olevaa laitteistokohtaista kuvaketta."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"Linuxilla suorita uname -m. Windowsissa avaa Asetukset → Järjestelmä → "
-"Tiedot → Järjestelmän tyyppi. ARM- ja RISC-V-laitepaneelit vaativat "
-"yhteensopivan firmwaren; sopiva CPU ei riitä. Jos et ole varma, tarkista "
-"projektin koneistusohje ennen lataamista."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "Alkuperäinen lähde"
-
-msgid "Other hardware / I’m not sure"
-msgstr "Muu koneisto / En ole varma"
-
-msgid "Overview"
-msgstr "Yleisnäkymä"
-
-msgid "PC or laptop"
-msgstr "PC tai laptop"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "Valmista mediaasi"
-
-msgid "Read documentation"
-msgstr "Lue dokumentaatio"
-
-msgid "Read the setup guide"
-msgstr "Lue asetusten ohje"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "Suositeltu kuva"
-
-msgid "Release information from GitHub"
-msgstr "Julkaisutieto GitHubista"
-
-msgid "Release notes"
-msgstr "Julkaisuvihjeet"
-
-msgid "Report an issue"
-msgstr "Ilmoita ongelma"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "Säilytetyt julkaisutiedot"
-
-msgid "Select language"
-msgstr "Valitse kieli"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "Yksiraita-kehittimellinen tietokone"
-
-msgid "Skip to content"
-msgstr "Ohita sisältöön"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "Lähde ja omistusoikeudet"
-
-msgid "Start again"
-msgstr "Aloita uudelleen"
-
-msgid "Store"
-msgstr "Kauppa"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
-"Kiitos ihmisille projektin ja sen taiteen taustalla olevien henkilöiden."
-
-msgid "This image matches your selected device and architecture."
-msgstr "Tämä kuva vastaa valitsemaasi laitetta ja arkkitehtuuria."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux osallistujat"
-
-msgid "USB drives and SD cards"
-msgstr "USB-asemat ja SD-kortit"
-
-msgid "Unavailable in this release"
-msgstr "Ei saatavilla tässä julkaisussa"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"Käytä elävää ISO-tiedostoa yhteensopivan tietokoneen tai asennus-VM:n "
-"kohdalla. Käytä erityistä asennetun kuvakirjaimen listattuun laitteeseen tai"
-" UEFI-VM:hen."
-
-msgid "Verification & installation guide"
-msgstr "Tarkistus- ja asennusopas"
-
-msgid "Verify before writing"
-msgstr "Tarkista ennen kirjoittamista"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"Tarkista UFlinux-lataussi ja noudattaa asennusohjeet laitteellesi ja "
-"julkaisulle"
-
-msgid "Virtual machine"
-msgstr "Virtuaalilaitteen"
-
-msgid "Where will you run it?"
-msgstr "Missä se käynnistetään?"
-
-msgid "Which board do you have?"
-msgstr "Millainen piiri sinulla on?"
-
-msgid "Which guest architecture?"
-msgstr "Mikä vieraan käyttöarkkitehtuuri?"
-
-msgid "Which processor does it use?"
-msgstr "Millainen prosessori sitä käyttää?"
-
-msgid "YOUR MATCH"
-msgstr "TAISEMÄSI"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "Koneesi laitteisto. Linuxsi."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← Takaisin"
-
-msgid "Remote Desktop"
-msgstr "Etätyöpöytä"
-
-msgid "1 language"
-msgstr "1 kieli"
-
-msgid "Back to the page"
-msgstr "Takaisin sivulle"
-
-msgid "Current language"
-msgstr "Nykyinen kieli"
-
-msgid "No languages found."
-msgstr "Kieliä ei löytynyt."
-
-msgid "Search languages"
-msgstr "Hae kieliä"
-
-msgid "{count} languages"
-msgstr "{count} kieltä"
-
-
-msgid "Read the Files guide"
-msgstr "Lue tiedostojen ohje"
-
-msgid "Read the Remote Desktop guide"
-msgstr "Lue etätyöpöydän ohje"
-
-msgid "Read the Software centre guide"
-msgstr "Lue ohjelmistokeskuksen ohje"
-
-msgid "Read the browser guide"
-msgstr "Lue selaimen ohje"
-
-msgid "Read the desktop guide"
-msgstr "Lue työpöydän ohje"
-
-msgid "Read the installation guide"
-msgstr "Lue asennusohje"
-
-msgid "Read the screen capture guide"
-msgstr "Lue näytönvalvonnan ohje"
-
-msgid "Ready for browsing and email"
-msgstr "Valmis verkkoselaamiseen ja sähköpostiin"
-
-msgid "Record a walkthrough"
-msgstr "Näytä käyttöopas"
-
-msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
-"you choose audio and quality."
-msgstr ""
-"Näytä näyttö tai valittu alue, sitten käytä tehtävienpalkkien "
-"aikajärjestelmää pysäyttämiseen tai tauottamiseen. Asetuksissa näkyy, onko "
-"tallennuspalvelu saatavilla, ja voit valita äänenlaadun ja -laadun."
-
-msgid "A desktop for everyday work"
-msgstr "Työpöytä päivittäiseen työhön"
-
-msgid "All features"
-msgstr "Kaikki ominaisuudet"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC ja APK"
 
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr ""
@@ -562,250 +410,10 @@ msgstr "Ominaisuudet"
 
 msgid "Files puts folders, drives, and search within reach."
 msgstr ""
-"Tiedostot tuo kaapit, kiintolevyjä ja hakua käyttökelpoiseen "
-"käytettävyyteen."
+"Tiedostot tuo kaapit, kiintolevyjä ja hakua käyttökelpoiseen käytettävyyteen."
 
 msgid "Find and install an app"
 msgstr "Löydä ja asenna sovellus"
-
-msgid "Release downloads"
-msgstr "Julkaisun lataukset"
-
-msgid "Remote Desktop configuration in UFLinux Settings"
-msgstr "Etätyöpöydän asetukset UFLinux-asetuksissa"
-
-msgid ""
-"Remote Desktop is off on a fresh install and can be enabled in Settings."
-msgstr ""
-"Etätyöpöytä on pois päältä uudelle asennukselle ja sitä voi käynnistää "
-"asetuksissa."
-
-msgid "Review the configuration"
-msgstr "Tarkista asetus"
-
-msgid "Screenshots and screen recording"
-msgstr "Kuvasoit ja näyttötilastot"
-
-msgid ""
-"Search from Start, pin the apps you use most, and hover over a taskbar "
-"button to preview its windows. The clock opens a calendar and notification "
-"centre."
-msgstr ""
-"Etsi Startista, kiinnitä käytettävimmät sovellukset ja liikuta hiirellä "
-"tehtävien ruudun nuppia ennen ikkunoita katsomista. Kello avaa kalenterin ja"
-" ilmoitusten keskuksen."
-
-msgid ""
-"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
-"and power settings to your machine."
-msgstr ""
-"Katso, miten UFLinux perustuu Alpine Linuxiin, hallitsee ohjelmistoa ja "
-"mukauttaa muistin- ja energiatasot laitteellesi."
-
-msgid "See supported devices"
-msgstr "Katso tuettavat laitteet"
-
-msgid "Check versions and download sizes"
-msgstr "Tarkista versiot ja latauskoot"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"Valitse Overlayissa näyttö, ikkuna tai alue. Aseta viive, jos tarvitset "
-"avata ensin menu. Työkalu voi tallentaa siihen kaappiin ja kopioida "
-"kuvannoksen välilehteen."
-
-msgid "Choose a source on the app page"
-msgstr "Valitse lähde sovelluksen sivulta"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr ""
-"Valitse kuva PC:lle, virtuaalilaitteelle tai lueteltujen piireiden yhdelle."
-
-msgid "Choose screenshot options"
-msgstr "Valitse kuvannoksen valinnat"
-
-msgid "Choose who can connect"
-msgstr "Valitse, kuka voi liittyä"
-
-msgid "Choose your hardware to see available images."
-msgstr "Valitse laitteesi nähdäksesi saatavilla olevat kuvat."
-
-msgid "Browse published packages"
-msgstr "Tarkista julkaistut paketit"
-
-msgid "Browse the web Store"
-msgstr "Tarkista verkkokauppa"
-
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr ""
-"Tarkista Firefox ESR:n perustana, uBlock Originilla ja käytettävissä olevina"
-" asetuksina määritetyillä tietosuojasetuksilla."
-
-msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
-msgstr ""
-"Tarkista laatikkojen, osittain erillään olevien paneelien tai Miller-rivien "
-"avulla. Avaa paikalliset kiintolevyt ja liitä verkkojakoon Filesistä."
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr ""
-"Varmista näytön, ikkunan tai alueen kuvaaminen tietokoneen työpöydältä ja "
-"videon tallentaminen laitteistolla tuettulla kuvauskoodilla."
-
-msgid "Change settings from the taskbar"
-msgstr "Muuta asetuksia työpalkista"
-
-msgid "Check recording requirements"
-msgstr "Tarkista tallennusvaatimukset"
-
-msgid "Keep source and destination side by side"
-msgstr "Säilytä lähde- ja kohdepuoli rinnakkain"
-
-msgid "Keep two windows in view"
-msgstr "Säilytä kaksi ikkunaa näkyvissä"
-
-msgid "Learn about browser extensions"
-msgstr "Opettele selaimen lisäosia"
-
-msgid "Start menu and pinned apps on the taskbar."
-msgstr "Aloitusvalikko ja kiinnitettyjä sovelluksia työpöydän päällä."
-
-msgid "Start menu and taskbar"
-msgstr "Aloitusvalikko ja työpöydän päällinen"
-
-msgid "Start with fewer distractions"
-msgstr "Aloita vähemmillä häiriötekijöillä"
-
-msgid "System Information guide"
-msgstr "Järjestelmätietojen ohje"
-
-msgid "System Information shows an overview of the current machine."
-msgstr "Järjestelmätiedot esittävät kokonaiskuvan nykyisestä laitteesta."
-
-msgid "Take a screenshot without leaving the desktop"
-msgstr "Näytä kuva näppäimistön kautta ilman, että poistat työpöydän"
-
-msgid "The Connect to Server dialog with address and login fields"
-msgstr "Yhteyspalveluun -välilehti sijainnin ja tunnustelutietojen kenttillä"
-
-msgid "The Files context menu with actions for a selected folder"
-msgstr "Asiakirjat -kontekstivalikko toimintoilla valitun kansioaikaan"
-
-msgid "The Network menu shows connection controls and a shortcut to Settings."
-msgstr ""
-"Verkko-valikko näyttää yhteyskytkentöjen hallinnan ja "
-"ohjausnäppäimenasetusten valikon kautta."
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "Pila -viivittämisen valitsija, jossa korostettu ikkunanasosia"
-
-msgid ""
-"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
-"options, and Alpine Linux foundation."
-msgstr ""
-"Katso UFLinux-työpöytä, sovellukset, näytönvalvonta, Remote Desktop, "
-"laitteistovaihtoehdot ja Alpine Linux -perusteet."
-
-msgid "See the desktop"
-msgstr "Katso työpöytä"
-
-msgid "See what the machine is doing"
-msgstr "Katso, mitä laite tekee"
-
-msgid "See where an app comes from"
-msgstr "Katso, mistä sovellus tulee"
-
-msgid "Select the server type before entering the address."
-msgstr "Valitse palvelimen tyyppi ennen osoitteen syöttämistä."
-
-msgid ""
-"Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
-msgstr ""
-"Kiinnitä ikkuna järjestelyyn liikuttamalla sitä näytön yläosaan tai "
-"painamalla Super+Z. Valitse ennalta määritetty järjestely tai suunnittele "
-"oma järjestelysi, sitten säädä ikkunoitten välisiä aukkoja."
-
-msgid ""
-"Software keeps the last catalog it downloaded from each source. If a "
-"repository cannot refresh, you can still browse its cached listings and see "
-"the refresh status."
-msgstr ""
-"Ohjelmisto säilyttää viimeksi lataamansa katalogin jokaista lähteistä. Jos "
-"repository ei voi päivittää, voit silti lukea sen varastoitujen luettelot ja"
-" nähdä päivityksen tilan."
-
-msgid "Start a private session"
-msgstr "Aloita yksityinen sessio"
-
-msgid "PCs, virtual machines, and boards"
-msgstr "PC:t, virtuaaliset laitteet ja piirit"
-
-msgid ""
-"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
-msgstr ""
-"Yhdistä kaksi välilehteä F3:llä järjestämään valokuvia, siirtämään latauksia"
-" tai kopioimaan tiedostoja akseliin yhdessä ikkunassa. Käytä Miller-riviä "
-"seuraamaan kansiosastojen hierarkiaa ilman, että unohdat sen isän."
-
-msgid "Pick a prebuilt image"
-msgstr "Valitse valmisteilla oleva kuvatiedosto"
-
-msgid "Pila previews the window position before you drop it."
-msgstr "Pila esikatselu avaa ikkunan asennon ennen kuin laskeat sen alas."
-
-msgid ""
-"Preview a selected file with Space, bookmark folders you visit often, and "
-"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
-"extract them from Files."
-msgstr ""
-"Esikatselu valitun tiedoston kanssa: Space-kirjain, merkitse usein käyttämät"
-" kansiosastoja ja merkitse yksittäiset tiedostot tähdisteeksi. Tarkastele "
-"ZIP-, TAR- ja 7z-arhivaatteita kansosastoina ja poista ne tiedostoista."
-
-msgid "Preview and organize files"
-msgstr "Esikatselu ja organisoi tiedostot"
-
-msgid "Preview files and work inside archives"
-msgstr "Esikatselu tiedostoja ja työskentele arhivaatteiden sisällä"
-
-msgid "Print Screen opens the capture overlay."
-msgstr "Print Screen avaa tallennusvälilehden."
-
-msgid "Read about memory compression"
-msgstr "Lue muistin kompressionista"
-
-msgid "Read about updates and packages"
-msgstr "Lue päivityksistä ja paketeista"
-
-msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr ""
-"Asetuksissa valitse, mitkä käyttäjät tai ryhmät voivat kirjautua sisään. "
-"Aseta sessiokoot, kytke selainliittymä päälle tai pois, ja valitse kodekit "
-"asennuksellesi."
-
-msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
-msgstr ""
-"Asennetut järjestelmät käyttävät kompakoitua swapia riippuen saatavasta "
-"RAM:sta. Tuetut laitteet tarjoavat virrankäyttöprofiileja hiljaisemman "
-"toiminnan, tasapainoisen käytön tai suorituskyvyn kannalta."
 
 msgid "Find and preview open apps"
 msgstr "Löydä ja esikatsota avoimet sovellukset"
@@ -814,8 +422,8 @@ msgid ""
 "Find apps and files from the taskbar, arrange windows side by side, and get "
 "to Wi-Fi or sound without leaving your work."
 msgstr ""
-"Löydä sovellukset ja tiedostot työpalkilta, järjestele ikkunat rinnakkain ja"
-" pääse Wi-Fi tai ääneen ilman, että poistut työstäsi."
+"Löydä sovellukset ja tiedostot työpalkilta, järjestele ikkunat rinnakkain ja "
+"pääse Wi-Fi tai ääneen ilman, että poistut työstäsi."
 
 msgid ""
 "Find apps, manage windows, and change everyday settings from a familiar "
@@ -831,6 +439,9 @@ msgstr ""
 "Löydä sovellukset, valitse saatavilla oleva APK- tai Flatpak-lähde ja näe, "
 "mitä muuttuu ennen päivitystä."
 
+msgid "Find my image"
+msgstr "Löydä kuvani"
+
 msgid ""
 "Find processor, graphics, and storage details in System Information. Use "
 "Mission Center to see which apps are using CPU or memory in real time."
@@ -839,94 +450,121 @@ msgstr ""
 "Käytä Mission Centeria nähdäksesi, mitkä sovellukset käyttävät prosessoria "
 "tai muistia reaaliaikaisesti."
 
+msgid "Find the right image, or go straight to the complete list."
+msgstr "Löydä oikea kuva tai siirry suoraan kokonaismuistiinpanoon."
+
+msgid "Find your image"
+msgstr "Löydä kuvasi"
+
+msgid "GET STARTED"
+msgstr "ALOITA"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "Tarvitaan yleinen ISO · yhteensopiva firmware"
+
+msgid "Get started"
+msgstr "Aloita"
+
+msgid "Get system packages and apps from one repository"
+msgstr "Hanki järjestelmäpaketit ja sovellukset yhdestä säilöstä"
+
 msgid "Get to know your computer"
 msgstr "Tutustu tietokoneeseesi"
 
-msgid "Compare device images"
-msgstr "Verrota laitteiden kuvia"
+msgid "Getting started"
+msgstr "Aloittaminen"
 
-msgid "Connect drives and shares"
-msgstr "Liitä kiintolevyt ja jakelut"
+msgid "How to check your architecture"
+msgstr "Miten tarkistat rakennetasi"
 
-msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"Liitä SMB-, NFS-, SFTP-, WebDAV- tai FTP-jakeluihin ja liitä uudelleen "
-"verkkoikkunasta. USB-kiintolevyt näkyvät sivupalkissa kytkemisen ja "
-"poistamisen valikoiden kanssa."
+msgid "How would you like to start?"
+msgstr "Miten haluaisit aloittaa?"
 
-msgid "Connect to a session"
-msgstr "Liitä sessioon"
+msgid "IMAGE SELECTOR"
+msgstr "KUVAVALINTAJÄRJESTELMÄ"
 
 msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
 msgstr ""
-"Liitä UFLinux-laite sinulle RDP-clientista tai selaimesta. Jokainen "
-"sisäänkirjautunut käyttäjä saa yksityisen työpöytäsessiota."
+"ISO-asennus ja laitteen kuva-alustan ensimmäinen käynnistys ovat eri "
+"prosedereita. Lue dokumentaatio osioista vaadittavista tiedoista, "
+"tunnustelotiedoista, tilin asetuksista ja päivityksistä."
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
 msgstr ""
-"Tutustu UFlinux:ksi, minimimuotoiniin Alpine Linux-työpöytäversioihin. Lataa"
-" kuvat PC-ohjaimille, virtuaalilaitteille ja valituille piireille."
+"Asetuksissa valitse, mitkä käyttäjät tai ryhmät voivat kirjautua sisään. "
+"Aseta sessiokoot, kytke selainliittymä päälle tai pois, ja valitse kodekit "
+"asennuksellesi."
+
+msgid "Install and make it yours"
+msgstr "Asenna ja tee se omaasi"
+
+msgid "Installed PC, board & VM images"
+msgstr "Asennetut PC-, laite- ja VM-kuvat"
+
+msgid "Installed disk · XFS"
+msgstr "Asennettu kiintaulu · XFS"
 
 msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
 msgstr ""
-"Tutustu UFLinux-ohjelmaan. Katalogin saatavuus riippuu lähteistäsi ja "
-"arkkitehtuuristasi."
+"Asennetut järjestelmät käyttävät kompakoitua swapia riippuen saatavasta "
+"RAM:sta. Tuetut laitteet tarjoavat virrankäyttöprofiileja hiljaisemman "
+"toiminnan, tasapainoisen käytön tai suorituskyvyn kannalta."
+
+msgid "Installed virtual disk"
+msgstr "Asennettu virtuaalilokero"
+
+msgid "I’m not sure"
+msgstr "En ole varma"
+
+msgid "Keep source and destination side by side"
+msgstr "Säilytä lähde- ja kohdepuoli rinnakkain"
+
+msgid "Keep two windows in view"
+msgstr "Säilytä kaksi ikkunaa näkyvissä"
 
 msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
 msgstr ""
-"Lataa SHA256SUMS ISO-tiedostoille tai .sha256-sidecar-diskikuvasiksi samasta"
-" julkaisusta. Tarkista lataustietosi kohdassa ja varmista sen GitHub-"
-"artifact-vahvistus."
+"Lehti ja juuri yhdistetty yhdeksi jatkuvaksi vektoriluonnoksaksi; "
+"alkuperäinen pyöreä merkki säilytetty."
+
+msgid "Learn about browser extensions"
+msgstr "Opettele selaimen lisäosia"
+
+msgid "Less noise.<br>More Linux."
+msgstr "Vähemmän häiriötä.<br>Enemmän Linuxia."
+
+msgid "Live / installer ISOs"
+msgstr "Live-/asennus-ISO-tiedostot"
+
+msgid "Live desktop / installer"
+msgstr "Live-työpöytä / asennus"
 
 msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
 msgstr ""
-"Avaa verkko, Bluetooth, ääni tai virta paneelista. Järjestä näytöt ja säädä "
-"niiden mittakaavaasetukset Asetuksissa. Ulkonäkö ohjaa tummia ja valoisia "
-"tyylejä ja antaa sinun valita taustan."
+"Etsi valmiiksi rakennettuja kuvia PC:ille, UEFI virtuaalikoneille ja "
+"Raspberry Pi 3–5 -laitteille julkaisun latausten joukosta. Dragon Q6A-luokan "
+"ja SpacemiT K1 -piirilevyjen kuvat ovat kokeellisia. Tarkista laitteen opas "
+"ja saatavilla olevat resurssit omalle julkaisullesi."
 
-msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
-msgstr ""
-"Avaa Järjestelmätiedot tarkastamaan prosessorin, grafiikan, tallennustilan "
-"ja järjestelmän. Missiokeskus näyttää resurssien käytön ja käynnissä olevat "
-"prosessit reaaliajassa."
+msgid "Made to feel at home."
+msgstr "Tehty tuntevan kodin kaltaiseksi."
 
-msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
-msgstr ""
-"Avaa kaappi toisessa valikossa, toisessa paneelissa tai terminalin "
-"kontekstivalikosta."
-
-msgid "Open a shared folder from Files"
-msgstr "Avaa jakamaton kaappi tiedostoista"
-
-msgid "Organize files in one window"
-msgstr "Järjestä tiedostot yhdessä ikkunassa"
-
-msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
-msgstr ""
-"Järjestä tiedostot, asenna ja päivitä ohjelmistot sekä tutki UFLinux "
-"työpöytäsovelluksia."
+msgid "Main navigation"
+msgstr "Päänavigointi"
 
 msgid "Manage memory and power"
 msgstr "Hallitse muisti ja virta"
@@ -947,16 +585,28 @@ msgstr ""
 msgid "Manage updates"
 msgstr "Hallitse päivitykset"
 
+msgid "Match the guest configuration, not the browser"
+msgstr "Vastaako vieraan konfiguraatio, ei selain"
+
 msgid "Match video formats to your hardware"
 msgstr "Vastaako videomuodot laitteistollesi"
 
+msgid "Most modern PCs and laptops"
+msgstr "Useimmat modernit PC:t ja kannettavat tietokoneet"
+
 msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
 msgstr ""
 "Liiku paikallisista kansioista, USB-levyistä ja verkkosijaisista "
 "tiedostojaohjelmassa, jossa on jakamia näkymiä, esikatseluja ja "
 "arkistointityökaluja."
+
+msgid "No languages found."
+msgstr "Kieliä ei löytynyt."
+
+msgid "Not sure where to start?"
+msgstr "Etsitkö varmasti aloituspaikkaa?"
 
 msgid ""
 "Offers for the same app can appear together on one page. See the repository "
@@ -967,99 +617,419 @@ msgstr ""
 "repository tai Flatpak remote, valitse haluamasi tarjous ja pidä edunsaaja "
 "sovellukselle."
 
-msgid "Apps and software"
-msgstr "Sovellukset ja ohjelmistot"
-
-msgid "Architecture and boot coverage"
-msgstr "Arkkitehtuuri ja käynnistyskattavuus"
+msgid "Older releases"
+msgstr "Vanhemmat julkaisut"
 
 msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
 msgstr ""
-"Käynnistä yhteensopiva ISO kokeaksesi tietokonepöytää ennen kuin valitset "
-"levyä. Asennusohjelma antaa sinun määrittää kieli, näppäimistö, tunnus ja "
-"valinnainen ohjelmistoryhmät ennen muutosten tarkistamista."
-
-msgid "Browse and find files"
-msgstr "Tarkastele ja löydä tiedostot"
-
-msgid "Browse cached listings when a source is offline"
-msgstr "Tarkastele varastoidut luettelot, kun lähde on offline"
-
-msgid "Window tiling and displays"
-msgstr "Ikkunoiden viimeisteleminen ja näytöt"
+"Linuxissa <code>uname -m</code> ilmoittaa käynnissä olevan kernelin "
+"arkkitehtuurin. Arm-laitteistoille tarkista boot-kiintotekniikka ja käytä "
+"saatavilla olevaa laitteistokohtaista kuvaketta."
 
 msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
 msgstr ""
-"uBlock Origin on sisällytetty. HTTPS-ainoastaan-tila yrittää ensin "
-"turvallisen yhteyden ja pyytää sinua ennen sivun avaamista, joka tukee vain "
-"HTTP."
-
-msgid "The system underneath"
-msgstr "Alaista järjestelmää"
+"Linuxilla suorita uname -m. Windowsissa avaa Asetukset → Järjestelmä → "
+"Tiedot → Järjestelmän tyyppi. ARM- ja RISC-V-laitepaneelit vaativat "
+"yhteensopivan firmwaren; sopiva CPU ei riitä. Jos et ole varma, tarkista "
+"projektin koneistusohje ennen lataamista."
 
 msgid ""
-"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
-"derivatives retain the same license."
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
 msgstr ""
-"Taustakuva esiintyy myös UFLinux työpöydän kuvioiden valokuvissa. "
-"Taustakuvan muunnelmat säilyttävät saman lisensoinnin."
-
-msgid "This release has no image for your selection."
-msgstr "Tässä julkaisussa ei ole kuvaa valintasi mukaan."
-
-msgid "Try UFLinux"
-msgstr "Kokeile UFLinux"
+"Avaa verkko, Bluetooth, ääni tai virta paneelista. Järjestä näytöt ja säädä "
+"niiden mittakaavaasetukset Asetuksissa. Ulkonäkö ohjaa tummia ja valoisia "
+"tyylejä ja antaa sinun valita taustan."
 
 msgid ""
-"Try a live desktop, install on a PC, or start with a prebuilt image for a "
-"virtual machine or a listed board."
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
 msgstr ""
-"Kokeile live-työpöytää, asenna PC:lle tai aloita ennalta rakennetulla "
-"kuvalla virtuaalilaitteelle tai luetellulle laitteelle."
-
-msgid "Try the live desktop on a PC"
-msgstr "Kokeile live-työpöytää PC:llä"
-
-msgid "UFLinux Files"
-msgstr "UFLinux tiedostot"
-
-msgid "UFLinux Files with the Home folder, sidebar, and view controls"
-msgstr ""
-"UFLinux tiedostot kotipalkin, sivupalkin ja näkymän hallintalaitteiden "
-"kanssa"
-
-msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
-msgstr ""
-"UFLinux näyttökuvake, jossa on näytön, ikkunan ja alueen hallintalaitteet"
-
-msgid "UFLinux Software"
-msgstr "UFLinux ohjelmisto"
+"Avaa Ohjelmisto ja valitse Päivitä tarkistaaksesi lähdekoodit manuaalisesti "
+"samalla kun kokeilet UFLinuxia. Automaattiset tarkistukset jatkuvat "
+"asennetussa järjestelmässä, kun ne otetaan käyttöön Asetuksissa."
 
 msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
 msgstr ""
-"UFLinux ohjelmisto yhdistää konfiguroidut APK-repositoriot ja Flatpak "
-"etäkäytännöt yhteen katalogiin. Valitse saatavilla oleva lähde "
-"sovelluskohdassa ja tarkista päivitykset osioon Hallinta."
+"Avaa Järjestelmätiedot tarkastamaan prosessorin, grafiikan, tallennustilan "
+"ja järjestelmän. Missiokeskus näyttää resurssien käytön ja käynnissä olevat "
+"prosessit reaaliajassa."
 
 msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr ""
+"Avaa kaappi toisessa valikossa, toisessa paneelissa tai terminalin "
+"kontekstivalikosta."
+
+msgid "Open a shared folder from Files"
+msgstr "Avaa jakamaton kaappi tiedostoista"
+
+msgid "Open installed apps from Files"
+msgstr "Avaa asennetut sovellukset Tiedostot-sovelluksesta"
+
+msgid "Organize files in one window"
+msgstr "Järjestä tiedostot yhdessä ikkunassa"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"Järjestä tiedostot, asenna ja päivitä ohjelmistot sekä tutki UFLinux "
+"työpöytäsovelluksia."
+
+msgid "Original source"
+msgstr "Alkuperäinen lähde"
+
+msgid "Other hardware / I’m not sure"
+msgstr "Muu koneisto / En ole varma"
+
+msgid "Overview"
+msgstr "Yleisnäkymä"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"Yleisnäkymässä Tiedostot ja Asetukset ovat yhdellä työpöydällä ja sen "
+"vieressä on tyhjä työpöytä"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"Yleisnäkymä näyttää avoimet ikkunat ja työpöytäkuvaliitteet. Vedä ikkunaa "
+"kuvaliitteelle siirtääksesi sen."
+
+msgid "PC or laptop"
+msgstr "PC tai laptop"
+
+msgid "PCs, virtual machines, and boards"
+msgstr "PC:t, virtuaaliset laitteet ja piirit"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
+msgstr ""
+"Yhdistä kaksi välilehteä F3:llä järjestämään valokuvia, siirtämään latauksia "
+"tai kopioimaan tiedostoja akseliin yhdessä ikkunassa. Käytä Miller-riviä "
+"seuraamaan kansiosastojen hierarkiaa ilman, että unohdat sen isän."
+
+msgid "Pick a prebuilt image"
+msgstr "Valitse valmisteilla oleva kuvatiedosto"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "Pila esikatselu avaa ikkunan asennon ennen kuin laskeat sen alas."
+
+msgid "Prepare your media"
+msgstr "Valmista mediaasi"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Paina Super+S tai klikkaa Etsi, jos haluat etsiä ohjelmia ja tiedostoja "
+"samasta indeksistä kuin Tiedostot. Suodata tulokset sovelluksiin tai "
+"tiedostoihin ja käytä nuoli näppäimiä nähdäksesi yksityiskohdat ennen "
+"tuloksen avaamista."
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Esikatselu valitun tiedoston kanssa: Space-kirjain, merkitse usein käyttämät "
+"kansiosastoja ja merkitse yksittäiset tiedostot tähdisteeksi. Tarkastele "
+"ZIP-, TAR- ja 7z-arhivaatteita kansosastoina ja poista ne tiedostoista."
+
+msgid "Preview and organize files"
+msgstr "Esikatselu ja organisoi tiedostot"
+
+msgid "Preview files and work inside archives"
+msgstr "Esikatselu tiedostoja ja työskentele arhivaatteiden sisällä"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Print Screen avaa tallennusvälilehden."
+
+msgid "Read about memory compression"
+msgstr "Lue muistin kompressionista"
+
+msgid "Read about software updates"
+msgstr "Lue ohjelmistopäivityksistä"
+
+msgid "Read about updates and packages"
+msgstr "Lue päivityksistä ja paketeista"
+
+msgid "Read documentation"
+msgstr "Lue dokumentaatio"
+
+msgid "Read the Files guide"
+msgstr "Lue tiedostojen ohje"
+
+msgid "Read the Remote Desktop guide"
+msgstr "Lue etätyöpöydän ohje"
+
+msgid "Read the Software centre guide"
+msgstr "Lue ohjelmistokeskuksen ohje"
+
+msgid "Read the browser guide"
+msgstr "Lue selaimen ohje"
+
+msgid "Read the desktop guide"
+msgstr "Lue työpöydän ohje"
+
+msgid "Read the first-boot guide"
+msgstr "Lue ensimmäisen käynnistyksen opas"
+
+msgid "Read the installation guide"
+msgstr "Lue asennusohje"
+
+msgid "Read the screen capture guide"
+msgstr "Lue näytönvalvonnan ohje"
+
+msgid "Read the setup guide"
+msgstr "Lue asetusten ohje"
+
+msgid "Read the upgrade guide"
+msgstr "Lue päivitysopas"
+
+msgid "Ready for browsing and email"
+msgstr "Valmis verkkoselaamiseen ja sähköpostiin"
+
+msgid "Recommended image"
+msgstr "Suositeltu kuva"
+
+msgid "Record a walkthrough"
+msgstr "Näytä käyttöopas"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr ""
+"Näytä näyttö tai valittu alue, sitten käytä tehtävienpalkkien "
+"aikajärjestelmää pysäyttämiseen tai tauottamiseen. Asetuksissa näkyy, onko "
+"tallennuspalvelu saatavilla, ja voit valita äänenlaadun ja -laadun."
+
+msgid "Release downloads"
+msgstr "Julkaisun lataukset"
+
+msgid "Release information from GitHub"
+msgstr "Julkaisutieto GitHubista"
+
+msgid "Release notes"
+msgstr "Julkaisuvihjeet"
+
+msgid "Remote Desktop"
+msgstr "Etätyöpöytä"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "Etätyöpöydän asetukset UFLinux-asetuksissa"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr ""
+"Etätyöpöytä on pois päältä uudelle asennukselle ja sitä voi käynnistää "
+"asetuksissa."
+
+msgid "Report an issue"
+msgstr "Ilmoita ongelma"
+
+msgid "Review the configuration"
+msgstr "Tarkista asetus"
+
+msgid "Saved release information"
+msgstr "Säilytetyt julkaisutiedot"
+
+msgid "Screenshots and screen recording"
+msgstr "Kuvasoit ja näyttötilastot"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"Etsi Startista, kiinnitä käytettävimmät sovellukset ja liikuta hiirellä "
+"tehtävien ruudun nuppia ennen ikkunoita katsomista. Kello avaa kalenterin ja "
+"ilmoitusten keskuksen."
+
+msgid "Search from the taskbar"
+msgstr "Etsi tehtäväpalkista"
+
+msgid "Search languages"
+msgstr "Hae kieliä"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"Haku listaa vastaavat sovellukset tiedostojen yläpuolelle ja näyttää valitun "
+"tuloksen toiminnot."
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"Katso, miten UFLinux perustuu Alpine Linuxiin, hallitsee ohjelmistoa ja "
+"mukauttaa muistin- ja energiatasot laitteellesi."
+
+msgid "See more in the file list"
+msgstr "Katso lisää tiedostojen luettelosta"
+
+msgid "See supported devices"
+msgstr "Katso tuettavat laitteet"
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"Katso UFLinux-työpöytä, sovellukset, näytönvalvonta, Remote Desktop, "
+"laitteistovaihtoehdot ja Alpine Linux -perusteet."
+
+msgid "See the desktop"
+msgstr "Katso työpöytä"
+
+msgid "See what the machine is doing"
+msgstr "Katso, mitä laite tekee"
+
+msgid "See where an app comes from"
+msgstr "Katso, mistä sovellus tulee"
+
+msgid "Select a file and press Space to open the preview."
+msgstr "Valitse tiedosto ja avaa esikatselu painamalla välilyöntiä."
+
+msgid "Select language"
+msgstr "Valitse kieli"
+
+msgid "Select several desktop icons to move them together."
+msgstr "Valitse useita työpöytäikoneita siirtääksesi ne yhdessä."
+
+msgid "Select the server type before entering the address."
+msgstr "Valitse palvelimen tyyppi ennen osoitteen syöttämistä."
+
+msgid "Set up a preinstalled computer"
+msgstr "Valmiiksi asennetun tietokoneen käyttöönotto"
+
+msgid "Set your language and region"
+msgstr "Määritä kieli ja alue"
+
+msgid "Single-board computer"
+msgstr "Yksiraita-kehittimellinen tietokone"
+
+msgid "Skip to content"
+msgstr "Ohita sisältöön"
+
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
+msgstr ""
+"Kiinnitä ikkuna järjestelyyn liikuttamalla sitä näytön yläosaan tai "
+"painamalla Super+Z. Valitse ennalta määritetty järjestely tai suunnittele "
+"oma järjestelysi, sitten säädä ikkunoitten välisiä aukkoja."
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"Ohjelmisto säilyttää viimeksi lataamansa katalogin jokaista lähteistä. Jos "
+"repository ei voi päivittää, voit silti lukea sen varastoitujen luettelot ja "
+"nähdä päivityksen tilan."
+
+msgid "Source and attribution"
+msgstr "Lähde ja omistusoikeudet"
+
+msgid "Start a private session"
+msgstr "Aloita yksityinen sessio"
+
+msgid "Start again"
+msgstr "Aloita uudelleen"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Aloitusvalikko ja kiinnitettyjä sovelluksia työpöydän päällä."
+
+msgid "Start menu and taskbar"
+msgstr "Aloitusvalikko ja työpöydän päällinen"
+
+msgid "Start with fewer distractions"
+msgstr "Aloita vähemmillä häiriötekijöillä"
+
+msgid "Store"
+msgstr "Kauppa"
+
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
+msgstr ""
+"Vaihda yhdestä työpöydästä dynaamisiin työpöytiin Asetukset → Työpöytä "
+"-kohdasta. Avaa Yleisnäkymä painamalla Super+Tab ja vedä ikkunoita "
+"työpöytien välillä. Pila pitää yhden tyhjän työpöydän valmiina dynaamisessa "
+"tilassa."
+
+msgid "System Information guide"
+msgstr "Järjestelmätietojen ohje"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "Järjestelmätiedot esittävät kokonaiskuvan nykyisestä laitteesta."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "Näytä kuva näppäimistön kautta ilman, että poistat työpöydän"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "Tehtäväpalkin haku näyttää vastaavat sovellukset ja tiedoston"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr ""
+"Kiitos ihmisille projektin ja sen taiteen taustalla olevien henkilöiden."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr ""
+"UFLinux Tiedostot -sovelluksen Sovellukset-sivu, jossa näkyvät asennetut "
+"sovellukset"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "Yhteyspalveluun -välilehti sijainnin ja tunnustelutietojen kenttillä"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "Asiakirjat -kontekstivalikko toimintoilla valitun kansioaikaan"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr ""
+"Verkko-valikko näyttää yhteyskytkentöjen hallinnan ja "
+"ohjausnäppäimenasetusten valikon kautta."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "Pila -viivittämisen valitsija, jossa korostettu ikkunanasosia"
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
 "device."
 msgstr ""
-"Remote Desktop-palvelu käynnistää erillisen Pila-istunnon jokaista käyttäjää"
-" kohden. Avaa se toiselta laitteelta käyttämällä alkuperäistä RDP-asiempaa "
+"Remote Desktop-palvelu käynnistää erillisen Pila-istunnon jokaista käyttäjää "
+"kohden. Avaa se toiselta laitteelta käyttämällä alkuperäistä RDP-asiempaa "
 "tai valinnainen selainasiempaa."
 
 msgid "The Start menu and taskbar on the UFLinux desktop"
 msgstr "Aloitusvalikko ja tehtävien viivikkö UFLinux-tietokoneella"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "UFLinux Setup -ohjelman tervetulonäyttö ja näytön kielen valitsin"
 
 msgid "The UFLinux Web Browser in its default dark appearance"
 msgstr "UFLinux verkkoselain sen tavanomaisessa tummassa ulkonäössä"
@@ -1080,17 +1050,17 @@ msgstr "UFLinux tehtävien viivikkö, jossa on avoin verkko-valikko"
 
 msgid ""
 "The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
 "Kodekifiltri rajoittaa verkkomuotoja, joita mainostetaan sivustoille niiden "
-"saatavilla olevan rinnakkaisdekoodoinnin perusteella. Tuetut sivustot voivat"
-" valita muodon, jonka laite pystyy dekoodaamaan rinnakkaisdekoodoinnilla."
+"saatavilla olevan rinnakkaisdekoodoinnin perusteella. Tuetut sivustot voivat "
+"valita muodon, jonka laite pystyy dekoodaamaan rinnakkaisdekoodoinnilla."
 
 msgid ""
 "The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
 msgstr ""
 "Käytössä oleva rakennematriisi tarkistaa x86_64 ISO-tiedostot BIOS- ja UEFI-"
 "tiedostoissa ja käyttää muille ISO-tiedostoille arkkitehtuuriin spesifisiä "
@@ -1098,16 +1068,82 @@ msgstr ""
 "validointikattalla."
 
 msgid ""
-"The graphical installer guides you through setup from the live session."
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"Oletusvaakasuunnassa sivupalkin painike on piilotettu. Voit ottaa sen "
+"käyttöön about:config-asetuksista browser.uflinux.showSidebarButton-"
+"asetuksella."
+
+msgid "The graphical installer guides you through setup from the live session."
 msgstr ""
 "Graafinen asennusohjelma ohjaa sinua asennuksessa live-istunnosta käsin."
+
+msgid "The system underneath"
+msgstr "Alaista järjestelmää"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr ""
+"Taustakuva esiintyy myös UFLinux työpöydän kuvioiden valokuvissa. "
+"Taustakuvan muunnelmat säilyttävät saman lisensoinnin."
+
+msgid "This image matches your selected device and architecture."
+msgstr "Tämä kuva vastaa valitsemaasi laitetta ja arkkitehtuuria."
+
+msgid "This release has no image for your selection."
+msgstr "Tässä julkaisussa ei ole kuvaa valintasi mukaan."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "Kolme valittua kuvaketta UFLinux-työpöydällä"
+
+msgid "Try UFLinux"
+msgstr "Kokeile UFLinux"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr ""
+"Kokeile live-työpöytää, asenna PC:lle tai aloita ennalta rakennetulla "
+"kuvalla virtuaalilaitteelle tai luetellulle laitteelle."
+
+msgid "Try the live desktop on a PC"
+msgstr "Kokeile live-työpöytää PC:llä"
+
+msgid "UFLinux Files"
+msgstr "UFLinux tiedostot"
+
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr ""
+"UFLinux Tiedostot, jotka näyttävät valokuvan esikatseluikkunassa sen kansion "
+"vieressä"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr ""
+"UFLinux tiedostot kotipalkin, sivupalkin ja näkymän hallintalaitteiden kanssa"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux näyttökuvake, jossa on näytön, ikkunan ja alueen hallintalaitteet"
+
+msgid "UFLinux Software"
+msgstr "UFLinux ohjelmisto"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
+msgstr ""
+"UFLinux ohjelmisto yhdistää konfiguroidut APK-repositoriot ja Flatpak "
+"etäkäytännöt yhteen katalogiin. Valitse saatavilla oleva lähde "
+"sovelluskohdassa ja tarkista päivitykset osioon Hallinta."
 
 msgid "UFLinux Software showing the Discover page and application categories"
 msgstr "UFLinux Ohjelmisto, joka näyttää löytää-sivun ja sovelluskategoriat"
 
 msgid "UFLinux Software showing two example application updates"
-msgstr ""
-"UFLinux Ohjelmisto, joka näyttää kaksi esimerkkisovellusten päivitystä"
+msgstr "UFLinux Ohjelmisto, joka näyttää kaksi esimerkkisovellusten päivitystä"
 
 msgid "UFLinux System Information showing the hardware overview"
 msgstr "UFLinux Järjestelmätiedot, joka näyttää laitteiston yleiskuvan"
@@ -1125,132 +1161,37 @@ msgstr ""
 "Editor, Papers ja Loupe käsittelevät tekstiä, PDF-tiedostoja ja kuvia."
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux käyttää Alpine Linuxia, OpenRC-palveluita ja APK:tä "
 "perusjärjestelmänä. Projekti julkaisee allekirjoitettuja järjestelmä- ja "
-"sovelluspaketteja, ja graafisia päivityksiä saatavilla UFLinux-"
-"ohjelmistolla."
-
-msgid "Use quick settings"
-msgstr "Käytä nopeitaasetuksia"
-
+"sovelluspaketteja, ja graafisia päivityksiä saatavilla UFLinux-ohjelmistolla."
 
 msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"Etsi valmiiksi rakennettuja kuvia PC:ille, UEFI virtuaalikoneille ja "
-"Raspberry Pi 3–5 -laitteille julkaisun latausten joukosta. Dragon Q6A-luokan"
-" ja SpacemiT K1 -piirilevyjen kuvat ovat kokeellisia. Tarkista laitteen opas"
-" ja saatavilla olevat resurssit omalle julkaisullesi."
-
-msgid "Check for updates in the live session"
-msgstr "Tarkista päivitykset live-istunnosta"
-
-msgid "Choose a display language on first boot."
-msgstr "Valitse näytön kieli ensimmäisellä käynnistyksellä."
-
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"Valitse, mitkä tehtäväpalkin ohjausobjektit näytetään ja miten virtuaalisia "
-"työpöytiä hallitaan."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"Valitse näyttökieli, alueelliset muodot ja näppäimistöasettelu Asetuksissa. "
-"Käynnistä-valikko näyttää niputettujen sovellusten käännetyt nimet ja "
-"kuvaukset, jos ne ovat saatavilla."
-
-msgid "Configure the desktop"
-msgstr "Määritä työpöytä"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"Työpöytäasetukset, joissa on tehtäväpalkki, tiedostohaku ja virtuaalisen "
-"työpöydän hallinta"
-
-msgid "Get system packages and apps from one repository"
-msgstr "Hanki järjestelmäpaketit ja sovellukset yhdestä säilöstä"
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"Avaa Ohjelmisto ja valitse Päivitä tarkistaaksesi lähdekoodit manuaalisesti "
-"samalla kun kokeilet UFlinuxia. Automaattiset tarkistukset jatkuvat "
-"asennetussa järjestelmässä, kun ne otetaan käyttöön Asetuksissa."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Paina Super+S tai klikkaa Etsi, jos haluat etsiä ohjelmia ja tiedostoja "
-"samasta indeksistä kuin Tiedostot. Suodata tulokset sovelluksiin tai "
-"tiedostoihin ja käytä nuoli näppäimiä nähdäksesi yksityiskohdat ennen "
-"tuloksen avaamista."
-
-msgid "Read about software updates"
-msgstr "Lue ohjelmistopäivityksistä"
-
-msgid "Read the first-boot guide"
-msgstr "Lue ensimmäisen käynnistyksen opas"
-
-msgid "Read the upgrade guide"
-msgstr "Lue päivitysopas"
-
-msgid "Search from the taskbar"
-msgstr "Etsi tehtäväpalkista"
-
-msgid "See more in the file list"
-msgstr "Katso lisää tiedostojen luettelosta"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "Valitse tiedosto ja avaa esikatselu painamalla välilyöntiä."
-
-msgid "Set up a preinstalled computer"
-msgstr "Valmiiksi asennetun tietokoneen käyttöönotto"
-
-msgid "Set your language and region"
-msgstr "Määritä kieli ja alue"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "UFLinux Setup -ohjelman tervetulonäyttö ja näytön kielen valitsin"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"UFLinux Tiedostot, jotka näyttävät valokuvan esikatseluikkunassa sen kansion "
-"vieressä"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
 msgstr ""
-"UFlinux Setup avautuu laitekuvissa ja tietokoneissa, jotka on valmistettu "
+"UFLinux Setup avautuu laitekuvissa ja tietokoneissa, jotka on valmistettu "
 "OEM-asennuksella. Omistaja valitsee kielensä, testaa näppäimistön ja luo "
 "tilin. Asennus voidaan suorittaa offline-tilassa."
 
+msgid "UFLinux contributors"
+msgstr "UFLinux osallistujat"
+
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"UFlinux julkaisee sovelluksia, järjestelmäpaketteja, GPU-ohjaimia ja ytimiä "
+"UFLinux julkaisee sovelluksia, järjestelmäpaketteja, GPU-ohjaimia ja ytimiä "
 "yhdessä allekirjoitetussa APKv3-säilössä. Tarkista päivitysopas ennen kuin "
 "siirrät olemassa olevan asennuksen siihen."
+
+msgid "Unavailable in this release"
+msgstr "Ei saatavilla tässä julkaisussa"
 
 msgid "Use Start and taskbar Search"
 msgstr "Käynnistä- ja tehtäväpalkin käyttäminen Haku"
@@ -1267,144 +1208,75 @@ msgstr ""
 "albumin kuvia. Paina välilyöntiä esikatselua varten tai napsauta hiiren "
 "kakkospainikkeella paikallista kohdetta luodaksesi työpöydän pikakuvakkeen."
 
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"Käytä elävää ISO-tiedostoa yhteensopivan tietokoneen tai asennus-VM:n "
+"kohdalla. Käytä erityistä asennetun kuvakirjaimen listattuun laitteeseen tai "
+"UEFI-VM:hen."
+
+msgid "Use quick settings"
+msgstr "Käytä nopeitaasetuksia"
+
 msgid "Use the desktop in your language"
 msgstr "Käytä työpöytää omalla kielelläsi"
+
+msgid "Verification & installation guide"
+msgstr "Tarkistus- ja asennusopas"
+
+msgid "Verify before writing"
+msgstr "Tarkista ennen kirjoittamista"
+
+msgid ""
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr ""
+"Tarkista UFLinux-lataussi ja noudattaa asennusohjeet laitteellesi ja "
+"julkaisulle"
+
+msgid "Virtual machine"
+msgstr "Virtuaalilaitteen"
+
+msgid "Where will you run it?"
+msgstr "Missä se käynnistetään?"
+
+msgid "Which board do you have?"
+msgstr "Millainen piiri sinulla on?"
+
+msgid "Which guest architecture?"
+msgstr "Mikä vieraan käyttöarkkitehtuuri?"
+
+msgid "Which processor does it use?"
+msgstr "Millainen prosessori sitä käyttää?"
+
+msgid "Window tiling and displays"
+msgstr "Ikkunoiden viimeisteleminen ja näytöt"
 
 msgid "Work across virtual desktops"
 msgstr "Työskentele virtuaalityöpöytien välillä"
 
-msgid ""
-"In Settings → Desktop, you can choose a single desktop, change the taskbar "
-"controls, or adjust motion effects."
-msgstr ""
-"Asetukset → Työpöytä, voit valita yhden työpöydän, muuttaa tehtäväpalkin "
-"säätimiä tai säätää liike-elokuvatehosteita."
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready."
-msgstr ""
-"Avaa Yleiskatsaus Super+Tab:llä ja vedä ikkunoita työpöytien välillä. Pila "
-"pitää tyhjän työpöydän valmiina."
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Avaa Yleiskatsaus Super+Tab:llä ja vedä ikkunoita työpöytien välillä. Pila "
-"pitää tyhjän työpöydän valmiina. Asetukset → Työpöytä, voit valita yhden "
-"työpöydän, muuttaa tehtäväpalkin säätimiä tai säätää liike-elokuvatehosteita."
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"Valitse hakukenttä tai -kuvake, näytä tai piilota Yleisnäkymä ja valitse, "
-"mitkä käynnissä olevat sovellukset näkyvät tehtäväpalkissa."
-
-msgid "Choose your desktop controls"
-msgstr "Valitse työpöytäohjaimet"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"Yleisnäkymässä Tiedostot ja Asetukset ovat yhdellä työpöydällä ja sen "
-"vieressä on tyhjä työpöytä"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"Yleisnäkymä näyttää avoimet ikkunat ja työpöytäkuvaliitteet. Vedä ikkunaa "
-"kuvaliitteelle siirtääksesi sen."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"Haku listaa vastaavat sovellukset tiedostojen yläpuolelle ja näyttää valitun "
-"tuloksen toiminnot."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr "Tehtäväpalkin haku näyttää vastaavat sovellukset ja tiedoston"
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr ""
-"Valitse Sovellukset sivupaneelista selataksesi asennettuja sovelluksia."
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"Oletusvaakasuunnassa sivupalkin painike on piilotettu. Voit ottaa sen "
-"käyttöön about:config-asetuksista browser.uflinux.showSidebarButton-"
-"asetuksella."
-
-msgid "Adjust the browser toolbar"
-msgstr "Säädä selaimen työkaluribia"
-
-msgid "Arrange and pin apps"
-msgstr "Järjestä ja kiinnitä sovelluksia"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "Järjestä pikakuvakkeita työpöydälläsi ja tehtäväpalkissa"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"Molemmat asennusprosessit käyttävät Asetusten Verkkotoimintoja, mukaan lukien"
-" piilotettu Wi-Fi, manuaalinen osoitteistus ja WireGuard. Henkilökohtaiset "
-"asennukset säilyttävät tallennetut yhteydet, kun taas omistaja määrittää "
-"verkkoasetukset ensimmäisellä käynnistyksellä OEM-asennuksen jälkeen."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"Valitse Sivellukset sivupalkista selataksesi ja käynnittääksesi asennettuja "
-"sovelluksia. Vedä sovellus työpöydälle tai tehtäväpalkkiin pitääksesi sen "
-"helposti saatavilla."
-
-msgid "Connect during installation or first boot"
-msgstr "Yhdistä asennuksen tai ensimmäisen käynnistyksen aikana"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"Luo työpöytäpikakuvake vetämällä sovellus Käynnistä-valikosta tai Tiedostot-"
-"sovelluksesta, tai pudota se tehtäväpalkin käynnistimien väliin "
-"kiinnittääksesi sen. Valitse useita työpöytäkuvakkeita siirtääksesi ne "
-"yhdessä."
-
-msgid "Open installed apps from Files"
-msgstr "Avaa asennetut sovellukset Tiedostot-sovelluksesta"
-
-msgid "Select several desktop icons to move them together."
-msgstr "Valitse useita työpöytäikoneita siirtääksesi ne yhdessä."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"Vaihda yhdestä työpöydästä dynaamisiin työpöytiin Asetukset → Työpöytä "
-"-kohdasta. Avaa Yleisnäkymä painamalla Super+Tab ja vedä ikkunoita työpöytien"
-" välillä. Pila pitää yhden tyhjän työpöydän valmiina dynaamisessa tilassa."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr ""
-"UFLinux Tiedostot -sovelluksen Sovellukset-sivu, jossa näkyvät asennetut "
-"sovellukset"
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "Kolme valittua kuvaketta UFLinux-työpöydällä"
-
 msgid "XFS on thin LVM"
 msgstr "XFS ohuella LVM:llä"
+
+msgid "YOUR MATCH"
+msgstr "TAISEMÄSI"
+
+msgid "Your hardware. Your Linux."
+msgstr "Koneesi laitteisto. Linuxsi."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin on sisällytetty. HTTPS-ainoastaan-tila yrittää ensin "
+"turvallisen yhteyden ja pyytää sinua ennen sivun avaamista, joka tukee vain "
+"HTTP."
+
+msgid "{count} languages"
+msgstr "{count} kieltä"
+
+msgid "← Back"
+msgstr "← Takaisin"
+
+# Matched against installed GNOME translation catalogs.

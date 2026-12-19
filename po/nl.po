@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "1 language"
+msgstr "1 taal"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64-bit Arm (ARM64), zoals Cortex-A53, A55, A72 en A76."
 
@@ -24,14 +27,8 @@ msgstr ""
 msgid "A LITTLE GUIDANCE"
 msgstr "EEN KLEINE GIDDELING"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "Een desktop voor dagelijks werk"
 
 msgid "A good first boot."
 msgstr "Een goede eerste boot."
@@ -40,8 +37,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "Een minimale Alpine Linux-desktop"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "Een minimale Alpine Linux-desktop. Aanvankelijk vertrouwd. Onder de "
 "oppervlakte verfrissend eenvoudig."
@@ -49,22 +46,35 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Een klein systeem. Ruimte voor je ideeën."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "De browserwerkbalk aanpassen"
+
+msgid "All features"
+msgstr "Alle functies"
 
 msgid "All images"
 msgstr "Alle afbeeldingen"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC en APK"
+
 msgid "Another board / I’m not sure"
 msgstr "Nog een board / Ik weet het niet zeker"
 
-msgid "Appearance"
-msgstr "Weergave"
+msgid "Apps and software"
+msgstr "Apps en software"
+
+msgid "Architecture and boot coverage"
+msgstr "Architectuur en bootdekking"
 
 msgid "Architecture help"
 msgstr "Architectuurbescherming"
+
+msgid "Arrange and pin apps"
+msgstr "Toepassingen rangschikken en vastmaken"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "Snelkoppelingen op je bureaublad en taakbalk rangschikken"
 
 msgid "Artwork & licenses"
 msgstr "Artwork & licenties"
@@ -72,19 +82,19 @@ msgstr "Artwork & licenties"
 msgid "Artwork and licenses"
 msgstr "Artwork en licenties"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "Artworkattribuut en licenties voor de UFlinux-website."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "Artworkattribuut en licenties voor de UFLinux-website."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "Terug naar de pagina"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
 "images must be decompressed from Zstandard first. Confirm the exact device "
 "and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
-"Maak een back-up van de doeldrive. Het schrijven van een afbeelding vervangt"
-" de inhoud ervan. Diskafbeeldingen moeten eerst uit Zstandard worden "
+"Maak een back-up van de doeldrive. Het schrijven van een afbeelding vervangt "
+"de inhoud ervan. Diskafbeeldingen moeten eerst uit Zstandard worden "
 "gedecodeerd. Bevestig het exacte apparaat en volg de releasehandleiding; "
 "Secure Boot-signatuur wordt niet geleverd."
 
@@ -94,431 +104,41 @@ msgid ""
 "checksum before use."
 msgstr ""
 "Boardafbeeldingen bevatten device-specifieke bootbestanden. Generieke ISO's "
-"vereisen compatibele firmware. Bekijk de releasedocumentatie en verifieer de"
-" checksum voordat je ze gebruikt."
+"vereisen compatibele firmware. Bekijk de releasedocumentatie en verifieer de "
+"checksum voordat je ze gebruikt."
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Boot een compatibele ISO om het desktop te proberen voordat je een schijf "
+"kiest. De installer laat je de taal, toetsenbord, account en optionele "
+"softwaregroepen instellen voordat je de wijzigingen bekijkt."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"Beide installatiestromen gebruiken de netwerkbesturingselementen uit "
+"Instellingen, inclusief verborgen Wi-Fi, handmatig adressering en WireGuard. "
+"Persoonlijke installaties behouden opgeslagen verbindingen, terwijl de "
+"eigenaar het netwerk configureert tijdens de eerste opstart na OEM-"
+"installatie."
 
 msgid "Browse all images"
 msgstr "Door alle afbeeldingen bladeren"
 
+msgid "Browse and find files"
+msgstr "Door bestanden bladeren en zoeken"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Door gecachette lijsten bladeren wanneer een bron offline is"
+
 msgid "Browse downloads"
 msgstr "Doorzoek downloads"
-
-msgid "Built in the open."
-msgstr "Gebouwd in de openheid."
-
-msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
-msgstr ""
-
-msgid "Built on shared work."
-msgstr "Gebouwd op gedeelde werkzaamheden."
-
-msgid "CPU architecture examples"
-msgstr "Voorbeelden van CPU-architectuur"
-
-msgid "CREDITS"
-msgstr "CREDITS"
-
-msgid "Check firmware requirements first"
-msgstr "Controleer eerst firmwarevereisten"
-
-msgid "Check the target architecture."
-msgstr "Controleer de doelarchitectuur."
-
-msgid ""
-"Choose carefully. Verify your download. Follow the documentation for your "
-"device."
-msgstr ""
-"Kies zorgvuldig. Verifieer je download. Volg de documentatie voor je "
-"apparaat."
-
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "Kies het hardwareapparaat waarop UFlinux zal worden uitgevoerd."
-
-msgid "Choose the right image"
-msgstr "Kies de juiste afbeelding"
-
-msgid "Choose your image"
-msgstr "Kies je afbeelding"
-
-msgid "DOWNLOAD UFLINUX"
-msgstr "UFLINUX downloaden"
-
-msgid "Dark"
-msgstr ""
-
-msgid "Dark Ivy wallpaper: dark leaves with water droplets"
-msgstr "Dark Ivy muisbedekking: donkere bladeren met waterdruppels"
-
-msgid "Different hardware.<br>Same quiet confidence."
-msgstr ""
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
-msgstr ""
-
-msgid "Documentation"
-msgstr "Documentatie"
-
-msgid "Download"
-msgstr "Downloaden"
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
-msgstr ""
-
-msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
-"with checksum links and an image selection wizard."
-msgstr ""
-"Download UFlinux ISO en schijfafbeeldingen. Kies op basis van architectuur "
-"en apparaat, met checksumlinks en een wizard voor afbeeldingsselectie."
-
-msgid "Downloads"
-msgstr "Downloads"
-
-msgid "Everything in its place."
-msgstr ""
-
-msgid "Experimental"
-msgstr "Experimenteel"
-
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "Zoek mijn afbeelding"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "Zoek de juiste afbeelding, of ga direct naar de volledige lijst."
-
-msgid "Find your image"
-msgstr "Zoek je afbeelding"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "BEGIN"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "Generieke ISO · compatibele firmware vereist"
-
-msgid "Get started"
-msgstr "Begin"
-
-msgid "Getting started"
-msgstr "Beginnen"
-
-msgid "Hard drives and SSDs"
-msgstr "Harde schijven en SSD's"
-
-msgid "How to check your architecture"
-msgstr "Hoe u uw architectuur kunt controleren"
-
-msgid "How would you like to start?"
-msgstr "Hoe zou u willen beginnen?"
-
-msgid "IMAGE SELECTOR"
-msgstr "Afbeeldingselector"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"ISO-installatie en board-image eerste boot volgen verschillende procedures. "
-"Lees de documentatie voor partitievereisten, inloggegevens, "
-"accountinstellingen en updates."
-
-msgid "Install and make it yours"
-msgstr "Installeer het en maak het van u"
-
-msgid "Installed PC, board & VM images"
-msgstr "Geïnstalleerde PC, board- en VM-beelden"
-
-msgid "Installed disk · F2FS"
-msgstr "Geïnstalleerd schijf · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "Geïnstalleerd schijf · XFS"
-
-msgid "Installed virtual disk"
-msgstr "Geïnstalleerde virtuele schijf"
-
-msgid "I’m not sure"
-msgstr "Ik weet het niet zeker"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr ""
-"Blad en stam samengevoegd tot één continue vector-silhouette; originele "
-"cirkelvormige badge behouden."
-
-msgid "Less noise.<br>More Linux."
-msgstr "Minder ruis.<br>Meer Linux."
-
-msgid "Live / installer ISOs"
-msgstr "Live / installer ISO’s"
-
-msgid "Live desktop / installer"
-msgstr "Live-desktop / installer"
-
-msgid "Made to feel at home."
-msgstr "Gemaakt om thuis te voelen."
-
-msgid "Main navigation"
-msgstr "Hoofdnavigatie"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "Match de gastconfiguratie, niet de browser"
-
-msgid "Most modern PCs and laptops"
-msgstr "De meeste moderne PCs en laptops"
-
-msgid "Not sure where to start?"
-msgstr "Weet je niet waar te beginnen?"
-
-msgid "Older releases"
-msgstr "Oudere releases"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"Op Linux rapporteert <code>uname -m</code> de architectuur van het draaiende"
-" kernel. Voor Arm-borden controleer de bootfirmware en gebruik een board-"
-"specifiek bestand als dat beschikbaar is."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"Op Linux: voer uname -m uit. Op Windows: open Instellingen → Systeem → Over "
-"→ Systeemtype. ARM- en RISC-V-borden hebben compatibele firmware nodig; een "
-"passende CPU is niet voldoende. Als je niet zeker bent, controleer de "
-"hardwarehandleiding van het project voordat je downloadt."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "Originele bron"
-
-msgid "Other hardware / I’m not sure"
-msgstr "Andere hardware / Ik weet het niet zeker"
-
-msgid "Overview"
-msgstr "Overzicht"
-
-msgid "PC or laptop"
-msgstr "PC of laptop"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "Bereid je media voor"
-
-msgid "Read documentation"
-msgstr "Lees documentatie"
-
-msgid "Read the setup guide"
-msgstr "Lees de setupgids"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "Aanbevolen afbeelding"
-
-msgid "Release information from GitHub"
-msgstr "Release-informatie van GitHub"
-
-msgid "Release notes"
-msgstr "Releasenotities"
-
-msgid "Report an issue"
-msgstr "Een issue melden"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "Gehecht release-informatie"
-
-msgid "Select language"
-msgstr "Selecteer taal"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "Single-boardcomputer"
-
-msgid "Skip to content"
-msgstr "Ga naar inhoud"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "Bron en auteursrechten"
-
-msgid "Start again"
-msgstr "Start opnieuw"
-
-msgid "Store"
-msgstr "Winkel"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr "Dank aan de mensen achter het project en zijn kunstwerk."
-
-msgid "This image matches your selected device and architecture."
-msgstr "Dit beeld komt overeen met je geselecteerde apparaat en architectuur."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux bijdragers"
-
-msgid "USB drives and SD cards"
-msgstr "USB-sticks en SD-kaarten"
-
-msgid "Unavailable in this release"
-msgstr "Niet beschikbaar in deze release"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"Gebruik een live ISO voor een compatibele computer of een installVM. Gebruik"
-" de aangepaste geïnstalleerde schijfafbeelding voor een opgesomde board of "
-"een UEFI VM."
-
-msgid "Verification & installation guide"
-msgstr "Gids voor verificatie en installatie"
-
-msgid "Verify before writing"
-msgstr "Verifieer voordat je schrijft"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"Verifieer je UFlinux-download en volg de installatie-instructies voor je "
-"apparaat en release."
-
-msgid "Virtual machine"
-msgstr "Virtuele machine"
-
-msgid "Where will you run it?"
-msgstr "Waar ga je het draaien?"
-
-msgid "Which board do you have?"
-msgstr "Welk board heb je?"
-
-msgid "Which guest architecture?"
-msgstr "Welke gastarchitectuur?"
-
-msgid "Which processor does it use?"
-msgstr "Welk processor gebruikt het?"
-
-msgid "YOUR MATCH"
-msgstr "JE MATCH"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "Je hardware. Je Linux."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← Terug"
-
-msgid "Remote Desktop"
-msgstr "Bureaublad op afstand"
-
-msgid "1 language"
-msgstr "1 taal"
-
-msgid "Back to the page"
-msgstr "Terug naar de pagina"
-
-msgid "Current language"
-msgstr "Huidige taal"
-
-msgid "No languages found."
-msgstr "Geen talen gevonden."
-
-msgid "Search languages"
-msgstr "Talen zoeken"
-
-msgid "{count} languages"
-msgstr "{count} talen"
-
-
-msgid "Read the Files guide"
-msgstr "Lees de Files-gids"
-
-msgid "Read the Remote Desktop guide"
-msgstr "Lees de Remote Desktop-gids"
-
-msgid "Read the Software centre guide"
-msgstr "Lees de Softwarecentrum-gids"
-
-msgid "Read the browser guide"
-msgstr "Lees de browsergids"
-
-msgid "Read the desktop guide"
-msgstr "Lees de desktopgids"
-
-msgid "Read the installation guide"
-msgstr "Lees de installatiegids"
-
-msgid "Read the screen capture guide"
-msgstr "Lees de schermafbeeldingsgids"
-
-msgid "Ready for browsing and email"
-msgstr "Klaar voor browsen en e-mail"
-
-msgid "Record a walkthrough"
-msgstr "Maak een walkthrough-opname"
-
-msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
-"you choose audio and quality."
-msgstr ""
-"Maak een opname van het scherm of een geselecteerde zone, gebruik vervolgens"
-" de timer op de taskbar om te stoppen of te pauzeren. Instellingen laat zien"
-" of de opnameserver beschikbaar is en stelt je in staat om audio en "
-"kwaliteit te kiezen."
 
 msgid "Browse published packages"
 msgstr "Doorzoek gepubliceerde pakketten"
@@ -540,6 +160,18 @@ msgstr ""
 "Doorzoek met tabs, gesplitste paneels of Miller-colommen. Open lokale "
 "schijven en verbind met een netwerkdeel via Files."
 
+msgid "Built in the open."
+msgstr "Gebouwd in de openheid."
+
+msgid "Built on shared work."
+msgstr "Gebouwd op gedeelde werkzaamheden."
+
+msgid "CPU architecture examples"
+msgstr "Voorbeelden van CPU-architectuur"
+
+msgid "CREDITS"
+msgstr "CREDITS"
+
 msgid ""
 "Capture a screen, window, or region from the desktop and record video on "
 "hardware with a supported encoder."
@@ -550,8 +182,201 @@ msgstr ""
 msgid "Change settings from the taskbar"
 msgstr "Wijzig instellingen via de taskbar"
 
+msgid "Check firmware requirements first"
+msgstr "Controleer eerst firmwarevereisten"
+
+msgid "Check for updates in the live session"
+msgstr "Controleer op updates in de live-sessie"
+
 msgid "Check recording requirements"
 msgstr "Controleer opnamesvereisten"
+
+msgid "Check the target architecture."
+msgstr "Controleer de doelarchitectuur."
+
+msgid "Check versions and download sizes"
+msgstr "Controleer versies en downloadgrootte"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"Kies Toepassingen in de zijbalk om geïnstalleerde toepassingen te doorzoeken "
+"en te starten. Sleep een toepassing naar het bureaublad of de taakbalk om "
+"deze binnen handbereik te houden."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "Kies Toepassingen in de zijbalk om geïnstalleerde apps te doorzoeken."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Kies Screen, Window of Area in de overlay. Stel een vertraging in als je "
+"eerst een menu moet openen. Het hulpmiddel kan opslaan naar een map en het "
+"screenshot kopiëren naar het klipsleutelvak."
+
+msgid "Choose a display language on first boot."
+msgstr "Kies een weergavetaal bij het eerste opstarten."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"Kies een zoekveld of zoekpictogram, toon of verberg het overzicht en kies "
+"welke actieve toepassingen op de taakbalk verschijnen."
+
+msgid "Choose a source on the app page"
+msgstr "Kies een bron op de apppagina"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"Kies een afbeelding voor een PC, een virtuele machine of een van de genoemde "
+"boards."
+
+msgid ""
+"Choose carefully. Verify your download. Follow the documentation for your "
+"device."
+msgstr ""
+"Kies zorgvuldig. Verifieer je download. Volg de documentatie voor je "
+"apparaat."
+
+msgid "Choose screenshot options"
+msgstr "Kies screenshotopties"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "Kies het hardwareapparaat waarop UFLinux zal worden uitgevoerd."
+
+msgid "Choose the right image"
+msgstr "Kies de juiste afbeelding"
+
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"Kies welke taakbalkbesturingselementen worden weergegeven en hoe virtuele "
+"bureaubladen worden beheerd."
+
+msgid "Choose who can connect"
+msgstr "Kies wie kan verbinden"
+
+msgid "Choose your desktop controls"
+msgstr "Kies uw bureaubladbedieningselementen"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"Kies uw weergavetaal, regionale indelingen en toetsenbordindeling in "
+"Instellingen. Start toont de vertaalde namen en beschrijvingen van "
+"meegeleverde toepassingen wanneer beschikbaar."
+
+msgid "Choose your hardware to see available images."
+msgstr "Kies je hardware om beschikbare afbeeldingen te bekijken."
+
+msgid "Choose your image"
+msgstr "Kies je afbeelding"
+
+msgid "Compare device images"
+msgstr "Vergelijk apparaatbeelden"
+
+msgid "Configure the desktop"
+msgstr "Bureaublad configureren"
+
+msgid "Connect drives and shares"
+msgstr "Sluit schijven en shares aan"
+
+msgid "Connect during installation or first boot"
+msgstr "Verbinden tijdens installatie of eerste opstart"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Sluit aan op SMB-, NFS-, SFTP-, WebDAV- of FTP-shares en hersluit vanuit de "
+"Netwerkweergave. USB-schijven verschijnen in de zijbalk met ommontage- en "
+"ejectcontroles."
+
+msgid "Connect to a session"
+msgstr "Sluit aan bij een sessie"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Sluit aan op je UFLinux-machine via een RDP-client of browser. Elke "
+"ingelogde gebruiker krijgt een privédesktopsessie."
+
+msgid "Current language"
+msgstr "Huidige taal"
+
+msgid "DOWNLOAD UFLINUX"
+msgstr "UFLINUX downloaden"
+
+msgid "Dark Ivy wallpaper: dark leaves with water droplets"
+msgstr "Dark Ivy muisbedekking: donkere bladeren met waterdruppels"
+
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
+msgstr ""
+"Bureaubladinstellingen met taakbalk, bestandsoverzicht en "
+"besturingselementen voor virtuele bureaubladen"
+
+msgid ""
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
+msgstr ""
+"Ontdek UFLinux, een minimalistische Alpine Linux-desktop. Download beelden "
+"voor PCs, virtuele machines en geselecteerde boards."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"Ontdek in UFLinux-software. De beschikbaarheid van catalogi hangt af van je "
+"bronnen en architectuur."
+
+msgid "Documentation"
+msgstr "Documentatie"
+
+msgid "Download"
+msgstr "Downloaden"
+
+msgid ""
+"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
+msgstr ""
+"Download SHA256SUMS voor ISO's, of de .sha256 sidecar voor schijfbeelden, "
+"uit dezelfde release. Controleer het item voor je download en verifieer de "
+"GitHub-artifactattestatie ervan."
+
+msgid ""
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
+"with checksum links and an image selection wizard."
+msgstr ""
+"Download UFLinux ISO en schijfafbeeldingen. Kies op basis van architectuur "
+"en apparaat, met checksumlinks en een wizard voor afbeeldingsselectie."
+
+msgid "Downloads"
+msgstr "Downloads"
+
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
+msgstr ""
+"Sleep een toepassing vanuit Starten of Bestanden om een "
+"bureaubladsnelkoppeling te maken, of laat deze vallen tussen "
+"taakbalkstarters om deze vast te maken. Selecteer meerdere "
+"bureaubladpictogrammen om ze samen te verplaatsen."
+
+msgid "Experimental"
+msgstr "Experimenteel"
 
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr ""
@@ -589,184 +414,6 @@ msgstr "Files brengt mappen, schijven en zoeken binnen handbereik."
 msgid "Find and install an app"
 msgstr "Zoek en installeer een app"
 
-msgid "Start menu and pinned apps on the taskbar."
-msgstr "Startmenu en geplakte apps op de taakbalk."
-
-msgid "Start menu and taskbar"
-msgstr "Startmenu en taakbalk"
-
-msgid "Start with fewer distractions"
-msgstr "Start met minder afleidingen"
-
-msgid "System Information guide"
-msgstr "Gids voor systeeminformatie"
-
-msgid "System Information shows an overview of the current machine."
-msgstr "Systeeminformatie toont een overzicht van het huidige apparaat."
-
-msgid "Take a screenshot without leaving the desktop"
-msgstr "Maak een screenshot zonder de desktop te verlaten"
-
-msgid "The Connect to Server dialog with address and login fields"
-msgstr "De dialoog 'Verbinding maken met server' met adres- en inlogvelden"
-
-msgid "The Files context menu with actions for a selected folder"
-msgstr "Het contextmenu 'Bestanden' met acties voor een geselecteerde map"
-
-msgid "The Network menu shows connection controls and a shortcut to Settings."
-msgstr ""
-"Het menu 'Netwerk' toont verbindingscontroles en een sneltoets naar "
-"Instellingen."
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "De Pila-tilingkeuzeermenu met een benadrukte vensterpositie"
-
-msgid "A desktop for everyday work"
-msgstr "Een desktop voor dagelijks werk"
-
-msgid "All features"
-msgstr "Alle functies"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC en APK"
-
-msgid "Release downloads"
-msgstr "Downloaden van releases"
-
-msgid "Remote Desktop configuration in UFLinux Settings"
-msgstr "Configuratie van Remote Desktop in UFLinux Instellingen"
-
-msgid ""
-"Remote Desktop is off on a fresh install and can be enabled in Settings."
-msgstr ""
-"Remote Desktop is uitgeschakeld bij een nieuwe installatie en kan in "
-"Instellingen worden ingeschakeld."
-
-msgid "Review the configuration"
-msgstr "De configuratie bekijken"
-
-msgid "Screenshots and screen recording"
-msgstr "Screenshots en schermopname"
-
-msgid ""
-"Search from Start, pin the apps you use most, and hover over a taskbar "
-"button to preview its windows. The clock opens a calendar and notification "
-"centre."
-msgstr ""
-"Zoeken via Start, plak de apps die je het meest gebruikt, en houd over een "
-"knop op de taakbalk om de vensters ervan te bekijken. De klok opent een "
-"kalender en centrum voor meldingen."
-
-msgid ""
-"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
-"and power settings to your machine."
-msgstr ""
-"Zie hoe UFLinux voortbouwt op Alpine Linux, software beheert, en geheugen- "
-"en energieinstellingen aanpast aan je machine."
-
-msgid "See supported devices"
-msgstr "Zie ondersteunde apparaten"
-
-msgid "Keep source and destination side by side"
-msgstr "Houd bron en bestemming naast elkaar"
-
-msgid "Keep two windows in view"
-msgstr "Houd twee vensters in zicht"
-
-msgid "Learn about browser extensions"
-msgstr "Leer over browser extensies"
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"Zoek vooraf gebouwde afbeeldingen voor PCs, UEFI virtuele machines en "
-"Raspberry Pi 3–5 in de downloadmogelijkheden van de release. Afbeeldingen "
-"van Dragon Q6A-class- en SpacemiT K1-borden zijn experimenteel. Controleer "
-"de handleiding voor het apparaat en beschikbare assets voor je release."
-
-msgid "Check versions and download sizes"
-msgstr "Controleer versies en downloadgrootte"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"Kies Screen, Window of Area in de overlay. Stel een vertraging in als je "
-"eerst een menu moet openen. Het hulpmiddel kan opslaan naar een map en het "
-"screenshot kopiëren naar het klipsleutelvak."
-
-msgid "Choose a source on the app page"
-msgstr "Kies een bron op de apppagina"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr ""
-"Kies een afbeelding voor een PC, een virtuele machine of een van de genoemde"
-" boards."
-
-msgid "Choose screenshot options"
-msgstr "Kies screenshotopties"
-
-msgid "Choose who can connect"
-msgstr "Kies wie kan verbinden"
-
-msgid "Choose your hardware to see available images."
-msgstr "Kies je hardware om beschikbare afbeeldingen te bekijken."
-
-msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr ""
-"In Instellingen kiest u welke gebruikers of groepen zich kunnen inloggen. "
-"Stel sessielimieten in, schakel de browserclient aan of uit, en kies codecs "
-"voor uw setup."
-
-msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
-msgstr ""
-"Geïnstalleerde systemen gebruiken gecomprimeerde swap op basis van "
-"beschikbare RAM. Gedragen machines bieden powerprofielen voor stiller "
-"werking, evenwichtig gebruik of prestaties."
-
-msgid "See the desktop"
-msgstr "Zie het desktop"
-
-msgid "See what the machine is doing"
-msgstr "Zie wat de machine doet"
-
-msgid "See where an app comes from"
-msgstr "Zie waar een app vandaan komt"
-
-msgid "Select the server type before entering the address."
-msgstr "Selecteer het type server voordat je de adresgegevens invoert."
-
-msgid ""
-"Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
-msgstr ""
-"Plaats een venster in een lay-out door het naar de bovenkant van het scherm "
-"te slepen of door Super+Z te drukken. Kies een vooraf ingestelde lay-out of "
-"ontwerp je eigen lay-out, en pas daarna de ruimtes tussen vensters aan."
-
-msgid ""
-"Software keeps the last catalog it downloaded from each source. If a "
-"repository cannot refresh, you can still browse its cached listings and see "
-"the refresh status."
-msgstr ""
-"De software bewaart het laatst gedownloade catalogusbestand van elke bron. "
-"Als een repository niet kan worden bijgewerkt, kun je nog steeds door zijn "
-"gecachette lijsten bladeren en de bijgewerkte status zien."
-
-msgid "Start a private session"
-msgstr "Start een privésessie"
-
 msgid "Find and preview open apps"
 msgstr "Zoek en bekijk open apps"
 
@@ -791,24 +438,285 @@ msgstr ""
 "Zoek apps, kies een APK of Flatpak-bron waar beschikbaar is, en zie wat er "
 "zal veranderen voordat je bijwerkt."
 
+msgid "Find my image"
+msgstr "Zoek mijn afbeelding"
+
 msgid ""
 "Find processor, graphics, and storage details in System Information. Use "
 "Mission Center to see which apps are using CPU or memory in real time."
 msgstr ""
-"Zoek details over processor, grafische kaart en opslag in Systeeminformatie."
-" Gebruik Mission Center om te zien welke apps de CPU of geheugen gebruiken "
-"in realtime."
+"Zoek details over processor, grafische kaart en opslag in Systeeminformatie. "
+"Gebruik Mission Center om te zien welke apps de CPU of geheugen gebruiken in "
+"realtime."
+
+msgid "Find the right image, or go straight to the complete list."
+msgstr "Zoek de juiste afbeelding, of ga direct naar de volledige lijst."
+
+msgid "Find your image"
+msgstr "Zoek je afbeelding"
+
+msgid "GET STARTED"
+msgstr "BEGIN"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "Generieke ISO · compatibele firmware vereist"
+
+msgid "Get started"
+msgstr "Begin"
+
+msgid "Get system packages and apps from one repository"
+msgstr "Haal systeempakketten en toepassingen uit één repository"
 
 msgid "Get to know your computer"
 msgstr "Leer je computer kennen"
+
+msgid "Getting started"
+msgstr "Beginnen"
+
+msgid "How to check your architecture"
+msgstr "Hoe u uw architectuur kunt controleren"
+
+msgid "How would you like to start?"
+msgstr "Hoe zou u willen beginnen?"
+
+msgid "IMAGE SELECTOR"
+msgstr "Afbeeldingselector"
+
+msgid ""
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
+msgstr ""
+"ISO-installatie en board-image eerste boot volgen verschillende procedures. "
+"Lees de documentatie voor partitievereisten, inloggegevens, "
+"accountinstellingen en updates."
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"In Instellingen kiest u welke gebruikers of groepen zich kunnen inloggen. "
+"Stel sessielimieten in, schakel de browserclient aan of uit, en kies codecs "
+"voor uw setup."
+
+msgid "Install and make it yours"
+msgstr "Installeer het en maak het van u"
+
+msgid "Installed PC, board & VM images"
+msgstr "Geïnstalleerde PC, board- en VM-beelden"
+
+msgid "Installed disk · XFS"
+msgstr "Geïnstalleerd schijf · XFS"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"Geïnstalleerde systemen gebruiken gecomprimeerde swap op basis van "
+"beschikbare RAM. Gedragen machines bieden powerprofielen voor stiller "
+"werking, evenwichtig gebruik of prestaties."
+
+msgid "Installed virtual disk"
+msgstr "Geïnstalleerde virtuele schijf"
+
+msgid "I’m not sure"
+msgstr "Ik weet het niet zeker"
+
+msgid "Keep source and destination side by side"
+msgstr "Houd bron en bestemming naast elkaar"
+
+msgid "Keep two windows in view"
+msgstr "Houd twee vensters in zicht"
+
+msgid ""
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
+msgstr ""
+"Blad en stam samengevoegd tot één continue vector-silhouette; originele "
+"cirkelvormige badge behouden."
+
+msgid "Learn about browser extensions"
+msgstr "Leer over browser extensies"
+
+msgid "Less noise.<br>More Linux."
+msgstr "Minder ruis.<br>Meer Linux."
+
+msgid "Live / installer ISOs"
+msgstr "Live / installer ISO’s"
+
+msgid "Live desktop / installer"
+msgstr "Live-desktop / installer"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"Zoek vooraf gebouwde afbeeldingen voor PCs, UEFI virtuele machines en "
+"Raspberry Pi 3–5 in de downloadmogelijkheden van de release. Afbeeldingen "
+"van Dragon Q6A-class- en SpacemiT K1-borden zijn experimenteel. Controleer "
+"de handleiding voor het apparaat en beschikbare assets voor je release."
+
+msgid "Made to feel at home."
+msgstr "Gemaakt om thuis te voelen."
+
+msgid "Main navigation"
+msgstr "Hoofdnavigatie"
+
+msgid "Manage memory and power"
+msgstr "Beheer geheugen en energie"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr "Beheer huidige en beschikbare versies naast downloadgroottes."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"Beheer geïnstalleerd software en beschikbare updates. Controleer versies en "
+"groottes, update afzonderlijk of samen, en volg voortgang in Taken."
+
+msgid "Manage updates"
+msgstr "Beheer updates"
+
+msgid "Match the guest configuration, not the browser"
+msgstr "Match de gastconfiguratie, niet de browser"
+
+msgid "Match video formats to your hardware"
+msgstr "Match videoformaten aan je hardware"
+
+msgid "Most modern PCs and laptops"
+msgstr "De meeste moderne PCs en laptops"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
+msgstr ""
+"Beweeg tussen lokale mappen, USB-sticks en netwerkdelingen in een "
+"bestandbeheerder met gesplitste weergaven, vooruitblikken en archiveertools."
+
+msgid "No languages found."
+msgstr "Geen talen gevonden."
+
+msgid "Not sure where to start?"
+msgstr "Weet je niet waar te beginnen?"
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"Offers voor dezelfde app kunnen op één pagina samen verschijnen. Bekijk het "
+"repository of de Flatpak-afstandsmodus, selecteer de offer die je wilt, en "
+"houd een favoriete bron voor die app."
+
+msgid "Older releases"
+msgstr "Oudere releases"
+
+msgid ""
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
+msgstr ""
+"Op Linux rapporteert <code>uname -m</code> de architectuur van het draaiende "
+"kernel. Voor Arm-borden controleer de bootfirmware en gebruik een board-"
+"specifiek bestand als dat beschikbaar is."
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"Op Linux: voer uname -m uit. Op Windows: open Instellingen → Systeem → Over "
+"→ Systeemtype. ARM- en RISC-V-borden hebben compatibele firmware nodig; een "
+"passende CPU is niet voldoende. Als je niet zeker bent, controleer de "
+"hardwarehandleiding van het project voordat je downloadt."
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"Open Netwerk, Bluetooth, Geluid of Stroom via het paneel. Richt de monitoren "
+"in en pas hun schaal aan in Instellingen. Uiterlijk bepaalt de donkere en "
+"lichte stijlen en laat je een achtergrond kiezen."
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"Open Software en kies Vernieuwen om de bronnen handmatig te controleren "
+"terwijl u UFLinux uitprobeert. Automatische controles hervatten op een "
+"geïnstalleerd systeem wanneer ingeschakeld in Voorkeuren."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Open Systeeminformatie om de processor, grafische kaart, opslag en "
+"besturingssysteem te inspecteren. Mission Center toont live gebruik van "
+"resources en draaiende processen."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr ""
+"Open een map in een andere tab, het andere paneel of een terminal via het "
+"contextmenu ervan."
+
+msgid "Open a shared folder from Files"
+msgstr "Open een gedeelde map via Bestanden"
+
+msgid "Open installed apps from Files"
+msgstr "Geïnstalleerde toepassingen openen vanuit Bestanden"
+
+msgid "Organize files in one window"
+msgstr "Organiseer bestanden in één venster"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"Organiseer bestanden, installeer en update software en verken de desktopapps "
+"UFLinux."
+
+msgid "Original source"
+msgstr "Originele bron"
+
+msgid "Other hardware / I’m not sure"
+msgstr "Andere hardware / Ik weet het niet zeker"
+
+msgid "Overview"
+msgstr "Overzicht"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"Overzicht met Bestanden en Instellingen op één bureaublad en een leeg "
+"bureaublad ernaast"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"Overzicht toont geopende vensters en bureaubladminiatuurweergaven. Sleep een "
+"venster naar een miniatuurweergave om het te verplaatsen."
+
+msgid "PC or laptop"
+msgstr "PC of laptop"
 
 msgid "PCs, virtual machines, and boards"
 msgstr "PCs, virtuele machines en boards"
 
 msgid ""
 "Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
 msgstr ""
 "Paar twee tabs met F3 om foto's te sorteren, downloads te verplaatsen of "
 "bestanden naar een schijf in één venster te kopiëren. Gebruik Miller-"
@@ -820,6 +728,19 @@ msgstr "Kies een vooraf gebouwde afbeelding"
 
 msgid "Pila previews the window position before you drop it."
 msgstr "Pila toont de positie van het venster voordat je het laat vallen."
+
+msgid "Prepare your media"
+msgstr "Bereid je media voor"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Druk op Super+S of klik op Zoeken om toepassingen en bestanden te vinden in "
+"dezelfde index die door Bestanden wordt gebruikt. Filter resultaten op "
+"toepassingen of bestanden en gebruik de pijltjestoetsen om details te "
+"bekijken voordat u een resultaat opent."
 
 msgid ""
 "Preview a selected file with Space, bookmark folders you visit often, and "
@@ -842,211 +763,256 @@ msgstr "Print Screen opent de capture-overlay."
 msgid "Read about memory compression"
 msgstr "Lees over geheugencompressie"
 
+msgid "Read about software updates"
+msgstr "Lees over software-updates"
+
 msgid "Read about updates and packages"
 msgstr "Lees over updates en pakketten"
 
-msgid "Compare device images"
-msgstr "Vergelijk apparaatbeelden"
+msgid "Read documentation"
+msgstr "Lees documentatie"
 
-msgid "Connect drives and shares"
-msgstr "Sluit schijven en shares aan"
+msgid "Read the Files guide"
+msgstr "Lees de Files-gids"
 
-msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"Sluit aan op SMB-, NFS-, SFTP-, WebDAV- of FTP-shares en hersluit vanuit de "
-"Netwerkweergave. USB-schijven verschijnen in de zijbalk met ommontage- en "
-"ejectcontroles."
+msgid "Read the Remote Desktop guide"
+msgstr "Lees de Remote Desktop-gids"
 
-msgid "Connect to a session"
-msgstr "Sluit aan bij een sessie"
+msgid "Read the Software centre guide"
+msgstr "Lees de Softwarecentrum-gids"
 
-msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
-msgstr ""
-"Sluit aan op je UFLinux-machine via een RDP-client of browser. Elke "
-"ingelogde gebruiker krijgt een privédesktopsessie."
+msgid "Read the browser guide"
+msgstr "Lees de browsergids"
 
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
-msgstr ""
-"Ontdek UFlinux, een minimalistische Alpine Linux-desktop. Download beelden "
-"voor PCs, virtuele machines en geselecteerde boards."
+msgid "Read the desktop guide"
+msgstr "Lees de desktopgids"
 
-msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
-msgstr ""
-"Ontdek in UFLinux-software. De beschikbaarheid van catalogi hangt af van je "
-"bronnen en architectuur."
+msgid "Read the first-boot guide"
+msgstr "Lees de gids voor het eerste opstarten"
 
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
-msgstr ""
-"Download SHA256SUMS voor ISO's, of de .sha256 sidecar voor schijfbeelden, "
-"uit dezelfde release. Controleer het item voor je download en verifieer de "
-"GitHub-artifactattestatie ervan."
+msgid "Read the installation guide"
+msgstr "Lees de installatiegids"
 
-msgid "Manage memory and power"
-msgstr "Beheer geheugen en energie"
+msgid "Read the screen capture guide"
+msgstr "Lees de schermafbeeldingsgids"
 
-msgid "Manage shows current and available versions alongside download sizes."
-msgstr "Beheer huidige en beschikbare versies naast downloadgroottes."
+msgid "Read the setup guide"
+msgstr "Lees de setupgids"
+
+msgid "Read the upgrade guide"
+msgstr "Lees de upgrade-gids"
+
+msgid "Ready for browsing and email"
+msgstr "Klaar voor browsen en e-mail"
+
+msgid "Recommended image"
+msgstr "Aanbevolen afbeelding"
+
+msgid "Record a walkthrough"
+msgstr "Maak een walkthrough-opname"
 
 msgid ""
-"Manage shows installed software and available updates. Review versions and "
-"sizes, update individually or together, and follow progress in Tasks."
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
 msgstr ""
-"Beheer geïnstalleerd software en beschikbare updates. Controleer versies en "
-"groottes, update afzonderlijk of samen, en volg voortgang in Taken."
+"Maak een opname van het scherm of een geselecteerde zone, gebruik vervolgens "
+"de timer op de taskbar om te stoppen of te pauzeren. Instellingen laat zien "
+"of de opnameserver beschikbaar is en stelt je in staat om audio en kwaliteit "
+"te kiezen."
 
-msgid "Manage updates"
-msgstr "Beheer updates"
+msgid "Release downloads"
+msgstr "Downloaden van releases"
 
-msgid "Match video formats to your hardware"
-msgstr "Match videoformaten aan je hardware"
+msgid "Release information from GitHub"
+msgstr "Release-informatie van GitHub"
+
+msgid "Release notes"
+msgstr "Releasenotities"
+
+msgid "Remote Desktop"
+msgstr "Bureaublad op afstand"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "Configuratie van Remote Desktop in UFLinux Instellingen"
 
 msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
 msgstr ""
-"Beweeg tussen lokale mappen, USB-sticks en netwerkdelingen in een "
-"bestandbeheerder met gesplitste weergaven, vooruitblikken en archiveertools."
+"Remote Desktop is uitgeschakeld bij een nieuwe installatie en kan in "
+"Instellingen worden ingeschakeld."
+
+msgid "Report an issue"
+msgstr "Een issue melden"
+
+msgid "Review the configuration"
+msgstr "De configuratie bekijken"
+
+msgid "Saved release information"
+msgstr "Gehecht release-informatie"
+
+msgid "Screenshots and screen recording"
+msgstr "Screenshots en schermopname"
 
 msgid ""
-"Offers for the same app can appear together on one page. See the repository "
-"or Flatpak remote, select the offer you want, and keep a preferred source "
-"for that app."
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
 msgstr ""
-"Offers voor dezelfde app kunnen op één pagina samen verschijnen. Bekijk het "
-"repository of de Flatpak-afstandsmodus, selecteer de offer die je wilt, en "
-"houd een favoriete bron voor die app."
+"Zoeken via Start, plak de apps die je het meest gebruikt, en houd over een "
+"knop op de taakbalk om de vensters ervan te bekijken. De klok opent een "
+"kalender en centrum voor meldingen."
+
+msgid "Search from the taskbar"
+msgstr "Zoeken vanaf de taakbalk"
+
+msgid "Search languages"
+msgstr "Talen zoeken"
 
 msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
+"Search lists matching apps above files and shows actions for the selected "
+"result."
 msgstr ""
-"Open Netwerk, Bluetooth, Geluid of Stroom via het paneel. Richt de monitoren"
-" in en pas hun schaal aan in Instellingen. Uiterlijk bepaalt de donkere en "
-"lichte stijlen en laat je een achtergrond kiezen."
+"Zoeken toont overeenkomende toepassingen boven bestanden en toont acties "
+"voor het geselecteerde resultaat."
 
 msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
 msgstr ""
-"Open Systeeminformatie om de processor, grafische kaart, opslag en "
-"besturingssysteem te inspecteren. Mission Center toont live gebruik van "
-"resources en draaiende processen."
+"Zie hoe UFLinux voortbouwt op Alpine Linux, software beheert, en geheugen- "
+"en energieinstellingen aanpast aan je machine."
+
+msgid "See more in the file list"
+msgstr "Zie meer in de bestandslijst"
+
+msgid "See supported devices"
+msgstr "Zie ondersteunde apparaten"
 
 msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
 msgstr ""
-"Open een map in een andere tab, het andere paneel of een terminal via het "
-"contextmenu ervan."
+"Bekijk de UFLinux desktop, apps, schermafbeelding, Remote Desktop, "
+"hardwareopties en de Alpine Linux Foundation."
 
-msgid "Open a shared folder from Files"
-msgstr "Open een gedeelde map via Bestanden"
+msgid "See the desktop"
+msgstr "Zie het desktop"
 
-msgid "Organize files in one window"
-msgstr "Organiseer bestanden in één venster"
+msgid "See what the machine is doing"
+msgstr "Zie wat de machine doet"
+
+msgid "See where an app comes from"
+msgstr "Zie waar een app vandaan komt"
+
+msgid "Select a file and press Space to open the preview."
+msgstr "Selecteer een bestand en druk op Spatie om de voorvertoning te openen."
+
+msgid "Select language"
+msgstr "Selecteer taal"
+
+msgid "Select several desktop icons to move them together."
+msgstr "Selecteer meerdere bureaubladpictogrammen om ze samen te verplaatsen."
+
+msgid "Select the server type before entering the address."
+msgstr "Selecteer het type server voordat je de adresgegevens invoert."
+
+msgid "Set up a preinstalled computer"
+msgstr "Stel een vooraf geïnstalleerde computer in"
+
+msgid "Set your language and region"
+msgstr "Stel uw taal en regio in"
+
+msgid "Single-board computer"
+msgstr "Single-boardcomputer"
+
+msgid "Skip to content"
+msgstr "Ga naar inhoud"
 
 msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
-"Organiseer bestanden, installeer en update software en verken de desktopapps"
-" UFLinux."
-
-msgid "Apps and software"
-msgstr "Apps en software"
-
-msgid "Architecture and boot coverage"
-msgstr "Architectuur en bootdekking"
+"Plaats een venster in een lay-out door het naar de bovenkant van het scherm "
+"te slepen of door Super+Z te drukken. Kies een vooraf ingestelde lay-out of "
+"ontwerp je eigen lay-out, en pas daarna de ruimtes tussen vensters aan."
 
 msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
 msgstr ""
-"Boot een compatibele ISO om het desktop te proberen voordat je een schijf "
-"kiest. De installer laat je de taal, toetsenbord, account en optionele "
-"softwaregroepen instellen voordat je de wijzigingen bekijkt."
+"De software bewaart het laatst gedownloade catalogusbestand van elke bron. "
+"Als een repository niet kan worden bijgewerkt, kun je nog steeds door zijn "
+"gecachette lijsten bladeren en de bijgewerkte status zien."
 
-msgid "Browse and find files"
-msgstr "Door bestanden bladeren en zoeken"
+msgid "Source and attribution"
+msgstr "Bron en auteursrechten"
 
-msgid "Browse cached listings when a source is offline"
-msgstr "Door gecachette lijsten bladeren wanneer een bron offline is"
+msgid "Start a private session"
+msgstr "Start een privésessie"
 
-msgid "Window tiling and displays"
-msgstr "Vensterverdeling en displays"
+msgid "Start again"
+msgstr "Start opnieuw"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Startmenu en geplakte apps op de taakbalk."
+
+msgid "Start menu and taskbar"
+msgstr "Startmenu en taakbalk"
+
+msgid "Start with fewer distractions"
+msgstr "Start met minder afleidingen"
+
+msgid "Store"
+msgstr "Winkel"
 
 msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
 msgstr ""
-"uBlock Origin is inbegrepen. HTTPS-alleenmodus probeert eerst een veilige "
-"verbinding en vraagt je om toestemming voordat je een site opent die alleen "
-"HTTP ondersteunt."
+"Schakel over van één bureaublad naar dynamische bureaubladen in Instellingen "
+"→ Bureaublad. Open Overzicht met Super+Tab en sleep vensters tussen "
+"bureaubladen. Pila houdt één leeg bureaublad klaar in dynamische modus."
 
-msgid "The system underneath"
-msgstr "Het systeem eronder"
+msgid "System Information guide"
+msgstr "Gids voor systeeminformatie"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "Systeeminformatie toont een overzicht van het huidige apparaat."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "Maak een screenshot zonder de desktop te verlaten"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "Zoeken in taakbalk toont overeenkomende toepassingen en een bestand"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr "Dank aan de mensen achter het project en zijn kunstwerk."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr ""
+"De pagina Toepassingen in UFLinux Bestanden met geïnstalleerde toepassingen"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "De dialoog 'Verbinding maken met server' met adres- en inlogvelden"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "Het contextmenu 'Bestanden' met acties voor een geselecteerde map"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr ""
+"Het menu 'Netwerk' toont verbindingscontroles en een sneltoets naar "
+"Instellingen."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "De Pila-tilingkeuzeermenu met een benadrukte vensterpositie"
 
 msgid ""
-"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
-"derivatives retain the same license."
-msgstr ""
-"Het muisbeeld verschijnt ook in screenshots van het UFLinux bureaublad. "
-"Afgeleide muisbeelden behouden dezelfde licentie."
-
-msgid "This release has no image for your selection."
-msgstr "Deze versie heeft geen beeld voor je selectie."
-
-msgid "Try UFLinux"
-msgstr "Probeer UFLinux"
-
-msgid ""
-"Try a live desktop, install on a PC, or start with a prebuilt image for a "
-"virtual machine or a listed board."
-msgstr ""
-"Probeer een live bureaublad, installeer op een PC, of begin met een vooraf "
-"gebouwd beeld voor een virtuele machine of een vermeld board."
-
-msgid "Try the live desktop on a PC"
-msgstr "Probeer het live bureaublad op een PC"
-
-msgid "UFLinux Files"
-msgstr "UFLinux Bestanden"
-
-msgid "UFLinux Files with the Home folder, sidebar, and view controls"
-msgstr "UFLinux Bestanden met de Home-map, zijbalk en weergavecontroles"
-
-msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
-msgstr ""
-"UFLinux Overlay voor schermopname met controles voor scherm, venster en "
-"gebied"
-
-msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
-msgstr ""
-"UFLinux Software brengt geconfigureerde APK-repositories en Flatpak remotes "
-"samen in één catalogus. Selecteer een beschikbare bron op een apppagina en "
-"controleer updates onder Beheren."
-
-msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
 "device."
 msgstr ""
 "De Remote Desktop-service start een afzonderlijke Pila-sessie voor elke "
@@ -1055,6 +1021,10 @@ msgstr ""
 
 msgid "The Start menu and taskbar on the UFLinux desktop"
 msgstr "Het Startmenu en de taskbar op het UFLinux-desktop"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr ""
+"Het welkomstscherm van de UFLinux-installatie met de weergavetaalselector"
 
 msgid "The UFLinux Web Browser in its default dark appearance"
 msgstr "De UFLinux-webbrowser in zijn standaard donkere verschijning"
@@ -1074,20 +1044,94 @@ msgstr "De UFLinux-taskbar met het Netwerkmenu geopend"
 
 msgid ""
 "The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
 "De codecfilter beperkt de videoformaten die op sites worden aangeboden, op "
 "basis van beschikbare hardwaredecodering. Gedraaide sites kunnen een format "
 "selecteren dat de machine op hardware kan decoderen."
 
 msgid ""
-"The graphical installer guides you through setup from the live session."
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
+msgstr ""
+"De huidige buildmatrix controleert x86_64 ISO's in BIOS en UEFI en gebruikt "
+"architectuurspecifieke opstart- en installatietests voor de overige ISO's. "
+"Apparaatafbeeldingen hebben een afzonderlijke validatie-dekking."
+
+msgid ""
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"De standaard horizontale lay-out houdt de zijbalkknop verborgen. Schakel "
+"deze in via about:config met de voorkeur browser.uflinux.showSidebarButton."
+
+msgid "The graphical installer guides you through setup from the live session."
 msgstr "De grafische installator leidt je door de setup vanaf de live-sessie."
 
-msgid "UFLinux Software showing the Discover page and application categories"
+msgid "The system underneath"
+msgstr "Het systeem eronder"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
 msgstr ""
-"UFLinux Software die de Discover-pagina en applicatiecategorieën toont"
+"Het muisbeeld verschijnt ook in screenshots van het UFLinux bureaublad. "
+"Afgeleide muisbeelden behouden dezelfde licentie."
+
+msgid "This image matches your selected device and architecture."
+msgstr "Dit beeld komt overeen met je geselecteerde apparaat en architectuur."
+
+msgid "This release has no image for your selection."
+msgstr "Deze versie heeft geen beeld voor je selectie."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "Drie geselecteerde pictogrammen op het UFLinux-bureaublad"
+
+msgid "Try UFLinux"
+msgstr "Probeer UFLinux"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr ""
+"Probeer een live bureaublad, installeer op een PC, of begin met een vooraf "
+"gebouwd beeld voor een virtuele machine of een vermeld board."
+
+msgid "Try the live desktop on a PC"
+msgstr "Probeer het live bureaublad op een PC"
+
+msgid "UFLinux Files"
+msgstr "UFLinux Bestanden"
+
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr ""
+"UFLinux Bestanden die een foto tonen in het voorvertoningsvenster naast de "
+"map"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr "UFLinux Bestanden met de Home-map, zijbalk en weergavecontroles"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux Overlay voor schermopname met controles voor scherm, venster en "
+"gebied"
+
+msgid "UFLinux Software"
+msgstr "UFLinux-software"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
+msgstr ""
+"UFLinux Software brengt geconfigureerde APK-repositories en Flatpak remotes "
+"samen in één catalogus. Selecteer een beschikbare bron op een apppagina en "
+"controleer updates onder Beheren."
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr "UFLinux Software die de Discover-pagina en applicatiecategorieën toont"
 
 msgid "UFLinux Software showing two example application updates"
 msgstr "UFLinux Software die twee voorbeeldapplicatieupdates toont"
@@ -1108,112 +1152,41 @@ msgstr ""
 "tekst, PDFs en afbeeldingen behandelen."
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux gebruikt Alpine Linux, OpenRC-diensten en APK als basissysteem. Het "
 "project publiceert ondertekende systeem- en applicatiepakketten, met "
 "grafische updates beschikbaar via UFLinux-Software."
 
-msgid "Use quick settings"
-msgstr "Gebruik snelinstellingen"
-
-
 msgid ""
-"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
-"options, and Alpine Linux foundation."
-msgstr ""
-"Bekijk de UFLinux desktop, apps, schermafbeelding, Remote Desktop, "
-"hardwareopties en de Alpine Linux Foundation."
-
-msgid ""
-"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
-msgstr ""
-"De huidige buildmatrix controleert x86_64 ISO's in BIOS en UEFI en gebruikt "
-"architectuurspecifieke opstart- en installatietests voor de overige ISO's. "
-"Apparaatafbeeldingen hebben een afzonderlijke validatie-dekking."
-
-
-msgid "UFLinux Software"
-msgstr "UFLinux-software"
-
-msgid "Check for updates in the live session"
-msgstr "Controleer op updates in de live-sessie"
-
-msgid "Choose a display language on first boot."
-msgstr "Kies een weergavetaal bij het eerste opstarten."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"Kies uw weergavetaal, regionale indelingen en toetsenbordindeling in "
-"Instellingen. Start toont de vertaalde namen en beschrijvingen van "
-"meegeleverde toepassingen wanneer beschikbaar."
-
-msgid "Get system packages and apps from one repository"
-msgstr "Haal systeempakketten en toepassingen uit één repository"
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"Open Software en kies Vernieuwen om de bronnen handmatig te controleren "
-"terwijl u UFlinux uitprobeert. Automatische controles hervatten op een "
-"geïnstalleerd systeem wanneer ingeschakeld in Voorkeuren."
-
-msgid "Read about software updates"
-msgstr "Lees over software-updates"
-
-msgid "Read the first-boot guide"
-msgstr "Lees de gids voor het eerste opstarten"
-
-msgid "Read the upgrade guide"
-msgstr "Lees de upgrade-gids"
-
-msgid "See more in the file list"
-msgstr "Zie meer in de bestandslijst"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "Selecteer een bestand en druk op Spatie om de voorvertoning te openen."
-
-msgid "Set up a preinstalled computer"
-msgstr "Stel een vooraf geïnstalleerde computer in"
-
-msgid "Set your language and region"
-msgstr "Stel uw taal en regio in"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr ""
-"Het welkomstscherm van de UFLinux-installatie met de weergavetaalselector"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"UFLinux Bestanden die een foto tonen in het voorvertoningsvenster naast de "
-"map"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
 msgstr ""
-"UFLinux-installatie opent op apparaatbeelden en computers die zijn voorbereid"
-" met OEM-installatie. De eigenaar kiest zijn taal, test het toetsenbord en "
-"maakt een account aan. De installatie kan offline worden voltooid."
+"UFLinux-installatie opent op apparaatbeelden en computers die zijn "
+"voorbereid met OEM-installatie. De eigenaar kiest zijn taal, test het "
+"toetsenbord en maakt een account aan. De installatie kan offline worden "
+"voltooid."
+
+msgid "UFLinux contributors"
+msgstr "UFLinux bijdragers"
 
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
 "UFLinux publiceert toepassingen, systeempakketten, GPU-stuurprogramma's en "
 "kernels in één ondertekende APKv3-repository. Controleer de upgrade-gids "
 "voordat u een bestaande installatie naar deze repository verplaatst."
+
+msgid "Unavailable in this release"
+msgstr "Niet beschikbaar in deze release"
+
+msgid "Use Start and taskbar Search"
+msgstr "Start en taakbalk Zoeken gebruiken"
 
 msgid ""
 "Use View and sort to resize icons independently in the grid, list, and "
@@ -1227,175 +1200,73 @@ msgstr ""
 "een voorvertoning of klik met de rechtermuisknop op een lokaal item om een "
 "bureaubladkoppeling te maken."
 
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"Gebruik een live ISO voor een compatibele computer of een installVM. Gebruik "
+"de aangepaste geïnstalleerde schijfafbeelding voor een opgesomde board of "
+"een UEFI VM."
+
+msgid "Use quick settings"
+msgstr "Gebruik snelinstellingen"
+
 msgid "Use the desktop in your language"
 msgstr "Gebruik het bureaublad in uw taal"
 
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"Kies welke taakbalkbesturingselementen worden weergegeven en hoe virtuele "
-"bureaubladen worden beheerd."
+msgid "Verification & installation guide"
+msgstr "Gids voor verificatie en installatie"
 
-msgid "Configure the desktop"
-msgstr "Bureaublad configureren"
+msgid "Verify before writing"
+msgstr "Verifieer voordat je schrijft"
 
 msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
 msgstr ""
-"Bureaubladinstellingen met taakbalk, bestandsoverzicht en besturingselementen"
-" voor virtuele bureaubladen"
+"Verifieer je UFLinux-download en volg de installatie-instructies voor je "
+"apparaat en release."
 
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Druk op Super+S of klik op Zoeken om toepassingen en bestanden te vinden in "
-"dezelfde index die door Bestanden wordt gebruikt. Filter resultaten op "
-"toepassingen of bestanden en gebruik de pijltjestoetsen om details te "
-"bekijken voordat u een resultaat opent."
+msgid "Virtual machine"
+msgstr "Virtuele machine"
 
-msgid "Search from the taskbar"
-msgstr "Zoeken vanaf de taakbalk"
+msgid "Where will you run it?"
+msgstr "Waar ga je het draaien?"
 
-msgid "Use Start and taskbar Search"
-msgstr "Start en taakbalk Zoeken gebruiken"
+msgid "Which board do you have?"
+msgstr "Welk board heb je?"
+
+msgid "Which guest architecture?"
+msgstr "Welke gastarchitectuur?"
+
+msgid "Which processor does it use?"
+msgstr "Welk processor gebruikt het?"
+
+msgid "Window tiling and displays"
+msgstr "Vensterverdeling en displays"
 
 msgid "Work across virtual desktops"
 msgstr "Werken met virtuele bureaubladen"
 
-msgid ""
-"In Settings → Desktop, you can choose a single desktop, change the taskbar "
-"controls, or adjust motion effects."
-msgstr ""
-"In Instellingen → Bureaublad kunt u kiezen voor één bureaublad, de "
-"taakbalkbesturingselementen wijzigen of bewegingseffecten aanpassen."
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready."
-msgstr ""
-"Open Overzicht met Super+Tab en sleep vensters tussen bureaubladen. Pila "
-"houdt een leeg bureaublad gereed."
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"Kies een zoekveld of zoekpictogram, toon of verberg het overzicht en kies "
-"welke actieve toepassingen op de taakbalk verschijnen."
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Open Overzicht met Super+Tab en sleep vensters tussen bureaubladen. Pila "
-"houdt een leeg bureaublad gereed. In Instellingen → Bureaublad kunt u kiezen "
-"voor één bureaublad, de taakbalkbesturingselementen wijzigen of "
-"bewegingseffecten aanpassen."
-
-msgid "Choose your desktop controls"
-msgstr "Kies uw bureaubladbedieningselementen"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"Overzicht met Bestanden en Instellingen op één bureaublad en een leeg "
-"bureaublad ernaast"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"Overzicht toont geopende vensters en bureaubladminiatuurweergaven. Sleep een "
-"venster naar een miniatuurweergave om het te verplaatsen."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"Zoeken toont overeenkomende toepassingen boven bestanden en toont acties voor"
-" het geselecteerde resultaat."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr "Zoeken in taakbalk toont overeenkomende toepassingen en een bestand"
-
-msgid "Adjust the browser toolbar"
-msgstr "De browserwerkbalk aanpassen"
-
-msgid "Arrange and pin apps"
-msgstr "Toepassingen rangschikken en vastmaken"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "Snelkoppelingen op je bureaublad en taakbalk rangschikken"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"Beide installatiestromen gebruiken de netwerkbesturingselementen uit "
-"Instellingen, inclusief verborgen Wi-Fi, handmatig adressering en WireGuard. "
-"Persoonlijke installaties behouden opgeslagen verbindingen, terwijl de "
-"eigenaar het netwerk configureert tijdens de eerste opstart na OEM-"
-"installatie."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"Kies Toepassingen in de zijbalk om geïnstalleerde toepassingen te doorzoeken "
-"en te starten. Sleep een toepassing naar het bureaublad of de taakbalk om "
-"deze binnen handbereik te houden."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr "Kies Toepassingen in de zijbalk om geïnstalleerde apps te doorzoeken."
-
-msgid "Connect during installation or first boot"
-msgstr "Verbinden tijdens installatie of eerste opstart"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"Sleep een toepassing vanuit Starten of Bestanden om een "
-"bureaubladsnelkoppeling te maken, of laat deze vallen tussen taakbalkstarters"
-" om deze vast te maken. Selecteer meerdere bureaubladpictogrammen om ze samen"
-" te verplaatsen."
-
-msgid "Open installed apps from Files"
-msgstr "Geïnstalleerde toepassingen openen vanuit Bestanden"
-
-msgid "Select several desktop icons to move them together."
-msgstr "Selecteer meerdere bureaubladpictogrammen om ze samen te verplaatsen."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"Schakel over van één bureaublad naar dynamische bureaubladen in Instellingen "
-"→ Bureaublad. Open Overzicht met Super+Tab en sleep vensters tussen "
-"bureaubladen. Pila houdt één leeg bureaublad klaar in dynamische modus."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr ""
-"De pagina Toepassingen in UFLinux Bestanden met geïnstalleerde toepassingen"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"De standaard horizontale lay-out houdt de zijbalkknop verborgen. Schakel deze"
-" in via about:config met de voorkeur browser.uflinux.showSidebarButton."
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "Drie geselecteerde pictogrammen op het UFLinux-bureaublad"
-
 msgid "XFS on thin LVM"
 msgstr "XFS op dunne LVM"
+
+msgid "YOUR MATCH"
+msgstr "JE MATCH"
+
+msgid "Your hardware. Your Linux."
+msgstr "Je hardware. Je Linux."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin is inbegrepen. HTTPS-alleenmodus probeert eerst een veilige "
+"verbinding en vraagt je om toestemming voordat je een site opent die alleen "
+"HTTP ondersteunt."
+
+msgid "{count} languages"
+msgstr "{count} talen"
+
+msgid "← Back"
+msgstr "← Terug"

@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
+msgid "1 language"
+msgstr "Fiteny 1"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "Arm 64-bit (ARM64), toy ny Cortex-A53, A55, A72 ary A76."
 
@@ -24,14 +27,8 @@ msgstr ""
 msgid "A LITTLE GUIDANCE"
 msgstr "TOROLALANA KELY"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "Desktop ho an'ny asa andavanandro"
 
 msgid "A good first boot."
 msgstr "Fampandehanana voalohany tsara."
@@ -40,8 +37,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "Desktop Alpine Linux minimal"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "Desktop Alpine Linux minimal. Fantatra eo amboniny. Tsotra mahafinaritra ao "
 "anatiny."
@@ -49,22 +46,35 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Rafitra kely. Toerana ho an'ny hevitrao."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "Omeo ny barana fampiasana ny navigateur"
+
+msgid "All features"
+msgstr "Endri-javatra rehetra"
 
 msgid "All images"
 msgstr "Sary rehetra"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC, ary APK"
+
 msgid "Another board / I’m not sure"
 msgstr "Takelaka hafa / Tsy azoko antoka"
 
-msgid "Appearance"
-msgstr ""
+msgid "Apps and software"
+msgstr "Rindranasa sy rindrankajy"
+
+msgid "Architecture and boot coverage"
+msgstr "Arsitektiora sy fandrakofana boot"
 
 msgid "Architecture help"
 msgstr "Fanampiana momba ny arsitektiora"
+
+msgid "Arrange and pin apps"
+msgstr "Omeo ary amboary ny rindranasa"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "Omeo ny fomba fanaovana amin'ny sehatr'asa sy ny barana asa"
 
 msgid "Artwork & licenses"
 msgstr "Sangan'asa sy fahazoan-dalana"
@@ -72,13 +82,13 @@ msgstr "Sangan'asa sy fahazoan-dalana"
 msgid "Artwork and licenses"
 msgstr "Sangan'asa sy fahazoan-dalana"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
+msgid "Artwork attribution and licenses for the UFLinux website."
 msgstr ""
 "Fanondroana loharanon'ny sangan'asa sy fahazoan-dalana ho an'ny tranokala "
-"UFlinux."
+"UFLinux."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "Miverina amin'ny pejy"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
@@ -99,19 +109,64 @@ msgstr ""
 "ankapobeny dia mitaky firmware mifanaraka. Jereo ny antontan-taratasy "
 "famoahana ary hamarino ny checksum alohan'ny hampiasana."
 
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Ampandehano ISO mifanaraka mba hanandrana ny desktop alohan'ny hisafidianana "
+"diska. Ny installer dia mamela anao hametraka ny fiteny, klavier, kaonty, "
+"ary vondrona rindrankajy safidy alohan'ny hijerena ny fanovana."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"Ny fomba roa amin'ny fanaovana dia mampiasa ny fomba fanaovana tambajotra "
+"avy amin'ny Fandrindrana, ka ny Wi-Fi miafina, ny fanaovana adiresy manual, "
+"ary ny WireGuard. Ny fanaovana manokana dia mitazona ny fifandraisana "
+"voatahiry, fa ny tompony no manamboatra ny tambajotra amin'ny fanaovana "
+"voalohany aorian'ny fanaovana OEM."
+
 msgid "Browse all images"
 msgstr "Diniho ny sary rehetra"
+
+msgid "Browse and find files"
+msgstr "Diniho sy tadiavo rakitra"
+
+msgid "Browse cached listings when a source is offline"
+msgstr ""
+"Diniho ny lisitra voatahiry ao cache rehefa tsy mifandray amin'ny aterineto "
+"ny loharano"
 
 msgid "Browse downloads"
 msgstr "Mikaroka ny fampidinana"
 
-msgid "Built in the open."
-msgstr "Natao tao anatin'ny fisokafana."
+msgid "Browse published packages"
+msgstr "Mikaroka ny fonosana navoaka"
+
+msgid "Browse the web Store"
+msgstr "Mikaroka ny Fivarotana an-tserasera"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"Mikaroka miaraka amin'ny Firefox ESR foundation, uBlock Origin, ary ny "
+"fandrindrana fiainana manokana efa voarindra mialoha."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Mikaroka miaraka amin'ny tab, panely mizara, na tsanganana Miller. Sokafy ny "
+"kapila eo an-toerana ary ampifandraiso amin'ny toerana zaraina amin'ny "
+"tambajotra avy ao amin'ny Files."
+
+msgid "Built in the open."
+msgstr "Natao tao anatin'ny fisokafana."
 
 msgid "Built on shared work."
 msgstr "Natsangana teo amin'ny asa iombonana."
@@ -120,13 +175,72 @@ msgid "CPU architecture examples"
 msgstr "Ohatra momba ny arsitektioran'ny CPU"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "MPANORATRA"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Soraty eo amin'ny efijery, varavarankely, na faritra iray avy amin'ny "
+"desktop ary raketo video amin'ny fitaovana misy encoder tohanana."
+
+msgid "Change settings from the taskbar"
+msgstr "ovay ny fandrindrana avy ao amin'ny taskbar"
 
 msgid "Check firmware requirements first"
 msgstr "Hamarino aloha ny fepetra takian'ny firmware"
 
+msgid "Check for updates in the live session"
+msgstr "Mikaroka fanavaozana ao amin'ny seansa mivantana"
+
+msgid "Check recording requirements"
+msgstr "Hamarino ny fepetra takian'ny fandraketana"
+
 msgid "Check the target architecture."
 msgstr "Hamarino ny arsitektiora kendrena."
+
+msgid "Check versions and download sizes"
+msgstr "Hamarino ny kinova sy ny haben'ny fampidinana"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"Misafidy ny Rindranasa amin'ny barana ilany mba hahitana sy hampiasa ny "
+"rindranasa voafantina. Tsindrio ny rindranasa any amin'ny sehatr'asa na ny "
+"barana asa mba hahatonga azy ho eo an-tampony."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "Mifidy Applications amin'ny sidebar hahitana ny rindranasa voafaritra."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Safidio ny Efijery, Varavarankely, na Faritra ao amin'ny overlay. Apetraho "
+"ny fahatarana raha mila manokatra menio aloha ianao. Afaka mitahiry ao "
+"amin'ny folder ny fitaovana ary maka kopia ny sary efijery ho any amin'ny "
+"clipboard."
+
+msgid "Choose a display language on first boot."
+msgstr "Misafidy ny fiteny fampisehoana amin'ny fanombohana voalohany."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"Misafidy boky fikarohana na sary famantarana, aseho na afeno ny Topi-maso "
+"ankapobeny, ary misafidy ny rindranasa miasa hita amin'ny barana asa."
+
+msgid "Choose a source on the app page"
+msgstr "Safidio ny loharano eo amin'ny pejy fampiharana"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"Safidio ny sary ho an'ny PC, milina virtoaly, na iray amin'ireo board "
+"voatanisa."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
@@ -135,31 +249,103 @@ msgstr ""
 "Safidio amim-pitandremana. Hamarino ny fampidinanao. Araho ny antontan-"
 "taratasy momba ny fitaovanao."
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "Safidio ny fitaovana ara-materialy hampandehananao UFlinux aminy."
+msgid "Choose screenshot options"
+msgstr "Safidio ny safidy sary efijery"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "Safidio ny fitaovana ara-materialy hampandehananao UFLinux aminy."
 
 msgid "Choose the right image"
 msgstr "Safidio ny sary mety"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"Misafidy ny fanaraha-maso barana asa ho aseho sy ny fomba fanaraha-maso ny "
+"sehatr'asa virtual."
+
+msgid "Choose who can connect"
+msgstr "Safidio izay afaka mifandray"
+
+msgid "Choose your desktop controls"
+msgstr "Misafidy ny fanaraha-maso ny sehatr'asa"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"Misafidy ny fiteny fampisehoana, ny endrika faritra, ary ny endrika klaviera "
+"amin'ny Fandrindrana. Ny Fanombohana dia mampiseho ny anarana sy ny "
+"fampahalalana momba ny rindranasa voafantina rehefa misy."
+
+msgid "Choose your hardware to see available images."
+msgstr "Safidio ny fitaovanao mba hahitana ny sary misy."
+
 msgid "Choose your image"
 msgstr "Safidio ny sarynao"
+
+msgid "Compare device images"
+msgstr "Ampitahao ny sary fitaovana"
+
+msgid "Configure the desktop"
+msgstr "Manomana ny sehatr'asa"
+
+msgid "Connect drives and shares"
+msgstr "Ampifandraiso ny kapila sy ny toerana zaraina"
+
+msgid "Connect during installation or first boot"
+msgstr "Mifandray amin'ny fanaovana na amin'ny fanaovana voalohany"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Ampifandraiso amin'ny toerana zaraina SMB, NFS, SFTP, WebDAV, na FTP ary "
+"avereno ampifandraisina avy amin'ny fijery Tambajotra. Hiseho ao amin'ny "
+"sisiny ny kapila USB miaraka amin'ny bokotra famoahana sy fanesorana."
+
+msgid "Connect to a session"
+msgstr "Ampifandraiso amin'ny sesiona iray"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Ampifandraiso amin'ny UFLinux milinao avy amin'ny mpanjifa RDP na "
+"navigateur. Ny mpampiasa tsirairay efa niditra dia mahazo sesiona desktop "
+"manokana."
+
+msgid "Current language"
+msgstr "Fiteny ankehitriny"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "ALAIVO NY UFLINUX"
 
-msgid "Dark"
-msgstr ""
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "Lamba rindrina Dark Ivy: ravina maizina misy ranon-javatra kely"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"Fandrindrana sehatr'asa miaraka amin'ny barana asa, fikarohana rakitra, ary "
+"fanaraha-maso sehatr'asa virtual"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"Hita ao amin'ny UFLinux, desktop Alpine Linux minimalista. Alao ny sary ho "
+"an'ny PC, milina virtoaly ary takelaka voafantina."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"Hita ao amin'ny UFLinux Software. Ny fisian'ny katalaogy dia miankina "
+"amin'ny loharanonao sy ny arsitektioranao."
 
 msgid "Documentation"
 msgstr "Antontan-taratasy"
@@ -169,341 +355,39 @@ msgstr "Alaivo"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"Alao ny SHA256SUMS ho an'ny ISO, na ny .sha256 sidecar ho an'ny sary kapila, "
+"avy amin'ny famoahana iray ihany. Jereo ny fampidirana mifanaraka amin'ny "
+"fampidinanao ary hamarinio ny fanamarinana artifact GitHub-ny."
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
-"Alaivo midina UFlinux ny ISO sy ny sary diska. Safidio araka ny arsitektiora"
-" sy ny fitaovana, miaraka amin'ny rohy checksum sy mpanampy amin'ny "
+"Alaivo midina UFLinux ny ISO sy ny sary diska. Safidio araka ny arsitektiora "
+"sy ny fitaovana, miaraka amin'ny rohy checksum sy mpanampy amin'ny "
 "fisafidianana sary."
 
 msgid "Downloads"
 msgstr "Fampidinana"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"Tsindrio ny rindranasa avy amin'ny Fanombohana na ny Rakitra mba hanaovana "
+"fomba fanaovana amin'ny sehatr'asa, na amboary azy eo anelanelan'ny "
+"fampiasana barana asa mba hamboary azy. Misafidy ny sary maro amin'ny "
+"sehatr'asa mba hanaovana azy miaraka."
 
 msgid "Experimental"
 msgstr "Fanandramana"
 
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "Tadiavo ny saryko"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr ""
-"Tadiavo ny sary mety, na mandehana mivantana any amin'ny lisitra feno."
-
-msgid "Find your image"
-msgstr "Tadiavo ny sarynao"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "MANAO NY VOALOHANY"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "ISO ankapobeny · firmware mifanaraka ilaina"
-
-msgid "Get started"
-msgstr "Manao ny voalohany"
-
-msgid "Getting started"
-msgstr "Fanombohana"
-
-msgid "Hard drives and SSDs"
-msgstr "Hard drive sy SSD"
-
-msgid "How to check your architecture"
-msgstr "Ahoana no hamarinana ny arsitektioranao"
-
-msgid "How would you like to start?"
-msgstr "Ahoana no tianao hanombohana?"
-
-msgid "IMAGE SELECTOR"
-msgstr "MPISAFIDY SARY"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"Ny fametrahana ISO sy ny boot voalohany amin'ny sary board dia manaraka "
-"fomba samihafa. Vakio ny antontan-taratasy momba ny fepetra takiana amin'ny "
-"partition, ny antsipirian'ny fidirana, ny fametrahana kaonty ary ny "
-"fanavaozana."
-
-msgid "Install and make it yours"
-msgstr "Apetraho ary ataovy anao izany"
-
-msgid "Installed PC, board & VM images"
-msgstr "Sary PC, board & VM efa napetraka"
-
-msgid "Installed disk · F2FS"
-msgstr "Disk efa napetraka · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "Disk efa napetraka · XFS"
-
-msgid "Installed virtual disk"
-msgstr "Disk virtoaly napetraka"
-
-msgid "I’m not sure"
-msgstr "Tsy azoko antoka"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr ""
-"Nampifangaroina tao amin'ny silhouette vector mitohy iray ny ravina sy ny "
-"tahony; notehirizina ny badge boribory tany am-boalohany."
-
-msgid "Less noise.<br>More Linux."
-msgstr "Fahavoazana kely kokoa.<br>Linux bebe kokoa."
-
-msgid "Live / installer ISOs"
-msgstr "ISO Live / installer"
-
-msgid "Live desktop / installer"
-msgstr "Desktop Live / installer"
-
-msgid "Made to feel at home."
-msgstr "Natao hahatsapa ho ao an-trano."
-
-msgid "Main navigation"
-msgstr "Fitarika lehibe"
-
-msgid "Match the guest configuration, not the browser"
-msgstr ""
-"Ampifanaraho amin'ny fandrindrana mpitsidika, fa tsy amin'ny navigateur"
-
-msgid "Most modern PCs and laptops"
-msgstr "Ny ankamaroan'ny PC sy laptop maoderina"
-
-msgid "Not sure where to start?"
-msgstr "Tsy azonao antoka izay hanombohana?"
-
-msgid "Older releases"
-msgstr "Fanontana taloha"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"Ao amin'ny Linux, <code>uname -m</code> dia mitatitra ny arsitektioran'ny "
-"kernel mihazakazaka. Ho an'ny takelaka Arm, jereo ny firmware boot ary "
-"ampiasao ny sary manokana ho an'ny takelaka raha misy."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"Ao amin'ny Linux, ampiharo ny uname -m. Ao amin'ny Windows, sokafy ny "
-"Settings → System → About → System type. Mila firmware mifanaraka ny "
-"takelaka ARM sy RISC-V; tsy ampy ny CPU mifanaraka. Raha tsy azonao antoka, "
-"jereo ny torolalana momba ny fitaovana ao amin'ny tetikasa alohan'ny "
-"hisintona."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "Loharano tany am-boalohany"
-
-msgid "Other hardware / I’m not sure"
-msgstr "Fitaovana hafa / Tsy azoko antoka"
-
-msgid "Overview"
-msgstr "Topi-maso ankapobeny"
-
-msgid "PC or laptop"
-msgstr "PC na laptop"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "omanao ny haino aman-jeryo"
-
-msgid "Read documentation"
-msgstr "Vakio ny antontan-taratasy"
-
-msgid "Read the setup guide"
-msgstr "Vakio ny torolalana fanamboarana"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "Sary atolotra"
-
-msgid "Release information from GitHub"
-msgstr "Avoaka ny vaovao momba ny famoahana avy amin'ny GitHub"
-
-msgid "Release notes"
-msgstr "Fanamarihana momba ny famoahana"
-
-msgid "Report an issue"
-msgstr "Tatitra momba ny olana"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "Vaovao momba ny famoahana voatahiry"
-
-msgid "Select language"
-msgstr "Safidio ny fiteny"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "Solosaina single-board"
-
-msgid "Skip to content"
-msgstr "Mandehana mivantana amin'ny votoaty"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "Loharano sy fanondroana"
-
-msgid "Start again"
-msgstr "Manomboka indray"
-
-msgid "Store"
-msgstr "Fitahirizana"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
-"Misaotra ny olona ao ambadiky ny tetikasa sy ny sangan'asan'ny tetikasa."
-
-msgid "This image matches your selected device and architecture."
-msgstr ""
-"Ity sary ity dia mifanaraka amin'ny fitaovana sy ny arsitektiora nofidinao."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux mpandray anjara"
-
-msgid "USB drives and SD cards"
-msgstr "Kapila USB sy karatra SD"
-
-msgid "Unavailable in this release"
-msgstr "Tsy misy amin'ity famoahana ity"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"Ampiasao ISO mavitrika ho an'ny solosaina mifanaraka na VM mpampetraka. "
-"Ampiasao ny sary kapila napetraka natokana ho an'ny board voatanisa na UEFI "
-"VM."
-
-msgid "Verification & installation guide"
-msgstr "Torolalana fanamarinana sy fametrahana"
-
-msgid "Verify before writing"
-msgstr "Hamarino alohan'ny fanoratana"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"Hamarino ny UFlinux fampidinanao ary araho ny torolalana fametrahana ho "
-"an'ny fitaovanao sy ny dikan-teny."
-
-msgid "Virtual machine"
-msgstr "Machine virtoaly"
-
-msgid "Where will you run it?"
-msgstr "Aiza no hampandehananao azy?"
-
-msgid "Which board do you have?"
-msgstr "Inona no board anananao?"
-
-msgid "Which guest architecture?"
-msgstr "Inona no arsitektioran'ny vahiny?"
-
-msgid "Which processor does it use?"
-msgstr "Inona no processeur ampiasainy?"
-
-msgid "YOUR MATCH"
-msgstr "NY FITOVIANAO"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "Ny fitaovanao. Ny Linux-nao."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← Miverina"
-
-msgid "1 language"
-msgstr "Fiteny 1"
-
-msgid "Back to the page"
-msgstr "Miverina amin'ny pejy"
-
-msgid "Current language"
-msgstr "Fiteny ankehitriny"
-
-msgid "No languages found."
-msgstr "Tsy nisy fiteny voahatonga."
-
-msgid "Search languages"
-msgstr "Hikaroka ny fiteny"
-
-msgid "{count} languages"
-msgstr "Fiteny {count}"
-
-
-msgid "Remote Desktop"
-msgstr "Latabatra lavitra"
-
-msgid "A desktop for everyday work"
-msgstr "Desktop ho an'ny asa andavanandro"
-
-msgid "All features"
-msgstr "Endri-javatra rehetra"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC, ary APK"
-
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
-msgstr ""
-"Sary fanandramana. Mikasa hampiasa console serial amin'ny SpacemiT K1."
+msgstr "Sary fanandramana. Mikasa hampiasa console serial amin'ny SpacemiT K1."
 
 msgid ""
 "Experimental image. The current Dragon Q6A boot chain still needs physical "
@@ -538,154 +422,6 @@ msgstr ""
 msgid "Find and install an app"
 msgstr "Tadiavo sy apetraho rindranasa iray"
 
-msgid "Keep source and destination side by side"
-msgstr "Avelao mifanakaiky ny lafiny loharano sy ny lafiny haleha"
-
-msgid "Keep two windows in view"
-msgstr "Avelao ho hita ny varavarankely roa"
-
-msgid "Learn about browser extensions"
-msgstr "Fantaro momba ny fanitarana navigateur"
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"Tadiavo sary efa vita ho an'ny PC, UEFI milina virtoaly, ary Raspberry Pi "
-"3–5 ao amin'ny fampidinana ny release. Ny sary ho an'ny Dragon Q6A-class sy "
-"ny board SpacemiT K1 dia fanandramana. Jereo ny torolalana momba ny "
-"fitaovana sy ny assets misy ho an'ny release-nao."
-
-msgid "Browse published packages"
-msgstr "Mikaroka ny fonosana navoaka"
-
-msgid "Browse the web Store"
-msgstr "Mikaroka ny Fivarotana an-tserasera"
-
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr ""
-"Mikaroka miaraka amin'ny Firefox ESR foundation, uBlock Origin, ary ny "
-"fandrindrana fiainana manokana efa voarindra mialoha."
-
-msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
-msgstr ""
-"Mikaroka miaraka amin'ny tab, panely mizara, na tsanganana Miller. Sokafy ny"
-" kapila eo an-toerana ary ampifandraiso amin'ny toerana zaraina amin'ny "
-"tambajotra avy ao amin'ny Files."
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr ""
-"Soraty eo amin'ny efijery, varavarankely, na faritra iray avy amin'ny "
-"desktop ary raketo video amin'ny fitaovana misy encoder tohanana."
-
-msgid "Change settings from the taskbar"
-msgstr "ovay ny fandrindrana avy ao amin'ny taskbar"
-
-msgid "Check recording requirements"
-msgstr "Hamarino ny fepetra takian'ny fandraketana"
-
-msgid "Check versions and download sizes"
-msgstr "Hamarino ny kinova sy ny haben'ny fampidinana"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"Safidio ny Efijery, Varavarankely, na Faritra ao amin'ny overlay. Apetraho "
-"ny fahatarana raha mila manokatra menio aloha ianao. Afaka mitahiry ao "
-"amin'ny folder ny fitaovana ary maka kopia ny sary efijery ho any amin'ny "
-"clipboard."
-
-msgid "Choose a source on the app page"
-msgstr "Safidio ny loharano eo amin'ny pejy fampiharana"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr ""
-"Safidio ny sary ho an'ny PC, milina virtoaly, na iray amin'ireo board "
-"voatanisa."
-
-msgid "Choose screenshot options"
-msgstr "Safidio ny safidy sary efijery"
-
-msgid "Choose who can connect"
-msgstr "Safidio izay afaka mifandray"
-
-msgid "Choose your hardware to see available images."
-msgstr "Safidio ny fitaovanao mba hahitana ny sary misy."
-
-msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr ""
-"Ao amin'ny Settings, safidio izay mpampiasa na vondrona afaka miditra. "
-"Apetraho ny fetran'ny session, alefaso na esory ny browser client, ary "
-"safidio ny codecs ho an'ny fandrafetanao."
-
-msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
-msgstr ""
-"Ny rafitra efa napetraka dia mampiasa swap voatsindry mifototra amin'ny RAM "
-"misy. Ny milina tohanana dia manolotra profil herinaratra ho an'ny fiasana "
-"mangina kokoa, fampiasana mandanjalanja, na fahombiazana."
-
-msgid "PCs, virtual machines, and boards"
-msgstr "PCs, milina virtoaly, ary takelaka"
-
-msgid ""
-"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
-msgstr ""
-"Ampifanaraho tab roa amin'ny F3 mba handaminana sary, hamindra fampidinana, "
-"na haka tahaka rakitra ho any amin'ny drive ao anaty varavarankely iray. "
-"Ampiasao ny tsanganana Miller hanarahana ny ambaratongan'ny lahatahiry nefa "
-"tsy very ny fahitana ny ray aman-dreniny."
-
-msgid "Pick a prebuilt image"
-msgstr "Safidio sary efa vita mialoha"
-
-msgid "Pila previews the window position before you drop it."
-msgstr ""
-"Mampiseho mialoha ny toeran'ny varavarankely i Pila alohan'ny hametrahanao "
-"azy."
-
-msgid ""
-"Preview a selected file with Space, bookmark folders you visit often, and "
-"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
-"extract them from Files."
-msgstr ""
-"Ampiseho mialoha ny rakitra voafidy amin'ny Space, ataovy marika lahatahiry "
-"ireo lahatahiry tsidihinao matetika, ary asio kintana amin'ny rakitra "
-"tsirairay. Diniho ny rakitra ZIP, TAR, ary 7z ho lahatahiry ary esory ao "
-"amin'ny Files izy ireo."
-
-msgid "Preview and organize files"
-msgstr "Ampiseho mialoha sy andaminao ny rakitra"
-
-msgid "Preview files and work inside archives"
-msgstr "Ampiseho mialoha ny rakitra ary asao ao anatin'ny rakitra voafonja"
-
-msgid "Print Screen opens the capture overlay."
-msgstr "Manokatra ny sarintany pirinty ny Print Screen."
-
-msgid "Read about memory compression"
-msgstr "Vakio momba ny fanerena fitadidiana"
-
-msgid "Read about updates and packages"
-msgstr "Vakio momba ny fanavaozana sy ny fonosana"
-
 msgid "Find and preview open apps"
 msgstr "Tadiavo sy jereo mialoha ny rindranasa misokatra"
 
@@ -711,6 +447,9 @@ msgstr ""
 "Tadiavo rindranasa, safidio APK na loharano Flatpak raha misy, ary jereo "
 "izay hiova alohan'ny hanavaozanao."
 
+msgid "Find my image"
+msgstr "Tadiavo ny saryko"
+
 msgid ""
 "Find processor, graphics, and storage details in System Information. Use "
 "Mission Center to see which apps are using CPU or memory in real time."
@@ -719,118 +458,122 @@ msgstr ""
 "Fampahalalana momba ny Rafitra. Ampiasao ny Mission Center hijerena izay "
 "rindranasa mampiasa CPU na fitadidiana amin'ny fotoana tena izy."
 
+msgid "Find the right image, or go straight to the complete list."
+msgstr "Tadiavo ny sary mety, na mandehana mivantana any amin'ny lisitra feno."
+
+msgid "Find your image"
+msgstr "Tadiavo ny sarynao"
+
+msgid "GET STARTED"
+msgstr "MANAO NY VOALOHANY"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "ISO ankapobeny · firmware mifanaraka ilaina"
+
+msgid "Get started"
+msgstr "Manao ny voalohany"
+
+msgid "Get system packages and apps from one repository"
+msgstr "Mandray paketa fitaovana sy rindranasa avy amin'ny repozitoria iray"
+
 msgid "Get to know your computer"
 msgstr "Fantaro ny solosainao"
 
-msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
-msgstr ""
-"Sokafy ny Network, Bluetooth, Sound, na Power avy amin'ny panel. Andraso ny "
-"monitor ary ahitsio ny refiny ao amin'ny Settings. Ny Appearance dia mifehy "
-"ny endrika maizina sy mazava ary mamela anao hisafidy lamosina."
+msgid "Getting started"
+msgstr "Fanombohana"
+
+msgid "How to check your architecture"
+msgstr "Ahoana no hamarinana ny arsitektioranao"
+
+msgid "How would you like to start?"
+msgstr "Ahoana no tianao hanombohana?"
+
+msgid "IMAGE SELECTOR"
+msgstr "MPISAFIDY SARY"
 
 msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
 msgstr ""
-"Sokafy ny System Information mba hijery ny processeur, ny grafika, ny "
-"fitahirizana, ary ny rafitra fiasa. Ny Mission Center dia mampiseho amin'ny "
-"fotoana tena izy ny fampiasana loharanon-karena sy ny dingana mandeha."
+"Ny fametrahana ISO sy ny boot voalohany amin'ny sary board dia manaraka "
+"fomba samihafa. Vakio ny antontan-taratasy momba ny fepetra takiana amin'ny "
+"partition, ny antsipirian'ny fidirana, ny fametrahana kaonty ary ny "
+"fanavaozana."
 
 msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
 msgstr ""
-"Sokafy lahatahiry ao amin'ny tab hafa, ny pane hafa, na terminal avy amin'ny"
-" menu kontekstiny."
+"Ao amin'ny Settings, safidio izay mpampiasa na vondrona afaka miditra. "
+"Apetraho ny fetran'ny session, alefaso na esory ny browser client, ary "
+"safidio ny codecs ho an'ny fandrafetanao."
 
-msgid "Open a shared folder from Files"
-msgstr "Sokafy lahatahiry zaraina avy amin'ny Files"
+msgid "Install and make it yours"
+msgstr "Apetraho ary ataovy anao izany"
 
-msgid "Organize files in one window"
-msgstr "Andraso ny rakitra ao anaty varavarankely iray"
+msgid "Installed PC, board & VM images"
+msgstr "Sary PC, board & VM efa napetraka"
+
+msgid "Installed disk · XFS"
+msgstr "Disk efa napetraka · XFS"
 
 msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
 msgstr ""
-"Andraso ny rakitra, apetraho sy havaozio ny rindranasa, ary diniho ny "
-"UFLinux fampiharana desktop."
+"Ny rafitra efa napetraka dia mampiasa swap voatsindry mifototra amin'ny RAM "
+"misy. Ny milina tohanana dia manolotra profil herinaratra ho an'ny fiasana "
+"mangina kokoa, fampiasana mandanjalanja, na fahombiazana."
 
-msgid "Apps and software"
-msgstr "Rindranasa sy rindrankajy"
+msgid "Installed virtual disk"
+msgstr "Disk virtoaly napetraka"
 
-msgid "Architecture and boot coverage"
-msgstr "Arsitektiora sy fandrakofana boot"
+msgid "I’m not sure"
+msgstr "Tsy azoko antoka"
+
+msgid "Keep source and destination side by side"
+msgstr "Avelao mifanakaiky ny lafiny loharano sy ny lafiny haleha"
+
+msgid "Keep two windows in view"
+msgstr "Avelao ho hita ny varavarankely roa"
 
 msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
 msgstr ""
-"Ampandehano ISO mifanaraka mba hanandrana ny desktop alohan'ny hisafidianana"
-" diska. Ny installer dia mamela anao hametraka ny fiteny, klavier, kaonty, "
-"ary vondrona rindrankajy safidy alohan'ny hijerena ny fanovana."
+"Nampifangaroina tao amin'ny silhouette vector mitohy iray ny ravina sy ny "
+"tahony; notehirizina ny badge boribory tany am-boalohany."
 
-msgid "Browse and find files"
-msgstr "Diniho sy tadiavo rakitra"
+msgid "Learn about browser extensions"
+msgstr "Fantaro momba ny fanitarana navigateur"
 
-msgid "Browse cached listings when a source is offline"
-msgstr ""
-"Diniho ny lisitra voatahiry ao cache rehefa tsy mifandray amin'ny aterineto "
-"ny loharano"
+msgid "Less noise.<br>More Linux."
+msgstr "Fahavoazana kely kokoa.<br>Linux bebe kokoa."
 
-msgid "Compare device images"
-msgstr "Ampitahao ny sary fitaovana"
+msgid "Live / installer ISOs"
+msgstr "ISO Live / installer"
 
-msgid "Connect drives and shares"
-msgstr "Ampifandraiso ny kapila sy ny toerana zaraina"
+msgid "Live desktop / installer"
+msgstr "Desktop Live / installer"
 
 msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
 msgstr ""
-"Ampifandraiso amin'ny toerana zaraina SMB, NFS, SFTP, WebDAV, na FTP ary "
-"avereno ampifandraisina avy amin'ny fijery Tambajotra. Hiseho ao amin'ny "
-"sisiny ny kapila USB miaraka amin'ny bokotra famoahana sy fanesorana."
+"Tadiavo sary efa vita ho an'ny PC, UEFI milina virtoaly, ary Raspberry Pi 3–"
+"5 ao amin'ny fampidinana ny release. Ny sary ho an'ny Dragon Q6A-class sy ny "
+"board SpacemiT K1 dia fanandramana. Jereo ny torolalana momba ny fitaovana "
+"sy ny assets misy ho an'ny release-nao."
 
-msgid "Connect to a session"
-msgstr "Ampifandraiso amin'ny sesiona iray"
+msgid "Made to feel at home."
+msgstr "Natao hahatsapa ho ao an-trano."
 
-msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
-msgstr ""
-"Ampifandraiso amin'ny UFLinux milinao avy amin'ny mpanjifa RDP na "
-"navigateur. Ny mpampiasa tsirairay efa niditra dia mahazo sesiona desktop "
-"manokana."
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
-msgstr ""
-"Hita ao amin'ny UFlinux, desktop Alpine Linux minimalista. Alao ny sary ho "
-"an'ny PC, milina virtoaly ary takelaka voafantina."
-
-msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
-msgstr ""
-"Hita ao amin'ny UFLinux Software. Ny fisian'ny katalaogy dia miankina "
-"amin'ny loharanonao sy ny arsitektioranao."
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
-msgstr ""
-"Alao ny SHA256SUMS ho an'ny ISO, na ny .sha256 sidecar ho an'ny sary kapila,"
-" avy amin'ny famoahana iray ihany. Jereo ny fampidirana mifanaraka amin'ny "
-"fampidinanao ary hamarinio ny fanamarinana artifact GitHub-ny."
+msgid "Main navigation"
+msgstr "Fitarika lehibe"
 
 msgid "Manage memory and power"
 msgstr "Fitantanana ny fitadidiana sy ny herinaratra"
@@ -851,16 +594,29 @@ msgstr ""
 msgid "Manage updates"
 msgstr "Fitantanana ny fanavaozana"
 
+msgid "Match the guest configuration, not the browser"
+msgstr ""
+"Ampifanaraho amin'ny fandrindrana mpitsidika, fa tsy amin'ny navigateur"
+
 msgid "Match video formats to your hardware"
 msgstr "Ampifanaraho amin'ny fitaovanao ny endrika video"
 
+msgid "Most modern PCs and laptops"
+msgstr "Ny ankamaroan'ny PC sy laptop maoderina"
+
 msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
 msgstr ""
 "Mifindra eo anelanelan'ny lahatahiry eo an-toerana, kapila USB, ary toerana "
-"zaraina amin'ny tambajotra ao amin'ny mpitantana rakitra misy fijery mizara,"
-" fijery mialoha, ary fitaovana fanangonana."
+"zaraina amin'ny tambajotra ao amin'ny mpitantana rakitra misy fijery mizara, "
+"fijery mialoha, ary fitaovana fanangonana."
+
+msgid "No languages found."
+msgstr "Tsy nisy fiteny voahatonga."
+
+msgid "Not sure where to start?"
+msgstr "Tsy azonao antoka izay hanombohana?"
 
 msgid ""
 "Offers for the same app can appear together on one page. See the repository "
@@ -871,13 +627,171 @@ msgstr ""
 "Jereo ny tahiry na Flatpak lavitra, safidio ny tolotra tianao, ary tehirizo "
 "loharano tiana ho an'io app io."
 
+msgid "Older releases"
+msgstr "Fanontana taloha"
+
 msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
 msgstr ""
-"Tafiditra ao i uBlock Origin. Ny Fomba HTTPS dia manandrana fifandraisana "
-"azo antoka aloha ary mampahafantatra anao alohan'ny hanokafana tranokala "
-"izay manohana HTTP ihany."
+"Ao amin'ny Linux, <code>uname -m</code> dia mitatitra ny arsitektioran'ny "
+"kernel mihazakazaka. Ho an'ny takelaka Arm, jereo ny firmware boot ary "
+"ampiasao ny sary manokana ho an'ny takelaka raha misy."
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"Ao amin'ny Linux, ampiharo ny uname -m. Ao amin'ny Windows, sokafy ny "
+"Settings → System → About → System type. Mila firmware mifanaraka ny "
+"takelaka ARM sy RISC-V; tsy ampy ny CPU mifanaraka. Raha tsy azonao antoka, "
+"jereo ny torolalana momba ny fitaovana ao amin'ny tetikasa alohan'ny "
+"hisintona."
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"Sokafy ny Network, Bluetooth, Sound, na Power avy amin'ny panel. Andraso ny "
+"monitor ary ahitsio ny refiny ao amin'ny Settings. Ny Appearance dia mifehy "
+"ny endrika maizina sy mazava ary mamela anao hisafidy lamosina."
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"Sokafy ny Rindranasa ary misafidy Fanavaozana hamarinoana ny loharanom-"
+"pahitalavitra amin'ny tanana raha mampiasa ny UFLinux. Ny fikarohana mandeha "
+"ho azy dia miverina amin'ny fitaovana voafantina rehefa voaforona amin'ny "
+"Safidy."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Sokafy ny System Information mba hijery ny processeur, ny grafika, ny "
+"fitahirizana, ary ny rafitra fiasa. Ny Mission Center dia mampiseho amin'ny "
+"fotoana tena izy ny fampiasana loharanon-karena sy ny dingana mandeha."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr ""
+"Sokafy lahatahiry ao amin'ny tab hafa, ny pane hafa, na terminal avy amin'ny "
+"menu kontekstiny."
+
+msgid "Open a shared folder from Files"
+msgstr "Sokafy lahatahiry zaraina avy amin'ny Files"
+
+msgid "Open installed apps from Files"
+msgstr "Sokafy ny rindranasa voafantina avy amin'ny Rakitra"
+
+msgid "Organize files in one window"
+msgstr "Andraso ny rakitra ao anaty varavarankely iray"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"Andraso ny rakitra, apetraho sy havaozio ny rindranasa, ary diniho ny "
+"UFLinux fampiharana desktop."
+
+msgid "Original source"
+msgstr "Loharano tany am-boalohany"
+
+msgid "Other hardware / I’m not sure"
+msgstr "Fitaovana hafa / Tsy azoko antoka"
+
+msgid "Overview"
+msgstr "Topi-maso ankapobeny"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"Topi-maso ankapobeny mampiseho ny Rakitra sy ny Fandrindrana amin'ny "
+"sehatr'asa iray sy sehatr'asa tsy misy na inona na inona eo ankavia"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"Ny Topi-maso ankapobeny dia mampiseho ny varavarankely voasokatra sy ny sary "
+"kely ny sehatr'asa. Tsindrio ny varavarankely mba hampiditra azy amin'ny "
+"sary kely."
+
+msgid "PC or laptop"
+msgstr "PC na laptop"
+
+msgid "PCs, virtual machines, and boards"
+msgstr "PCs, milina virtoaly, ary takelaka"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
+msgstr ""
+"Ampifanaraho tab roa amin'ny F3 mba handaminana sary, hamindra fampidinana, "
+"na haka tahaka rakitra ho any amin'ny drive ao anaty varavarankely iray. "
+"Ampiasao ny tsanganana Miller hanarahana ny ambaratongan'ny lahatahiry nefa "
+"tsy very ny fahitana ny ray aman-dreniny."
+
+msgid "Pick a prebuilt image"
+msgstr "Safidio sary efa vita mialoha"
+
+msgid "Pila previews the window position before you drop it."
+msgstr ""
+"Mampiseho mialoha ny toeran'ny varavarankely i Pila alohan'ny hametrahanao "
+"azy."
+
+msgid "Prepare your media"
+msgstr "omanao ny haino aman-jeryo"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Tsindrio ny Super+S na tsindrio Fikarohana hamaritana ny rindranasa sy ny "
+"rakitra ao amin'ny index mitovy ampiasain'ny Rakitra. Sivy ny valin'ny "
+"karoka ho rindranasa na rakitra, ary ampiasao ny bokotra antsy hamaritana ny "
+"antsipiriany alohan'ny hanokafana ny valin'ny karoka."
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Ampiseho mialoha ny rakitra voafidy amin'ny Space, ataovy marika lahatahiry "
+"ireo lahatahiry tsidihinao matetika, ary asio kintana amin'ny rakitra "
+"tsirairay. Diniho ny rakitra ZIP, TAR, ary 7z ho lahatahiry ary esory ao "
+"amin'ny Files izy ireo."
+
+msgid "Preview and organize files"
+msgstr "Ampiseho mialoha sy andaminao ny rakitra"
+
+msgid "Preview files and work inside archives"
+msgstr "Ampiseho mialoha ny rakitra ary asao ao anatin'ny rakitra voafonja"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Manokatra ny sarintany pirinty ny Print Screen."
+
+msgid "Read about memory compression"
+msgstr "Vakio momba ny fanerena fitadidiana"
+
+msgid "Read about software updates"
+msgstr "Makà fampahalalana momba ny fanavaozana rindranasa"
+
+msgid "Read about updates and packages"
+msgstr "Vakio momba ny fanavaozana sy ny fonosana"
+
+msgid "Read documentation"
+msgstr "Vakio ny antontan-taratasy"
 
 msgid "Read the Files guide"
 msgstr "Vakio ny torolalana momba ny Rakitra"
@@ -894,35 +808,50 @@ msgstr "Vakio ny torolalana momba ny navigateur"
 msgid "Read the desktop guide"
 msgstr "Vakio ny torolalana momba ny desktop"
 
+msgid "Read the first-boot guide"
+msgstr "Makà ny toromarika fanombohana voalohany"
+
 msgid "Read the installation guide"
 msgstr "Vakio ny torolalana fametrahana"
 
 msgid "Read the screen capture guide"
 msgstr "Vakio ny torolalana momba ny fakana sary amin'ny efijery"
 
+msgid "Read the setup guide"
+msgstr "Vakio ny torolalana fanamboarana"
+
+msgid "Read the upgrade guide"
+msgstr "Makà ny toromarika fampandrosoana"
+
 msgid "Ready for browsing and email"
 msgstr "Vonona hanao fikarohana sy handefa mailaka"
+
+msgid "Recommended image"
+msgstr "Sary atolotra"
 
 msgid "Record a walkthrough"
 msgstr "Raketo ny fampisehoana dingana"
 
 msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
 "you choose audio and quality."
 msgstr ""
 "Raketo ny efijery na faritra voafantina, avy eo ampiasao ny famantaranandro "
 "ao amin'ny taskbar hametra na hampiato vetivety. Ny Settings dia mampiseho "
 "raha misy ny backend fandraketana ary mamela anao hisafidy feo sy kalitao."
 
-msgid "Use quick settings"
-msgstr "Ampiasao ny fandrindrana haingana"
-
-msgid "Window tiling and displays"
-msgstr "Fizarana varavarankely sy efijery"
-
 msgid "Release downloads"
 msgstr "Avoaka ny fampidinana"
+
+msgid "Release information from GitHub"
+msgstr "Avoaka ny vaovao momba ny famoahana avy amin'ny GitHub"
+
+msgid "Release notes"
+msgstr "Fanamarihana momba ny famoahana"
+
+msgid "Remote Desktop"
+msgstr "Latabatra lavitra"
 
 msgid "Remote Desktop configuration in UFLinux Settings"
 msgstr "Fandrindrana Remote Desktop ao amin'ny UFLinux Settings"
@@ -933,8 +862,14 @@ msgstr ""
 "Tsy mandeha ny Remote Desktop amin'ny fametrahana vaovao ary azo alefa ao "
 "amin'ny Settings."
 
+msgid "Report an issue"
+msgstr "Tatitra momba ny olana"
+
 msgid "Review the configuration"
 msgstr "Jereo ny fandrindrana"
+
+msgid "Saved release information"
+msgstr "Vaovao momba ny famoahana voatahiry"
 
 msgid "Screenshots and screen recording"
 msgstr "Sary efijery sy fandraketana efijery"
@@ -949,6 +884,19 @@ msgstr ""
 "varavarankeliny. Ny famantaranandro dia manokatra kalendrie sy foibe "
 "fampandrenesana."
 
+msgid "Search from the taskbar"
+msgstr "Mitady avy amin'ny barana asa"
+
+msgid "Search languages"
+msgstr "Hikaroka ny fiteny"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"Ny lisitra fikarohana dia mampiseho ny rindranasa mitovy amin'ny rakitra ary "
+"mampiseho ny hetsika ho an'ny valin'ny karoka voafidy."
+
 msgid ""
 "See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
 "and power settings to your machine."
@@ -957,42 +905,11 @@ msgstr ""
 "rindranasa, ary mampifanaraka ny fandrindrana fitadidiana sy herinaratra "
 "amin'ny solosainao."
 
+msgid "See more in the file list"
+msgstr "Jereo bebe kokoa ao amin'ny lisitra rakitra"
+
 msgid "See supported devices"
 msgstr "Jereo ny fitaovana tohanana"
-
-msgid "Start menu and pinned apps on the taskbar."
-msgstr "Menu Start sy ny rindranasa mifatotra eo amin'ny taskbar."
-
-msgid "Start menu and taskbar"
-msgstr "Menu Start sy taskbar"
-
-msgid "Start with fewer distractions"
-msgstr "Manomboka miaraka amin'ny fanelingelenana vitsy kokoa"
-
-msgid "System Information guide"
-msgstr "Torolalana momba ny Fampahalalana momba ny Rafitra"
-
-msgid "System Information shows an overview of the current machine."
-msgstr ""
-"Ny Fampahalalana momba ny Rafitra dia mampiseho topi-maso ankapobeny momba "
-"ny milina ankehitriny."
-
-msgid "Take a screenshot without leaving the desktop"
-msgstr "Makà sary efijery tsy miala amin'ny desktop"
-
-msgid "The Connect to Server dialog with address and login fields"
-msgstr ""
-"Ny varavarankely Mifandray amin'ny Server miaraka amin'ny saha adiresy sy "
-"fidirana"
-
-msgid "The Files context menu with actions for a selected folder"
-msgstr ""
-"Ny menu konteksta Files miaraka amin'ny hetsika ho an'ny lahatahiry voafidy"
-
-msgid "The Network menu shows connection controls and a shortcut to Settings."
-msgstr ""
-"Ny menu Tambajotra dia mampiseho ny fanaraha-maso fifandraisana sy ny lakile"
-" fohy mankany amin'ny Settings."
 
 msgid ""
 "See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
@@ -1010,13 +927,36 @@ msgstr "Jereo izay ataon'ny milina"
 msgid "See where an app comes from"
 msgstr "Jereo avy aiza ny app iray"
 
+msgid "Select a file and press Space to open the preview."
+msgstr ""
+"Misafidy rakitra ary tsindrio ny Space hanokafana ny fampisehoana alohan'ny "
+"fampiasana."
+
+msgid "Select language"
+msgstr "Safidio ny fiteny"
+
+msgid "Select several desktop icons to move them together."
+msgstr "Mifidy sary desktop maro mba hampidina izy ireo miaraka."
+
 msgid "Select the server type before entering the address."
 msgstr "Safidio ny karazana serveur alohan'ny hidiranao amin'ny adiresy."
 
+msgid "Set up a preinstalled computer"
+msgstr "Manomana orinasa voafantina"
+
+msgid "Set your language and region"
+msgstr "Manomana ny fiteny sy ny faritra"
+
+msgid "Single-board computer"
+msgstr "Solosaina single-board"
+
+msgid "Skip to content"
+msgstr "Mandehana mivantana amin'ny votoaty"
+
 msgid ""
 "Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
 "Ampifanaraho amin'ny fandaminana iray ny varavarankely amin'ny alalan'ny "
 "fisintonana azy any an-tampon'ny efijery na amin'ny fanindriana Super+Z. "
@@ -1032,14 +972,145 @@ msgstr ""
 "rindranasa. Raha tsy afaka manavao ny repository iray, dia mbola afaka "
 "mijery ny lisitra voatahiry ao aminy ianao ary mahita ny sata fanavaozana."
 
+msgid "Source and attribution"
+msgstr "Loharano sy fanondroana"
+
 msgid "Start a private session"
 msgstr "Atombohy sesiona manokana"
 
+msgid "Start again"
+msgstr "Manomboka indray"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Menu Start sy ny rindranasa mifatotra eo amin'ny taskbar."
+
+msgid "Start menu and taskbar"
+msgstr "Menu Start sy taskbar"
+
+msgid "Start with fewer distractions"
+msgstr "Manomboka miaraka amin'ny fanelingelenana vitsy kokoa"
+
+msgid "Store"
+msgstr "Fitahirizana"
+
 msgid ""
-"The graphical installer guides you through setup from the live session."
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
 msgstr ""
-"Ny mpanao fametrahana an-tsary dia mitarika anao amin'ny fanamboarana avy ao"
-" amin'ny sesiona live."
+"Soloy ny sehatr'asa tokana ho sehatr'asa dinamika amin'ny Fandrindrana → "
+"Sehatr'asa. Sokafy ny Topi-maso ankapobeny amin'ny Super+Tab ary tsindrio ny "
+"varavarankely eo anelanelan'ny sehatr'asa. Ny Pila dia mitazona ny "
+"sehatr'asa iray tsy misy voafantina amin'ny fomba dinamika."
+
+msgid "System Information guide"
+msgstr "Torolalana momba ny Fampahalalana momba ny Rafitra"
+
+msgid "System Information shows an overview of the current machine."
+msgstr ""
+"Ny Fampahalalana momba ny Rafitra dia mampiseho topi-maso ankapobeny momba "
+"ny milina ankehitriny."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "Makà sary efijery tsy miala amin'ny desktop"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr ""
+"Fikarohana amin'ny barana asa mampiseho ny rindranasy mitovy sy ny rakitra"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr ""
+"Misaotra ny olona ao ambadiky ny tetikasa sy ny sangan'asan'ny tetikasa."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr ""
+"Ny pejy Rindranasa ao amin'ny Rakitra UFLinux mampiseho ny rindranasa "
+"nampidirina"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr ""
+"Ny varavarankely Mifandray amin'ny Server miaraka amin'ny saha adiresy sy "
+"fidirana"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr ""
+"Ny menu konteksta Files miaraka amin'ny hetsika ho an'ny lahatahiry voafidy"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr ""
+"Ny menu Tambajotra dia mampiseho ny fanaraha-maso fifandraisana sy ny lakile "
+"fohy mankany amin'ny Settings."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr ""
+"Ny mpanao safidy fandrakofana Pila miaraka amin'ny toeran'ny varavarankely "
+"asongadina"
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"Ny serivisy Remote Desktop dia manomboka sesiona Pila misaraka ho an'ny "
+"mpampiasa tsirairay. Ampiasao ny mpanjifa RDP natifika na ny mpanjifa "
+"navigateur safidy mba hanokafana azy avy amin'ny fitaovana hafa."
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "Ny menio Start sy ny taskbar eo amin'ny UFLinux desktop"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr ""
+"Ny ecran fiantsoana amin'ny Fandrindrana UFLinux miaraka amin'ny safidy "
+"fiteny fampisehoana"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "Ny UFLinux Web Browser amin'ny endriny maizina mahazatra"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr ""
+"Ny UFLinux Web Browser dia mampiasa bara fitaovana mifintina sy tab "
+"marindrano."
+
+msgid "The UFLinux desktop"
+msgstr "Ny UFLinux desktop"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "Ny efijery fandraisana tsara vintana amin'ny installer grafika UFLinux"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "Ny taskbar UFLinux miaraka amin'ny menio Network misokatra"
+
+msgid ""
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
+msgstr ""
+"Ny sivana codec dia mametra ny endrika video ampahafantarina amin'ny "
+"tranokala araka ny fandikana hardware misy. Ny tranokala tohanana dia afaka "
+"misafidy endrika azon'ny milina dika amin'ny hardware."
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
+msgstr ""
+"Ny matrix fananganana ankehitriny dia manamarina ny x86_64 ISO ao amin'ny "
+"BIOS sy UEFI ary mampiasa fitsapana boot sy fametrahana manokana ho an'ny "
+"rafitra ho an'ny ISO hafa. Ny sary fitaovana dia manana fandrakofana "
+"fanamarinana misaraka."
+
+msgid ""
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"Ny endrika horizontal mizara mizara dia manakana ny bokotra sidebar. Azo "
+"alefa avy any amin'ny about:config amin'ny fahafahana "
+"browser.uflinux.showSidebarButton."
+
+msgid "The graphical installer guides you through setup from the live session."
+msgstr ""
+"Ny mpanao fametrahana an-tsary dia mitarika anao amin'ny fanamboarana avy ao "
+"amin'ny sesiona live."
 
 msgid "The system underneath"
 msgstr "Ny rafitra ao ambany"
@@ -1051,8 +1122,15 @@ msgstr ""
 "Hiseho koa eo amin'ny sary efijery ny wallpaper an'ny UFLinux desktop. Ny "
 "derivatives amin'ny wallpaper dia mitazona ny fahazoan-dalana mitovy."
 
+msgid "This image matches your selected device and architecture."
+msgstr ""
+"Ity sary ity dia mifanaraka amin'ny fitaovana sy ny arsitektiora nofidinao."
+
 msgid "This release has no image for your selection."
 msgstr "Tsy manana sary ho an'ny safidinao ity famoahana ity."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "Telo ny sary voafantina amin'ny sehatr'asan'ny UFLinux"
 
 msgid "Try UFLinux"
 msgstr "Andramo UFLinux"
@@ -1070,6 +1148,11 @@ msgstr "Andramo ny desktop live amin'ny PC"
 msgid "UFLinux Files"
 msgstr "UFLinux Rakitra"
 
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr ""
+"Ny Rakitra UFLinux mampiseho sary ao amin'ny ecran fampisehoana eo amin'ny "
+"dossier"
+
 msgid "UFLinux Files with the Home folder, sidebar, and view controls"
 msgstr ""
 "UFLinux Rakitra miaraka amin'ny lahatahiry Home, sisiny, ary fanaraha-maso "
@@ -1083,64 +1166,10 @@ msgstr ""
 msgid "UFLinux Software"
 msgstr "UFLinux Rindranasa"
 
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr ""
-"Ny mpanao safidy fandrakofana Pila miaraka amin'ny toeran'ny varavarankely "
-"asongadina"
-
 msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
-"device."
-msgstr ""
-"Ny serivisy Remote Desktop dia manomboka sesiona Pila misaraka ho an'ny "
-"mpampiasa tsirairay. Ampiasao ny mpanjifa RDP natifika na ny mpanjifa "
-"navigateur safidy mba hanokafana azy avy amin'ny fitaovana hafa."
-
-msgid "The Start menu and taskbar on the UFLinux desktop"
-msgstr "Ny menio Start sy ny taskbar eo amin'ny UFLinux desktop"
-
-msgid "The UFLinux Web Browser in its default dark appearance"
-msgstr "Ny UFLinux Web Browser amin'ny endriny maizina mahazatra"
-
-msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
-msgstr ""
-"Ny UFLinux Web Browser dia mampiasa bara fitaovana mifintina sy tab "
-"marindrano."
-
-msgid "The UFLinux desktop"
-msgstr "Ny UFLinux desktop"
-
-msgid "The UFLinux graphical installer welcome screen"
-msgstr ""
-"Ny efijery fandraisana tsara vintana amin'ny installer grafika UFLinux"
-
-msgid "The UFLinux taskbar with the Network menu open"
-msgstr "Ny taskbar UFLinux miaraka amin'ny menio Network misokatra"
-
-msgid ""
-"The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
-msgstr ""
-"Ny sivana codec dia mametra ny endrika video ampahafantarina amin'ny "
-"tranokala araka ny fandikana hardware misy. Ny tranokala tohanana dia afaka "
-"misafidy endrika azon'ny milina dika amin'ny hardware."
-
-msgid ""
-"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
-msgstr ""
-"Ny matrix fananganana ankehitriny dia manamarina ny x86_64 ISO ao amin'ny "
-"BIOS sy UEFI ary mampiasa fitsapana boot sy fametrahana manokana ho an'ny "
-"rafitra ho an'ny ISO hafa. Ny sary fitaovana dia manana fandrakofana "
-"fanamarinana misaraka."
-
-msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
 msgstr ""
 "UFLinux Ny rindranasa dia mampivondrona ao anaty katalaogy iray ny tahiry "
 "APK voarindra sy Flatpak ireo lavitra. Safidio ny loharano misy ao amin'ny "
@@ -1148,8 +1177,7 @@ msgstr ""
 
 msgid "UFLinux Software showing the Discover page and application categories"
 msgstr ""
-"UFLinux Ny rindranasa mampiseho ny pejy Discover sy ny sokajin'ny "
-"fampiharana"
+"UFLinux Ny rindranasa mampiseho ny pejy Discover sy ny sokajin'ny fampiharana"
 
 msgid "UFLinux Software showing two example application updates"
 msgstr ""
@@ -1173,8 +1201,8 @@ msgstr ""
 "Editor, Papers, ary Loupe kosa dia mikarakara lahatsoratra, PDF, ary sary."
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux mampiasa Alpine Linux, serivisy OpenRC, ary APK ho an'ny rafitra "
@@ -1182,125 +1210,30 @@ msgstr ""
 "ary misy fanavaozana an-tsary azo alaina amin'ny alalan'ny UFLinux "
 "Rindranasa."
 
-msgid "Check for updates in the live session"
-msgstr "Mikaroka fanavaozana ao amin'ny seansa mivantana"
-
-msgid "Choose a display language on first boot."
-msgstr "Misafidy ny fiteny fampisehoana amin'ny fanombohana voalohany."
-
 msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"Misafidy ny fanaraha-maso barana asa ho aseho sy ny fomba fanaraha-maso ny "
-"sehatr'asa virtual."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"Misafidy ny fiteny fampisehoana, ny endrika faritra, ary ny endrika klaviera "
-"amin'ny Fandrindrana. Ny Fanombohana dia mampiseho ny anarana sy ny "
-"fampahalalana momba ny rindranasa voafantina rehefa misy."
-
-msgid "Configure the desktop"
-msgstr "Manomana ny sehatr'asa"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"Fandrindrana sehatr'asa miaraka amin'ny barana asa, fikarohana rakitra, ary "
-"fanaraha-maso sehatr'asa virtual"
-
-msgid "Get system packages and apps from one repository"
-msgstr "Mandray paketa fitaovana sy rindranasa avy amin'ny repozitoria iray"
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Sokafy ny Topi-maso ankapobeny amin'ny Super+Tab ary tsindrio ny "
-"varavarankely eo amin'ny sehatr'asa. Ny Pila dia mitahiry sehatr'asa tsy misy"
-" na inona na inona. Amin'ny Fandrindrana → Sehatr'asa, afaka misafidy "
-"sehatr'asa iray, ovay ny fanaraha-maso barana asa, na ovay ny vintana "
-"fihetsiketsehana."
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"Sokafy ny Rindranasa ary misafidy Fanavaozana hamarinoana ny loharanom-"
-"pahitalavitra amin'ny tanana raha mampiasa ny UFlinux. Ny fikarohana mandeha "
-"ho azy dia miverina amin'ny fitaovana voafantina rehefa voaforona amin'ny "
-"Safidy."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Tsindrio ny Super+S na tsindrio Fikarohana hamaritana ny rindranasa sy ny "
-"rakitra ao amin'ny index mitovy ampiasain'ny Rakitra. Sivy ny valin'ny karoka"
-" ho rindranasa na rakitra, ary ampiasao ny bokotra antsy hamaritana ny "
-"antsipiriany alohan'ny hanokafana ny valin'ny karoka."
-
-msgid "Read about software updates"
-msgstr "Makà fampahalalana momba ny fanavaozana rindranasa"
-
-msgid "Read the first-boot guide"
-msgstr "Makà ny toromarika fanombohana voalohany"
-
-msgid "Read the upgrade guide"
-msgstr "Makà ny toromarika fampandrosoana"
-
-msgid "Search from the taskbar"
-msgstr "Mitady avy amin'ny barana asa"
-
-msgid "See more in the file list"
-msgstr "Jereo bebe kokoa ao amin'ny lisitra rakitra"
-
-msgid "Select a file and press Space to open the preview."
-msgstr ""
-"Misafidy rakitra ary tsindrio ny Space hanokafana ny fampisehoana alohan'ny "
-"fampiasana."
-
-msgid "Set up a preinstalled computer"
-msgstr "Manomana orinasa voafantina"
-
-msgid "Set your language and region"
-msgstr "Manomana ny fiteny sy ny faritra"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr ""
-"Ny ecran fiantsoana amin'ny Fandrindrana UFlinux miaraka amin'ny safidy "
-"fiteny fampisehoana"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"Ny Rakitra UFlinux mampiseho sary ao amin'ny ecran fampisehoana eo amin'ny "
-"dossier"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
 msgstr ""
-"Ny Fandrindrana UFlinux dia miverina amin'ny sary fitaovana sy orinasa "
+"Ny Fandrindrana UFLinux dia miverina amin'ny sary fitaovana sy orinasa "
 "voafantina amin'ny fiasana OEM. Ny tompon'ny fitaovana dia misafidy ny "
 "fiteny, manandrana ny klaviera, ary mamorona kaonty. Ny Fandrindrana dia "
 "afaka vita offline."
 
+msgid "UFLinux contributors"
+msgstr "UFLinux mpandray anjara"
+
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"UFlinux manolotra rindranasa, pakitry ny rafitra, mpamily GPU, ary kernel ao "
+"UFLinux manolotra rindranasa, pakitry ny rafitra, mpamily GPU, ary kernel ao "
 "amin'ny repozitoria APKv3 voasaina iray. Jereo ny toromarika fanavaozana "
 "alohan'ny hanjohy ny fanorenana efa misy ho amin'izany."
+
+msgid "Unavailable in this release"
+msgstr "Tsy misy amin'ity famoahana ity"
 
 msgid "Use Start and taskbar Search"
 msgstr "Mampiasa ny Fanombohana sy ny fikarohana amin'ny barana asa"
@@ -1311,130 +1244,79 @@ msgid ""
 "album art. Press Space for a preview or right-click a local item to create a "
 "desktop shortcut."
 msgstr ""
-"Mampiasa ny Fijery ary ny fanofazana hampitahiry ny sary-kintana tsy miankina"
-" amin'ny grid, lisitra, ary tsanganana. Ny rakitra eo an-toerana azony aseho "
-"ny sary video, ny pejy voalohany ny PDF, na ny sary album mifanakaiky. "
-"Tsindrio ny Space ho an'ny fampisehoana aloha na tsindrio amin'ny ankavanana "
-"ny zavatra eo an-toerana hamorona fohaza desktop."
+"Mampiasa ny Fijery ary ny fanofazana hampitahiry ny sary-kintana tsy "
+"miankina amin'ny grid, lisitra, ary tsanganana. Ny rakitra eo an-toerana "
+"azony aseho ny sary video, ny pejy voalohany ny PDF, na ny sary album "
+"mifanakaiky. Tsindrio ny Space ho an'ny fampisehoana aloha na tsindrio "
+"amin'ny ankavanana ny zavatra eo an-toerana hamorona fohaza desktop."
+
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"Ampiasao ISO mavitrika ho an'ny solosaina mifanaraka na VM mpampetraka. "
+"Ampiasao ny sary kapila napetraka natokana ho an'ny board voatanisa na UEFI "
+"VM."
+
+msgid "Use quick settings"
+msgstr "Ampiasao ny fandrindrana haingana"
 
 msgid "Use the desktop in your language"
 msgstr "Mampiasa ny sehatr'asa amin'ny teninao"
 
+msgid "Verification & installation guide"
+msgstr "Torolalana fanamarinana sy fametrahana"
+
+msgid "Verify before writing"
+msgstr "Hamarino alohan'ny fanoratana"
+
+msgid ""
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr ""
+"Hamarino ny UFLinux fampidinanao ary araho ny torolalana fametrahana ho "
+"an'ny fitaovanao sy ny dikan-teny."
+
+msgid "Virtual machine"
+msgstr "Machine virtoaly"
+
+msgid "Where will you run it?"
+msgstr "Aiza no hampandehananao azy?"
+
+msgid "Which board do you have?"
+msgstr "Inona no board anananao?"
+
+msgid "Which guest architecture?"
+msgstr "Inona no arsitektioran'ny vahiny?"
+
+msgid "Which processor does it use?"
+msgstr "Inona no processeur ampiasainy?"
+
+msgid "Window tiling and displays"
+msgstr "Fizarana varavarankely sy efijery"
+
 msgid "Work across virtual desktops"
 msgstr "Miasa eo amin'ny sehatr'asa virtual"
 
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"Misafidy boky fikarohana na sary famantarana, aseho na afeno ny Topi-maso "
-"ankapobeny, ary misafidy ny rindranasa miasa hita amin'ny barana asa."
-
-msgid "Choose your desktop controls"
-msgstr "Misafidy ny fanaraha-maso ny sehatr'asa"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"Topi-maso ankapobeny mampiseho ny Rakitra sy ny Fandrindrana amin'ny "
-"sehatr'asa iray sy sehatr'asa tsy misy na inona na inona eo ankavia"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"Ny Topi-maso ankapobeny dia mampiseho ny varavarankely voasokatra sy ny sary "
-"kely ny sehatr'asa. Tsindrio ny varavarankely mba hampiditra azy amin'ny sary"
-" kely."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"Ny lisitra fikarohana dia mampiseho ny rindranasa mitovy amin'ny rakitra ary "
-"mampiseho ny hetsika ho an'ny valin'ny karoka voafidy."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr ""
-"Fikarohana amin'ny barana asa mampiseho ny rindranasy mitovy sy ny rakitra"
-
-msgid "Adjust the browser toolbar"
-msgstr "Omeo ny barana fampiasana ny navigateur"
-
-msgid "Arrange and pin apps"
-msgstr "Omeo ary amboary ny rindranasa"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "Omeo ny fomba fanaovana amin'ny sehatr'asa sy ny barana asa"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"Ny fomba roa amin'ny fanaovana dia mampiasa ny fomba fanaovana tambajotra avy"
-" amin'ny Fandrindrana, ka ny Wi-Fi miafina, ny fanaovana adiresy manual, ary "
-"ny WireGuard. Ny fanaovana manokana dia mitazona ny fifandraisana voatahiry, "
-"fa ny tompony no manamboatra ny tambajotra amin'ny fanaovana voalohany "
-"aorian'ny fanaovana OEM."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"Misafidy ny Rindranasa amin'ny barana ilany mba hahitana sy hampiasa ny "
-"rindranasa voafantina. Tsindrio ny rindranasa any amin'ny sehatr'asa na ny "
-"barana asa mba hahatonga azy ho eo an-tampony."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr "Mifidy Applications amin'ny sidebar hahitana ny rindranasa voafaritra."
-
-msgid "Connect during installation or first boot"
-msgstr "Mifandray amin'ny fanaovana na amin'ny fanaovana voalohany"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"Tsindrio ny rindranasa avy amin'ny Fanombohana na ny Rakitra mba hanaovana "
-"fomba fanaovana amin'ny sehatr'asa, na amboary azy eo anelanelan'ny "
-"fampiasana barana asa mba hamboary azy. Misafidy ny sary maro amin'ny "
-"sehatr'asa mba hanaovana azy miaraka."
-
-msgid "Open installed apps from Files"
-msgstr "Sokafy ny rindranasa voafantina avy amin'ny Rakitra"
-
-msgid "Select several desktop icons to move them together."
-msgstr "Mifidy sary desktop maro mba hampidina izy ireo miaraka."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"Soloy ny sehatr'asa tokana ho sehatr'asa dinamika amin'ny Fandrindrana → "
-"Sehatr'asa. Sokafy ny Topi-maso ankapobeny amin'ny Super+Tab ary tsindrio ny "
-"varavarankely eo anelanelan'ny sehatr'asa. Ny Pila dia mitazona ny sehatr'asa"
-" iray tsy misy voafantina amin'ny fomba dinamika."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr ""
-"Ny pejy Rindranasa ao amin'ny Rakitra UFLinux mampiseho ny rindranasa "
-"nampidirina"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"Ny endrika horizontal mizara mizara dia manakana ny bokotra sidebar. Azo "
-"alefa avy any amin'ny about:config amin'ny fahafahana "
-"browser.uflinux.showSidebarButton."
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "Telo ny sary voafantina amin'ny sehatr'asan'ny UFLinux"
-
 msgid "XFS on thin LVM"
 msgstr "XFS amin'ny LVM tsotra"
+
+msgid "YOUR MATCH"
+msgstr "NY FITOVIANAO"
+
+msgid "Your hardware. Your Linux."
+msgstr "Ny fitaovanao. Ny Linux-nao."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"Tafiditra ao i uBlock Origin. Ny Fomba HTTPS dia manandrana fifandraisana "
+"azo antoka aloha ary mampahafantatra anao alohan'ny hanokafana tranokala "
+"izay manohana HTTP ihany."
+
+msgid "{count} languages"
+msgstr "Fiteny {count}"
+
+msgid "← Back"
+msgstr "← Miverina"

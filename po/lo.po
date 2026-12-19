@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "1 language"
+msgstr "ພາສາ 1"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "Arm 64 ບິດ (ARM64) ເຊັ່ນ Cortex-A53, A55, A72 ແລະ A76."
 
@@ -18,20 +21,14 @@ msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
-"PC ຂອງ Intel ແລະ AMD ທີ່ເປັນ 64 ບິດ ເຊັ່ນ Intel Core 2 Duo, Core "
-"i3/i5/i7/i9, AMD Athlon 64 ແລະ Ryzen."
+"PC ຂອງ Intel ແລະ AMD ທີ່ເປັນ 64 ບິດ ເຊັ່ນ Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
+"Athlon 64 ແລະ Ryzen."
 
 msgid "A LITTLE GUIDANCE"
 msgstr "ຄຳແນະນຳເລັກນ້ອຍ"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "ໂຕະທຳງານສຳລັບວຽກປະຈຳວັນ"
 
 msgid "A good first boot."
 msgstr "ການບຸດເລີ່ມຄັ້ງທຳອິດທີ່ດີ"
@@ -40,31 +37,43 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "ໂຕະທຳງານ Alpine Linux ແບບຫຼຸດລົງໜ້ອຍທີ່ສຸດ"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
-"ໂຕະທຳງານ Alpine Linux ແບບຫຼຸດລົງໜ້ອຍທີ່ສຸດ. ເບິ່ງພາຍນອກແລ້ວຄຸ້ນເຄີຍ. "
-"ພາຍໃນກໍງ່າຍສະບາຍໃຈ."
+"ໂຕະທຳງານ Alpine Linux ແບບຫຼຸດລົງໜ້ອຍທີ່ສຸດ. ເບິ່ງພາຍນອກແລ້ວຄຸ້ນເຄີຍ. ພາຍໃນກໍງ່າຍສະບາຍໃຈ."
 
 msgid "A small system. Room for your ideas."
 msgstr "ລະບົບນ້ອຍໆ. ພື້ນທີ່ສຳລັບແນວຄິດຂອງເຈົ້"
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "ປັບແຖບເຄື່ອງມືຂອງໂປຣແກຣມເບິ່ງເວັບ"
+
+msgid "All features"
+msgstr "ຄຸນສົມບັດ"
 
 msgid "All images"
 msgstr "ຮູບທັງໝົດ"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC, ແລະ APK"
+
 msgid "Another board / I’m not sure"
 msgstr "ແຜງອື່ນ / ຂ້ອຍບໍ່ແນ່ໃຈ"
 
-msgid "Appearance"
-msgstr "ຮູບ​ລັກ"
+msgid "Apps and software"
+msgstr "ແອັບ ແລະ ຊອບແວ"
+
+msgid "Architecture and boot coverage"
+msgstr "ສະຖາປັດຕະຍະກຳ ແລະ ການຄຸ້ມຄອງການບູດ"
 
 msgid "Architecture help"
 msgstr "ຄຳຊ່ວຍສະຖາປັດຕະຍະກຳ"
+
+msgid "Arrange and pin apps"
+msgstr "ຈັດລຽງ ແລະ ເຊື່ອມແອັບ"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "ຈັດລຽງລັດທະນະທຳຢູ່ເທິງເດັສທັບ ແລະ ແຖບໜ້າວຽກຂອງທ່ານ"
 
 msgid "Artwork & licenses"
 msgstr "ຜົນງານສິລະປະ & ໃບອະນຸຍາດ"
@@ -72,11 +81,11 @@ msgstr "ຜົນງານສິລະປະ & ໃບອະນຸຍາດ"
 msgid "Artwork and licenses"
 msgstr "ຜົນງານສິລະປະ ແລ"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "ການລະບຸຜູ້ສ້າງຜົນງານສິລະປະ ແລະ ໃບອະນຸຍາດສຳລັບເວັບໄຊ UFlinux."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "ການລະບຸຜູ້ສ້າງຜົນງານສິລະປະ ແລະ ໃບອະນຸຍາດສຳລັບເວັບໄຊ UFLinux."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "ກັບຄືນໄປຫາໜ້າ"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
@@ -92,23 +101,62 @@ msgid ""
 "compatible firmware. Review the release documentation and verify the "
 "checksum before use."
 msgstr ""
-"ຮູບພາບແຜງຄວບຄຸມປະກອບມີໄຟລ໌ບູດທີ່ສະເພາະຕໍ່ອຸປະກອນ. ISO "
-"ແບບທົ່ວໄປຕ້ອງການເຟີມແວທີ່ເຂົ້າກັນໄດ້. ກວດເບິ່ງເອກະສານການເຜີຍແຜ່ ແລະ "
-"ກວດສອບຄຳກວດສອບສະຖິຕິກ່ອນການໃຊ້ງານ."
+"ຮູບພາບແຜງຄວບຄຸມປະກອບມີໄຟລ໌ບູດທີ່ສະເພາະຕໍ່ອຸປະກອນ. ISO ແບບທົ່ວໄປຕ້ອງການເຟີມແວທີ່ເຂົ້າກັນໄດ້. "
+"ກວດເບິ່ງເອກະສານການເຜີຍແຜ່ ແລະ ກວດສອບຄຳກວດສອບສະຖິຕິກ່ອນການໃຊ້ງານ."
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"ຣີບໂຕ ISO ທີ່ເຂົ້າກັນໄດ້ ເພື່ອທົດລອງໜ້າເດີມທຣອບ ກ່ອນທີ່ຈະເລືອກແຜ່ນດິສກ. "
+"ໂປຣແກຣມຕິດຕັ້ງຊ່ວຍໃຫ້ທ່ານຕັ້ງພາສາ, ກະດານພິມ, ບັນຊີ ແລະ ກຸ່ມໂປຣແກຣມເສີມ "
+"ກ່ອນທີ່ຈະທົບທວນການປ່ຽນແປງ."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"ທັງສອງຂັ້ນຕອນການຕິດຕັ້ງໃຊ້ການຄວບຄຸມເຄືອຂ່າຍຈາກການຕັ້ງຄ່າ, ລວມທັງ Wi-Fi ທີ່ຖືກເຊື່ອງ, "
+"ການກຳນົດທີ່ຢູ່ແບບມື ແລະ WireGuard. ການຕິດຕັ້ງແບບສ່ວນຕົວຈະຮັກສາການເຊື່ອມຕໍ່ທີ່ບັນທຶກໄວ້, "
+"ໃນຂະນະທີ່ເຈົ້າຂອງຈະຕັ້ງຄ່າເຄືອຂ່າຍໃນການເປີດເຄື່ອງຄັ້ງທຳອິດຫຼັງຈາກການຕິດຕັ້ງ OEM."
 
 msgid "Browse all images"
 msgstr "ທົບທວນຮູບທັງໝົດ"
 
+msgid "Browse and find files"
+msgstr "ກວດເບິ່ງ ແລະ ຊ"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "ທົບທວນລາຍການທີ່ເກັບໄວ້ໃນແຄຊ໌ ເມື່ອແຫຼ່ງຂໍ້ມູນຢູ່ນອກເຄືອຂ່າຍ"
+
 msgid "Browse downloads"
 msgstr "ທົບ"
 
-msgid "Built in the open."
-msgstr "ສ້າງຂຶ້ນພ້ອມໃຊ້ແບບເປີດ."
+msgid "Browse published packages"
+msgstr "ເບິ່ງແພັກເກີທີ່ເຜີຍແຜ່ແລ້ວ"
+
+msgid "Browse the web Store"
+msgstr "ເບິ່ງເວັບ ຮ້ານ"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"ເບິ່ງເວັບດ້ວຍ Firefox ESR foundation, uBlock Origin ແລະ "
+"ການຕັ້ງຄ່າຄວາມເປັນສ່ວນຕົວທີ່ຕັ້ງໄວ້ພ້ອມໃຊ້."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"ເບິ່ງເວັບດ້ວຍແທັບ, ແຜ່ນແບ່ງ ຫຼື ຄໍລຳ Miller. ເປີດດຣາອິວທ້ອງຖິ່ນ ແລະ ເຊື່ອມຕໍ່ກັບແຟຣມເຄືອຂ່າຍຈາກ "
+"Files."
+
+msgid "Built in the open."
+msgstr "ສ້າງຂຶ້ນພ້ອມໃຊ້ແບບເປີດ."
 
 msgid "Built on shared work."
 msgstr "ສ້າງຂຶ້ນເທິງວຽກຮ່ວມກັນ."
@@ -117,46 +165,163 @@ msgid "CPU architecture examples"
 msgstr "ຕົວຢ່າງສະຖາປັດຕະຍະກຳ CPU"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "ເຄຣດິດ"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"ຖ່າຍຫນ້າຈໍ, ໜ້າຕ່າງ ຫຼື ພື້ນທີ່ຈາກໜ້າຈໍຄອມພິວເຕີ ແລະ ບັນທຶກວິດີໂອໃສ່ຮາດແວທີ່ມີ encoder ທີ່ຮອງຮັບ."
+
+msgid "Change settings from the taskbar"
+msgstr "ປ່ຽນການຕັ້ງຄ່າຈາກ taskbar"
 
 msgid "Check firmware requirements first"
 msgstr "ກວດເບິ່ງຂໍ້ກຳ"
 
+msgid "Check for updates in the live session"
+msgstr "ກວດເບິ່ງ​ການ​ອັບເດດ​ໃນ​ໄລຍະ​ປະຊຸມ​ສົດ"
+
+msgid "Check recording requirements"
+msgstr "ກວດສອບຂໍ້ກຳນົດການບັນທຶກ"
+
 msgid "Check the target architecture."
 msgstr "ກວດສອບສະຖາປັດຕະຍະກຳເປົ້າໝາຍ."
+
+msgid "Check versions and download sizes"
+msgstr "ກວດສອບເວີຊັນ ແລະ ຂະໜາດການດາວໂຫຼດ"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"ເລືອກແອັບພລິເຄຊັນໃນແຖບຂ້າງເພື່ອເບິ່ງ ແລະ ເລີ່ມໃຊ້ແອັບທີ່ຕິດຕັ້ງແລ້ວ. ລາກແອັບໄປໃສ່ເທິງເດັສທັບ ຫຼື "
+"ແຖບໜ້າວຽກເພື່ອໃຫ້ມັນຢູ່ໃກ້ຄຽງ."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "ເລືອກແອັບພລິເຄຊັນໃນແຖບຂ້າງເພື່ອເບິ່ງແອັບທີ່ຕິດຕັ້ງແລ້ວ."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"ເລືອກ ຈໍ, ປ່ອງຢ້ຽມ ຫຼື ພື້ນທີ່ ໃນໂອເວີເລຍ. ຕັ້ງໄລຍະເວລາລໍຖ້າ ຖ້າທ່ານຕ້ອງເປີດເມນູກ່ອນ. "
+"ເຄື່ອງມືສາມາດບັນທຶກໄປໃນໂຟ່ນເດີ ແລະ ຄັດລອກພາບຈໍໄປຍັງຄລິບໂບຣດໄດ້."
+
+msgid "Choose a display language on first boot."
+msgstr "ເລືອກ​ພາສາ​ການ​ສະແດງ​ເມື່ອ​ເລີ່ມ​ຕົ້ນ​ຄັ້ງ​ທຳອິດ."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"ເລືອກ​ກະດານ​ຄົ້ນຫາ ຫຼື ຮູບສັນຍາລັກ, ສະແດງ ຫຼື លាក់​ການ​ສັງເກດ​ລວມ, ແລະ ເລືອກ​ວ່າ​ຈະ​ເປີດ​ໃຊ້​ງານ​"
+"ແອັບພລິເຄຊັນ​ໃດ​ທີ່​ຈະ​ປາກົດ​ຢູ່​ໃນ​ແຖບ​ພາລະ​ບົດບາດ."
+
+msgid "Choose a source on the app page"
+msgstr "ເລືອກແຫຼ່ງຂໍ້ມູນໃນໜ້າແອັບ"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr "ເລືອກຮູບພາບສຳລັບ PC, ເຄື່ອງຈຳລອງສະເໝືອນຄອມພິວເຕີ ຫຼື ໜຶ່ງໃນບອດທີ່ລະບຸໄວ້."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
 "device."
 msgstr ""
-"ເລືອກຢ່າງລະມັດລະວັງ. ກວດສອບການດາວໂຫຼດຂອງທ່ານ. "
-"ປະຕິບັດຕາມເອກະສານຄູ່ມືສຳລັບອຸປະກອນຂອງທ່ານ."
+"ເລືອກຢ່າງລະມັດລະວັງ. ກວດສອບການດາວໂຫຼດຂອງທ່ານ. ປະຕິບັດຕາມເອກະສານຄູ່ມືສຳລັບອຸປະກອນຂອງທ່ານ."
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "ເລືອກຮາດແວທີ່ທ່ານຈະຮັບໃຊ້ UFlinux ຢູ່ເທິງອຸປະກອນນັ້ນ."
+msgid "Choose screenshot options"
+msgstr "ເລືອກຕົວເລືອກການຖ່າຍຮູບໜ້າຈໍ"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "ເລືອກຮາດແວທີ່ທ່ານຈະຮັບໃຊ້ UFLinux ຢູ່ເທິງອຸປະກອນນັ້ນ."
 
 msgid "Choose the right image"
 msgstr "ເລືອກຮູບພາບທີ່ເໝາະສົມ"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr "ເລືອກ​ຕົວຄວບຄຸມ​ຂອງ​ແຖບ​ພາລະ​ບົດບາດ​ທີ່​ຈະ​ສະແດງ ແລະ ວິທີການ​ຈັດການ​ພື້ນ​ທີ່​ເຮັດວຽກ​ເສມືນ."
+
+msgid "Choose who can connect"
+msgstr "ເລືອກວ່າໃຜສາ"
+
+msgid "Choose your desktop controls"
+msgstr "ເລືອກ​ການ​ຄວບຄຸມ​ພື້ນ​ທີ່​ເຮັດວຽກ​ຂອງທ່ານ"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"ເລືອກພາສາສະແດງ, ຮູບແບບພາກພື້ນ, ແລະ ການຈັດວາງແປ້ນພິມໃນ ການຕັ້ງຄ່າ. ເລີ່ມຕົ້ນ ສະແດງຊື່ທີ່ແປ ແລະ "
+"ຄໍາອະທິບາຍຂອງ​ແອັບພລິເຄຊັນທີ່​ມີ​ຢູ່​ແລ້ວ."
+
+msgid "Choose your hardware to see available images."
+msgstr "ເລືອກຮາດແວຂອງທ່ານ ເພື່ອເບິ່ງຮູບທີ່ມີຢູ່."
+
 msgid "Choose your image"
 msgstr "ເລືອກຮູບພາບຂອງທ່ານ"
+
+msgid "Compare device images"
+msgstr "ປຽບທຽບຮູບພາບຂອງອຸປະກອນ"
+
+msgid "Configure the desktop"
+msgstr "ຕັ້ງຄ່າ​ພື້ນ​ທີ່​ເຮັດວຽກ"
+
+msgid "Connect drives and shares"
+msgstr "ເຊື່ອມຕໍ່ໄດຣວ ແລະ ຊີຣສ"
+
+msgid "Connect during installation or first boot"
+msgstr "ເຊື່ອມຕໍ່ໃນລະຫວ່າງການຕິດຕັ້ງ ຫຼື ການເປີດເຄື່ອງຄັ້ງທຳອິດ"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"ເຊື່ອມຕໍ່ກັບພື້ນທີ່ແບ່ງປັນ SMB, NFS, SFTP, WebDAV ຫຼື FTP ແລະເຊື່ອມຕໍ່ຄືນຈາກພາບເຄືອຂ່າຍ. ແຟລ໌ USB "
+"ຈະປາກົດຢູ່ແຖບຂ້າງ ພ້ອມກັບຕົວຄວບຄຸມຖອດການເຊື່ອມຕໍ່ ແລະ ດຶງແຟລ໌ອອກ."
+
+msgid "Connect to a session"
+msgstr "ເຊື່ອມຕໍ່ກັບເຊສຊັນ"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"ເຊື່ອມຕໍ່ກັບເຄື່ອງ UFLinux ຂອງທ່ານຈາກໄຄລິເອັນ RDP ຫຼືເບຣວເຊີ. "
+"ຜູ້ໃຊ້ແຕ່ລະຄົນທີ່ເຂົ້າສູ່ລະບົບແລ້ວຈະໄດ້ຮັບເຊສຊັນໂຕະເຮັດວຽກສ່ວນຕົວ."
+
+msgid "Current language"
+msgstr "ພາສາປັດຈຸບັນ"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "ດາວໂຫຼດ UFLINUX"
 
-msgid "Dark"
-msgstr ""
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "ວັດສະດຸປົກຫຸ້ມຈໍ Dark Ivy: ໃບສີມືດພ້ອມຢອດນ້ຳ"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"ການ​ຕັ້ງຄ່າ​ພື້ນ​ທີ່​ເຮັດວຽກ​ດ້ວຍ​ການ​ຄວບຄຸມ​ພື້ນ​ຖານ​ເຊັ່ນ: ຕົວ​ຄວບຄຸມ​ການ​ຄົ້ນຫາ​ເອກະສານ, ຕົວ​ຄວບ​ຄຸມ​ພື້ນ​ພື້ນ​ "
+"virtual desktop ແລະ​ການ​ຕັ້ງຄ່າ ​Taskbar"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"ຄົ້ນພົບ UFLinux, ເດສກທອບ Alpine Linux ແບບຂ້ອນຂ້າງຫຼຸດລົງ. ດາວໂຫຼດຮູບພາບສຳລັບ PC, "
+"ເຄື່ອງຈຳລອງສະເໝືອນ ແລະ ບອດທີ່ເລືອກໄວ້."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr "ຄົ້ນພົບໃນ UFLinux Software. ການມີຢູ່ໃນຄັງຂໍ້ມູນຂຶ້ນກັບແຫຼ່ງ ແລະ ສະຖາປັດຕະຍະກຳຂອງທ່ານ."
 
 msgid "Documentation"
 msgstr "ເອກະສານ"
@@ -166,44 +331,102 @@ msgstr "ດາວໂຫຼດ"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"ດາວໂຫຼດ SHA256SUMS ສຳລັບ ISOs ຫຼື .sha256 sidecar ສຳລັບຮູບພາບດິສກ໌ ຈາກການເຜີຍແຜ່ດຽວກັນ. "
+"ກວດເບິ່ງລາຍການສຳລັບການດາວໂຫຼດຂອງທ່ານ ແລະ ກວດສອບການຢັ້ງຢືນ artifact ຂອງ GitHub."
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
-"ດາວໂຫຼດ UFlinux ISO ແລະຮູບພາບດິສກ. ເລືອກຕາມສະຖາປັດຕະຍະກຳ ແລະອຸປະກອນ, "
+"ດາວໂຫຼດ UFLinux ISO ແລະຮູບພາບດິສກ. ເລືອກຕາມສະຖາປັດຕະຍະກຳ ແລະອຸປະກອນ, "
 "ພ້ອມລິ້ງຊອກກວດຊີຄັບ ແລະເຄື່ອງຊ່ວຍເລືອກຮູບພາບ."
 
 msgid "Downloads"
 msgstr "ການດາວໂຫຼດ"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"ລາກແອັບຈາກເມນູເລີ່ມ ຫຼື ແອັບໄຟລ໌ໄປໃສ່ເດັສທັອບເພື່ອສ້າງທາງລັດ. ຖ້າຕ້ອງການປັກໝຸດແອັບ "
+"ໃຫ້ປ່ອຍແອັບລົງລະຫວ່າງຕົວເປີດແອັບໃນແຖບວຽກ. ເລືອກຫຼາຍໄອຄອນເທິງເດັສທັອບເພື່ອຍ້າຍພ້ອມກັນ."
 
 msgid "Experimental"
 msgstr "ທົດລອງ"
 
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
+msgstr "ຮູບພາບທົດລອງ. ວາງແຜນຈະໃຊ້ຄອນໂຊລຊີຣີອັລເທິງ SpacemiT K1."
+
 msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
+msgstr "ຮູບພາບທົດລອງ. ລະບົບບູດ Dragon Q6A ໃນປັດຈຸບັນ ຍັງຕ້ອງການການຢືນຢັນທາງດ້ານຮ່າງກາຍ."
+
+msgid "Explore UFLinux Files"
+msgstr "ສຳຫຼວດ UFLinux ໄຟລ໌"
+
+msgid "Explore UFLinux Software"
+msgstr "ສຳຫຼວດ UFLinux ຊອບແວ"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "ສຳຫຼວດ UFLinux ເບຣາວເຊີເວັບ"
+
+msgid "Explore UFLinux features"
+msgstr "ສຳຫຼວດ UFLinux ຄຸນສົມບັດ"
+
+msgid "Explore features"
+msgstr "ສຳຫຼວດຄຸນສົມບັດ"
+
+msgid "Features"
+msgstr "ຄຸນສົມບັດ"
+
+msgid "Files puts folders, drives, and search within reach."
+msgstr "ໄຟລ໌ເຮັດໃຫ້ໂຟ່ນເດີ, ໄດຣວ ແລະ ການຄົ້ນຫາຢູ່ໃນມືໄດ້."
+
+msgid "Find and install an app"
+msgstr "ຊອກຫາ ແລະ ຕິດຕັ້ງແອັບ"
+
+msgid "Find and preview open apps"
+msgstr "ຊອກຫາ ແລະ ເບິ່ງຕົວຢ່າງແອັບທີ່ເປີດຢູ່"
+
+msgid ""
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
 msgstr ""
+"ຊອກຫາແອັບ ແລະ ໄຟລ໌ຈາກແທ່ນວຽກ, ຈັດວາງໜ້າຈໍຄຽງກັນ, ແລະ ເຂົ້າເຖິງ Wi-Fi ຫຼື "
+"ສຽງໂດຍບໍ່ຕ້ອງອອກຈາກວຽກຂອງທ່ານ."
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr ""
+"ຊອກຫາແອັບ, ຈັດການໜ້າຈໍ, ແລະ ປ່ຽນການຕັ້ງຄ່າປະຈຳວັນຈາກແທ່ນວຽກທີ່ຄຸ້ນເຄີຍໃນໜ້າຈໍເດັສກທັບ Pila "
+"Wayland."
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr "ຊອກແອັບ, ເລືອກ APK ຫຼື Flatpak ແຫຼ່ງທີ່ມີຢູ່, ແລະ ເບິ່ງວ່າຈະມີຫຍັງປ່ຽນກ່ອນທີ່ຈະອັບເດດ."
 
 msgid "Find my image"
 msgstr "ຊອກຫາຮູບແບບຂອງຂ້ອຍ"
+
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
+msgstr ""
+"ຊອກຫາລາຍລະອຽດຂອງຕົວປະມວນຜົນ, ກຣາຟິກ ແລະ ພື້ນທີ່ເກັບຂໍ້ມູນໃນຂໍ້ມູນລະບົບ. ໃຊ້ Mission Center "
+"ເພື່ອເບິ່ງວ່າແອັບໃດໆກຳລັງໃຊ້ CPU ຫຼື ໜ່ວຍຄວາມຈຳໃນເວລາຈິງ."
 
 msgid "Find the right image, or go straight to the complete list."
 msgstr "ຊອກຫາຮູບແບບທີ່ເໝາະສົມ, ຫຼື ໄປທ"
 
 msgid "Find your image"
 msgstr "ຊອກຮູບຂອງເຈົ້າ"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
 
 msgid "GET STARTED"
 msgstr "ເລີ່ມຕົ້ນ"
@@ -214,11 +437,14 @@ msgstr "ຕ້ອງການ firmware ISO ແບບທົ່ວໄປ · ທີ
 msgid "Get started"
 msgstr "ເລີ່ມຕົ້ນ"
 
+msgid "Get system packages and apps from one repository"
+msgstr "ເອົາ​ຄັອບ​ແວ​ລະບົບ ແລະ ​ໂປແກຼມ​ຈາກ​ບ່ອນເກັບ​ຂໍ້ມູນ​ດຽວ"
+
+msgid "Get to know your computer"
+msgstr "ຮຽນຮູ້ຈັກຄອມພິວເຕີຂອງທ່ານ"
+
 msgid "Getting started"
 msgstr "ການເລີ່ມຕົ້ນ"
-
-msgid "Hard drives and SSDs"
-msgstr "ຮາດດິສ ແລະ SSD"
 
 msgid "How to check your architecture"
 msgstr "ວິທີກວດສອບສະຖາປັດຕະຍະກຳຂອງທ່ານ"
@@ -235,8 +461,14 @@ msgid ""
 "setup and updates."
 msgstr ""
 "ການຕິດຕັ້ງ ISO ແລະ ການບັງຄັບໃຊ້ board-image ໃນການບັງຄັບເລີ່ມຕົ້ນຄັ້ງທຳອິດ "
-"ປະຕິບັດຕາມຂັ້ນຕອນທີ່ແຕກຕ່າງກັນ. ອ່ານເອກະສານສຳລັບຂໍ້ກຳນົດກ່ຽວກັບ partition, "
-"ລາຍລະອຽດການ"
+"ປະຕິບັດຕາມຂັ້ນຕອນທີ່ແຕກຕ່າງກັນ. ອ່ານເອກະສານສຳລັບຂໍ້ກຳນົດກ່ຽວກັບ partition, ລາຍລະອຽດການ"
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"ໃນການຕັ້ງຄ່າ, ເລືອກວ່າຜູ້ໃຊ້ ຫຼື ກຸ່ມໃດແດ່ທີ່ສາມາດເຂົ້າສູ່ລະບົບໄດ້. ຕັ້ງຂີດຈຳກັດເຊສຊັນ, ເປີດ ຫຼື "
+"ປິດໄຄລິເອັນເບຣາວເຊີ, ແລະ ເລືອກໂຄເດັກສຳລັບການຕັ້ງຄ່າຂອງທ່ານ."
 
 msgid "Install and make it yours"
 msgstr "ຕິດຕັ້ງ ແລະ ເຮັດໃຫ້ເປັນຂອງທ່ານ"
@@ -244,11 +476,16 @@ msgstr "ຕິດຕັ້ງ ແລະ ເຮັດໃຫ້ເປັນຂອ�
 msgid "Installed PC, board & VM images"
 msgstr "ຮູບພາບ PC, ບອດ ແລະ VM ທີ່ຕິດຕັ້ງແລ້ວ"
 
-msgid "Installed disk · F2FS"
-msgstr "ແຜ່ນດິສທີ່ຕິດຕັ້ງແລ້ວ · F2FS"
-
 msgid "Installed disk · XFS"
 msgstr "ແຜ່ນດິສທີ່ຕິດຕັ້ງແລ້ວ · XFS"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"ລະບົບທີ່ຕິດຕັ້ງແລ້ວໃຊ້ swap ທີ່ອັດສະລິຍະ ໂດຍອີງໃສ່ RAM ທີ່ມີຢູ່. "
+"ເຄື່ອງທີ່ຮອງຮັບມີໂປຣໄຟລ໌ກຳລັງສຳລັບການເຮັດວຽກທີ່ງຽບກວ່າ, ການໃຊ້ງານທີ່ສົມດຸນ, ຫຼືປະສິດທິພາບ."
 
 msgid "Installed virtual disk"
 msgstr "ແຜ່ນດິສສະເໝືອນທີ່ຕິດຕັ້ງແລ້ວ"
@@ -256,12 +493,19 @@ msgstr "ແຜ່ນດິສສະເໝືອນທີ່ຕິດຕັ້ງ
 msgid "I’m not sure"
 msgstr "ຂ້ອຍບໍ່ແນ່ໃຈ"
 
+msgid "Keep source and destination side by side"
+msgstr "ໃຫ້ເອົາທາງແຫຼ່ງ ແລະ ທາງປາຍທາງ"
+
+msgid "Keep two windows in view"
+msgstr "ເບິ່ງ Windows ສອງໜ່ວຍໃຫ້ຢູ່ໃນສາຍຕາ"
+
 msgid ""
 "Leaf and stem merged into one continuous vector silhouette; original "
 "circular badge retained."
-msgstr ""
-"ໃບ ແລະ ກິ່ງຕົ້ນຖືກລວມເຂົ້າກັນເປັນຮູບຊົງເວັກເຕີຕໍ່ເນື່ອງອັນດຽວ; "
-"ສັນຍາລັກຮູບວົງມົນເດີມຍັງຄົງເຫຼືອ."
+msgstr "ໃບ ແລະ ກິ່ງຕົ້ນຖືກລວມເຂົ້າກັນເປັນຮູບຊົງເວັກເຕີຕໍ່ເນື່ອງອັນດຽວ; ສັນຍາລັກຮູບວົງມົນເດີມຍັງຄົງເຫຼືອ."
+
+msgid "Learn about browser extensions"
+msgstr "ຮຽນຮູ້ກ່ຽວກັບສ່ວນຂະຫຍາຍເບຣວຊີເຊີ"
 
 msgid "Less noise.<br>More Linux."
 msgstr "ສຽງລົບກວ່າ.<br>Linux ຫຼາຍຂຶ້ນ."
@@ -272,20 +516,67 @@ msgstr "ISO ແບບ Live / ແບບຕິດຕັ້ງ"
 msgid "Live desktop / installer"
 msgstr "ໜ້າຈໍ Desktop ແບບ Live / ແບບຕິດຕັ້ງ"
 
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"ຊອກຫາຮູບພາບທີ່ສ້າງໄວ້ລ່ວງໜ້າສຳລັບ PC, UEFI ເຄື່ອງຈຳລອງສະເໝືອນຄອມພິວເຕີ, ແລະ Raspberry Pi "
+"3–5 ໃນການດາວໂຫຼດສຳລັບການເຜີຍແຜ່. ຮູບພາບບອດ Dragon Q6A-class ແລະ SpacemiT K1 "
+"ແມ່ນແບບທົດລອງ. ກວດເບິ່ງຄູ່ມືອຸປະກອນ ແລະ ຊັບສິນທີ່ມີຢູ່ສຳລັບການເຜີຍແຜ່ຂອງທ່ານ."
+
 msgid "Made to feel at home."
 msgstr "ຖືກສ້າງຂຶ້ນໃຫ້ຮູ້ສຶກຄືຢູ່ເຮືອນ."
 
 msgid "Main navigation"
 msgstr "ການນຳທາງຫຼັກ"
 
+msgid "Manage memory and power"
+msgstr "ຈັດການໜ່ວຍຄວາມຈຳ ແລະ ພະລັງງານ"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr "ຈັດການສະແດງເວີຊັນປັດຈຸບັນ ແລະ ເວີຊັນທີ່ມີຢູ່ ພ້ອມກັບຂະໜາດການດາວໂຫຼດ."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"ຈັດການໂປຣແກຣມທີ່ຕິດຕັ້ງແລ້ວ ແລະ ການອັບເດດທີ່ມີ. ທົບທວນເວີຊັນ ແລະ ຂະໜາດ, ອັບເດດແຕ່ລະອັນ ຫຼື "
+"ທັງໝົດພ້ອມກັນ, ແລະ ຕິດຕາມຄວາມຄືບໜ້າໃນໜ້າວຽກ."
+
+msgid "Manage updates"
+msgstr "ຈັດການການອັບເດດ"
+
 msgid "Match the guest configuration, not the browser"
 msgstr "ໃຫ້ສອດຄ"
+
+msgid "Match video formats to your hardware"
+msgstr "ໃຫ້ຮູບແບບວິດີໂອສອດຄ່ອງກັບຮາດແວຂອງທ່ານ"
 
 msgid "Most modern PCs and laptops"
 msgstr "ຄອມພິວເຕີ ແລະ ແລັບໂຕຣດ໌ສະໄໝໃໝ່ສ່ວນຫຼາຍ"
 
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
+msgstr ""
+"ຍ້າຍລະຫວ່າງໂຟ່ນເດີທ້ອງຖິ່ນ, ແຟຣມ USB, ແລະ ການແບ່ງປັນໃນເຄືອຂ່າຍ "
+"ໃນໂປຣແກຣມຈັດການໄຟລ໌ທີ່ມີພາບແບ່ງ, ການເບິ່ງຕົວຢ່"
+
+msgid "No languages found."
+msgstr "ບໍ່ພົບພາສາ."
+
 msgid "Not sure where to start?"
 msgstr "ບໍ່ແນ່ໃຈວ່າຈະເລີ່ມຈາກໃສບໍ?"
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"ຂໍ້ສະເໜີສຳລັບແອັບດຽວກັນສາມາດປາກົດຮ່ວມກັນໃນໜ້າດຽວ. ເບິ່ງ repository ຫຼື Flatpak remote, "
+"ເລືອກຂໍ້ສະເໜີທີ່ທ່ານຕ້ອງການ, ແລະ ຮັກສາແຫຼ່ງທີ່ຕ້ອງການສຳລັບແອັບນັ້ນ."
 
 msgid "Older releases"
 msgstr "ສະບັບທີ່ເກົ່າກວ່າ"
@@ -295,9 +586,8 @@ msgid ""
 "kernel. For Arm boards, check the boot firmware and use a board-specific "
 "image when available."
 msgstr ""
-"ໃນ Linux, <code>uname -m</code> ລາຍງານສະຖາປັດຕະຍະກຳຂອງ kernel "
-"ທີ່ກຳລັງເຮັດວຽກ. ສຳລັບບອດ Arm, ກວດເບິ່ງ firmware ຂອງ boot ແລະ ໃຊ້ image "
-"ທີ່ສະເພາະບອດ ເມື່ອມີ."
+"ໃນ Linux, <code>uname -m</code> ລາຍງານສະຖາປັດຕະຍະກຳຂອງ kernel ທີ່ກຳລັງເຮັດວຽກ. "
+"ສຳລັບບອດ Arm, ກວດເບິ່ງ firmware ຂອງ boot ແລະ ໃຊ້ image ທີ່ສະເພາະບອດ ເມື່ອມີ."
 
 msgid ""
 "On Linux, run uname -m. On Windows, open Settings → System → About → System "
@@ -306,14 +596,50 @@ msgid ""
 msgstr ""
 "ໃນ Linux, ໃຫ້ລະຫັດ uname -m. ໃນ Windows, ເປີດ Settings → System → About → "
 "System type. ບອດ ARM ແລະ RISC-V ຕ້ອງການ firmware ທີ່ເຂົ້າກັນໄດ້; CPU "
-"ທີ່ສອດຄ່ອງກັນພຽງຢ່າງດຽວບໍ່ພຽງພໍ. ຖ້າບໍ່ແນ່ໃຈ, "
-"ໃຫ້ກວດເບິ່ງຄູ່ມືຮາດແວຂອງໂຄງການກ"
+"ທີ່ສອດຄ່ອງກັນພຽງຢ່າງດຽວບໍ່ພຽງພໍ. ຖ້າບໍ່ແນ່ໃຈ, ໃຫ້ກວດເບິ່ງຄູ່ມືຮາດແວຂອງໂຄງການກ"
 
 msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
 msgstr ""
+"ເຄືອຂ່າຍເປີດ, Bluetooth, ສຽງ ຫຼື ກຳລັງຈາກແຜງຄວບຄຸມ. ຈັດວາງໂມນິເຕີ ແລະ "
+"ປັບຂະໜາດຂອງພວກມັນໃນການຕັ້ງຄ່າ. ຮູບລັກສະນະຄວບຄຸມຮູບແບບມືດ ແລະ ສະຫວ່າງ ແລະ ໃຫ້ທ່ານເລືອກພື້ນຫຼັງ."
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"ເປີດ​ຊອບແວ ແລະ ເລືອກ ເຮັດ​ໃຫ້​ສະອາດ ເພື່ອ​ກວດ​ສອບ​ແຫຼ່ງ​ໂດຍ​ມື ໃນຂະນະທີ່​ທ່ານ​ພະຍາຍາມ​ໃຊ້ UFLinux. "
+"ການກວດສອບ​ແບບ​ອັດຕະໂນມັດ​ຈະ​ສືບຕໍ່​ໃນ​ລະບົບ​ທີ່​ໄດ້​ຕິດຕັ້ງ ເມື່ອ​ເປີດ​ໃນ​ຕົວເລືອກ​ສ່ວນ​ຕົວ."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"ເປີດຂໍ້ມູນລະບົບ ເພື່ອກວດສອບຕົວປະມວນຜົນ, ກຣາຟິກ, ການເກັບຂໍ້ມູນ ແລະ ລະບົບປະຕິບັດການ. Mission "
+"Center ສະແດງການໃຊ້ຊັບພະຍາກອນແບບທັນທີ ແລະ ຂະບວນການທີ່ກຳລັງເຮັດວຽກ."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr "ເປີດໂຟ່ນເດີໃນແທັບອື່ນ, ແພນອື່ນ, ຫຼືເທີມິນາຈາກເມນູບໍລິບົດຂອງມັນ."
+
+msgid "Open a shared folder from Files"
+msgstr "ເປີດໂຟ່ນເດີທີ່ແບ່ງປັນຈາກ Files"
+
+msgid "Open installed apps from Files"
+msgstr "ເປີດແອັບທີ່ຕິດຕັ້ງແລ້ວຈາກໄຟລ໌"
+
+msgid "Organize files in one window"
+msgstr "ຈັດລະບຽບໄຟລ໌ໃນຫນ້າຈໍດຽວ"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr "ຈັດລະບຽບໄຟລ໌, ຕິດຕັ້ງ ແລະ ອັບເດດຊອບແວ, ແລະ ສຳຫຼວດແອັບເດສຄທອບ UFLinux."
 
 msgid "Original source"
 msgstr "ແຫຼ່ງຕົ້ນສະບັບ"
@@ -324,28 +650,130 @@ msgstr "ຮາດແວອື່ນ / ຂ້ອຍບໍ່ແນ່ໃຈ"
 msgid "Overview"
 msgstr "ພາບລວມ"
 
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"ສະແດງ​ການ​ສັງເກດ​ເບິ່ງ​ລວມ​ຂອງ​ເອກະສານ ແລະ ການ​ຕັ້ງຄ່າ​ຢູ່​ເທິງ​ພື້ນ​ທີ່​ເຮັດວຽກ​ໜຶ່ງ ແລະ ພື້ນ​ທີ່ເຮັດວຽກ​ທີ່​ວ່າງ​ຢູ່​"
+"ຂ້າງ​ມັນ"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr "ເບິ່ງ​ລວມ​ສະແດງ​ຮູບ​ນ້ອຍ​ຂອງ​ໜ້າ​ຈໍ ແລະ បង្អួច​ທີ່​ເປີດ​ຢູ່. ດຶງ​ໜ້າ​ຕ່າງ​ໄປ​ທີ່​ຮູບ​ໃຫຍ່ ເພື່ອ​ເຄື່ອນ​ໄຫວ​ມັນ."
+
 msgid "PC or laptop"
 msgstr "PC ຫຼື ແລັດແພັດ"
 
+msgid "PCs, virtual machines, and boards"
+msgstr "PC, ເຄື່ອງຈຳລອງສະເໝືອນຄອມພິວເຕີ, ແລະ ບອດ"
+
 msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
 msgstr ""
+"ຈັບຄູ່ແທັດສອງອັນກັບ F3 ເພື່ອຈັດລຳດັບຮູບຖ່າຍ, ຍ້າຍໄຟລ໌ທີ່ດາວໂຫຼດ, "
+"ຫຼືຄັດລອກໄຟລ໌ໄປຍັງດຣາອິບໃນໜ້າຕ່າງດຽວ. ໃຊ້ຄໍລຳມິລເລີເພື່ອຕິດຕາມລຳດັບຊັ້ນຂອງໂຟເດີ "
+"ໂດຍບໍ່ສູນເສຍການເຫັນໂຟເດີປົກຄຸມ."
+
+msgid "Pick a prebuilt image"
+msgstr "ເລືອ"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "Pila ສະແດງຕຳແໜ່ງປ່ອງຢ້ຽມລ່ວງໜ້າ ກ່ອນທີ່ທ່ານຈະວາງມັນລົງ."
 
 msgid "Prepare your media"
 msgstr "ກະກຽມສື່ຂອງທ່ານ"
 
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"ກົດ Super+S ຫຼື ກົດ ຄົ້ນຫາ ເພື່ອ​ຊອກຫາ​ແອັບພລິເຄຊັນ ແລະ ເອກະສານ​ໃນ​ລາຍການ​ຕົວ​ຊີ້​ວັດ​ທີ່​ໃຊ້​ໂດຍ ໄຟລ໌. "
+"ຈັດການຜົນການກວດສອບໃຫ້ເປັນແອັບພລິເຄຊັນ ຫຼື ເອກະສານ ແລະ "
+"ໃຊ້ປຸ່ມລູກສອນເພື່ອເບິ່ງລາຍລະອຽດກ່ອນເປີດຜົນການກວດພົບ."
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"ເບິ່ງຕົວຢ່າງໄຟລ໌ທີ່ເລືອກແລ້ວດ້ວຍ Space, ຕິດໝາຍໄຟລ໌ໃນໂຟເດີທີ່ເຈົ້າເຂົ້າເບິ່ງເລື້ອຍໆ, ແລະ "
+"ຕິດດາວໃສ່ໄຟລ໌ແຕ່ລະໄຟລ໌. ທຳການເບິ່ງໄຟລ໌ ZIP, TAR ແລະ 7z ໃນຮູບແບບໂຟເດີ ແລະ "
+"ຖອດໄຟລ໌ເຫຼົ່ານັ້ນອອກຈາກ Files."
+
+msgid "Preview and organize files"
+msgstr "ເບິ່ງຕົວຢ່າງ ແລະ ຈັດລະບຽບໄຟລ໌"
+
+msgid "Preview files and work inside archives"
+msgstr "ເບິ່ງຕົວຢ່າງໄຟລ໌ ແລະ ເຮັດວຽກພາຍໃນໄຟລ໌ອັນລວມ"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Print Screen ຈະເປີດຊັ້ນປົກ"
+
+msgid "Read about memory compression"
+msgstr "ອ່ານກ່ຽວກັບການບີບອັດໜ່ວຍຄວາມຈຳ"
+
+msgid "Read about software updates"
+msgstr "ອ່ານ​ກ່ຽວກັບ​ການ​ອັບເດດ​ຊອບແວ"
+
+msgid "Read about updates and packages"
+msgstr "ອ່ານກ່ຽວກັບການອັບເດດ ແລະ ແພັກເກັດ"
+
 msgid "Read documentation"
 msgstr "ອ່ານເອກະສານ"
+
+msgid "Read the Files guide"
+msgstr "ອ່ານຄູ່ມື Files"
+
+msgid "Read the Remote Desktop guide"
+msgstr "ອ່ານຄູ່ມື Remote Desktop"
+
+msgid "Read the Software centre guide"
+msgstr "ອ່ານຄູ່ມື Software centre"
+
+msgid "Read the browser guide"
+msgstr "ອ່ານຄູ່ມືເບຣວເຊີ"
+
+msgid "Read the desktop guide"
+msgstr "ອ່ານຄູ່ມືເດສກທັອບ"
+
+msgid "Read the first-boot guide"
+msgstr "ອ່ານ​ຄູ່ມື​ການ​ເລີ່ມ​ຕົ້ນ​ຄັ້ງ​ທຳ​ອິດ"
+
+msgid "Read the installation guide"
+msgstr "ອ່ານຄູ່ມືການຕິດຕັ້ງ"
+
+msgid "Read the screen capture guide"
+msgstr "ອ່ານຄູ່ມືການຖ່າຍພາບໜ້າຈໍ"
 
 msgid "Read the setup guide"
 msgstr "ອ່ານຄູ່ມືການຕັ້ງຄ່າ"
 
-msgid "Ready for the everyday"
-msgstr ""
+msgid "Read the upgrade guide"
+msgstr "ອ່ານ​ຄູ່ມື​ອັບເດດ"
+
+msgid "Ready for browsing and email"
+msgstr "ພ້ອມສຳລັບການເບິ່ງເວັບ ແລະ ອີເມວ"
 
 msgid "Recommended image"
 msgstr "ຮູບພາບທີ່ແນະນຳ"
+
+msgid "Record a walkthrough"
+msgstr "ບັນທຶກວິດີໂອການນຳໃຊ້"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr ""
+"ບັນທຶກໜ້າຈໍ ຫຼື ພື້ນທີ່ທີ່ເລືອກ, ຈາກນັ້ນໃຊ້ເຄື່ອງຈັບເວລາໃນແຖບໜ້າວຽກ ເພື່ອຢຸດ ຫຼື ຢຸດຊົ່ວຄາວ. "
+"ການຕັ້ງຄ່າຈະສະແດງວ່າບາກແອນດ໌ການບັນທຶກມີໃຊ້ຫຼືບໍ່ ແລະ ຊ່ວຍໃຫ້ເຈົ້າເລືອກສຽງ ແລະ ຄຸນນະພາບ."
+
+msgid "Release downloads"
+msgstr "ເຜີຍແຜ່ການດາວໂຫຼດ"
 
 msgid "Release information from GitHub"
 msgstr "ເຜີຍແຜ່ຂໍ້ມູນຈາກ GitHub"
@@ -353,22 +781,93 @@ msgstr "ເຜີຍແຜ່ຂໍ້ມູນຈາກ GitHub"
 msgid "Release notes"
 msgstr "ໝາຍເຫດການເຜີຍແຜ່"
 
+msgid "Remote Desktop"
+msgstr "ເດັສທັອບທາງໄກ"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "ການຕັ້ງຄ່າ Remote Desktop ໃນ UFLinux Settings"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr "ໂຕະໄກຖືກປິດໄວ້ໃນການຕິດຕັ້ງໃໝ່ ແລະ ສາມາດເປີດໃຊ້ໄດ້ໃນການຕັ້ງຄ່າ."
+
 msgid "Report an issue"
 msgstr "ລາຍງານບັນຫາ"
 
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
+msgid "Review the configuration"
+msgstr "ທົບທວນການຕັ້ງຄ່າ"
 
 msgid "Saved release information"
 msgstr "ຂໍ້ມູນການເຜີຍແຜ່ທີ່ບັນທຶກໄວ້"
 
+msgid "Screenshots and screen recording"
+msgstr "ຮູບຖ່າຍໜ້າຈໍ ແລະ ການບັນທຶກວິດີໂອໜ້າຈໍ"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"ຄົ້ນຫາຈາກ Start, ຕິດແອັບທີ່ເຈົ້າໃຊ້ຫຼາຍທີ່ສຸດ, ແລະ "
+"ໂຍນເມົາໄປເທິງປຸ່ມແຖບໜ້າວຽກເພື່ອເບິ່ງຕົວຢ່າງປ່ອງຂອງມັນ. ນາທີເປີດປະຕິທິນ ແລະ ສູນແຈ້ງເຕືອນ."
+
+msgid "Search from the taskbar"
+msgstr "ຄົ້ນຫາ​ຈາກ​រບາ​ນ​ພາລະກິດ"
+
+msgid "Search languages"
+msgstr "ຄົ້ນຫາພາສາ"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr "ຄົ້ນຫາ​ລາຍຊື່​ທີ່​ກົງ​ກັບ​ໂປແກຼມ​ທີ່​ຢູ່​ຂ້າງ​ເທິງ​ຂອງ​ເອກະສານ ແລະ ສະແດງ​ການ​ເຮັດ​ໃຫ້​ຜົນ​ທີ່​ໄດ້​ເລືອກ."
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"ເບິ່ງວ່າ UFLinux ສ້າງຂຶ້ນເທິງ Alpine Linux ແນວໃດ, ຈັດການຊອບແວແນວໃດ, ແລະ "
+"ປັບການຕັ້ງຄ່າໜ່ວຍຄວາມຈຳ ແລະ ພະລັງງານໃຫ້ເໝາະກັບເຄື່ອງຂອງເຈົ້"
+
+msgid "See more in the file list"
+msgstr "ເບິ່ງ​ເພີ່ມເຕີມ​ໃນ​ລາຍຊື່​ໄຟລ໌"
+
+msgid "See supported devices"
+msgstr "ເບິ່ງອຸປະກອນທີ່ຮອງຮັບ"
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"ເບິ່ງ UFLinux ໜ້າເດີສຄອບ, ແອັບ, ການຖ່າຍພາບໜ້າຈໍ, ເດີສຄອບທາງໄກ, ຕົວເລືອກຮາດແວ, ແລະ ພື້ນຖານ "
+"Alpine Linux."
+
+msgid "See the desktop"
+msgstr "ເບິ່ງໜ້າເດີສະໂຕປ໌"
+
+msgid "See what the machine is doing"
+msgstr "ເບິ່ງວ່າເຄື່ອງກຳລັງເຮັດຫຍັງຢູ່"
+
+msgid "See where an app comes from"
+msgstr "ເບິ່ງວ່າແອັບມາຈາກໃສ"
+
+msgid "Select a file and press Space to open the preview."
+msgstr "ເລືອກ​ເອກະສານ ແລະ ກົດ​ປຸ່ມ​ປ່ອງຢ້ຽມ ເພື່ອ​ເປີດ​ການ​ເບິ່ງ​ກ່ອນ."
+
 msgid "Select language"
 msgstr "ເລືອກພາສາ"
 
-msgid "Simple by design."
-msgstr ""
+msgid "Select several desktop icons to move them together."
+msgstr "ເລືອກໄອຄອນໂຕະເຮັດວຽກຫຼາຍໜ່ວຍເພື່ອຍ້າຍພ້ອມກັນ."
+
+msgid "Select the server type before entering the address."
+msgstr "ເລືອກປະເພດເຊີເວີກ່ອນທີ່ຈະປ້ອນທີ່ຢູ"
+
+msgid "Set up a preinstalled computer"
+msgstr "ຕັ້ງຄ່າ​ຄອມພິວເຕີ​ທີ່​ໄດ້​ຕິດຕັ້ງ​ໄວ້​ລ່ວງໜ້າ"
+
+msgid "Set your language and region"
+msgstr "ຕັ້ງພາສາ ແລະ ເຂດຂອງທ່ານ"
 
 msgid "Single-board computer"
 msgstr "ຄອມພິວເຕີແຜ່ນດຽວ"
@@ -376,42 +875,268 @@ msgstr "ຄອມພິວເຕີແຜ່ນດຽວ"
 msgid "Skip to content"
 msgstr "ຂ້າມໄປຫາເນື້ອຫາ"
 
-msgid "Small at the core"
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
+"ຈັດວາງໜ້າຕ່າງໃຫ້ເຂົ້າກັບແຜນຜັງ ໂດຍດຶງມັນໄປທີ່ດ້ານເທິງຂອງໜ້າຈໍ ຫຼື ກົດ Super+Z. "
+"ເລືອກແຜນຜັງທີ່ກຳນົດໄວ້ລ່ວງໜ້າ ຫຼື ອອກແບບແຜນຜັງຂອງທ່ານເອງ, ແລ້ວປັບຊ່ອງຫວ່າງລະຫວ່າງໜ້າຕ່າງ."
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"ຊອບແວຈະເກັບຄັງລາຍການສຸດທ້າຍທີ່ດາວໂຫຼດມາຈາກແຫຼ່ງແຕ່ລະແຫ່ງໄວ້. ຖ້າຄັງຂໍ້ມູນບໍ່ສາມາດປັບໃໝ່ໄດ້, "
+"ທ່ານຍັງສາມາດເບິ່ງລາຍການທີ່ເກັບໄວ້ໃນແຄຊ໌ຂອງມັນ ແລະ ເບິ່ງສະຖານະການປັບໃໝ່ໄດ້."
 
 msgid "Source and attribution"
 msgstr "ແຫຼ່ງ ແລະ ການລະບຸຕົ"
 
+msgid "Start a private session"
+msgstr "ເລີ່ມເຊສຊັນສ່ວນຕົວ"
+
 msgid "Start again"
 msgstr "ເລີ່ມໃໝ່"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "ເມນູ Start ແລະ ແອັບທີ່ຕິດໄວ້ໃນ taskbar."
+
+msgid "Start menu and taskbar"
+msgstr "ເມນູ Start ແລະ taskbar"
+
+msgid "Start with fewer distractions"
+msgstr "ເລີ່ມດ້ວຍສິ່ງລົບກວນໜ້ອຍລົງ"
 
 msgid "Store"
 msgstr "ເກັບຮັກສາ"
 
-msgid "THE DESKTOP, RECONSIDERED"
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
 msgstr ""
+"ປ່ຽນຈາກເດັສທັບດຽວໄປເປັນເດັສທັບແບບໄດນາມິກໃນການຕັ້ງຄ່າ → ເດັສທັບ. ເປີດພາບລວມດ້ວຍ Super+Tab "
+"ແລະ ລາກໜ້າຕ່າງໄປມາລະຫວ່າງເດັສທັບຕ່າງໆ. Pila ຈະຮັກສາເດັສທັບວ່າງໜຶ່ງໄວ້ໃນໂໝດແບບໄດນາມິກ."
+
+msgid "System Information guide"
+msgstr "ຄູ່ມືຂໍ້ມູນລະບົບ"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "ຂໍ້ມູນລະບົບສະ"
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "ຖ່າຍສະແດງຫນ້າໂດຍບໍ່ອອກຈາກໜ້າເດັສຄອດ"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "ການ​ຄົ້ນຫາ​ໃນ​ແຖບ​ວຽກ​ສະແດງ​ໃຫ້ເຫັນ​ການ​ກົງກັນ​ກັບ​ໂປແກຼມ ແລະ ເອກະສານ"
 
 msgid "Thank you to the people behind the project and its artwork."
 msgstr "ຂອບໃຈຜູ້ຄົນທີ່ຢູ່ເບື້ອງຫຼັງໂຄງການ ແລະ ຜົນງານສິລະປະຂອງມັນ."
 
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "ໜ້າແອັບພລິເຄຊັນໃນໄຟລ໌ UFLinux ສະແດງແອັບພລິເຂຊັນທີ່ຕິດຕັ້ງແລ້ວ"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "ການໂຕ້ວາທີ Connect to Server ທີ່ມີຊ່ອງທີ່ຢູ່ ແລະ ຊ່ອງເຂົ້າສູ່ລະບົບ"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "ເມນູບໍລິບົດ Files ພ້ອມກັບການກະທຳສຳລັບໂຟ່ນເດີທີ່ເລືອກ"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr "ເມນູ Network ສະແດງຕົວຄວບຄຸມການເຊື່ອມຕໍ່ ແລະ ທາງຫຍໍ້ໄປຫາ Settings."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "ເຄື່ອງເລືອກການວາງ Pila ທີ່ມີຕຳແໜ່ງປ່ອງຢ້ຽມສະແດງເດັ່ນ"
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"ບໍລິການ Remote Desktop ເລີ່ມເຊສຊັນ Pila ແຍກຕ່າງຫາກສຳລັບຜູ້ໃຊ້ແຕ່ລະຄົນ. ໃຊ້ RDP client "
+"ຕົ້ນສະບັບ ຫຼື browser client ແບບເລືອກໄດ້ ເພື່ອເປີດມັນຈາກອຸປະກອນອື່ນ."
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "ເມນູ Start ແລະ ແຖບໜ້າວຽກເທິງ UFLinux ໜ້າຈໍເຮັ"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "ຈໍ​ຕ້ອນຮັບ​ການ​ຕັ້ງຄ່າ UFLinux ທີ່ມີ​ຕົວເລືອກ​ພາສາ​ການ​ສະແດງ"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "UFLinux Web Browser ໃນຮູບລັກສະນະມືດຕາມຄ່າເລີ່ມຕົ້ນ"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr "UFLinux Web Browser ໃຊ້ແທ່ນເຄື່ອງມືທີ່ກະທັດຮັດ ແລະ ແທັບແນວນອນ"
+
+msgid "The UFLinux desktop"
+msgstr "ໜ້າເດັສຄອດ UFLinux"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "UFLinux ໜ້າຕ້ອນຮັບຂອງໂປຣແກຣມຕິດຕັ້ງແບບກຣາຟິກ"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "ແຖບໜ້າວຽກ UFLinux ທີ່ເມນູ Network ເປີດຢູ່"
+
+msgid ""
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
+msgstr ""
+"ຕົວກອງໂຄເດັກຈຳກັດຮູບແບບວິດີໂອທີ່ໂຄສະນາໃຫ້ແກ່ເວັບໄຊ ໂດຍອີງໃສ່ການຖອດລະຫັດທາງຮາດແວທີ່ມີຢູ່. "
+"ເວັບໄຊທີ່ຮອງຮັບສາມາດເລືອກຮູບແບບທີ່ເຄື່ອງສາມາດຖອດລະຫັດໄດ້ດ້ວຍຮາດແວ."
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
+msgstr ""
+"ເມທຣິກການສ້າງໃນປັດຈຸບັນກວດສອບ ISO x86_64 ໃນ BIOS ແລະ UEFI ແລະໃຊ້ການທົດສອບການບູດ ແລະ "
+"ການຕິດຕັ້ງທີ່ສະເພາະຕໍ່ສະຖາປັດຕະຍະກຳ ສຳລັບ ISO ອື່ນໆ. "
+"ຮູບພາບອຸປະກອນມີຂອບເຂດການກວດສອບຄວາມຖືກຕ້ອງແຍກຕ່າງຫາກ."
+
+msgid ""
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"ການຈັດວາງແນວນອນແບບເລີ່ມຕົ້ນຈະເຊື່ອງປຸ່ມແຖບຂ້າງ. ເປີດໃຊ້ມັນຈາກ about:config ດ້ວຍຄ່າຕັ້ງຄ່າ "
+"browser.uflinux.showSidebarButton."
+
+msgid "The graphical installer guides you through setup from the live session."
+msgstr "ຕົວຕິດຕັ້ງແບບກຣາຟິກຈະຊີ້ນຳທ່ານຜ່ານການຕັ້ງຄ່າຈາກເຊສຊັນລອດ."
+
+msgid "The system underneath"
+msgstr "ລະບົບທີ່ຢູ່ພາຍໃຕ້"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr ""
+"ວິດສະເຕີກໍປາກົດຢູ່ໃນສະກຸນຊິງຂອງ UFLinux ໜ້າຈໍເຮັດວຽກ. ສິ່ງທີ່ມາຈາກວິດສະເຕີຍັງຄົງໃຊ້ສິດອະນຸຍາດດຽວກັນ."
+
 msgid "This image matches your selected device and architecture."
 msgstr "ຮູບນີ້ສອດຄ່ອງກັບອຸປະກອນ ແລະ ສະຖາປັດຕະຍະກຳທີ່ທ່ານເລືອກ."
 
-msgid "UFlinux contributors"
-msgstr "UFlinux ຜູ້ປະກອບສ່ວນ"
+msgid "This release has no image for your selection."
+msgstr "ການເຜີຍແຜ່ນີ້ບໍ່ມີຮູບສຳລັບການເລືອກຂອງທ່ານ."
 
-msgid "USB drives and SD cards"
-msgstr "ແຟຣມ USB ແລະ ກາດ SD"
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "ໄອຄອນທີ່ເລືອກໄວ້ 3 ຕົວຢູ່ເທິ່ງເດັສທັບ UFLinux"
+
+msgid "Try UFLinux"
+msgstr "ລອງ UFLinux"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr ""
+"ລອງໜ້າຈໍເຮັດວຽກແບບມີຊີວິດ, ຕິດຕັ້ງໃສ່ PC, ຫຼື ເລີ່ມດ້ວຍຮູບທີ່ສ້າງໄວ້ລ່ວງໜ້າສຳລັບເຄື່ອງຈັກສະເໝືອນ ຫຼື "
+"ບອດທີ່ລະບຸໄວ້."
+
+msgid "Try the live desktop on a PC"
+msgstr "ລອງໜ້າຈໍເຮັດວຽກແບບມີຊີວິດໃສ່ PC"
+
+msgid "UFLinux Files"
+msgstr "UFLinux ໄຟລ໌"
+
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr "ເອກະສານ UFLinux ສະແດງຮູບໃນແຖບເບິ່ງກ່ອນໜ້ານີ້ຢູ່ຂ້າງໂຟນເດີ"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr "UFLinux ໄຟລ໌ພ້ອມໂຟ່ນເຮມ, ແຖບຂ"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr "UFLinux ການວາງຊັ້ນປິດການຖ່າຍພາບໜ້າຈໍ ພ້ອມກັບຕົວຄວບຄຸມໜ້າຈໍ, ໜ້າຕ່າງ ແລະ ພື້ນທີ່"
+
+msgid "UFLinux Software"
+msgstr "UFLinux ຊອບແວ"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
+msgstr ""
+"ຊອບແວ UFLinux ນຳຄັງ APK ທີ່ຕັ້ງຄ່າແລ້ວ ແລະ ຣີໂມດ Flatpak ເຂົ້າສູ່ຄັງລາຍການດຽວ. "
+"ເລືອກແຫຼ່ງທີ່ມີຢູ່ໃນໜ້າແອັບ ແລະ ກວດສອບການອັບເດດພາຍໃຕ້ການຈັດການ."
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr "UFLinux ຊອບແວທີ່ສະແດງໜ້າ Discover ແລະ ຫົວໝວດແອັບພລິເຄຊັນ"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr "UFLinux ຊອບແວທີ່ສະແດງກ"
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr "UFLinux ຂໍ້ມູນລະບົບທີ່ສະແດງພາບລວມຂອງ"
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux ເວັບໄຊເບຣາວເຊີ"
+
+msgid ""
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux ເວັບໄຊເບຣວຊີ ຈັບຄູ່ Firefox ESR ກັບ uBlock Origin ແລະ ໂໝດ HTTPS-Only. "
+"Hylki ຈັດການອີເມວ, ໃນຂະນະທີ່ Text Editor, Papers ແລະ Loupe ຄຸ້ມຄອງຂໍ້ຄວາມ, PDF ແລະ "
+"ຮູບພາບ."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux ໃຊ້ Alpine Linux, ບໍລິການ OpenRC ແລະ APK ສຳລັບລະບົບພື້ນຖານ. "
+"ໂຄງການເຜີຍແຜ່ຊຸດລະບົບ ແລະ ຊອບແວທີ່ລົງລາຍເຊັນແລ້ວ, ໂດຍມີການອັບເດດແບບກຣາຟິກທີ່ສາມາດໃຊ້ໄດ້ຜ່ານ "
+"UFLinux Software."
+
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"UFLinux ຕັ້ງຄ່າເປີດໃນຮູບພາບອຸປະກອນແລະຄອມພິວເຕີທີ່ກະກຽມພ້ອມກັບການຕິດຕັ້ງ OEM. "
+"ຕົວເປັນເຈົ້າຂອງເລືອກພາສາ, ທົດສອບແປ້ນພິມ ແລະ ສ້າງບັນຊີ. ການ​ຕັ້ງຄ່າ​ສາມາດ​ສິ້ນສຸດ​ພາຍນອກ​ເຄືອຂ່າຍ​ໄດ້"
+
+msgid "UFLinux contributors"
+msgstr "UFLinux ຜູ້ປະກອບສ່ວນ"
+
+msgid ""
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
+"one signed APKv3 repository. Check the upgrade guide before moving an "
+"existing installation to it."
+msgstr ""
+"UFLinux ເຜີຍແຜ່ໂປແກຼມ, ຊຸດລະບົບ, ຕົວຂັບ GPU ແລະເຄືອຂ່າຍໃນບ່ອນເກັບຂໍ້ມູນ APKv3 ທີ່ມີຊື່ສຽງ. "
+"ກວດເບິ່ງຄູ່ມືການອັບເດດກ່ອນທີ່ທ່ານຈະຍ້າຍການຕິດຕັ້ງທີ່​ມີ​ຢູ່​ແລ້ວ​ໄປ​ທີ່​ມັນ."
 
 msgid "Unavailable in this release"
 msgstr "ບໍ່ມີໃນການເຜີຍແຜ່ນີ້"
+
+msgid "Use Start and taskbar Search"
+msgstr "ໃຊ້​ການ​ຄົ້ນຫາ​ໃນ​ການ​ເລີ່ມ​ຕົ້ນ ແລະ​ໃນ​ແຖບ​ວຽກ"
+
+msgid ""
+"Use View and sort to resize icons independently in the grid, list, and "
+"columns. Local files can show video frames, PDF first pages, or embedded "
+"album art. Press Space for a preview or right-click a local item to create a "
+"desktop shortcut."
+msgstr ""
+"ໃຊ້ ເບິ່ງ ແລະ ຈັດລຽງ ເພື່ອປ່ຽນຂະໜາດຂອງໄອຄອນ​ຢ່າງ​ເອກະລາດ​ໃນ​ຕາຕະລາງ, ລາຍຊື່ ແລະ ຄໍ​ລວດ. "
+"ໄຟລ໌ພາຍໃນສາມາດສະແດງກອບວີດີໂອ, ຫນ້າທຳອິດຂອງ PDF, ຫຼື ຮູບແຕ້ມຂອງອັບບັອບທີ່ຝັງໄວ້ໄດ້. ກົດ​ປຸ່ມ​ຫວ່າງ "
+"ເພື່ອ​ເບິ່ງ​ຕົວຢ່າງ ຫຼື ກົດ​ຄລິກ​ຂວາ​ໃສ່​ຕົວ​ຢ່າງ​ພາຍໃນ ເພື່ອ​ສ້າງ​ທາງ​ລຸ່ມ​ພື້ນ​ທີ່​ເຮັດວຽກ."
 
 msgid ""
 "Use a live ISO for a compatible computer or an installer VM. Use the "
 "dedicated installed disk image for a listed board or a UEFI VM."
 msgstr ""
-"ໃຊ້ live ISO ສຳລັບຄອມພິວເຕີທີ່ເຂົ້າກັນໄດ້ ຫຼື VM ສຳລັບຕິດຕັ້ງ. "
-"ໃຊ້ຮູບພາບດິສກທີ່ຕິດຕັ້ງແລ້ວສະເພາະ ສຳລັບບອດທີ່ລະບຸໄວ້ ຫຼື VM UEFI."
+"ໃຊ້ live ISO ສຳລັບຄອມພິວເຕີທີ່ເຂົ້າກັນໄດ້ ຫຼື VM ສຳລັບຕິດຕັ້ງ. ໃຊ້ຮູບພາບດິສກທີ່ຕິດຕັ້ງແລ້ວສະເພາະ "
+"ສຳລັບບອດທີ່ລະບຸໄວ້ ຫຼື VM UEFI."
+
+msgid "Use quick settings"
+msgstr "ໃຊ້ການຕັ້ງຄ່າແບບດ່ວນ"
+
+msgid "Use the desktop in your language"
+msgstr "ໃຊ້​ພື້ນ​ທີ່​ເຮັດວຽກ​ໃນ​ພາສາ​ຂອງທ່ານ"
 
 msgid "Verification & installation guide"
 msgstr "ຄູ່"
@@ -420,11 +1145,11 @@ msgid "Verify before writing"
 msgstr "ກວດສອບກ່ອນຂຽນ"
 
 msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
+"Verify your UFLinux download and follow the installation instructions for "
 "your device and release."
 msgstr ""
-"ກວດສອບການດາວໂຫຼດ UFlinux ຂອງທ່ານ ແລະ ປະຕິບັດຕາມຄຳແນະນຳການຕິດຕັ້ງສຳລັບອຸປະກອນ"
-" ແລະ ສະບັບຂອງທ່ານ."
+"ກວດສອບການດາວໂຫຼດ UFLinux ຂອງທ່ານ ແລະ ປະຕິບັດຕາມຄຳແນະນຳການຕິດຕັ້ງສຳລັບອຸປະກອນ ແລະ "
+"ສະບັບຂອງທ່ານ."
 
 msgid "Virtual machine"
 msgstr "ເຄື່ອງຈັກສະເໝືອນ"
@@ -441,662 +1166,20 @@ msgstr "ສະຖາປັດຕະຍະກຳແຂກແບບໃດ?"
 msgid "Which processor does it use?"
 msgstr "ມັນໃຊ້ພະລັງປະມວນຜົນແບບໃດ?"
 
-msgid "YOUR MATCH"
-msgstr "ການຈັບຄູ່ຂອງທ່ານ"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "ຮາດແວຂອງທ່ານ. Linux ຂອງທ່ານ."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← ກັບໄປ"
-
-msgid "Remote Desktop"
-msgstr "ເດັສທັອບທາງໄກ"
-
-msgid "1 language"
-msgstr "ພາສາ 1"
-
-msgid "Back to the page"
-msgstr "ກັບຄືນໄປຫາໜ້າ"
-
-msgid "Current language"
-msgstr "ພາສາປັດຈຸບັນ"
-
-msgid "No languages found."
-msgstr "ບໍ່ພົບພາສາ."
-
-msgid "Search languages"
-msgstr "ຄົ້ນຫາພາສາ"
-
-msgid "{count} languages"
-msgstr "ພາສາ {count}"
-
-
-msgid "Browse and find files"
-msgstr "ກວດເບິ່ງ ແລະ ຊ"
-
-msgid "Explore UFLinux Files"
-msgstr "ສຳຫຼວດ UFLinux ໄຟລ໌"
-
-msgid "Explore UFLinux features"
-msgstr "ສຳຫຼວດ UFLinux ຄຸນສົມບັດ"
-
-msgid "Find and install an app"
-msgstr "ຊອກຫາ ແລະ ຕິດຕັ້ງແອັບ"
-
-msgid "Remote Desktop configuration in UFLinux Settings"
-msgstr "ການຕັ້ງຄ່າ Remote Desktop ໃນ UFLinux Settings"
-
-msgid "Start menu and taskbar"
-msgstr "ເມນູ Start ແລະ taskbar"
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "ເຄື່ອງເລືອກການວາງ Pila ທີ່ມີຕຳແໜ່ງປ່ອງຢ້ຽມສະແດງເດັ່ນ"
-
-msgid "The Start menu and taskbar on the UFLinux desktop"
-msgstr "ເມນູ Start ແລະ ແຖບໜ້າວຽກເທິງ UFLinux ໜ້າຈໍເຮັ"
-
-msgid "The UFLinux graphical installer welcome screen"
-msgstr "UFLinux ໜ້າຕ້ອນຮັບຂອງໂປຣແກຣມຕິດຕັ້ງແບບກຣາຟິກ"
-
-msgid "The UFLinux taskbar with the Network menu open"
-msgstr "ແຖບໜ້າວຽກ UFLinux ທີ່ເມນູ Network ເປີດຢູ່"
-
-msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
-msgstr ""
-"UFLinux ການວາງຊັ້ນປິດການຖ່າຍພາບໜ້າຈໍ ພ້ອມກັບຕົວຄວບຄຸມໜ້າຈໍ, ໜ້າຕ່າງ ແລະ "
-"ພື້ນທີ່"
-
-msgid "UFLinux Software showing the Discover page and application categories"
-msgstr "UFLinux ຊອບແວທີ່ສະແດງໜ້າ Discover ແລະ ຫົວໝວດແອັບພລິເຄຊັນ"
-
-msgid "UFLinux Software showing two example application updates"
-msgstr "UFLinux ຊອບແວທີ່ສະແດງກ"
-
-msgid "UFLinux System Information showing the hardware overview"
-msgstr "UFLinux ຂໍ້ມູນລະບົບທີ່ສະແດງພາບລວມຂອງ"
-
-msgid "UFLinux Web Browser"
-msgstr "UFLinux ເວັບໄຊເບຣາວເຊີ"
-
-msgid "A desktop for everyday work"
-msgstr "ໂຕະທຳງານສຳລັບວຽກປະຈຳວັນ"
-
-msgid "All features"
-msgstr "ຄຸນສົມບັດ"
-
-msgid ""
-"Preview a selected file with Space, bookmark folders you visit often, and "
-"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
-"extract them from Files."
-msgstr ""
-"ເບິ່ງຕົວຢ່າງໄຟລ໌ທີ່ເລືອກແລ້ວດ້ວຍ Space, "
-"ຕິດໝາຍໄຟລ໌ໃນໂຟເດີທີ່ເຈົ້າເຂົ້າເບິ່ງເລື້ອຍໆ, ແລະ ຕິດດາວໃສ່ໄຟລ໌ແຕ່ລະໄຟລ໌. "
-"ທຳການເບິ່ງໄຟລ໌ ZIP, TAR ແລະ 7z ໃນຮູບແບບໂຟເດີ ແລະ ຖອດໄຟລ໌ເຫຼົ່ານັ້ນອອກຈາກ "
-"Files."
-
-msgid "Preview and organize files"
-msgstr "ເບິ່ງຕົວຢ່າງ ແລະ ຈັດລະບຽບໄຟລ໌"
-
-msgid "Preview files and work inside archives"
-msgstr "ເບິ່ງຕົວຢ່າງໄຟລ໌ ແລະ ເຮັດວຽກພາຍໃນໄຟລ໌ອັນລວມ"
-
-msgid "Print Screen opens the capture overlay."
-msgstr "Print Screen ຈະເປີດຊັ້ນປົກ"
-
-msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
-msgstr ""
-"ລະບົບທີ່ຕິດຕັ້ງແລ້ວໃຊ້ swap ທີ່ອັດສະລິຍະ ໂດຍອີງໃສ່ RAM ທີ່ມີຢູ່. "
-"ເຄື່ອງທີ່ຮອງຮັບມີໂປຣໄຟລ໌ກຳລັງສຳລັບການເຮັດວຽກທີ່ງຽບກວ່າ, ການໃຊ້ງານທີ່ສົມດຸນ, "
-"ຫຼືປະສິດທິພາບ."
-
-msgid "Keep source and destination side by side"
-msgstr "ໃຫ້ເອົາທາງແຫຼ່ງ ແລະ ທາງປາຍທາງ"
-
-msgid "Get to know your computer"
-msgstr "ຮຽນຮູ້ຈັກຄອມພິວເຕີຂອງທ່ານ"
-
-msgid "Choose a source on the app page"
-msgstr "ເລືອກແຫຼ່ງຂໍ້ມູນໃນໜ້າແອັບ"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr ""
-"ເລືອກຮູບພາບສຳລັບ PC, ເຄື່ອງຈຳລອງສະເໝືອນຄອມພິວເຕີ ຫຼື ໜຶ່ງໃນບອດທີ່ລະບຸໄວ້."
-
-msgid "Choose screenshot options"
-msgstr "ເລືອກຕົວເລືອກການຖ່າຍຮູບໜ້າຈໍ"
-
-msgid "Choose who can connect"
-msgstr "ເລືອກວ່າໃຜສາ"
-
-msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
-msgstr "ເປີດໂຟ່ນເດີໃນແທັບອື່ນ, ແພນອື່ນ, ຫຼືເທີມິນາຈາກເມນູບໍລິບົດຂອງມັນ."
-
-msgid "Open a shared folder from Files"
-msgstr "ເປີດໂຟ່ນເດີທີ່ແບ່ງປັນຈາກ Files"
-
-msgid "Organize files in one window"
-msgstr "ຈັດລະບຽບໄຟລ໌ໃນຫນ້າຈໍດຽວ"
-
-msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
-msgstr "ຈັດລະບຽບໄຟລ໌, ຕິດຕັ້ງ ແລະ ອັບເດດຊອບແວ, ແລະ ສຳຫຼວດແອັບເດສຄທອບ UFLinux."
-
-msgid "PCs, virtual machines, and boards"
-msgstr "PC, ເຄື່ອງຈຳລອງສະເໝືອນຄອມພິວເຕີ, ແລະ ບອດ"
-
-msgid ""
-"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
-msgstr ""
-"ຈັບຄູ່ແທັດສອງອັນກັບ F3 ເພື່ອຈັດລຳດັບຮູບຖ່າຍ, ຍ້າຍໄຟລ໌ທີ່ດາວໂຫຼດ, "
-"ຫຼືຄັດລອກໄຟລ໌ໄປຍັງດຣາອິບໃນໜ້າຕ່າງດຽວ. "
-"ໃຊ້ຄໍລຳມິລເລີເພື່ອຕິດຕາມລຳດັບຊັ້ນຂອງໂຟເດີ ໂດຍບໍ່ສູນເສຍການເຫັນໂຟເດີປົກຄຸມ."
-
-msgid "Explore UFLinux Web Browser"
-msgstr "ສຳຫຼວດ UFLinux ເບຣາວເຊີເວັບ"
-
-msgid "Explore features"
-msgstr "ສຳຫຼວດຄຸນສົມບັດ"
-
-msgid "Features"
-msgstr "ຄຸນສົມບັດ"
-
-msgid "Files puts folders, drives, and search within reach."
-msgstr "ໄຟລ໌ເຮັດໃຫ້ໂຟ່ນເດີ, ໄດຣວ ແລະ ການຄົ້ນຫາຢູ່ໃນມືໄດ້."
-
-msgid "Find and preview open apps"
-msgstr "ຊອກຫາ ແລະ ເບິ່ງຕົວຢ່າງແອັບທີ່ເປີດຢູ່"
-
-msgid ""
-"Find apps and files from the taskbar, arrange windows side by side, and get "
-"to Wi-Fi or sound without leaving your work."
-msgstr ""
-"ຊອກຫາແອັບ ແລະ ໄຟລ໌ຈາກແທ່ນວຽກ, ຈັດວາງໜ້າຈໍຄຽງກັນ, ແລະ ເຂົ້າເຖິງ Wi-Fi ຫຼື "
-"ສຽງໂດຍບໍ່ຕ້ອງອອກຈາກວຽກຂອງທ່ານ."
-
-msgid ""
-"Find apps, manage windows, and change everyday settings from a familiar "
-"taskbar on the Pila Wayland desktop."
-msgstr ""
-"ຊອກຫາແອັບ, ຈັດການໜ້າຈໍ, ແລະ "
-"ປ່ຽນການຕັ້ງຄ່າປະຈຳວັນຈາກແທ່ນວຽກທີ່ຄຸ້ນເຄີຍໃນໜ້າຈໍເດັສກທັບ Pila Wayland."
-
-msgid ""
-"Find apps, pick an APK or Flatpak source where available, and see what will "
-"change before you update."
-msgstr ""
-"ຊອກແອັບ, ເລືອກ APK ຫຼື Flatpak ແຫຼ່ງທີ່ມີຢູ່, ແລະ "
-"ເບິ່ງວ່າຈະມີຫຍັງປ່ຽນກ່ອນທີ່ຈະອັບເດດ."
-
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr ""
-"ເບິ່ງເວັບດ້ວຍ Firefox ESR foundation, uBlock Origin ແລະ "
-"ການຕັ້ງຄ່າຄວາມເປັນສ່ວນຕົວທີ່ຕັ້ງໄວ້ພ້ອມໃຊ້."
-
-msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
-msgstr ""
-"ເບິ່ງເວັບດ້ວຍແທັບ, ແຜ່ນແບ່ງ ຫຼື ຄໍລຳ Miller. ເປີດດຣາອິວທ້ອງຖິ່ນ ແລະ "
-"ເຊື່ອມຕໍ່ກັບແຟຣມເຄືອຂ່າຍຈາກ Files."
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr ""
-"ຖ່າຍຫນ້າຈໍ, ໜ້າຕ່າງ ຫຼື ພື້ນທີ່ຈາກໜ້າຈໍຄອມພິວເຕີ ແລະ "
-"ບັນທຶກວິດີໂອໃສ່ຮາດແວທີ່ມີ encoder ທີ່ຮອງຮັບ."
-
-msgid "Change settings from the taskbar"
-msgstr "ປ່ຽນການຕັ້ງຄ່າຈາກ taskbar"
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"ຊອກຫາຮູບພາບທີ່ສ້າງໄວ້ລ່ວງໜ້າສຳລັບ PC, UEFI ເຄື່ອງຈຳລອງສະເໝືອນຄອມພິວເຕີ, ແລະ "
-"Raspberry Pi 3–5 ໃນການດາວໂຫຼດສຳລັບການເຜີຍແຜ່. ຮູບພາບບອດ Dragon Q6A-class ແລະ"
-" SpacemiT K1 ແມ່ນແບບທົດລອງ. ກວດເບິ່ງຄູ່ມືອຸປະກອນ ແລະ "
-"ຊັບສິນທີ່ມີຢູ່ສຳລັບການເຜີຍແຜ່ຂອງທ່ານ."
-
-msgid "Manage memory and power"
-msgstr "ຈັດການໜ່ວຍຄວາມຈຳ ແລະ ພະລັງງານ"
-
-msgid "Manage shows current and available versions alongside download sizes."
-msgstr "ຈັດການສະແດງເວີຊັນປັດຈຸບັນ ແລະ ເວີຊັນທີ່ມີຢູ່ ພ້ອມກັບຂະໜາດການດາວໂຫຼດ."
-
-msgid ""
-"Manage shows installed software and available updates. Review versions and "
-"sizes, update individually or together, and follow progress in Tasks."
-msgstr ""
-"ຈັດການໂປຣແກຣມທີ່ຕິດຕັ້ງແລ້ວ ແລະ ການອັບເດດທີ່ມີ. ທົບທວນເວີຊັນ ແລະ ຂະໜາດ, "
-"ອັບເດດແຕ່ລະອັນ ຫຼື ທັງໝົດພ້ອມກັນ, ແລະ ຕິດຕາມຄວາມຄືບໜ້າໃນໜ້າວຽກ."
-
-msgid "Architecture and boot coverage"
-msgstr "ສະຖາປັດຕະຍະກຳ ແລະ ການຄຸ້ມຄອງການບູດ"
-
-msgid ""
-"Offers for the same app can appear together on one page. See the repository "
-"or Flatpak remote, select the offer you want, and keep a preferred source "
-"for that app."
-msgstr ""
-"ຂໍ້ສະເໜີສຳລັບແອັບດຽວກັນສາມາດປາກົດຮ່ວມກັນໃນໜ້າດຽວ. ເບິ່ງ repository ຫຼື "
-"Flatpak remote, ເລືອກຂໍ້ສະເໜີທີ່ທ່ານຕ້ອງການ, ແລະ "
-"ຮັກສາແຫຼ່ງທີ່ຕ້ອງການສຳລັບແອັບນັ້ນ."
-
-msgid "Connect to a session"
-msgstr "ເຊື່ອມຕໍ່ກັບເຊສຊັນ"
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
-msgstr ""
-"ດາວໂຫຼດ SHA256SUMS ສຳລັບ ISOs ຫຼື .sha256 sidecar ສຳລັບຮູບພາບດິສກ໌ "
-"ຈາກການເຜີຍແຜ່ດຽວກັນ. ກວດເບິ່ງລາຍການສຳລັບການດາວໂຫຼດຂອງທ່ານ ແລະ "
-"ກວດສອບການຢັ້ງຢືນ artifact ຂອງ GitHub."
-
 msgid "Window tiling and displays"
 msgstr "ການແບ່ງຕາຕະລາງຝາຕ່າງ ແລະ ຈໍສະແດງຜົນ"
 
-msgid "Read the installation guide"
-msgstr "ອ່ານຄູ່ມືການຕິດຕັ້ງ"
+msgid "Work across virtual desktops"
+msgstr "ເຮັດວຽກ​ຜ່ານ​ພື້ນ​ທີ່​ເຮັດວຽກ​ເສມືນ"
 
-msgid "Read the screen capture guide"
-msgstr "ອ່ານຄູ່ມືການຖ່າຍພາບໜ້າຈໍ"
+msgid "XFS on thin LVM"
+msgstr "XFS ໃນ thin LVM"
 
-msgid "Ready for browsing and email"
-msgstr "ພ້ອມສຳລັບການເບິ່ງເວັບ ແລະ ອີເມວ"
+msgid "YOUR MATCH"
+msgstr "ການຈັບຄູ່ຂອງທ່ານ"
 
-msgid "Record a walkthrough"
-msgstr "ບັນທຶກວິດີໂອການນຳໃຊ້"
-
-msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
-"you choose audio and quality."
-msgstr ""
-"ບັນທຶກໜ້າຈໍ ຫຼື ພື້ນທີ່ທີ່ເລືອກ, ຈາກນັ້ນໃຊ້ເຄື່ອງຈັບເວລາໃນແຖບໜ້າວຽກ ເພື່ອຢຸດ"
-" ຫຼື ຢຸດຊົ່ວຄາວ. ການຕັ້ງຄ່າຈະສະແດງວ່າບາກແອນດ໌ການບັນທຶກມີໃຊ້ຫຼືບໍ່ ແລະ "
-"ຊ່ວຍໃຫ້ເຈົ້າເລືອກສຽງ ແລະ ຄຸນນະພາບ."
-
-msgid "Screenshots and screen recording"
-msgstr "ຮູບຖ່າຍໜ້າຈໍ ແລະ ການບັນທຶກວິດີໂອໜ້າຈໍ"
-
-msgid ""
-"Search from Start, pin the apps you use most, and hover over a taskbar "
-"button to preview its windows. The clock opens a calendar and notification "
-"centre."
-msgstr ""
-"ຄົ້ນຫາຈາກ Start, ຕິດແອັບທີ່ເຈົ້າໃຊ້ຫຼາຍທີ່ສຸດ, ແລະ "
-"ໂຍນເມົາໄປເທິງປຸ່ມແຖບໜ້າວຽກເພື່ອເບິ່ງຕົວຢ່າງປ່ອງຂອງມັນ. ນາທີເປີດປະຕິທິນ ແລະ "
-"ສູນແຈ້ງເຕືອນ."
-
-msgid ""
-"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
-"and power settings to your machine."
-msgstr ""
-"ເບິ່ງວ່າ UFLinux ສ້າງຂຶ້ນເທິງ Alpine Linux ແນວໃດ, ຈັດການຊອບແວແນວໃດ, ແລະ "
-"ປັບການຕັ້ງຄ່າໜ່ວຍຄວາມຈຳ ແລະ ພະລັງງານໃຫ້ເໝາະກັບເຄື່ອງຂອງເຈົ້"
-
-msgid ""
-"Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
-msgstr ""
-"ຈັດວາງໜ້າຕ່າງໃຫ້ເຂົ້າກັບແຜນຜັງ ໂດຍດຶງມັນໄປທີ່ດ້ານເທິງຂອງໜ້າຈໍ ຫຼື ກົດ "
-"Super+Z. ເລືອກແຜນຜັງທີ່ກຳນົດໄວ້ລ່ວງໜ້າ ຫຼື ອອກແບບແຜນຜັງຂອງທ່ານເອງ, "
-"ແລ້ວປັບຊ່ອງຫວ່າງລະຫວ່າງໜ້າຕ່າງ."
-
-msgid ""
-"Software keeps the last catalog it downloaded from each source. If a "
-"repository cannot refresh, you can still browse its cached listings and see "
-"the refresh status."
-msgstr ""
-"ຊອບແວຈະເກັບຄັງລາຍການສຸດທ້າຍທີ່ດາວໂຫຼດມາຈາກແຫຼ່ງແຕ່ລະແຫ່ງໄວ້. "
-"ຖ້າຄັງຂໍ້ມູນບໍ່ສາມາດປັບໃໝ່ໄດ້, ທ່ານຍັງສາມາດເບິ່ງລາຍການທີ່ເກັບໄວ້ໃນແຄຊ໌ຂອງມັນ"
-" ແລະ ເບິ່ງສະຖານະການປັບໃໝ່ໄດ້."
-
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux ໃຊ້ Alpine Linux, ບໍລິການ OpenRC ແລະ APK ສຳລັບລະບົບພື້ນຖານ. "
-"ໂຄງການເຜີຍແຜ່ຊຸດລະບົບ ແລະ ຊອບແວທີ່ລົງລາຍເຊັນແລ້ວ, "
-"ໂດຍມີການອັບເດດແບບກຣາຟິກທີ່ສາມາດໃຊ້ໄດ້ຜ່ານ UFLinux Software."
-
-msgid "Use quick settings"
-msgstr "ໃຊ້ການຕັ້ງຄ່າແບບດ່ວນ"
-
-msgid ""
-"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
-"derivatives retain the same license."
-msgstr ""
-"ວິດສະເຕີກໍປາກົດຢູ່ໃນສະກຸນຊິງຂອງ UFLinux ໜ້າຈໍເຮັດວຽກ. "
-"ສິ່ງທີ່ມາຈາກວິດສະເຕີຍັງຄົງໃຊ້ສິດອະນຸຍາດດຽວກັນ."
-
-msgid "This release has no image for your selection."
-msgstr "ການເຜີຍແຜ່ນີ້ບໍ່ມີຮູບສຳລັບການເລືອກຂອງທ່ານ."
-
-msgid "Try UFLinux"
-msgstr "ລອງ UFLinux"
-
-msgid ""
-"Try a live desktop, install on a PC, or start with a prebuilt image for a "
-"virtual machine or a listed board."
-msgstr ""
-"ລອງໜ້າຈໍເຮັດວຽກແບບມີຊີວິດ, ຕິດຕັ້ງໃສ່ PC, ຫຼື "
-"ເລີ່ມດ້ວຍຮູບທີ່ສ້າງໄວ້ລ່ວງໜ້າສຳລັບເຄື່ອງຈັກສະເໝືອນ ຫຼື ບອດທີ່ລະບຸໄວ້."
-
-msgid "Try the live desktop on a PC"
-msgstr "ລອງໜ້າຈໍເຮັດວຽກແບບມີຊີວິດໃສ່ PC"
-
-msgid "UFLinux Files"
-msgstr "UFLinux ໄຟລ໌"
-
-msgid "UFLinux Files with the Home folder, sidebar, and view controls"
-msgstr "UFLinux ໄຟລ໌ພ້ອມໂຟ່ນເຮມ, ແຖບຂ"
-
-msgid "The Files context menu with actions for a selected folder"
-msgstr "ເມນູບໍລິບົດ Files ພ້ອມກັບການກະທຳສຳລັບໂຟ່ນເດີທີ່ເລືອກ"
-
-msgid "The Network menu shows connection controls and a shortcut to Settings."
-msgstr "ເມນູ Network ສະແດງຕົວຄວບຄຸມການເຊື່ອມຕໍ່ ແລະ ທາງຫຍໍ້ໄປຫາ Settings."
-
-msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
-"device."
-msgstr ""
-"ບໍລິການ Remote Desktop ເລີ່ມເຊສຊັນ Pila ແຍກຕ່າງຫາກສຳລັບຜູ້ໃຊ້ແຕ່ລະຄົນ. ໃຊ້ "
-"RDP client ຕົ້ນສະບັບ ຫຼື browser client ແບບເລືອກໄດ້ "
-"ເພື່ອເປີດມັນຈາກອຸປະກອນອື່ນ."
-
-msgid "The UFLinux Web Browser in its default dark appearance"
-msgstr "UFLinux Web Browser ໃນຮູບລັກສະນະມືດຕາມຄ່າເລີ່ມຕົ້ນ"
-
-msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
-msgstr "UFLinux Web Browser ໃຊ້ແທ່ນເຄື່ອງມືທີ່ກະທັດຮັດ ແລະ ແທັບແນວນອນ"
-
-msgid ""
-"The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
-msgstr ""
-"ຕົວກອງໂຄເດັກຈຳກັດຮູບແບບວິດີໂອທີ່ໂຄສະນາໃຫ້ແກ່ເວັບໄຊ "
-"ໂດຍອີງໃສ່ການຖອດລະຫັດທາງຮາດແວທີ່ມີຢູ່. "
-"ເວັບໄຊທີ່ຮອງຮັບສາມາດເລືອກຮູບແບບທີ່ເຄື່ອງສາມາດຖອດລະຫັດໄດ້ດ້ວຍຮາດແວ."
-
-
-msgid "Explore UFLinux Software"
-msgstr "ສຳຫຼວດ UFLinux ຊອບແວ"
-
-msgid "UFLinux Software"
-msgstr "UFLinux ຊອບແວ"
-
-msgid "Read the browser guide"
-msgstr "ອ່ານຄູ່ມືເບຣວເຊີ"
-
-msgid "Read the desktop guide"
-msgstr "ອ່ານຄູ່ມືເດສກທັອບ"
-
-msgid "Release downloads"
-msgstr "ເຜີຍແຜ່ການດາວໂຫຼດ"
-
-msgid "Read about updates and packages"
-msgstr "ອ່ານກ່ຽວກັບການອັບເດດ ແລະ ແພັກເກັດ"
-
-msgid "Read the Files guide"
-msgstr "ອ່ານຄູ່ມື Files"
-
-msgid "Read the Remote Desktop guide"
-msgstr "ອ່ານຄູ່ມື Remote Desktop"
-
-msgid "Read the Software centre guide"
-msgstr "ອ່ານຄູ່ມື Software centre"
-
-msgid "Browse cached listings when a source is offline"
-msgstr "ທົບທວນລາຍການທີ່ເກັບໄວ້ໃນແຄຊ໌ ເມື່ອແຫຼ່ງຂໍ້ມູນຢູ່ນອກເຄືອຂ່າຍ"
-
-msgid "Manage updates"
-msgstr "ຈັດການການອັບເດດ"
-
-msgid "Keep two windows in view"
-msgstr "ເບິ່ງ Windows ສອງໜ່ວຍໃຫ້ຢູ່ໃນສາຍຕາ"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC, ແລະ APK"
-
-msgid "Apps and software"
-msgstr "ແອັບ ແລະ ຊອບແວ"
-
-msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
-msgstr ""
-"ຣີບໂຕ ISO ທີ່ເຂົ້າກັນໄດ້ ເພື່ອທົດລອງໜ້າເດີມທຣອບ ກ່ອນທີ່ຈະເລືອກແຜ່ນດິສກ. "
-"ໂປຣແກຣມຕິດຕັ້ງຊ່ວຍໃຫ້ທ່ານຕັ້ງພາສາ, ກະດານພິມ, ບັນຊີ ແລະ ກຸ່ມໂປຣແກຣມເສີມ "
-"ກ່ອນທີ່ຈະທົບທວນການປ່ຽນແປງ."
-
-msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
-msgstr ""
-"ເປີດຂໍ້ມູນລະບົບ ເພື່ອກວດສອບຕົວປະມວນຜົນ, ກຣາຟິກ, ການເກັບຂໍ້ມູນ ແລະ "
-"ລະບົບປະຕິບັດການ. Mission Center ສະແດງການໃຊ້ຊັບພະຍາກອນແບບທັນທີ ແລະ "
-"ຂະບວນການທີ່ກຳລັງເຮັດວຽກ."
-
-msgid "Pick a prebuilt image"
-msgstr "ເລືອ"
-
-msgid "Check recording requirements"
-msgstr "ກວດສອບຂໍ້ກຳນົດການບັນທຶກ"
-
-msgid "Check versions and download sizes"
-msgstr "ກວດສອບເວີຊັນ ແລະ ຂະໜາດການດາວໂຫຼດ"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"ເລືອກ ຈໍ, ປ່ອງຢ້ຽມ ຫຼື ພື້ນທີ່ ໃນໂອເວີເລຍ. ຕັ້ງໄລຍະເວລາລໍຖ້າ "
-"ຖ້າທ່ານຕ້ອງເປີດເມນູກ່ອນ. ເຄື່ອງມືສາມາດບັນທຶກໄປໃນໂຟ່ນເດີ ແລະ "
-"ຄັດລອກພາບຈໍໄປຍັງຄລິບໂບຣດໄດ້."
-
-msgid "Compare device images"
-msgstr "ປຽບທຽບຮູບພາບຂອງອຸປະກອນ"
-
-msgid "Connect drives and shares"
-msgstr "ເຊື່ອມຕໍ່ໄດຣວ ແລະ ຊີຣສ"
-
-msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"ເຊື່ອມຕໍ່ກັບພື້ນທີ່ແບ່ງປັນ SMB, NFS, SFTP, WebDAV ຫຼື FTP "
-"ແລະເຊື່ອມຕໍ່ຄືນຈາກພາບເຄືອຂ່າຍ. ແຟລ໌ USB ຈະປາກົດຢູ່ແຖບຂ້າງ "
-"ພ້ອມກັບຕົວຄວບຄຸມຖອດການເຊື່ອມຕໍ່ ແລະ ດຶງແຟລ໌ອອກ."
-
-msgid "See what the machine is doing"
-msgstr "ເບິ່ງວ່າເຄື່ອງກຳລັງເຮັດຫຍັງຢູ່"
-
-msgid "See where an app comes from"
-msgstr "ເບິ່ງວ່າແອັບມາຈາກໃສ"
-
-msgid "Select the server type before entering the address."
-msgstr "ເລືອກປະເພດເຊີເວີກ່ອນທີ່ຈະປ້ອນທີ່ຢູ"
-
-msgid ""
-"Find processor, graphics, and storage details in System Information. Use "
-"Mission Center to see which apps are using CPU or memory in real time."
-msgstr ""
-"ຊອກຫາລາຍລະອຽດຂອງຕົວປະມວນຜົນ, ກຣາຟິກ ແລະ ພື້ນທີ່ເກັບຂໍ້ມູນໃນຂໍ້ມູນລະບົບ. ໃຊ້ "
-"Mission Center ເພື່ອເບິ່ງວ່າແອັບໃດໆກຳລັງໃຊ້ CPU ຫຼື ໜ່ວຍຄວາມຈຳໃນເວລາຈິງ."
-
-msgid "Start menu and pinned apps on the taskbar."
-msgstr "ເມນູ Start ແລະ ແອັບທີ່ຕິດໄວ້ໃນ taskbar."
-
-msgid "Start with fewer distractions"
-msgstr "ເລີ່ມດ້ວຍສິ່ງລົບກວນໜ້ອຍລົງ"
-
-msgid "System Information guide"
-msgstr "ຄູ່ມືຂໍ້ມູນລະບົບ"
-
-msgid "System Information shows an overview of the current machine."
-msgstr "ຂໍ້ມູນລະບົບສະ"
-
-msgid "Match video formats to your hardware"
-msgstr "ໃຫ້ຮູບແບບວິດີໂອສອດຄ່ອງກັບຮາດແວຂອງທ່ານ"
-
-msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
-msgstr ""
-"ຍ້າຍລະຫວ່າງໂຟ່ນເດີທ້ອງຖິ່ນ, ແຟຣມ USB, ແລະ ການແບ່ງປັນໃນເຄືອຂ່າຍ "
-"ໃນໂປຣແກຣມຈັດການໄຟລ໌ທີ່ມີພາບແບ່ງ, ການເບິ່ງຕົວຢ່"
-
-msgid ""
-"Remote Desktop is off on a fresh install and can be enabled in Settings."
-msgstr "ໂຕະໄກຖືກປິດໄວ້ໃນການຕິດຕັ້ງໃໝ່ ແລະ ສາມາດເປີດໃຊ້ໄດ້ໃນການຕັ້ງຄ່າ."
-
-msgid "Review the configuration"
-msgstr "ທົບທວນການຕັ້ງຄ່າ"
-
-msgid "See supported devices"
-msgstr "ເບິ່ງອຸປະກອນທີ່ຮອງຮັບ"
-
-msgid ""
-"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
-"options, and Alpine Linux foundation."
-msgstr ""
-"ເບິ່ງ UFLinux ໜ້າເດີສຄອບ, ແອັບ, ການຖ່າຍພາບໜ້າຈໍ, ເດີສຄອບທາງໄກ, "
-"ຕົວເລືອກຮາດແວ, ແລະ ພື້ນຖານ Alpine Linux."
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
-msgstr ""
-"ຄົ້ນພົບ UFlinux, ເດສກທອບ Alpine Linux ແບບຂ້ອນຂ້າງຫຼຸດລົງ. ດາວໂຫຼດຮູບພາບສຳລັບ"
-" PC, ເຄື່ອງຈຳລອງສະເໝືອນ ແລະ ບອດທີ່ເລືອກໄວ້."
-
-msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
-msgstr ""
-"ຄົ້ນພົບໃນ UFLinux Software. ການມີຢູ່ໃນຄັງຂໍ້ມູນຂຶ້ນກັບແຫຼ່ງ ແລະ "
-"ສະຖາປັດຕະຍະກຳຂອງທ່ານ."
-
-msgid "Take a screenshot without leaving the desktop"
-msgstr "ຖ່າຍສະແດງຫນ້າໂດຍບໍ່ອອກຈາກໜ້າເດັສຄອດ"
-
-msgid "The Connect to Server dialog with address and login fields"
-msgstr "ການໂຕ້ວາທີ Connect to Server ທີ່ມີຊ່ອງທີ່ຢູ່ ແລະ ຊ່ອງເຂົ້າສູ່ລະບົບ"
-
-msgid "The UFLinux desktop"
-msgstr "ໜ້າເດັສຄອດ UFLinux"
-
-msgid ""
-"The graphical installer guides you through setup from the live session."
-msgstr "ຕົວຕິດຕັ້ງແບບກຣາຟິກຈະຊີ້ນຳທ່ານຜ່ານການຕັ້ງຄ່າຈາກເຊສຊັນລອດ."
-
-msgid "The system underneath"
-msgstr "ລະບົບທີ່ຢູ່ພາຍໃຕ້"
-
-msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
-msgstr ""
-"ຊອບແວ UFLinux ນຳຄັງ APK ທີ່ຕັ້ງຄ່າແລ້ວ ແລະ ຣີໂມດ Flatpak "
-"ເຂົ້າສູ່ຄັງລາຍການດຽວ. ເລືອກແຫຼ່ງທີ່ມີຢູ່ໃນໜ້າແອັບ ແລະ "
-"ກວດສອບການອັບເດດພາຍໃຕ້ການຈັດການ."
-
-
-msgid "Browse the web Store"
-msgstr "ເບິ່ງເວັບ ຮ້ານ"
-
-msgid "Browse published packages"
-msgstr "ເບິ່ງແພັກເກີທີ່ເຜີຍແຜ່ແລ້ວ"
-
-msgid "Learn about browser extensions"
-msgstr "ຮຽນຮູ້ກ່ຽວກັບສ່ວນຂະຫຍາຍເບຣວຊີເຊີ"
-
-msgid "Choose your hardware to see available images."
-msgstr "ເລືອກຮາດແວຂອງທ່ານ ເພື່ອເບິ່ງຮູບທີ່ມີຢູ່."
-
-msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
-msgstr "ຮູບພາບທົດລອງ. ວາງແຜນຈະໃຊ້ຄອນໂຊລຊີຣີອັລເທິງ SpacemiT K1."
-
-msgid "Read about memory compression"
-msgstr "ອ່ານກ່ຽວກັບການບີບອັດໜ່ວຍຄວາມຈຳ"
-
-msgid "See the desktop"
-msgstr "ເບິ່ງໜ້າເດີສະໂຕປ໌"
-
-msgid "Start a private session"
-msgstr "ເລີ່ມເຊສຊັນສ່ວນຕົວ"
-
-msgid "Pila previews the window position before you drop it."
-msgstr "Pila ສະແດງຕຳແໜ່ງປ່ອງຢ້ຽມລ່ວງໜ້າ ກ່ອນທີ່ທ່ານຈະວາງມັນລົງ."
-
-msgid ""
-"Experimental image. The current Dragon Q6A boot chain still needs physical "
-"validation."
-msgstr ""
-"ຮູບພາບທົດລອງ. ລະບົບບູດ Dragon Q6A ໃນປັດຈຸບັນ "
-"ຍັງຕ້ອງການການຢືນຢັນທາງດ້ານຮ່າງກາຍ."
-
-msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
-msgstr ""
-"ເຊື່ອມຕໍ່ກັບເຄື່ອງ UFLinux ຂອງທ່ານຈາກໄຄລິເອັນ RDP ຫຼືເບຣວເຊີ. "
-"ຜູ້ໃຊ້ແຕ່ລະຄົນທີ່ເຂົ້າສູ່ລະບົບແລ້ວຈະໄດ້ຮັບເຊສຊັນໂຕະເຮັດວຽກສ່ວນຕົວ."
-
-msgid ""
-"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
-"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
-"PDFs, and images."
-msgstr ""
-"UFLinux ເວັບໄຊເບຣວຊີ ຈັບຄູ່ Firefox ESR ກັບ uBlock Origin ແລະ ໂໝດ HTTPS-"
-"Only. Hylki ຈັດການອີເມວ, ໃນຂະນະທີ່ Text Editor, Papers ແລະ Loupe "
-"ຄຸ້ມຄອງຂໍ້ຄວາມ, PDF ແລະ ຮູບພາບ."
-
-msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
-msgstr ""
-"ເຄືອຂ່າຍເປີດ, Bluetooth, ສຽງ ຫຼື ກຳລັງຈາກແຜງຄວບຄຸມ. ຈັດວາງໂມນິເຕີ ແລະ "
-"ປັບຂະໜາດຂອງພວກມັນໃນການຕັ້ງຄ່າ. ຮູບລັກສະນະຄວບຄຸມຮູບແບບມືດ ແລະ ສະຫວ່າງ ແລະ "
-"ໃຫ້ທ່ານເລືອກພື້ນຫຼັງ."
+msgid "Your hardware. Your Linux."
+msgstr "ຮາດແວຂອງທ່ານ. Linux ຂອງທ່ານ."
 
 msgid ""
 "uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
@@ -1105,259 +1188,8 @@ msgstr ""
 "uBlock Origin ຖືກລວມໄວ້. ໂໝດ HTTPS-Only ຈະລອງເຊື່ອມຕໍ່ຢ່າງປອດໄພກ່ອນ ແລະ "
 "ຈະແຈ້ງໃຫ້ທ່ານຊາບກ່ອນເປີດເວັບໄຊທີ່ສະໜັບສະໜູນພຽງ HTTP."
 
-msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr ""
-"ໃນການຕັ້ງຄ່າ, ເລືອກວ່າຜູ້ໃຊ້ ຫຼື ກຸ່ມໃດແດ່ທີ່ສາມາດເຂົ້າສູ່ລະບົບໄດ້. "
-"ຕັ້ງຂີດຈຳກັດເຊສຊັນ, ເປີດ ຫຼື ປິດໄຄລິເອັນເບຣາວເຊີ, ແລະ "
-"ເລືອກໂຄເດັກສຳລັບການຕັ້ງຄ່າຂອງທ່ານ."
+msgid "{count} languages"
+msgstr "ພາສາ {count}"
 
-msgid ""
-"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
-msgstr ""
-"ເມທຣິກການສ້າງໃນປັດຈຸບັນກວດສອບ ISO x86_64 ໃນ BIOS ແລະ UEFI "
-"ແລະໃຊ້ການທົດສອບການບູດ ແລະ ການຕິດຕັ້ງທີ່ສະເພາະຕໍ່ສະຖາປັດຕະຍະກຳ ສຳລັບ ISO "
-"ອື່ນໆ. ຮູບພາບອຸປະກອນມີຂອບເຂດການກວດສອບຄວາມຖືກຕ້ອງແຍກຕ່າງຫາກ."
-
-msgid "Check for updates in the live session"
-msgstr "ກວດເບິ່ງ​ການ​ອັບເດດ​ໃນ​ໄລຍະ​ປະຊຸມ​ສົດ"
-
-msgid "Choose a display language on first boot."
-msgstr "ເລືອກ​ພາສາ​ການ​ສະແດງ​ເມື່ອ​ເລີ່ມ​ຕົ້ນ​ຄັ້ງ​ທຳອິດ."
-
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"ເລືອກ​ຕົວຄວບຄຸມ​ຂອງ​ແຖບ​ພາລະ​ບົດບາດ​ທີ່​ຈະ​ສະແດງ ແລະ "
-"ວິທີການ​ຈັດການ​ພື້ນ​ທີ່​ເຮັດວຽກ​ເສມືນ."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"ເລືອກພາສາສະແດງ, ຮູບແບບພາກພື້ນ, ແລະ ການຈັດວາງແປ້ນພິມໃນ ການຕັ້ງຄ່າ. ເລີ່ມຕົ້ນ "
-"ສະແດງຊື່ທີ່ແປ ແລະ ຄໍາອະທິບາຍຂອງ​ແອັບພລິເຄຊັນທີ່​ມີ​ຢູ່​ແລ້ວ."
-
-msgid "Configure the desktop"
-msgstr "ຕັ້ງຄ່າ​ພື້ນ​ທີ່​ເຮັດວຽກ"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"ການ​ຕັ້ງຄ່າ​ພື້ນ​ທີ່​ເຮັດວຽກ​ດ້ວຍ​ການ​ຄວບຄຸມ​ພື້ນ​ຖານ​ເຊັ່ນ: "
-"ຕົວ​ຄວບຄຸມ​ການ​ຄົ້ນຫາ​ເອກະສານ, ຕົວ​ຄວບ​ຄຸມ​ພື້ນ​ພື້ນ​ virtual desktop "
-"ແລະ​ການ​ຕັ້ງຄ່າ ​Taskbar"
-
-msgid "Get system packages and apps from one repository"
-msgstr "ເອົາ​ຄັອບ​ແວ​ລະບົບ ແລະ ​ໂປແກຼມ​ຈາກ​ບ່ອນເກັບ​ຂໍ້ມູນ​ດຽວ"
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"ເປີດ​ຊອບແວ ແລະ ເລືອກ ເຮັດ​ໃຫ້​ສະອາດ ເພື່ອ​ກວດ​ສອບ​ແຫຼ່ງ​ໂດຍ​ມື "
-"ໃນຂະນະທີ່​ທ່ານ​ພະຍາຍາມ​ໃຊ້ UFlinux. "
-"ການກວດສອບ​ແບບ​ອັດຕະໂນມັດ​ຈະ​ສືບຕໍ່​ໃນ​ລະບົບ​ທີ່​ໄດ້​ຕິດຕັ້ງ "
-"ເມື່ອ​ເປີດ​ໃນ​ຕົວເລືອກ​ສ່ວນ​ຕົວ."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"ກົດ Super+S ຫຼື ກົດ ຄົ້ນຫາ ເພື່ອ​ຊອກຫາ​ແອັບພລິເຄຊັນ ແລະ "
-"ເອກະສານ​ໃນ​ລາຍການ​ຕົວ​ຊີ້​ວັດ​ທີ່​ໃຊ້​ໂດຍ ໄຟລ໌. "
-"ຈັດການຜົນການກວດສອບໃຫ້ເປັນແອັບພລິເຄຊັນ ຫຼື ເອກະສານ ແລະ "
-"ໃຊ້ປຸ່ມລູກສອນເພື່ອເບິ່ງລາຍລະອຽດກ່ອນເປີດຜົນການກວດພົບ."
-
-msgid "Read about software updates"
-msgstr "ອ່ານ​ກ່ຽວກັບ​ການ​ອັບເດດ​ຊອບແວ"
-
-msgid "Read the first-boot guide"
-msgstr "ອ່ານ​ຄູ່ມື​ການ​ເລີ່ມ​ຕົ້ນ​ຄັ້ງ​ທຳ​ອິດ"
-
-msgid "Read the upgrade guide"
-msgstr "ອ່ານ​ຄູ່ມື​ອັບເດດ"
-
-msgid "Search from the taskbar"
-msgstr "ຄົ້ນຫາ​ຈາກ​រບາ​ນ​ພາລະກິດ"
-
-msgid "See more in the file list"
-msgstr "ເບິ່ງ​ເພີ່ມເຕີມ​ໃນ​ລາຍຊື່​ໄຟລ໌"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "ເລືອກ​ເອກະສານ ແລະ ກົດ​ປຸ່ມ​ປ່ອງຢ້ຽມ ເພື່ອ​ເປີດ​ການ​ເບິ່ງ​ກ່ອນ."
-
-msgid "Set up a preinstalled computer"
-msgstr "ຕັ້ງຄ່າ​ຄອມພິວເຕີ​ທີ່​ໄດ້​ຕິດຕັ້ງ​ໄວ້​ລ່ວງໜ້າ"
-
-msgid "Set your language and region"
-msgstr "ຕັ້ງພາສາ ແລະ ເຂດຂອງທ່ານ"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "ຈໍ​ຕ້ອນຮັບ​ການ​ຕັ້ງຄ່າ UFLinux ທີ່ມີ​ຕົວເລືອກ​ພາສາ​ການ​ສະແດງ"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr "ເອກະສານ UFLinux ສະແດງຮູບໃນແຖບເບິ່ງກ່ອນໜ້ານີ້ຢູ່ຂ້າງໂຟນເດີ"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"UFlinux ຕັ້ງຄ່າເປີດໃນຮູບພາບອຸປະກອນແລະຄອມພິວເຕີທີ່ກະກຽມພ້ອມກັບການຕິດຕັ້ງ OEM. "
-"ຕົວເປັນເຈົ້າຂອງເລືອກພາສາ, ທົດສອບແປ້ນພິມ ແລະ ສ້າງບັນຊີ. "
-"ການ​ຕັ້ງຄ່າ​ສາມາດ​ສິ້ນສຸດ​ພາຍນອກ​ເຄືອຂ່າຍ​ໄດ້"
-
-msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
-"one signed APKv3 repository. Check the upgrade guide before moving an "
-"existing installation to it."
-msgstr ""
-"UFlinux ເຜີຍແຜ່ໂປແກຼມ, ຊຸດລະບົບ, ຕົວຂັບ GPU ແລະເຄືອຂ່າຍໃນບ່ອນເກັບຂໍ້ມູນ APKv3"
-" ທີ່ມີຊື່ສຽງ. "
-"ກວດເບິ່ງຄູ່ມືການອັບເດດກ່ອນທີ່ທ່ານຈະຍ້າຍການຕິດຕັ້ງທີ່​ມີ​ຢູ່​ແລ້ວ​ໄປ​ທີ່​ມັນ."
-
-msgid "Use Start and taskbar Search"
-msgstr "ໃຊ້​ການ​ຄົ້ນຫາ​ໃນ​ການ​ເລີ່ມ​ຕົ້ນ ແລະ​ໃນ​ແຖບ​ວຽກ"
-
-msgid ""
-"Use View and sort to resize icons independently in the grid, list, and "
-"columns. Local files can show video frames, PDF first pages, or embedded "
-"album art. Press Space for a preview or right-click a local item to create a "
-"desktop shortcut."
-msgstr ""
-"ໃຊ້ ເບິ່ງ ແລະ ຈັດລຽງ ເພື່ອປ່ຽນຂະໜາດຂອງໄອຄອນ​ຢ່າງ​ເອກະລາດ​ໃນ​ຕາຕະລາງ, ລາຍຊື່ "
-"ແລະ ຄໍ​ລວດ. ໄຟລ໌ພາຍໃນສາມາດສະແດງກອບວີດີໂອ, ຫນ້າທຳອິດຂອງ PDF, ຫຼື "
-"ຮູບແຕ້ມຂອງອັບບັອບທີ່ຝັງໄວ້ໄດ້. ກົດ​ປຸ່ມ​ຫວ່າງ ເພື່ອ​ເບິ່ງ​ຕົວຢ່າງ ຫຼື "
-"ກົດ​ຄລິກ​ຂວາ​ໃສ່​ຕົວ​ຢ່າງ​ພາຍໃນ ເພື່ອ​ສ້າງ​ທາງ​ລຸ່ມ​ພື້ນ​ທີ່​ເຮັດວຽກ."
-
-msgid "Use the desktop in your language"
-msgstr "ໃຊ້​ພື້ນ​ທີ່​ເຮັດວຽກ​ໃນ​ພາສາ​ຂອງທ່ານ"
-
-msgid "Work across virtual desktops"
-msgstr "ເຮັດວຽກ​ຜ່ານ​ພື້ນ​ທີ່​ເຮັດວຽກ​ເສມືນ"
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"ເປີດພາບລວມດ້ວຍ Super+Tab ແລະ ລາກໜ້າຕ່າງໄປມາລະຫວ່າງເດັສທັອບ. Pila "
-"ຈະຮັກສາເດັສທັອປະສົມໄວ້. ໃນການຕັ້ງຄ່າ → ໂຕະເຮັດວຽກ, ທ່ານສາມາດເລືອກເດັສທັອບດຽວ,"
-" ເປີດປ່ຽນຄວບຄຸມແຖບໜ້າວຽກ ຫຼື ປັບຜົນກະທົບການເຄື່ອນໄຫວ."
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"ເລືອກ​ກະດານ​ຄົ້ນຫາ ຫຼື ຮູບສັນຍາລັກ, ສະແດງ ຫຼື លាក់​ການ​ສັງເກດ​ລວມ, ແລະ "
-"ເລືອກ​ວ່າ​ຈະ​ເປີດ​ໃຊ້​ງານ​ແອັບພລິເຄຊັນ​ໃດ​ທີ່​ຈະ​ປາກົດ​ຢູ່​ໃນ​ແຖບ​ພາລະ​ບົດບາດ."
-
-msgid "Choose your desktop controls"
-msgstr "ເລືອກ​ການ​ຄວບຄຸມ​ພື້ນ​ທີ່​ເຮັດວຽກ​ຂອງທ່ານ"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"ສະແດງ​ການ​ສັງເກດ​ເບິ່ງ​ລວມ​ຂອງ​ເອກະສານ ແລະ "
-"ການ​ຕັ້ງຄ່າ​ຢູ່​ເທິງ​ພື້ນ​ທີ່​ເຮັດວຽກ​ໜຶ່ງ ແລະ "
-"ພື້ນ​ທີ່ເຮັດວຽກ​ທີ່​ວ່າງ​ຢູ່​ຂ້າງ​ມັນ"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"ເບິ່ງ​ລວມ​ສະແດງ​ຮູບ​ນ້ອຍ​ຂອງ​ໜ້າ​ຈໍ ແລະ បង្អួច​ທີ່​ເປີດ​ຢູ່. "
-"ດຶງ​ໜ້າ​ຕ່າງ​ໄປ​ທີ່​ຮູບ​ໃຫຍ່ ເພື່ອ​ເຄື່ອນ​ໄຫວ​ມັນ."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"ຄົ້ນຫາ​ລາຍຊື່​ທີ່​ກົງ​ກັບ​ໂປແກຼມ​ທີ່​ຢູ່​ຂ້າງ​ເທິງ​ຂອງ​ເອກະສານ ແລະ "
-"ສະແດງ​ການ​ເຮັດ​ໃຫ້​ຜົນ​ທີ່​ໄດ້​ເລືອກ."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr "ການ​ຄົ້ນຫາ​ໃນ​ແຖບ​ວຽກ​ສະແດງ​ໃຫ້ເຫັນ​ການ​ກົງກັນ​ກັບ​ໂປແກຼມ ແລະ ເອກະສານ"
-
-msgid "Adjust the browser toolbar"
-msgstr "ປັບແຖບເຄື່ອງມືຂອງໂປຣແກຣມເບິ່ງເວັບ"
-
-msgid "Arrange and pin apps"
-msgstr "ຈັດລຽງ ແລະ ເຊື່ອມແອັບ"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "ຈັດລຽງລັດທະນະທຳຢູ່ເທິງເດັສທັບ ແລະ ແຖບໜ້າວຽກຂອງທ່ານ"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"ທັງສອງຂັ້ນຕອນການຕິດຕັ້ງໃຊ້ການຄວບຄຸມເຄືອຂ່າຍຈາກການຕັ້ງຄ່າ, ລວມທັງ Wi-Fi "
-"ທີ່ຖືກເຊື່ອງ, ການກຳນົດທີ່ຢູ່ແບບມື ແລະ WireGuard. "
-"ການຕິດຕັ້ງແບບສ່ວນຕົວຈະຮັກສາການເຊື່ອມຕໍ່ທີ່ບັນທຶກໄວ້, "
-"ໃນຂະນະທີ່ເຈົ້າຂອງຈະຕັ້ງຄ່າເຄືອຂ່າຍໃນການເປີດເຄື່ອງຄັ້ງທຳອິດຫຼັງຈາກການຕິດຕັ້ງ "
-"OEM."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"ເລືອກແອັບພລິເຄຊັນໃນແຖບຂ້າງເພື່ອເບິ່ງ ແລະ ເລີ່ມໃຊ້ແອັບທີ່ຕິດຕັ້ງແລ້ວ. "
-"ລາກແອັບໄປໃສ່ເທິງເດັສທັບ ຫຼື ແຖບໜ້າວຽກເພື່ອໃຫ້ມັນຢູ່ໃກ້ຄຽງ."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr "ເລືອກແອັບພລິເຄຊັນໃນແຖບຂ້າງເພື່ອເບິ່ງແອັບທີ່ຕິດຕັ້ງແລ້ວ."
-
-msgid "Connect during installation or first boot"
-msgstr "ເຊື່ອມຕໍ່ໃນລະຫວ່າງການຕິດຕັ້ງ ຫຼື ການເປີດເຄື່ອງຄັ້ງທຳອິດ"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"ລາກແອັບຈາກເມນູເລີ່ມ ຫຼື ແອັບໄຟລ໌ໄປໃສ່ເດັສທັອບເພື່ອສ້າງທາງລັດ. "
-"ຖ້າຕ້ອງການປັກໝຸດແອັບ ໃຫ້ປ່ອຍແອັບລົງລະຫວ່າງຕົວເປີດແອັບໃນແຖບວຽກ. "
-"ເລືອກຫຼາຍໄອຄອນເທິງເດັສທັອບເພື່ອຍ້າຍພ້ອມກັນ."
-
-msgid "Open installed apps from Files"
-msgstr "ເປີດແອັບທີ່ຕິດຕັ້ງແລ້ວຈາກໄຟລ໌"
-
-msgid "Select several desktop icons to move them together."
-msgstr "ເລືອກໄອຄອນໂຕະເຮັດວຽກຫຼາຍໜ່ວຍເພື່ອຍ້າຍພ້ອມກັນ."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"ປ່ຽນຈາກເດັສທັບດຽວໄປເປັນເດັສທັບແບບໄດນາມິກໃນການຕັ້ງຄ່າ → ເດັສທັບ. "
-"ເປີດພາບລວມດ້ວຍ Super+Tab ແລະ ລາກໜ້າຕ່າງໄປມາລະຫວ່າງເດັສທັບຕ່າງໆ. Pila "
-"ຈະຮັກສາເດັສທັບວ່າງໜຶ່ງໄວ້ໃນໂໝດແບບໄດນາມິກ."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr "ໜ້າແອັບພລິເຄຊັນໃນໄຟລ໌ UFlinux ສະແດງແອັບພລິເຂຊັນທີ່ຕິດຕັ້ງແລ້ວ"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"ການຈັດວາງແນວນອນແບບເລີ່ມຕົ້ນຈະເຊື່ອງປຸ່ມແຖບຂ້າງ. ເປີດໃຊ້ມັນຈາກ about:config "
-"ດ້ວຍຄ່າຕັ້ງຄ່າ browser.uflinux.showSidebarButton."
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "ໄອຄອນທີ່ເລືອກໄວ້ 3 ຕົວຢູ່ເທິ່ງເດັສທັບ UFLinux"
-
-msgid "XFS on thin LVM"
-msgstr "XFS ໃນ thin LVM"
+msgid "← Back"
+msgstr "← ກັບໄປ"

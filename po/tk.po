@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "1 language"
+msgstr "1 dil"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64-bitlik Arm (ARM64), meselem, Cortex-A53, A55, A72 we A76."
 
@@ -18,20 +21,14 @@ msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
-"64-bitlik Intel we AMD kompýuterleri, meselem, Intel Core 2 Duo, Core "
-"i3/i5/i7/i9, AMD Athlon 64 we Ryzen."
+"64-bitlik Intel we AMD kompýuterleri, meselem, Intel Core 2 Duo, Core i3/i5/"
+"i7/i9, AMD Athlon 64 we Ryzen."
 
 msgid "A LITTLE GUIDANCE"
 msgstr "BIRAZ ÝOLGÖRKEZME"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "Gündelik iş üçin stol kompýuteri"
 
 msgid "A good first boot."
 msgstr "Gowy ilkinji başlangyç."
@@ -40,8 +37,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "Minimal Alpine Linux stol kompýuteri"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "Minimal Alpine Linux stol kompýuteri. Üst ýüzden tanyş. Aşagyndan täzeleýji "
 "derejede ýönekeý."
@@ -49,22 +46,35 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Kiçi ulgam. Pikirleriňiz üçin ýer."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "Brauzeriň gurallary panelini sazla"
+
+msgid "All features"
+msgstr "Ähli aýratynlyklar"
 
 msgid "All images"
 msgstr "Ähli suratlar"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC we APK"
+
 msgid "Another board / I’m not sure"
 msgstr "Başga plata / anyk däl"
 
-msgid "Appearance"
-msgstr ""
+msgid "Apps and software"
+msgstr "Programmalar we programma üpjünçiligi"
+
+msgid "Architecture and boot coverage"
+msgstr "Arhitektura we başlangyç örtügi"
 
 msgid "Architecture help"
 msgstr "Arhitektura boýunça kömek"
+
+msgid "Arrange and pin apps"
+msgstr "Programmalary tertipleşdir we çüýşele"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "Desktoapyňyzdaky we wepaýkadaky gysga ýollary tertipleşdiriň"
 
 msgid "Artwork & licenses"
 msgstr "Çeper eserler & lisenziýalar"
@@ -72,12 +82,12 @@ msgstr "Çeper eserler & lisenziýalar"
 msgid "Artwork and licenses"
 msgstr "Çeper eserler we lisenziýalar"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
+msgid "Artwork attribution and licenses for the UFLinux website."
 msgstr ""
-"UFlinux web saýtynyň çeper eserleriniň degişli edilmegi we lisenziýalary."
+"UFLinux web saýtynyň çeper eserleriniň degişli edilmegi we lisenziýalary."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "Sahypaňyza gaýdyp gelmek"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
@@ -93,23 +103,64 @@ msgid ""
 "compatible firmware. Review the release documentation and verify the "
 "checksum before use."
 msgstr ""
-"Plata obrazlary enjam üçin ýörite başlangyç faýllaryny öz içine alýar. Umumy"
-" ISO-lar laýyk firmware talap edýär. Çykarylyş resminamalaryny gözden "
-"geçiriň we ulanmazdan ozal kontrol summasyny barlaň."
+"Plata obrazlary enjam üçin ýörite başlangyç faýllaryny öz içine alýar. Umumy "
+"ISO-lar laýyk firmware talap edýär. Çykarylyş resminamalaryny gözden geçiriň "
+"we ulanmazdan ozal kontrol summasyny barlaň."
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Disk saýlamazdan ozal iş stoluny synap görmek üçin laýyk ISO bilen başlangyç "
+"ediň. Ornaşdyryjy üýtgeşmeleri gözden geçirmänkä, dil, klawiatura, hasap we "
+"islege bagly programma toparlaryny sazlamaga mümkinçilik berýär."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"Iki hem gurnama akymy, gizlenen Wi-Fi, el bilen adresleme we WireGuard bilen "
+"birlikde, Sazlamalardan Şebeke dolandyryşyny ulanýar. Şahsy gurnamalar ýatda "
+"saklanan birikmeleri saklaýar, eýe bolsa OEM gurnamasynyň soňra ilkinji "
+"açylyşda şebekeni düzýär."
 
 msgid "Browse all images"
 msgstr "Ähli obrazlary gözden geçiriň"
 
+msgid "Browse and find files"
+msgstr "Faýllary gözlemek we tapmak"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Çeşme offlayn bolanda keshlenen sanawlary gözden geçiriň"
+
 msgid "Browse downloads"
 msgstr "Ýüklenen faýllary gözden geçiriň"
 
-msgid "Built in the open."
-msgstr "Açyk görnüşde gurlan."
+msgid "Browse published packages"
+msgstr "Çap edilen paketleri gözden geçiriň"
+
+msgid "Browse the web Store"
+msgstr "Web Dükany gözden geçiriň"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"Firefox ESR esasly, uBlock Origin we gizlinlik sazlamalary başdan düzülen "
+"ýagdaýynda brauzir ediň."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Tablalar, bölünen paneler ýa-da Miller sütünleri bilen brauzir ediň. Ýerli "
+"disklary açyň we Faillerden tor paýlaşygyna birikdiriň."
+
+msgid "Built in the open."
+msgstr "Açyk görnüşde gurlan."
 
 msgid "Built on shared work."
 msgstr "Umumy işe esaslanyp gurlan."
@@ -118,44 +169,172 @@ msgid "CPU architecture examples"
 msgstr "CPU arhitekturasynyň mysallary"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "MINNETDARLYK"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Desktopyň ekranyny, penjiresini ýa-da sebitini surata alyň we goldanýan "
+"kodlaýjy bilen enjamda wideo ýazgy ediň."
+
+msgid "Change settings from the taskbar"
+msgstr "Sazlamalary wezipe panelinden üýtgediň"
 
 msgid "Check firmware requirements first"
 msgstr "Ilki firmware talaplaryny barlaň"
 
+msgid "Check for updates in the live session"
+msgstr "Görnüşli sessiýada täzelenmeleri barlaň"
+
+msgid "Check recording requirements"
+msgstr "Ýazgy talaplaryny barlaň"
+
 msgid "Check the target architecture."
 msgstr "Nyşana arhitekturasyny barlaň."
+
+msgid "Check versions and download sizes"
+msgstr "Wersiýalary we ýükläme göwrümlerini barlaň"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"Gurnalan programmalary gözden geçirmek we işe girizmek üçin gapdaky panelde "
+"Programmlary saýlaň. Programmany desktoapa ýa-da wepaýka süýräň, ony "
+"elýeterli saklaň."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr ""
+"Gurulan programmalary gözden geçirmek üçin ýan panelde Programmlary saýlaň."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Üstüňe goýlan interfeýsde Ekran, Penjire ýa-da Sebit saýlaň. Ilki menýü "
+"açmaly bolsaňyz, gijikdirmäni bellemek mümkin. Gural papka salyp bilýär we "
+"ekran suratyny klipbordyna köpelişdirip bilýär."
+
+msgid "Choose a display language on first boot."
+msgstr "Ilkinji ýüklenişde görkezme dilini saýlaň."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"Aýlamak boýag ýa-da aýkynçy saýla, Öň görkez ýa-da gizle, we işleýän "
+"programleriň haýsysy iş zolagynda görünjegini saýla."
+
+msgid "Choose a source on the app page"
+msgstr "App sahypasynda çeşme saýla"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr "PC, wirtual maşyn ýa-da sanalan platalaryň biri üçin surat saýla."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
 "device."
 msgstr "Seresaply saýla. Ýüklemeňi barla. Enjamyňyň resminamalaryna eýer."
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "UFlinux işledjek apparatyňy saýla."
+msgid "Choose screenshot options"
+msgstr "Ekrandaky surat opsiýalaryny saýla"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "UFLinux işledjek apparatyňy saýla."
 
 msgid "Choose the right image"
 msgstr "Dogry suraty saýla"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"Haýsy wepaýka dolandyryjylary görkezmeli we virtual desktoaplary nähili "
+"dolandyrmalydygyny saýlaň."
+
+msgid "Choose who can connect"
+msgstr "Kimiň birikip biljekdigini saýla"
+
+msgid "Choose your desktop controls"
+msgstr "Desktop kontrollary saýla"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"Sazlamalarda görkezme diliňizi, sebit formatlaryny we klawiatura düzümini "
+"saýlaň. Başla, elýeterli bolanda, birleşdirilen programmalaryň terjime "
+"edilen adlaryny we düşündirişlerini görkezýär."
+
+msgid "Choose your hardware to see available images."
+msgstr "Elýeterli suratlary görmek üçin apparatyňy saýla."
+
 msgid "Choose your image"
 msgstr "Suratyňy saýla"
+
+msgid "Compare device images"
+msgstr "Enjam suratlaryny deňeşdir"
+
+msgid "Configure the desktop"
+msgstr "Desktoapy düzün"
+
+msgid "Connect drives and shares"
+msgstr "Diskleri we paýlaşylýan ýerleri birikdir"
+
+msgid "Connect during installation or first boot"
+msgstr "Gurnama wagtynda ýa-da ilkinji açylyşda birikiň"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"SMB, NFS, SFTP, WebDAV ýa-da FTP paýlaşylýan ýerlerine birik we Tora "
+"görnüşinden täzeden birik. USB diskleri gapdal panelde aýyrmak we çykarmak "
+"dolandyryşlary bilen peýda bolýar."
+
+msgid "Connect to a session"
+msgstr "Sesýa birik"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"RDP kliýenti ýa-da brauzerden UFLinux maşynyňyza birik. Giriş eden her "
+"ulanyja şahsy stol sesýasy berilýär."
+
+msgid "Current language"
+msgstr "Häzirki dil"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "UFLINUX ÝÜKLE"
 
-msgid "Dark"
-msgstr ""
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "Gara Aýwi wallpaperi: suw damjalary bolan gara ýapraklar"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"Wepaýka, faýl gözlegi we virtual desktoap dolandyryjylary bilen desktoap "
+"sazlamalary"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"Minimal Alpine Linux stoly bolan UFLinux-i öwren. PC-ler, wirtual maşynlar "
+"we saýlanan platalar üçin şekilleri ýükle."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"UFLinux Programmalarynda öwren. Katalogyň elýeterliligi çeşmeleriňize we "
+"arhitekturaňyza bagly."
 
 msgid "Documentation"
 msgstr "Resminamalaşdyrma"
@@ -165,325 +344,46 @@ msgstr "Ýüklemek"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"Şol bir çykaryşdan ISO-lar üçin SHA256SUMS ýa-da disk şekilleri üçin .sha256 "
+"sidecaryny ýükle. Ýüklemäňiz üçin ýazgyy barlaň we onuň GitHub artefakt "
+"tassyklamasyny barlaň."
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
-"UFlinux ISO we disk şekillerini ýükle. Arhitektura we enjam boýunça saýlaň; "
+"UFLinux ISO we disk şekillerini ýükle. Arhitektura we enjam boýunça saýlaň; "
 "checksum salgylary we şekil saýlamak jady bilen."
 
 msgid "Downloads"
 msgstr "Ýüklenmeler"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"Gysga ýol döretmek üçin Başla ýa-da Faýllardan programmany süýräň, ýa-da ony "
+"wepaýka işe girizijileriň arasynda goýup çüýşele. Birnäçe desktoap ikonyny "
+"saýlap, olary bilelikde göçüriň."
 
 msgid "Experimental"
 msgstr "Eksperimental"
 
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr ""
-
-msgid "Find my image"
-msgstr "Meniň suratymy tap"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "Dogry suraty tap ýa-da göni doly sanawa geç"
-
-msgid "Find your image"
-msgstr "Seniň suratyňy tap"
+"Eksperimental şekil. SpacemiT K1-de yzygiderli konsoly ulanmagy "
+"meýilleşdiriň."
 
 msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
 msgstr ""
-
-msgid "GET STARTED"
-msgstr "BAŞLA"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "Umumy ISO · laýyk firmware zerur"
-
-msgid "Get started"
-msgstr "Başla"
-
-msgid "Getting started"
-msgstr "Başlamak"
-
-msgid "Hard drives and SSDs"
-msgstr "Gaty disklar we SSD-ler"
-
-msgid "How to check your architecture"
-msgstr "Arhitekturanyzy nädip barlamaly"
-
-msgid "How would you like to start?"
-msgstr "Nähili başlamak isleýärsiňiz?"
-
-msgid "IMAGE SELECTOR"
-msgstr "SURAT SAÝLAÝJY"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"ISO gurnamagy we board-image bilen ilkinji başlangyç dürli proseduralara "
-"eýerýär. Bölümler talaplary, giriş maglumatlary, hasap sazlamalary we "
-"täzellemeler üçin resminamalary okaň."
-
-msgid "Install and make it yours"
-msgstr "Gurnaň we özüňki ediň"
-
-msgid "Installed PC, board & VM images"
-msgstr "Gurnalan PC, board & VM şekilleri"
-
-msgid "Installed disk · F2FS"
-msgstr "Gurnalan disk · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "Gurnalan disk · XFS"
-
-msgid "Installed virtual disk"
-msgstr "Ornaşdyrylan wirtual disk"
-
-msgid "I’m not sure"
-msgstr "Men anyk bilenok"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr ""
-"Ýaprak we sap bir bitewi wektor silwetine birleşdirildi; asyl tegelek nyşan "
-"saklandy."
-
-msgid "Less noise.<br>More Linux."
-msgstr "Az ses.<br>Has köp Linux."
-
-msgid "Live / installer ISOs"
-msgstr "Live / ornaşdyryjy ISO-lar"
-
-msgid "Live desktop / installer"
-msgstr "Live iş stol / ornaşdyryjy"
-
-msgid "Made to feel at home."
-msgstr "Öz öýüňizdäki ýaly duýmagyňyz üçin ýasaldy."
-
-msgid "Main navigation"
-msgstr "Esasy nawigasiýa"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "Brauzeri däl-de, myhman konfigurasiýasyny gabat getiriň"
-
-msgid "Most modern PCs and laptops"
-msgstr "Iň täze kompýuterler we noutbuklar"
-
-msgid "Not sure where to start?"
-msgstr "Nireden başlamalydygyny bilmeýärsiňizmi?"
-
-msgid "Older releases"
-msgstr "Has köne neşirler"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"Linuxda <code>uname -m</code> işleýän ýadro arkitekturasyny görkezýär. Arm "
-"platkalary üçin başlangyç firmwareini barlaň we elýeterli bolsa, platka "
-"mahsus obrazdan peýdalanýň."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"Linuxda uname -m komandasyny işlediň. Windowsda Sazlamalar → Ulgam → Barada "
-"→ Ulgam görnüşi ýoluny açyň. ARM we RISC-V platalary laýyk firmware talap "
-"edýär; laýyk CPU ýeterlik däl. Näbelli bolsaňyz, ýüklänmezden öň taslamanyň "
-"apparat gollanmasyny barlaň."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "Asyl çeşme"
-
-msgid "Other hardware / I’m not sure"
-msgstr "Beýleki apparat / Näbelli"
-
-msgid "Overview"
-msgstr "Umumy syn"
-
-msgid "PC or laptop"
-msgstr "PC ýa-da noutbuk"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "Mediýanyzy taýýarlaň"
-
-msgid "Read documentation"
-msgstr "Resminamalary okaň"
-
-msgid "Read the setup guide"
-msgstr "Sazlama gollanmasy"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "Maslahat berilýän şekil"
-
-msgid "Release information from GitHub"
-msgstr "GitHub-dan çykaryş maglumatlaryny almak"
-
-msgid "Release notes"
-msgstr "Çykaryş bellikleri"
-
-msgid "Report an issue"
-msgstr "Mesele barada habar beriň"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "Saklanan çykaryş maglumatlary"
-
-msgid "Select language"
-msgstr "Dil saýla"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "Bir plataly kompýuter"
-
-msgid "Skip to content"
-msgstr "Mazmuna geçiň"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "Çeşme we salgylanma"
-
-msgid "Start again"
-msgstr "Täzeden başla"
-
-msgid "Store"
-msgstr "Sakla"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
-"Taslamanyň we onuň görsel dizaýnynyň arkasyndaky adamlara minnetdarlyk "
-"bildirýäris."
-
-msgid "This image matches your selected device and architecture."
-msgstr "Bu şekil saýlanan enjamyňyza we arhitektuраňyza laýyk gelýär."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux goşant goşujylar"
-
-msgid "USB drives and SD cards"
-msgstr "USB diskler we SD kartlar"
-
-msgid "Unavailable in this release"
-msgstr "Bu wersiýada elýeterli däl"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"Laýyk kompýuter ýa-da installer VM üçin live ISO ulanyň. Sanalan plata ýa-da"
-" UEFI VM üçin ýöriteleşdirilen oturdylan disk obrazyny ulanyň."
-
-msgid "Verification & installation guide"
-msgstr "Barlag we gurnama gollanmasy"
-
-msgid "Verify before writing"
-msgstr "Ýazmazdan öň barlaň"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"UFlinux ýüklämiňizi barlaň we enjamyňyz hem-de wersiýaňyz üçin gurnama "
-"görkezmelerine eýeriň."
-
-msgid "Virtual machine"
-msgstr "Wirtual maşyn"
-
-msgid "Where will you run it?"
-msgstr "Ony nirede işledersiňiz?"
-
-msgid "Which board do you have?"
-msgstr "Sizde haýsy plata bar?"
-
-msgid "Which guest architecture?"
-msgstr "Haýsy myhman arhitekturasy?"
-
-msgid "Which processor does it use?"
-msgstr "Ol haýsy prosessory ulanýar?"
-
-msgid "YOUR MATCH"
-msgstr "SIZIŇ OÝNUŇYZ"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "Siziň apparat üpjünçiligiňiz. Siziň Linuxyňyz."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← Yzyna"
-
-msgid "Remote Desktop"
-msgstr "Uzak masştably stansiýa"
-
-msgid "1 language"
-msgstr "1 dil"
-
-msgid "Back to the page"
-msgstr "Sahypaňyza gaýdyp gelmek"
-
-msgid "Current language"
-msgstr "Häzirki dil"
-
-msgid "No languages found."
-msgstr "Diller tapylmady."
-
-msgid "Search languages"
-msgstr "Dilleri gözlemek"
-
-msgid "{count} languages"
-msgstr "{count} dil"
-
-
-msgid "Browse and find files"
-msgstr "Faýllary gözlemek we tapmak"
+"Eksperimental şekil. Häzirki Dragon Q6A başlangyç zynjyry entek fiziki "
+"tassyklamany talap edýär."
 
 msgid "Explore UFLinux Files"
 msgstr "UFLinux Faýllary öwren"
@@ -497,150 +397,17 @@ msgstr "UFLinux Web brauzerini öwren"
 msgid "Explore UFLinux features"
 msgstr "UFLinux aýratynlyklaryny öwren"
 
-msgid "Find and install an app"
-msgstr "Programmany tap we gurna"
-
-msgid "Remote Desktop configuration in UFLinux Settings"
-msgstr "UFLinux Settings-däki Remote Desktop konfigurasiýasy"
-
-msgid "Start menu and taskbar"
-msgstr "Başlangyç menýu we wezipe paneli"
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "Aýdyňlanan penjire ýagdaýy bolan Pila plitalaşdyryş saýlaýjysy"
-
-msgid "The Start menu and taskbar on the UFLinux desktop"
-msgstr "UFLinux iş stolundaky Başlangyç menýusu we wezipe paneli"
-
-msgid "The UFLinux graphical installer welcome screen"
-msgstr "UFLinux grafiki gurnamaçynyň garşylama ekrany"
-
-msgid "The UFLinux taskbar with the Network menu open"
-msgstr "Tora menýusi açyk ýagdaýdaky UFLinux wezipe paneli"
-
-msgid "UFLinux Files"
-msgstr "UFLinux Faýllar"
-
-msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
-msgstr ""
-"UFLinux Ekran, penjire we sebit dolandyryşlary bolan ekran suratynyň üstüne "
-"goýulýan gatlak"
-
-msgid "UFLinux Software"
-msgstr "UFLinux Programma üpjünçiligi"
-
-msgid "UFLinux Software showing the Discover page and application categories"
-msgstr ""
-"UFLinux Discover sahypasyny we programma kategoriýalaryny görkezýän "
-"programma üpjünçiligi"
-
-msgid "UFLinux Software showing two example application updates"
-msgstr ""
-"UFLinux Iki sany mysal programma täzeligini görkezýän programma üpjünçiligi"
-
-msgid "UFLinux System Information showing the hardware overview"
-msgstr ""
-"UFLinux Apparat üpjünçiliginiň umumy synyny görkezýän ulgam maglumatlary"
-
-msgid "UFLinux Web Browser"
-msgstr "UFLinux Web brauzeri"
-
-msgid "A desktop for everyday work"
-msgstr "Gündelik iş üçin stol kompýuteri"
-
-msgid "All features"
-msgstr "Ähli aýratynlyklar"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC we APK"
-
-msgid "Apps and software"
-msgstr "Programmalar we programma üpjünçiligi"
-
-msgid "Read the Files guide"
-msgstr "Faýllary okamak gollanmasy"
-
-msgid "Read the Remote Desktop guide"
-msgstr "Uzak stol gollanmasy"
-
-msgid "Read the Software centre guide"
-msgstr "Programma üpjünçiligi merkezi gollanmasy"
-
-msgid "Read the browser guide"
-msgstr "Brauzer gollanmasy"
-
-msgid "Read the desktop guide"
-msgstr "Stol gollanmasy"
-
-msgid "Read the installation guide"
-msgstr "Ornaşdyryş gollanmasy"
-
-msgid "Read the screen capture guide"
-msgstr "Ekran suraty almak gollanmasy"
-
-msgid "Ready for browsing and email"
-msgstr "Brauzerde göz aýlamaga we e-poçta ulanmaga taýyn"
-
-msgid "Record a walkthrough"
-msgstr "Geçirişi ýazga al"
-
-msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
-"you choose audio and quality."
-msgstr ""
-"Ekrany ýa-da saýlanan meýdany ýazga al, soňra wezipeler panelindäki wagt "
-"ölçegçisini duruzmak ýa-da togtatmak üçin ulan. Sazlamalar ýazga almagyň "
-"arka plan ulgamynyň elýeterli bolup-bolmandygyny görkezýär we sesi hem-de "
-"hili saýlamaga mümkinçilik berýär."
-
-msgid "Choose a source on the app page"
-msgstr "App sahypasynda çeşme saýla"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr "PC, wirtual maşyn ýa-da sanalan platalaryň biri üçin surat saýla."
-
-msgid "Choose screenshot options"
-msgstr "Ekrandaky surat opsiýalaryny saýla"
-
-msgid "Choose who can connect"
-msgstr "Kimiň birikip biljekdigini saýla"
-
-msgid "Choose your hardware to see available images."
-msgstr "Elýeterli suratlary görmek üçin apparatyňy saýla."
-
-msgid "Compare device images"
-msgstr "Enjam suratlaryny deňeşdir"
-
-msgid "Connect drives and shares"
-msgstr "Diskleri we paýlaşylýan ýerleri birikdir"
-
-msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"SMB, NFS, SFTP, WebDAV ýa-da FTP paýlaşylýan ýerlerine birik we Tora "
-"görnüşinden täzeden birik. USB diskleri gapdal panelde aýyrmak we çykarmak "
-"dolandyryşlary bilen peýda bolýar."
-
-msgid "Get to know your computer"
-msgstr "Kompýuteriňizi tanaň"
-
-msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr ""
-"Sazlamalarda haýsy ulanyjylaryň ýa-da toparlaryň giriş edip biljekdigini "
-"saňlaň. Seansiň çäklerini bellemek, brauzer klientini açmak ýa-da ýapmak we "
-"sazlamalaryňyz üçin kodeklere saýlamak."
+msgid "Explore features"
+msgstr "Aýratynlyklary öwren"
 
 msgid "Features"
 msgstr "Aýratynlyklar"
 
 msgid "Files puts folders, drives, and search within reach."
 msgstr "Faýllar papkalary, diskleri we gözlegi elýeterli edýär."
+
+msgid "Find and install an app"
+msgstr "Programmany tap we gurna"
 
 msgid "Find and preview open apps"
 msgstr "Açyk programmalary tap we deslapky görnüşinde gör"
@@ -666,6 +433,9 @@ msgstr ""
 "Programmalary tap, APK saýla ýa-da elýeterli bolsa Flatpak çeşmäni saýla, "
 "täzelänmän öň nämeleriň üýtgäjekdigini gör"
 
+msgid "Find my image"
+msgstr "Meniň suratymy tap"
+
 msgid ""
 "Find processor, graphics, and storage details in System Information. Use "
 "Mission Center to see which apps are using CPU or memory in real time."
@@ -674,44 +444,64 @@ msgstr ""
 "Haýsy programmalar CPU ýa-da ýady hakyky wagtda ulanýandygyny görmek üçin "
 "Mission Center-i ulany"
 
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr ""
-"Firefox ESR esasly, uBlock Origin we gizlinlik sazlamalary başdan düzülen "
-"ýagdaýynda brauzir ediň."
+msgid "Find the right image, or go straight to the complete list."
+msgstr "Dogry suraty tap ýa-da göni doly sanawa geç"
+
+msgid "Find your image"
+msgstr "Seniň suratyňy tap"
+
+msgid "GET STARTED"
+msgstr "BAŞLA"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "Umumy ISO · laýyk firmware zerur"
+
+msgid "Get started"
+msgstr "Başla"
+
+msgid "Get system packages and apps from one repository"
+msgstr "Ulgam paketlerini we programmalary bir depodan alyň"
+
+msgid "Get to know your computer"
+msgstr "Kompýuteriňizi tanaň"
+
+msgid "Getting started"
+msgstr "Başlamak"
+
+msgid "How to check your architecture"
+msgstr "Arhitekturanyzy nädip barlamaly"
+
+msgid "How would you like to start?"
+msgstr "Nähili başlamak isleýärsiňiz?"
+
+msgid "IMAGE SELECTOR"
+msgstr "SURAT SAÝLAÝJY"
 
 msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
 msgstr ""
-"Tablalar, bölünen paneler ýa-da Miller sütünleri bilen brauzir ediň. Ýerli "
-"disklary açyň we Faillerden tor paýlaşygyna birikdiriň."
+"ISO gurnamagy we board-image bilen ilkinji başlangyç dürli proseduralara "
+"eýerýär. Bölümler talaplary, giriş maglumatlary, hasap sazlamalary we "
+"täzellemeler üçin resminamalary okaň."
 
 msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
 msgstr ""
-"Desktopyň ekranyny, penjiresini ýa-da sebitini surata alyň we goldanýan "
-"kodlaýjy bilen enjamda wideo ýazgy ediň."
+"Sazlamalarda haýsy ulanyjylaryň ýa-da toparlaryň giriş edip biljekdigini "
+"saňlaň. Seansiň çäklerini bellemek, brauzer klientini açmak ýa-da ýapmak we "
+"sazlamalaryňyz üçin kodeklere saýlamak."
 
-msgid "Change settings from the taskbar"
-msgstr "Sazlamalary wezipe panelinden üýtgediň"
+msgid "Install and make it yours"
+msgstr "Gurnaň we özüňki ediň"
 
-msgid "Check recording requirements"
-msgstr "Ýazgy talaplaryny barlaň"
+msgid "Installed PC, board & VM images"
+msgstr "Gurnalan PC, board & VM şekilleri"
 
-msgid "Check versions and download sizes"
-msgstr "Wersiýalary we ýükläme göwrümlerini barlaň"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"Üstüňe goýlan interfeýsde Ekran, Penjire ýa-da Sebit saýlaň. Ilki menýü "
-"açmaly bolsaňyz, gijikdirmäni bellemek mümkin. Gural papka salyp bilýär we "
-"ekran suratyny klipbordyna köpelişdirip bilýär."
+msgid "Installed disk · XFS"
+msgstr "Gurnalan disk · XFS"
 
 msgid ""
 "Installed systems use compressed swap based on available RAM. Supported "
@@ -722,18 +512,40 @@ msgstr ""
 "Goldanýan kompýuterler has sessiz işlemek, deňagramly ulanmak ýa-da "
 "öndürijilik üçin kuwwat profilini hödürleýär."
 
+msgid "Installed virtual disk"
+msgstr "Ornaşdyrylan wirtual disk"
+
+msgid "I’m not sure"
+msgstr "Men anyk bilenok"
+
 msgid "Keep source and destination side by side"
 msgstr "Çeşme we barýan ýeri gapdaly-gapdala sakla"
 
 msgid "Keep two windows in view"
 msgstr "Iki penjireni görnüşde sakla"
 
+msgid ""
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
+msgstr ""
+"Ýaprak we sap bir bitewi wektor silwetine birleşdirildi; asyl tegelek nyşan "
+"saklandy."
+
 msgid "Learn about browser extensions"
 msgstr "Brauzer ekstensiýalary barada öwren"
 
+msgid "Less noise.<br>More Linux."
+msgstr "Az ses.<br>Has köp Linux."
+
+msgid "Live / installer ISOs"
+msgstr "Live / ornaşdyryjy ISO-lar"
+
+msgid "Live desktop / installer"
+msgstr "Live iş stol / ornaşdyryjy"
+
 msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
 "are experimental. Check the device guide and available assets for your "
 "release."
 msgstr ""
@@ -742,74 +554,84 @@ msgstr ""
 "platalarynyň obrazlary tejribe häsiýetli. Öz çykarylyşyňyz üçin enjam "
 "gollanmasyny we elýeterli aktiwleri barlaň."
 
-msgid "Connect to a session"
-msgstr "Sesýa birik"
+msgid "Made to feel at home."
+msgstr "Öz öýüňizdäki ýaly duýmagyňyz üçin ýasaldy."
+
+msgid "Main navigation"
+msgstr "Esasy nawigasiýa"
+
+msgid "Manage memory and power"
+msgstr "Ýady we energiýany dolandyryň"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr ""
+"Programmalaryň häzirki we elýeterli wersiýalaryny, şeýle hem ýükläp almak "
+"göwrümlerini dolandyryň."
 
 msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
 msgstr ""
-"RDP kliýenti ýa-da brauzerden UFLinux maşynyňyza birik. Giriş eden her "
-"ulanyja şahsy stol sesýasy berilýär."
+"Programmalarda oturdylan programma üpjünçiligini we elýeterli täzellemeleri "
+"dolandyryň. Wersiýalary we göwrümleri gözden geçiriň, aýratyn ýa-da "
+"bilelikde täzeläň we Wezipelerde öňe gidişi yzarlaň."
+
+msgid "Manage updates"
+msgstr "Täzellemeleri dolandyryň"
+
+msgid "Match the guest configuration, not the browser"
+msgstr "Brauzeri däl-de, myhman konfigurasiýasyny gabat getiriň"
+
+msgid "Match video formats to your hardware"
+msgstr "Wideo formatlarynyň siziň apparatyňyza laýyk gelmegini üpjün ediň"
+
+msgid "Most modern PCs and laptops"
+msgstr "Iň täze kompýuterler we noutbuklar"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
 msgstr ""
-"Minimal Alpine Linux stoly bolan UFlinux-i öwren. PC-ler, wirtual maşynlar "
-"we saýlanan platalar üçin şekilleri ýükle."
+"Bölünen görnüşler, deslapky görnüşler we arhiw gurallary bolan faýl "
+"menedžerinde ýerli papkalaryň, USB diskleriň we tor paýlaşylýan ýerleriň "
+"arasynda geçiň."
+
+msgid "No languages found."
+msgstr "Diller tapylmady."
+
+msgid "Not sure where to start?"
+msgstr "Nireden başlamalydygyny bilmeýärsiňizmi?"
 
 msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
 msgstr ""
-"UFLinux Programmalarynda öwren. Katalogyň elýeterliligi çeşmeleriňize we "
-"arhitekturaňyza bagly."
+"Şol bir programma üçin teklipler bir sahypada bilelikde peýda bolup biler. "
+"Repozitoriýa ýa-da Flatpak uzakdan girişi serediň, isleýän teklibiňizi "
+"saýlaň we şol programma üçin ileri tutulýan çeşmäni saklaň."
+
+msgid "Older releases"
+msgstr "Has köne neşirler"
 
 msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
 msgstr ""
-"Şol bir çykaryşdan ISO-lar üçin SHA256SUMS ýa-da disk şekilleri üçin .sha256"
-" sidecaryny ýükle. Ýüklemäňiz üçin ýazgyy barlaň we onuň GitHub artefakt "
-"tassyklamasyny barlaň."
-
-msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
-msgstr ""
-"Eksperimental şekil. SpacemiT K1-de yzygiderli konsoly ulanmagy "
-"meýilleşdiriň."
+"Linuxda <code>uname -m</code> işleýän ýadro arkitekturasyny görkezýär. Arm "
+"platkalary üçin başlangyç firmwareini barlaň we elýeterli bolsa, platka "
+"mahsus obrazdan peýdalanýň."
 
 msgid ""
-"Experimental image. The current Dragon Q6A boot chain still needs physical "
-"validation."
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
 msgstr ""
-"Eksperimental şekil. Häzirki Dragon Q6A başlangyç zynjyry entek fiziki "
-"tassyklamany talap edýär."
-
-msgid "Explore features"
-msgstr "Aýratynlyklary öwren"
-
-msgid "Architecture and boot coverage"
-msgstr "Arhitektura we başlangyç örtügi"
-
-msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
-msgstr ""
-"Disk saýlamazdan ozal iş stoluny synap görmek üçin laýyk ISO bilen başlangyç"
-" ediň. Ornaşdyryjy üýtgeşmeleri gözden geçirmänkä, dil, klawiatura, hasap we"
-" islege bagly programma toparlaryny sazlamaga mümkinçilik berýär."
-
-msgid "Browse cached listings when a source is offline"
-msgstr "Çeşme offlayn bolanda keshlenen sanawlary gözden geçiriň"
-
-msgid "Browse published packages"
-msgstr "Çap edilen paketleri gözden geçiriň"
-
-msgid "Browse the web Store"
-msgstr "Web Dükany gözden geçiriň"
+"Linuxda uname -m komandasyny işlediň. Windowsda Sazlamalar → Ulgam → Barada "
+"→ Ulgam görnüşi ýoluny açyň. ARM we RISC-V platalary laýyk firmware talap "
+"edýär; laýyk CPU ýeterlik däl. Näbelli bolsaňyz, ýüklänmezden öň taslamanyň "
+"apparat gollanmasyny barlaň."
 
 msgid ""
 "Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
@@ -821,40 +643,78 @@ msgstr ""
 "açyk stilleri dolandyrýar we fon saýlamaga mümkinçilik berýär."
 
 msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"Programmany açyň we çeşmeleri el bilen barlamak üçin Täzele saýlaň, UFLinux "
+"synap görýän wagtyňyzda. Sazlamalar → Tilsimler bölüminde awtomatik "
+"barlaglar ulgamy gurulanda gaýtadan başlaýar."
+
+msgid ""
 "Open System Information to inspect the processor, graphics, storage, and "
 "operating system. Mission Center shows live resource use and running "
 "processes."
 msgstr ""
-"Prosesory, grafikany, saklaýyş serişdesini we operasion ulgamy barlamak üçin"
-" Ulgam maglumatlaryny açyň. Mission Center çeşmeleriň real wagtda "
-"ulanylyşyny we işleýän prosesleri görkezýär."
+"Prosesory, grafikany, saklaýyş serişdesini we operasion ulgamy barlamak üçin "
+"Ulgam maglumatlaryny açyň. Mission Center çeşmeleriň real wagtda ulanylyşyny "
+"we işleýän prosesleri görkezýär."
 
 msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
 msgstr ""
 "Başga tabda, başga panelde ýa-da kontekst menýusyndan terminalda papka açyň."
 
 msgid "Open a shared folder from Files"
 msgstr "Faýllar bölüminden umumy papka açyň"
 
+msgid "Open installed apps from Files"
+msgstr "Faýllardan gurnalan programmalary açyň"
+
 msgid "Organize files in one window"
 msgstr "Faýllary bir penjiredäki tertipde ýerleşiň"
 
 msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
 msgstr ""
 "Faýllary tertipleşdiriň, programma üpjünçiligini gurnaň we täzeläň, şeýle "
 "hem UFLinux stol programmalaryny gözläň."
+
+msgid "Original source"
+msgstr "Asyl çeşme"
+
+msgid "Other hardware / I’m not sure"
+msgstr "Beýleki apparat / Näbelli"
+
+msgid "Overview"
+msgstr "Umumy syn"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"Bir desktapla we onuň ýanyndaky boş desktapla faýllary we bellemeleri "
+"görkezýän bir gözden geçirme"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"Näzleg açyk äpişgeleri we desktapyň nyşanlaryny görkezýär. Ýüretmek üçin "
+"äpişgeni nyşanyň üstüne çek."
+
+msgid "PC or laptop"
+msgstr "PC ýa-da noutbuk"
 
 msgid "PCs, virtual machines, and boards"
 msgstr "PC-ler, wirtual maşynlar we platalar"
 
 msgid ""
 "Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
 msgstr ""
 "Fotosuratlary sortlamak, ýüklenen faýllary süýşürmek ýa-da faýllary bir "
 "penjiredäki diskä köpeltmek üçin iki tablany F3 bilen jübütleşdiriň. "
@@ -867,6 +727,19 @@ msgstr "Öňünden taýýarlanan obraz saýlaň"
 msgid "Pila previews the window position before you drop it."
 msgstr ""
 "Pila penjireni goýmazdan ozal onuň ýagdaýyny deslapky görnüşde görkezýär."
+
+msgid "Prepare your media"
+msgstr "Mediýanyzy taýýarlaň"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Super+S basyň ýa-da Gözle düwmesine basyň, Faýllar tarapyndan ulanylýan şol "
+"bir indeksde programmalary we faýllary tapmak üçin. Netijeleri programmalara "
+"ýa-da faýllara süzgüçläň we netijäni açmazdan ozal jikme-jiklikleri görmek "
+"üçin ok basgançak düwünlerini ulanyň."
 
 msgid ""
 "Preview a selected file with Space, bookmark folders you visit often, and "
@@ -890,68 +763,92 @@ msgstr "Print Screen tutuşy almak üstüni açýar."
 msgid "Read about memory compression"
 msgstr "Ýat gysylmagy barada okaň"
 
+msgid "Read about software updates"
+msgstr "Programma täzelenmeleri barada okaň"
+
 msgid "Read about updates and packages"
 msgstr "Täzelendirmeler we paketler barada okaň"
 
-msgid "Manage memory and power"
-msgstr "Ýady we energiýany dolandyryň"
+msgid "Read documentation"
+msgstr "Resminamalary okaň"
 
-msgid "Manage shows current and available versions alongside download sizes."
-msgstr ""
-"Programmalaryň häzirki we elýeterli wersiýalaryny, şeýle hem ýükläp almak "
-"göwrümlerini dolandyryň."
+msgid "Read the Files guide"
+msgstr "Faýllary okamak gollanmasy"
+
+msgid "Read the Remote Desktop guide"
+msgstr "Uzak stol gollanmasy"
+
+msgid "Read the Software centre guide"
+msgstr "Programma üpjünçiligi merkezi gollanmasy"
+
+msgid "Read the browser guide"
+msgstr "Brauzer gollanmasy"
+
+msgid "Read the desktop guide"
+msgstr "Stol gollanmasy"
+
+msgid "Read the first-boot guide"
+msgstr "Ilkinji ýükleniş gollanmasyny okaň"
+
+msgid "Read the installation guide"
+msgstr "Ornaşdyryş gollanmasy"
+
+msgid "Read the screen capture guide"
+msgstr "Ekran suraty almak gollanmasy"
+
+msgid "Read the setup guide"
+msgstr "Sazlama gollanmasy"
+
+msgid "Read the upgrade guide"
+msgstr "Ýokarlandyrmak gollanmasyny okaň"
+
+msgid "Ready for browsing and email"
+msgstr "Brauzerde göz aýlamaga we e-poçta ulanmaga taýyn"
+
+msgid "Recommended image"
+msgstr "Maslahat berilýän şekil"
+
+msgid "Record a walkthrough"
+msgstr "Geçirişi ýazga al"
 
 msgid ""
-"Manage shows installed software and available updates. Review versions and "
-"sizes, update individually or together, and follow progress in Tasks."
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
 msgstr ""
-"Programmalarda oturdylan programma üpjünçiligini we elýeterli täzellemeleri "
-"dolandyryň. Wersiýalary we göwrümleri gözden geçiriň, aýratyn ýa-da "
-"bilelikde täzeläň we Wezipelerde öňe gidişi yzarlaň."
-
-msgid "Manage updates"
-msgstr "Täzellemeleri dolandyryň"
-
-msgid "Match video formats to your hardware"
-msgstr "Wideo formatlarynyň siziň apparatyňyza laýyk gelmegini üpjün ediň"
-
-msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
-msgstr ""
-"Bölünen görnüşler, deslapky görnüşler we arhiw gurallary bolan faýl "
-"menedžerinde ýerli papkalaryň, USB diskleriň we tor paýlaşylýan ýerleriň "
-"arasynda geçiň."
-
-msgid ""
-"Offers for the same app can appear together on one page. See the repository "
-"or Flatpak remote, select the offer you want, and keep a preferred source "
-"for that app."
-msgstr ""
-"Şol bir programma üçin teklipler bir sahypada bilelikde peýda bolup biler. "
-"Repozitoriýa ýa-da Flatpak uzakdan girişi serediň, isleýän teklibiňizi "
-"saýlaň we şol programma üçin ileri tutulýan çeşmäni saklaň."
-
-msgid "Window tiling and displays"
-msgstr "Penjireleri bölmek we displeýler"
-
-msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
-msgstr ""
-"uBlock Origin goşuldy. HTTPS-Diňe režim ilki bilen howpsuz birikmä "
-"synanyşýar we diňe HTTP goldaýan saýt açmazdan ozal sizi habardar edýär."
+"Ekrany ýa-da saýlanan meýdany ýazga al, soňra wezipeler panelindäki wagt "
+"ölçegçisini duruzmak ýa-da togtatmak üçin ulan. Sazlamalar ýazga almagyň "
+"arka plan ulgamynyň elýeterli bolup-bolmandygyny görkezýär we sesi hem-de "
+"hili saýlamaga mümkinçilik berýär."
 
 msgid "Release downloads"
 msgstr "Çykaryşlary ýükläp almak"
+
+msgid "Release information from GitHub"
+msgstr "GitHub-dan çykaryş maglumatlaryny almak"
+
+msgid "Release notes"
+msgstr "Çykaryş bellikleri"
+
+msgid "Remote Desktop"
+msgstr "Uzak masştably stansiýa"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "UFLinux Settings-däki Remote Desktop konfigurasiýasy"
 
 msgid ""
 "Remote Desktop is off on a fresh install and can be enabled in Settings."
 msgstr ""
 "Täze gurnama wagtynda Uzak stol öçük bolýar we Sazlamalarda açyp bolýar."
 
+msgid "Report an issue"
+msgstr "Mesele barada habar beriň"
+
 msgid "Review the configuration"
 msgstr "Konfigurasiýany gözden geçirmek"
+
+msgid "Saved release information"
+msgstr "Saklanan çykaryş maglumatlary"
 
 msgid "Screenshots and screen recording"
 msgstr "Ekrandaky suratlar we ekran ýazgy"
@@ -965,6 +862,19 @@ msgstr ""
 "panelindäki düwmäniň üstünde eli aýlamak bilen onuň penjirelerini deslapky "
 "görnüşde görmek. Sagat kalendar we habarlar merkezini açýar."
 
+msgid "Search from the taskbar"
+msgstr "Wepaýkadan gözläň"
+
+msgid "Search languages"
+msgstr "Dilleri gözlemek"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"Aýlaň üstidäki faýllara laýyk gelýän programleri görkezýär we saýlanan "
+"netije üçin hereketleri görkezýär."
+
 msgid ""
 "See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
 "and power settings to your machine."
@@ -972,6 +882,9 @@ msgstr ""
 "UFLinux-iň Alpine Linux-da nähili gurulýandygyny, programma üpjünçiligini "
 "nähili dolandyrýandygyny we ýady hem-de energiýa sazlamalaryny "
 "kompýuteriňize nähili uýgunlaşdyrýandygyny görüň."
+
+msgid "See more in the file list"
+msgstr "Faýl sanawynda has köp görüň"
 
 msgid "See supported devices"
 msgstr "Goldanýan enjamlary görüň"
@@ -992,13 +905,35 @@ msgstr "Maşynyň näme edýändigine serediň"
 msgid "See where an app comes from"
 msgstr "Programmanyň nireden gelýändigine serediň"
 
+msgid "Select a file and press Space to open the preview."
+msgstr "Faýly saýlaň we öňünden görkezme açmak üçin Space basyň."
+
+msgid "Select language"
+msgstr "Dil saýla"
+
+msgid "Select several desktop icons to move them together."
+msgstr ""
+"Olary bilelikde hereketlendirmek üçin birnäçe desktop ikonkasyny saýlaň."
+
 msgid "Select the server type before entering the address."
 msgstr "Salgy girmezden ozal serwer görnüşini saýlaň."
 
+msgid "Set up a preinstalled computer"
+msgstr "Öňden gurlan kompýuteri taýýarlaň"
+
+msgid "Set your language and region"
+msgstr "Diliňizi we sebitiňizi sazlaň"
+
+msgid "Single-board computer"
+msgstr "Bir plataly kompýuter"
+
+msgid "Skip to content"
+msgstr "Mazmuna geçiň"
+
 msgid ""
 "Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
 "Penjiräni displeýiň ýokarsyna süýräp ýa-da Super+Z basyp, ony ýerleşişe "
 "berkitiň. Öňünden sazlanan görnüşi saýlaň ýa-da öz ýerleşişiňizi dizaýn "
@@ -1009,18 +944,39 @@ msgid ""
 "repository cannot refresh, you can still browse its cached listings and see "
 "the refresh status."
 msgstr ""
-"Programma her çeşmeden soňky ýüklenen katalogyny saklaýar. Eger repozitoriýa"
-" täzelenip bilmeýän bolsa, onuň kaşlaşdyrylan sanawlaryny barlap, täzeleniş "
+"Programma her çeşmeden soňky ýüklenen katalogyny saklaýar. Eger repozitoriýa "
+"täzelenip bilmeýän bolsa, onuň kaşlaşdyrylan sanawlaryny barlap, täzeleniş "
 "ýagdaýyny görüp bilersiňiz."
+
+msgid "Source and attribution"
+msgstr "Çeşme we salgylanma"
 
 msgid "Start a private session"
 msgstr "Şahsy sessiýany başlaň"
 
+msgid "Start again"
+msgstr "Täzeden başla"
+
 msgid "Start menu and pinned apps on the taskbar."
 msgstr "Başlangyç menýu we wezipeler panelindäki berkidilen programmalary."
 
+msgid "Start menu and taskbar"
+msgstr "Başlangyç menýu we wezipe paneli"
+
 msgid "Start with fewer distractions"
 msgstr "Has az päsgelçilik bilen başla"
+
+msgid "Store"
+msgstr "Sakla"
+
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
+msgstr ""
+"Sazlamalar → Desktoap menýusynda bir desktoaptan dinamik desktoaplara geçiň. "
+"Super+Tab bilen Umumy syny açyň we penjireleri desktoaplar arasynda süýräň. "
+"Pila dinamik rejimde bir boş desktoap taýýar saklaýar."
 
 msgid "System Information guide"
 msgstr "Ulgam maglumatlary gollanmasy"
@@ -1030,6 +986,18 @@ msgstr "Ulgam maglumatlary häzirki maşynyň umumy synyny görkezýär."
 
 msgid "Take a screenshot without leaving the desktop"
 msgstr "Iş stolundan çykman ekranyň suratyny al"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "Taskbar açar, laýyk gelýän programleri we faýly görkezýär"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr ""
+"Taslamanyň we onuň görsel dizaýnynyň arkasyndaky adamlara minnetdarlyk "
+"bildirýäris."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr ""
+"Gurnalan programmalary görkezýän UFLinux Faýllardaky Programmlar sahypasy"
 
 msgid "The Connect to Server dialog with address and login fields"
 msgstr "Salgy we giriş meýdanlary bolan Servere birik diyalogy"
@@ -1042,14 +1010,23 @@ msgstr ""
 "Tora menýusi birikme dolandyryşlaryny we Sazlama bölümine gysga ýol "
 "görkezýär."
 
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "Aýdyňlanan penjire ýagdaýy bolan Pila plitalaşdyryş saýlaýjysy"
+
 msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
 "device."
 msgstr ""
 "Uzak iş stoly hyzmaty her ulanyjy üçin aýratyn Pila sessiýasyny başlaýar. "
 "Ony başga enjamdan açmak üçin ýerli RDP kliýentini ýa-da islege bagly "
 "brauzer kliýentini ulanyň."
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "UFLinux iş stolundaky Başlangyç menýusu we wezipe paneli"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "Görkezme dilini saýlaýjy bilen UFLinux Gurnama hoş geldiňiz ekrany"
 
 msgid "The UFLinux Web Browser in its default dark appearance"
 msgstr "UFLinux Web Brauzeri öz adaty gara görnüşinde"
@@ -1061,48 +1038,39 @@ msgstr ""
 msgid "The UFLinux desktop"
 msgstr "UFLinux iş stoly"
 
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "UFLinux grafiki gurnamaçynyň garşylama ekrany"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "Tora menýusi açyk ýagdaýdaky UFLinux wezipe paneli"
+
 msgid ""
 "The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
 "Kodek filtriniň elýeterli apparat dekodirlemesine görä saýtlara hödürlenýän "
 "wideo formatlaryny çäklendirýär. Goldanýan saýtlar maşynyň apparatda "
 "dekodirip biljek formatyny saýlap biler."
 
 msgid ""
-"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
-"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
-"PDFs, and images."
-msgstr ""
-"UFLinux Web Browser Firefox ESR-i uBlock Origin we HTTPS-Only Režimi bilen "
-"utgaşdyrýar. Hylki e-poçtany dolandyrýar, Text Editor, Papers we Loupe bolsa"
-" teksti, PDF-leri we suratlary dolandyrýar."
-
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux esasy ulgam üçin Alpine Linux, OpenRC hyzmatlaryny we APK-ni "
-"ulanýar. Taslama gol çekilen ulgam we programm paketlerini çap edýär; "
-"grafiki täzellemeler UFLinux Software arkaly elýeterli."
-
-msgid "Use quick settings"
-msgstr "Çalt sazlamalary ulanyň"
-
-msgid ""
 "The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
 msgstr ""
 "Häzirki gurluş matrisasy x86_64 ISO-lary BIOS we UEFI içinde barlaýar we "
 "beýleki ISO-lar üçin arhitektura boýunça ýöriteleşdirilen başlangyç we "
-"gurnama testlerini ulanýar. Enjam şekilleriniň aýratyn tassyklama örtügi "
-"bar."
+"gurnama testlerini ulanýar. Enjam şekilleriniň aýratyn tassyklama örtügi bar."
 
 msgid ""
-"The graphical installer guides you through setup from the live session."
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"Adaty gorizontal düzüm gapdal panel düwmesini gizleýär. Ony about:config "
+"saýlamasy arkaly browser.uflinux.showSidebarButton tertibi bilen "
+"işjeňleşdiriň."
+
+msgid "The graphical installer guides you through setup from the live session."
 msgstr ""
 "Grafiki gurnaýjy sizi live sesiýasyndan başlap sazlamak prosesinde ýol "
 "görkezýär."
@@ -1114,11 +1082,17 @@ msgid ""
 "The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
 "derivatives retain the same license."
 msgstr ""
-"Wallpaper UFLinux iş stolunyň ekran suratlarynda hem peýda bolýar. Wallpaper"
-" düzümleriniň lisenziýasy şol bir bolup galýar."
+"Wallpaper UFLinux iş stolunyň ekran suratlarynda hem peýda bolýar. Wallpaper "
+"düzümleriniň lisenziýasy şol bir bolup galýar."
+
+msgid "This image matches your selected device and architecture."
+msgstr "Bu şekil saýlanan enjamyňyza we arhitektuраňyza laýyk gelýär."
 
 msgid "This release has no image for your selection."
 msgstr "Bu çykaryşda saýlawyňyz üçin şekil ýok."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "UFLinux desktoapynda saýlanan üç ikon"
 
 msgid "Try UFLinux"
 msgstr "UFLinux synanyşyň"
@@ -1133,27 +1107,92 @@ msgstr ""
 msgid "Try the live desktop on a PC"
 msgstr "Live iş stoluny kompýuterde synanyşyň"
 
+msgid "UFLinux Files"
+msgstr "UFLinux Faýllar"
+
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr ""
+"UFLinux Faýllary, papkasynyň ýanynda suraty öňünden görkezme panelinde "
+"görkezýär"
+
 msgid "UFLinux Files with the Home folder, sidebar, and view controls"
 msgstr ""
 "UFLinux Home papkasy, gapdal panel we görkeziş dolandyryşlary bolan faýllar"
 
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux Ekran, penjire we sebit dolandyryşlary bolan ekran suratynyň üstüne "
+"goýulýan gatlak"
+
+msgid "UFLinux Software"
+msgstr "UFLinux Programma üpjünçiligi"
+
 msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
 msgstr ""
 "UFLinux programma üpjünçiligi sazlanan APK repositoriýalaryny we Flatpak "
 "uzakdan dolandyryşlary bir kataloga jemleýär. Programma sahypasynda "
 "elýeterli çeşmäni saýlaň we Dolandyryş bölüminde täzelenmeleri barlaň."
 
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr ""
+"UFLinux Discover sahypasyny we programma kategoriýalaryny görkezýän "
+"programma üpjünçiligi"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr ""
+"UFLinux Iki sany mysal programma täzeligini görkezýän programma üpjünçiligi"
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr ""
+"UFLinux Apparat üpjünçiliginiň umumy synyny görkezýän ulgam maglumatlary"
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux Web brauzeri"
+
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux Web Browser Firefox ESR-i uBlock Origin we HTTPS-Only Režimi bilen "
+"utgaşdyrýar. Hylki e-poçtany dolandyrýar, Text Editor, Papers we Loupe bolsa "
+"teksti, PDF-leri we suratlary dolandyrýar."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux esasy ulgam üçin Alpine Linux, OpenRC hyzmatlaryny we APK-ni "
+"ulanýar. Taslama gol çekilen ulgam we programm paketlerini çap edýär; "
+"grafiki täzellemeler UFLinux Software arkaly elýeterli."
+
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"UFLinux Gurnama, OEM gurnama bilen taýýarlanan enjam suratlarynda we "
+"kompýuterlerde açylýar. Eýesi dili saýlaýar, klawiaturany synap görýär we "
+"hasap döredýär. Gurnama offline tamamlanyp biler."
+
+msgid "UFLinux contributors"
+msgstr "UFLinux goşant goşujylar"
+
+msgid ""
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"UFlinux programlary, ulgam paketlerini, GPU driverlerini we ýadrolary bir "
+"UFLinux programlary, ulgam paketlerini, GPU driverlerini we ýadrolary bir "
 "bellenen APKv3 depozitoriyasynda ýaýradýar. Möhletli gurulmany ony geçirmäge "
 "başlamazdan ozal täzelenme gollanmasyny barlaň."
+
+msgid "Unavailable in this release"
+msgstr "Bu wersiýada elýeterli däl"
 
 msgid "Use Start and taskbar Search"
 msgstr "Başla we wepaýka gözlegini ulan"
@@ -1166,228 +1205,75 @@ msgid ""
 msgstr ""
 "Grid, sanaw we sütünlerde ikonlary aýratyn ulaltmak üçin Görünüş we "
 "tertipleşdirmäni ulan. Ýerli faýllar wideo çarçuwalary, PDF-iň ilkinji "
-"sahypalaryny ýa-da goşulan albom suratyny görkezip biler. Öňünden görnüş üçin"
-" Space basyň ýa-da ýerli elemente sag düwmä basyp, desktoap gysga ýoly "
+"sahypalaryny ýa-da goşulan albom suratyny görkezip biler. Öňünden görnüş "
+"üçin Space basyň ýa-da ýerli elemente sag düwmä basyp, desktoap gysga ýoly "
 "dörediň."
+
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"Laýyk kompýuter ýa-da installer VM üçin live ISO ulanyň. Sanalan plata ýa-da "
+"UEFI VM üçin ýöriteleşdirilen oturdylan disk obrazyny ulanyň."
+
+msgid "Use quick settings"
+msgstr "Çalt sazlamalary ulanyň"
 
 msgid "Use the desktop in your language"
 msgstr "Desktopy öz dilinde ulan"
 
+msgid "Verification & installation guide"
+msgstr "Barlag we gurnama gollanmasy"
+
+msgid "Verify before writing"
+msgstr "Ýazmazdan öň barlaň"
+
+msgid ""
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr ""
+"UFLinux ýüklämiňizi barlaň we enjamyňyz hem-de wersiýaňyz üçin gurnama "
+"görkezmelerine eýeriň."
+
+msgid "Virtual machine"
+msgstr "Wirtual maşyn"
+
+msgid "Where will you run it?"
+msgstr "Ony nirede işledersiňiz?"
+
+msgid "Which board do you have?"
+msgstr "Sizde haýsy plata bar?"
+
+msgid "Which guest architecture?"
+msgstr "Haýsy myhman arhitekturasy?"
+
+msgid "Which processor does it use?"
+msgstr "Ol haýsy prosessory ulanýar?"
+
+msgid "Window tiling and displays"
+msgstr "Penjireleri bölmek we displeýler"
+
 msgid "Work across virtual desktops"
 msgstr "Wirtual desktoaplaryň arasynda işle"
 
-msgid "Check for updates in the live session"
-msgstr "Görnüşli sessiýada täzelenmeleri barlaň"
-
-msgid "Choose a display language on first boot."
-msgstr "Ilkinji ýüklenişde görkezme dilini saýlaň."
-
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"Haýsy wepaýka dolandyryjylary görkezmeli we virtual desktoaplary nähili "
-"dolandyrmalydygyny saýlaň."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"Sazlamalarda görkezme diliňizi, sebit formatlaryny we klawiatura düzümini "
-"saýlaň. Başla, elýeterli bolanda, birleşdirilen programmalaryň terjime edilen"
-" adlaryny we düşündirişlerini görkezýär."
-
-msgid "Configure the desktop"
-msgstr "Desktoapy düzün"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"Wepaýka, faýl gözlegi we virtual desktoap dolandyryjylary bilen desktoap "
-"sazlamalary"
-
-msgid "Get system packages and apps from one repository"
-msgstr "Ulgam paketlerini we programmalary bir depodan alyň"
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Super+Tab bilen Umumy syny açyň we penjireleri desktoaplaryň arasynda süýräň."
-" Pila boş desktoapy taýýar saklaýar. Sazlamalar → Desktoap bölüminde, bir "
-"desktoap saýlap, wepaýka dolandyryjylary üýtgedip ýa-da hereket täsirlerini "
-"sazlap bilersiňiz."
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"Programmany açyň we çeşmeleri el bilen barlamak üçin Täzele saýlaň, UFlinux "
-"synap görýän wagtyňyzda. Sazlamalar → Tilsimler bölüminde awtomatik barlaglar"
-" ulgamy gurulanda gaýtadan başlaýar."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Super+S basyň ýa-da Gözle düwmesine basyň, Faýllar tarapyndan ulanylýan şol "
-"bir indeksde programmalary we faýllary tapmak üçin. Netijeleri programmalara "
-"ýa-da faýllara süzgüçläň we netijäni açmazdan ozal jikme-jiklikleri görmek "
-"üçin ok basgançak düwünlerini ulanyň."
-
-msgid "Read about software updates"
-msgstr "Programma täzelenmeleri barada okaň"
-
-msgid "Read the first-boot guide"
-msgstr "Ilkinji ýükleniş gollanmasyny okaň"
-
-msgid "Read the upgrade guide"
-msgstr "Ýokarlandyrmak gollanmasyny okaň"
-
-msgid "Search from the taskbar"
-msgstr "Wepaýkadan gözläň"
-
-msgid "See more in the file list"
-msgstr "Faýl sanawynda has köp görüň"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "Faýly saýlaň we öňünden görkezme açmak üçin Space basyň."
-
-msgid "Set up a preinstalled computer"
-msgstr "Öňden gurlan kompýuteri taýýarlaň"
-
-msgid "Set your language and region"
-msgstr "Diliňizi we sebitiňizi sazlaň"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "Görkezme dilini saýlaýjy bilen UFLinux Gurnama hoş geldiňiz ekrany"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"UFlinux Faýllary, papkasynyň ýanynda suraty öňünden görkezme panelinde "
-"görkezýär"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"UFlinux Gurnama, OEM gurnama bilen taýýarlanan enjam suratlarynda we "
-"kompýuterlerde açylýar. Eýesi dili saýlaýar, klawiaturany synap görýär we "
-"hasap döredýär. Gurnama offline tamamlanyp biler."
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"Aýlamak boýag ýa-da aýkynçy saýla, Öň görkez ýa-da gizle, we işleýän "
-"programleriň haýsysy iş zolagynda görünjegini saýla."
-
-msgid "Choose your desktop controls"
-msgstr "Desktop kontrollary saýla"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"Bir desktapla we onuň ýanyndaky boş desktapla faýllary we bellemeleri "
-"görkezýän bir gözden geçirme"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"Näzleg açyk äpişgeleri we desktapyň nyşanlaryny görkezýär. Ýüretmek üçin "
-"äpişgeni nyşanyň üstüne çek."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"Aýlaň üstidäki faýllara laýyk gelýän programleri görkezýär we saýlanan netije"
-" üçin hereketleri görkezýär."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr "Taskbar açar, laýyk gelýän programleri we faýly görkezýär"
-
-msgid "Adjust the browser toolbar"
-msgstr "Brauzeriň gurallary panelini sazla"
-
-msgid "Arrange and pin apps"
-msgstr "Programmalary tertipleşdir we çüýşele"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "Desktoapyňyzdaky we wepaýkadaky gysga ýollary tertipleşdiriň"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"Iki hem gurnama akymy, gizlenen Wi-Fi, el bilen adresleme we WireGuard bilen "
-"birlikde, Sazlamalardan Şebeke dolandyryşyny ulanýar. Şahsy gurnamalar ýatda "
-"saklanan birikmeleri saklaýar, eýe bolsa OEM gurnamasynyň soňra ilkinji "
-"açylyşda şebekeni düzýär."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"Gurnalan programmalary gözden geçirmek we işe girizmek üçin gapdaky panelde "
-"Programmlary saýlaň. Programmany desktoapa ýa-da wepaýka süýräň, ony "
-"elýeterli saklaň."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr ""
-"Gurulan programmalary gözden geçirmek üçin ýan panelde Programmlary saýlaň."
-
-msgid "Connect during installation or first boot"
-msgstr "Gurnama wagtynda ýa-da ilkinji açylyşda birikiň"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"Gysga ýol döretmek üçin Başla ýa-da Faýllardan programmany süýräň, ýa-da ony "
-"wepaýka işe girizijileriň arasynda goýup çüýşele. Birnäçe desktoap ikonyny "
-"saýlap, olary bilelikde göçüriň."
-
-msgid "Open installed apps from Files"
-msgstr "Faýllardan gurnalan programmalary açyň"
-
-msgid "Select several desktop icons to move them together."
-msgstr ""
-"Olary bilelikde hereketlendirmek üçin birnäçe desktop ikonkasyny saýlaň."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"Sazlamalar → Desktoap menýusynda bir desktoaptan dinamik desktoaplara geçiň. "
-"Super+Tab bilen Umumy syny açyň we penjireleri desktoaplar arasynda süýräň. "
-"Pila dinamik rejimde bir boş desktoap taýýar saklaýar."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr ""
-"Gurnalan programmalary görkezýän UFLinux Faýllardaky Programmlar sahypasy"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"Adaty gorizontal düzüm gapdal panel düwmesini gizleýär. Ony about:config "
-"saýlamasy arkaly browser.uflinux.showSidebarButton tertibi bilen "
-"işjeňleşdiriň."
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "UFLinux desktoapynda saýlanan üç ikon"
-
 msgid "XFS on thin LVM"
 msgstr "Inçe LVM-de XFS"
+
+msgid "YOUR MATCH"
+msgstr "SIZIŇ OÝNUŇYZ"
+
+msgid "Your hardware. Your Linux."
+msgstr "Siziň apparat üpjünçiligiňiz. Siziň Linuxyňyz."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin goşuldy. HTTPS-Diňe režim ilki bilen howpsuz birikmä "
+"synanyşýar we diňe HTTP goldaýan saýt açmazdan ozal sizi habardar edýär."
+
+msgid "{count} languages"
+msgstr "{count} dil"
+
+msgid "← Back"
+msgstr "← Yzyna"

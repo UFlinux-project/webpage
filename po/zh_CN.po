@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "1 language"
+msgstr "1 种语言"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64 位 Arm（ARM64），例如 Cortex-A53、A55、A72 和 A76。"
 
@@ -18,20 +21,14 @@ msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
-"搭载 64 位 Intel 或 AMD 处理器的电脑，例如 Intel Core 2 Duo、Core i3/i5/i7/i9、AMD Athlon "
-"64 和 Ryzen。"
+"搭载 64 位 Intel 或 AMD 处理器的电脑，例如 Intel Core 2 Duo、Core i3/i5/i7/"
+"i9、AMD Athlon 64 和 Ryzen。"
 
 msgid "A LITTLE GUIDANCE"
 msgstr "使用指南"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "日常工作的桌面环境"
 
 msgid "A good first boot."
 msgstr "顺利完成首次启动。"
@@ -40,29 +37,42 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "基于 Alpine Linux 的简洁桌面"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr "基于 Alpine Linux 的简洁桌面。操作界面熟悉，系统内部清爽。"
 
 msgid "A small system. Room for your ideas."
 msgstr "轻巧的系统，给创意留出空间。"
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "调整浏览器工具栏"
+
+msgid "All features"
+msgstr "所有功能"
 
 msgid "All images"
 msgstr "所有镜像"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux、OpenRC 和 APK"
+
 msgid "Another board / I’m not sure"
 msgstr "其他主板 / 我不确定"
 
-msgid "Appearance"
-msgstr "外观"
+msgid "Apps and software"
+msgstr "应用与软件"
+
+msgid "Architecture and boot coverage"
+msgstr "架构与启动支持"
 
 msgid "Architecture help"
 msgstr "架构帮助"
+
+msgid "Arrange and pin apps"
+msgstr "排列并固定应用程序"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "排列桌面和任务栏上的快捷方式"
 
 msgid "Artwork & licenses"
 msgstr "美术作品与许可证"
@@ -70,37 +80,78 @@ msgstr "美术作品与许可证"
 msgid "Artwork and licenses"
 msgstr "美术作品和许可证"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "UFlinux 网站的美术作品署名和许可证。"
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "UFLinux 网站的美术作品署名和许可证。"
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "返回页面"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
 "images must be decompressed from Zstandard first. Confirm the exact device "
 "and follow the release guide; Secure Boot signatures are not supplied."
-msgstr "备份目标驱动器。写入镜像将替换其内容。磁盘镜像必须先解压缩 Zstandard 格式。请确认确切设备并遵循发布指南；未提供安全启动签名。"
+msgstr ""
+"备份目标驱动器。写入镜像将替换其内容。磁盘镜像必须先解压缩 Zstandard 格式。请"
+"确认确切设备并遵循发布指南；未提供安全启动签名。"
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
 "compatible firmware. Review the release documentation and verify the "
 "checksum before use."
-msgstr "板级镜像包含特定于设备的启动文件。通用 ISO 需要兼容的固件。使用前请查阅发布文档并校验校验和。"
+msgstr ""
+"板级镜像包含特定于设备的启动文件。通用 ISO 需要兼容的固件。使用前请查阅发布文"
+"档并校验校验和。"
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"启动兼容的 ISO 以在选择磁盘前试用桌面环境。安装程序允许您在查看更改之前设置语"
+"言、键盘、账户和可选软件组。"
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"两种设置流程均使用“设置”中的网络控件，包括隐藏 Wi-Fi、手动寻址和 WireGuard。"
+"个人安装会保留已保存的连接，而所有者在 OEM 安装后的首次启动时配置网络。"
 
 msgid "Browse all images"
 msgstr "浏览所有镜像"
 
+msgid "Browse and find files"
+msgstr "浏览和查找文件"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "源离线时浏览缓存列表"
+
 msgid "Browse downloads"
 msgstr "浏览下载"
 
-msgid "Built in the open."
-msgstr "开源构建。"
+msgid "Browse published packages"
+msgstr "浏览已发布的软件包"
+
+msgid "Browse the web Store"
+msgstr "浏览网络商店"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"浏览器以 Firefox ESR 为基础，内置 uBlock Origin，并预先配置了隐私设置。"
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"使用标签页、分屏窗格或 Miller 列进行浏览。从“文件”中打开本地驱动器并连接到网"
+"络共享。"
+
+msgid "Built in the open."
+msgstr "开源构建。"
 
 msgid "Built on shared work."
 msgstr "基于协作成果构建。"
@@ -111,43 +162,157 @@ msgstr "处理器架构示例"
 msgid "CREDITS"
 msgstr "致谢"
 
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr "从桌面截取屏幕、窗口或区域，并在支持编码器的硬件上录制视频。"
+
+msgid "Change settings from the taskbar"
+msgstr "从任务栏更改设置"
+
 msgid "Check firmware requirements first"
 msgstr "请先检查固件要求"
 
+msgid "Check for updates in the live session"
+msgstr "在实时会话中检查更新"
+
+msgid "Check recording requirements"
+msgstr "检查录制要求"
+
 msgid "Check the target architecture."
 msgstr "检查目标架构。"
+
+msgid "Check versions and download sizes"
+msgstr "检查版本和下载大小"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"在侧边栏中选择“应用程序”以浏览和启动已安装的应用程序。将应用程序拖到桌面或任"
+"务栏上，以便随时使用。"
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "在侧边栏中选择“应用程序”以浏览已安装的应用程序。"
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"在覆盖层中选择屏幕、窗口或区域。如果需要先打开菜单，请设置延迟。该工具可以保"
+"存到文件夹并将截图复制到剪贴板。"
+
+msgid "Choose a display language on first boot."
+msgstr "首次启动时选择显示语言。"
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"选择搜索框或搜索图标，显示或隐藏概览，并选择在任务栏上显示哪些正在运行的应"
+"用。"
+
+msgid "Choose a source on the app page"
+msgstr "在应用页面选择源"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr "为 PC、虚拟机或列表中的某块开发板选择镜像。"
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
 "device."
 msgstr "请谨慎选择。验证您的下载。请遵循您设备的文档。"
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "选择将在其上运行 UFlinux 的硬件。"
+msgid "Choose screenshot options"
+msgstr "选择截图选项"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "选择将在其上运行 UFLinux 的硬件。"
 
 msgid "Choose the right image"
 msgstr "选择正确的镜像"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr "选择要显示的任务栏控件以及虚拟桌面的管理方式。"
+
+msgid "Choose who can connect"
+msgstr "选择谁可以连接"
+
+msgid "Choose your desktop controls"
+msgstr "选择桌面控件"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"在“设置”中选择显示语言、区域格式和键盘布局。当可用时，“开始”菜单会显示捆绑应"
+"用程序的翻译名称和描述。"
+
+msgid "Choose your hardware to see available images."
+msgstr "选择您的硬件以查看可用镜像。"
+
 msgid "Choose your image"
 msgstr "选择您的镜像"
+
+msgid "Compare device images"
+msgstr "比较设备镜像"
+
+msgid "Configure the desktop"
+msgstr "配置桌面"
+
+msgid "Connect drives and shares"
+msgstr "连接驱动器与共享"
+
+msgid "Connect during installation or first boot"
+msgstr "在安装或首次启动期间连接"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"连接 SMB、NFS、SFTP、WebDAV 或 FTP 共享，并从网络视图重新连接。USB 驱动器会显"
+"示在侧边栏中，并提供卸载和弹出控件。"
+
+msgid "Connect to a session"
+msgstr "连接到会话"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"从 RDP 客户端或浏览器连接到您的 UFLinux 机器。每个已登录的用户都会获得一个私"
+"有的桌面会话。"
+
+msgid "Current language"
+msgstr "当前语言"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "下载 UFLinux"
 
-# Matched against installed GNOME translation catalogs.
-msgid "Dark"
-msgstr "暗色"
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "Dark Ivy 壁纸：带有水滴的深色叶子"
 
-msgid "Different hardware.<br>Same quiet confidence."
-msgstr ""
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
+msgstr "包含任务栏、文件搜索和虚拟桌面控件的桌面设置"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"探索 UFLinux，一个极简的 Alpine Linux 桌面。下载适用于 PC、虚拟机和特定开发板"
+"的镜像。"
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr "在 UFLinux 软件中探索。目录可用性取决于您的软件源和架构。"
 
 msgid "Documentation"
 msgstr "文档"
@@ -157,42 +322,100 @@ msgstr "下载"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"从同一发行版下载 ISO 的 SHA256SUMS 文件或磁盘镜像的 .sha256 伴随文件。检查您"
+"下载项对应的条目，并验证其 GitHub 工件证明。"
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
-msgstr "下载 UFlinux ISO 和磁盘镜像。按架构和设备选择，提供校验和链接及镜像选择向导。"
+msgstr ""
+"下载 UFLinux ISO 和磁盘镜像。按架构和设备选择，提供校验和链接及镜像选择向导。"
 
 msgid "Downloads"
 msgstr "下载"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"从“开始”或“文件”中拖动应用程序以创建桌面快捷方式，或将其拖放到任务栏启动器之"
+"间以固定它。选择多个桌面图标以一起移动它们。"
 
 msgid "Experimental"
 msgstr "实验性"
 
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
+msgstr "实验性镜像。计划在 SpacemiT K1 上使用串口控制台。"
+
 msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
+msgstr "实验性镜像。当前的 Dragon Q6A 启动链仍需进行物理验证。"
+
+msgid "Explore UFLinux Files"
+msgstr "了解 UFLinux 文件管理器"
+
+msgid "Explore UFLinux Software"
+msgstr "了解 UFLinux 软件商店"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "了解 UFLinux 网页浏览器"
+
+msgid "Explore UFLinux features"
+msgstr "了解 UFLinux 功能"
+
+msgid "Explore features"
+msgstr "探索功能"
+
+msgid "Features"
+msgstr "功能"
+
+msgid "Files puts folders, drives, and search within reach."
+msgstr "文件应用可轻松访问文件夹、驱动器并进行搜索。"
+
+msgid "Find and install an app"
+msgstr "查找并安装应用"
+
+msgid "Find and preview open apps"
+msgstr "查找并预览已打开的应用"
+
+msgid ""
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
 msgstr ""
+"从任务栏查找应用和文件，并排排列窗口，无需离开当前工作即可访问 Wi-Fi 或声音设"
+"置。"
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr ""
+"在 Pila Wayland 桌面上，通过熟悉的任务栏查找应用、管理窗口并更改日常设置。"
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr "查找应用，在可用时选择 APK 或 Flatpak 源，并在更新前查看将发生的变化。"
 
 msgid "Find my image"
 msgstr "查找我的镜像"
+
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
+msgstr ""
+"在系统信息中查看处理器、图形和存储详情。使用任务中心实时查看哪些应用正在使用 "
+"CPU 或内存。"
 
 msgid "Find the right image, or go straight to the complete list."
 msgstr "找到正确的镜像，或直接前往完整列表。"
 
 msgid "Find your image"
 msgstr "查找您的镜像"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
 
 msgid "GET STARTED"
 msgstr "入门指南"
@@ -203,11 +426,14 @@ msgstr "通用 ISO · 需要兼容的固件"
 msgid "Get started"
 msgstr "入门指南"
 
+msgid "Get system packages and apps from one repository"
+msgstr "从单一软件源获取系统包和应用程序"
+
+msgid "Get to know your computer"
+msgstr "了解您的计算机"
+
 msgid "Getting started"
 msgstr "入门指南"
-
-msgid "Hard drives and SSDs"
-msgstr "硬盘和固态硬盘"
 
 msgid "How to check your architecture"
 msgstr "如何检查您的架构"
@@ -222,7 +448,16 @@ msgid ""
 "ISO installation and board-image first boot follow different procedures. "
 "Read the documentation for partition requirements, login details, account "
 "setup and updates."
-msgstr "ISO 安装和板卡镜像的首次启动遵循不同的流程。请阅读文档以了解分区要求、登录详情、账户设置和更新。"
+msgstr ""
+"ISO 安装和板卡镜像的首次启动遵循不同的流程。请阅读文档以了解分区要求、登录详"
+"情、账户设置和更新。"
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"在设置中，选择哪些用户或组可以登录。设置会话限制，开启或关闭浏览器客户端，并"
+"为您的配置选择编解码器。"
 
 msgid "Install and make it yours"
 msgstr "安装并定制您的系统"
@@ -230,11 +465,16 @@ msgstr "安装并定制您的系统"
 msgid "Installed PC, board & VM images"
 msgstr "已安装的 PC、开发板和虚拟机镜像"
 
-msgid "Installed disk · F2FS"
-msgstr "已安装磁盘 · F2FS"
-
 msgid "Installed disk · XFS"
 msgstr "已安装磁盘 · XFS"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"已安装的系统使用基于可用内存的压缩交换空间。支持的机器提供电源配置文件，以实"
+"现更安静的运行、平衡使用或高性能。"
 
 msgid "Installed virtual disk"
 msgstr "已安装虚拟磁盘"
@@ -242,10 +482,19 @@ msgstr "已安装虚拟磁盘"
 msgid "I’m not sure"
 msgstr "我不确定"
 
+msgid "Keep source and destination side by side"
+msgstr "并排显示源和目标"
+
+msgid "Keep two windows in view"
+msgstr "同时查看两个窗口"
+
 msgid ""
 "Leaf and stem merged into one continuous vector silhouette; original "
 "circular badge retained."
 msgstr "叶子和茎合并为一个连续的矢量剪影；保留原始圆形徽章。"
+
+msgid "Learn about browser extensions"
+msgstr "了解浏览器扩展"
 
 msgid "Less noise.<br>More Linux."
 msgstr "少一点干扰。<br>专注 Linux。"
@@ -256,20 +505,67 @@ msgstr "试用与安装 ISO 镜像"
 msgid "Live desktop / installer"
 msgstr "实时桌面 / 安装程序"
 
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"在版本下载中查找适用于 PC、UEFI 虚拟机和 Raspberry Pi 3–5 的预构建镜像。"
+"Dragon Q6A 系列和 SpacemiT K1 开发板镜像为实验性版本。请查阅设备指南和您的版"
+"本中可用的资源。"
+
 msgid "Made to feel at home."
 msgstr "让您有宾至如归的感觉。"
 
 msgid "Main navigation"
 msgstr "主导航"
 
+msgid "Manage memory and power"
+msgstr "管理内存和电源"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr "管理页面显示当前版本和可用版本以及下载大小。"
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"管理已安装的软件和可用更新。查看版本和大小，单独或批量更新，并在任务中跟踪进"
+"度。"
+
+msgid "Manage updates"
+msgstr "管理更新"
+
 msgid "Match the guest configuration, not the browser"
 msgstr "匹配来宾配置，而非浏览器"
+
+msgid "Match video formats to your hardware"
+msgstr "将视频格式与您的硬件相匹配"
 
 msgid "Most modern PCs and laptops"
 msgstr "大多数现代 PC 和笔记本电脑"
 
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
+msgstr ""
+"在文件管理器中，通过分屏视图、预览和归档工具，在本地文件夹、USB 驱动器和网络"
+"共享之间移动。"
+
+msgid "No languages found."
+msgstr "找不到符合条件的语言。"
+
 msgid "Not sure where to start?"
 msgstr "不知道从哪里开始？"
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"同一应用的多个提供源可能显示在同一页面上。查看软件源或 Flatpak 远程源，选择您"
+"想要的提供源，并为该应用保留首选源。"
 
 msgid "Older releases"
 msgstr "旧版本"
@@ -279,22 +575,60 @@ msgid ""
 "kernel. For Arm boards, check the boot firmware and use a board-specific "
 "image when available."
 msgstr ""
-"在 Linux 上，<code>uname -m</code> 会报告正在运行的内核架构。对于 Arm "
-"开发板，请检查启动固件，并在可用时使用特定于该开发板的镜像。"
+"在 Linux 上，<code>uname -m</code> 会报告正在运行的内核架构。对于 Arm 开发"
+"板，请检查启动固件，并在可用时使用特定于该开发板的镜像。"
 
 msgid ""
 "On Linux, run uname -m. On Windows, open Settings → System → About → System "
 "type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
 "enough. If uncertain, check the project hardware guide before downloading."
 msgstr ""
-"在 Linux 上，运行 uname -m。在 Windows 上，打开“设置”→“系统”→“关于”→“系统类型”。ARM 和 RISC-V "
-"开发板需要兼容的固件；仅匹配 CPU 是不够的。如果不确定，请在下载前查阅项目的硬件指南。"
+"在 Linux 上，运行 uname -m。在 Windows 上，打开“设置”→“系统”→“关于”→“系统类"
+"型”。ARM 和 RISC-V 开发板需要兼容的固件；仅匹配 CPU 是不够的。如果不确定，请"
+"在下载前查阅项目的硬件指南。"
 
 msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
 msgstr ""
+"从面板打开网络、Bluetooth、声音或电源。在设置中排列显示器并调整其缩放比例。外"
+"观控制暗色和浅色样式，并允许您选择背景。"
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"打开“软件”并选择“刷新”以在试用 UFLinux 时手动检查源。在已安装的系统上，如果在"
+"“首选项”中启用，将恢复自动检查。"
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"打开系统信息以检查处理器、图形、存储和操作系统。任务中心显示实时资源使用和正"
+"在运行的进程。"
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr "从上下文菜单中，在另一个选项卡、另一个窗格或终端中打开文件夹。"
+
+msgid "Open a shared folder from Files"
+msgstr "从文件管理器中打开共享文件夹"
+
+msgid "Open installed apps from Files"
+msgstr "从“文件”中打开已安装的应用程序"
+
+msgid "Organize files in one window"
+msgstr "在一个窗口中组织文件"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr "组织文件，安装和更新软件，并探索 UFLinux 桌面应用。"
 
 msgid "Original source"
 msgstr "原始来源"
@@ -306,323 +640,29 @@ msgstr "其他硬件 / 我不确定"
 msgid "Overview"
 msgstr "概览"
 
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr "概览显示一个桌面上有“文件”和“设置”，旁边是一个空桌面"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr "概览显示打开的窗口和桌面缩略图。将窗口拖到缩略图上即可移动它。"
+
 msgid "PC or laptop"
 msgstr "PC 或笔记本电脑"
 
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "准备您的介质"
-
-msgid "Read documentation"
-msgstr "阅读文档"
-
-msgid "Read the setup guide"
-msgstr "阅读设置指南"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "推荐镜像"
-
-msgid "Release information from GitHub"
-msgstr "来自 GitHub 的发行信息"
-
-msgid "Release notes"
-msgstr "发布说明"
-
-msgid "Report an issue"
-msgstr "报告问题"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "已保存的发行版信息"
-
-msgid "Select language"
-msgstr "选择语言"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "开发板"
-
-msgid "Skip to content"
-msgstr "跳转到内容"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "来源与署名"
-
-msgid "Start again"
-msgstr "重新开始"
-
-msgid "Store"
-msgstr "商店"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr "感谢项目背后的贡献者及其艺术作品。"
-
-msgid "This image matches your selected device and architecture."
-msgstr "此镜像与您选择的设备和架构匹配。"
-
-msgid "UFlinux contributors"
-msgstr "UFlinux 位贡献者"
-
-msgid "USB drives and SD cards"
-msgstr "USB 驱动器和 SD 卡"
-
-msgid "Unavailable in this release"
-msgstr "此版本中不可用"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr "请使用兼容计算机的 Live ISO 或安装虚拟机。对于列出的开发板或 UEFI 虚拟机，请使用专用的已安装磁盘镜像。"
-
-msgid "Verification & installation guide"
-msgstr "验证与安装指南"
-
-msgid "Verify before writing"
-msgstr "写入前请验证"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr "请验证您的 UFlinux 下载，并按照您的设备和版本说明执行安装步骤。"
-
-msgid "Virtual machine"
-msgstr "虚拟机"
-
-msgid "Where will you run it?"
-msgstr "您将在哪里运行它？"
-
-msgid "Which board do you have?"
-msgstr "您使用的是哪块开发板？"
-
-msgid "Which guest architecture?"
-msgstr "哪种来宾架构？"
-
-msgid "Which processor does it use?"
-msgstr "它使用哪种处理器？"
-
-msgid "YOUR MATCH"
-msgstr "您的匹配项"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "你的硬件，你的 Linux。"
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← 返回"
-
-msgid "A desktop for everyday work"
-msgstr "日常工作的桌面环境"
-
-msgid "All features"
-msgstr "所有功能"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux、OpenRC 和 APK"
-
-msgid "Apps and software"
-msgstr "应用与软件"
-
-msgid "Architecture and boot coverage"
-msgstr "架构与启动支持"
-
-msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
-msgstr "启动兼容的 ISO 以在选择磁盘前试用桌面环境。安装程序允许您在查看更改之前设置语言、键盘、账户和可选软件组。"
-
-msgid ""
-"Browse and update software, work with local files and network shares, and "
-"discover the apps included in current UFLinux builds."
-msgstr "浏览并更新软件，处理本地文件和网络共享，并发现当前 UFLinux 构建中附带的应用程序。"
-
-msgid "Browse published packages"
-msgstr "浏览已发布的软件包"
-
-msgid "Browse the web Store"
-msgstr "浏览网络商店"
-
-msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
-msgstr "使用标签页、分屏窗格或 Miller 列进行浏览。从“文件”中打开本地驱动器并连接到网络共享。"
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr "从桌面截取屏幕、窗口或区域，并在支持编码器的硬件上录制视频。"
-
-msgid "Change settings from the taskbar"
-msgstr "从任务栏更改设置"
-
-msgid "Check recording requirements"
-msgstr "检查录制要求"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr "在覆盖层中选择屏幕、窗口或区域。如果需要先打开菜单，请设置延迟。该工具可以保存到文件夹并将截图复制到剪贴板。"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr "为 PC、虚拟机或列表中的某块开发板选择镜像。"
-
-msgid "Choose screenshot options"
-msgstr "选择截图选项"
-
-msgid "Choose who can connect"
-msgstr "选择谁可以连接"
-
-msgid "Choose your hardware to see available images."
-msgstr "选择您的硬件以查看可用镜像。"
-
-msgid "Compare device images"
-msgstr "比较设备镜像"
-
-msgid "Connect to a session"
-msgstr "连接到会话"
-
-msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
-msgstr "从 RDP 客户端或浏览器连接到您的 UFLinux 机器。每个已登录的用户都会获得一个私有的桌面会话。"
-
-msgid ""
-"Current builds include the Firefox ESR-based UFLinux Web Browser with uBlock"
-" Origin and Hylki for email. Text Editor, Papers, and Loupe cover common "
-"document and image tasks."
-msgstr ""
-
-msgid ""
-"Development previews are shown throughout. Check what ships in the release "
-"you download."
-msgstr "页面中展示了开发预览版。请检查您所下载的发行版中包含的内容。"
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
-msgstr "探索 UFlinux，一个极简的 Alpine Linux 桌面。下载适用于 PC、虚拟机和特定开发板的镜像。"
-
-msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
-msgstr "在 UFLinux 软件中探索。目录可用性取决于您的软件源和架构。"
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
-msgstr ""
-"从同一发行版下载 ISO 的 SHA256SUMS 文件或磁盘镜像的 .sha256 伴随文件。检查您下载项对应的条目，并验证其 GitHub "
-"工件证明。"
-
-msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
-msgstr "实验性镜像。计划在 SpacemiT K1 上使用串口控制台。"
-
-msgid ""
-"Experimental image. The current Dragon Q6A boot chain still needs physical "
-"validation."
-msgstr "实验性镜像。当前的 Dragon Q6A 启动链仍需进行物理验证。"
-
-msgid "Explore UFLinux features"
-msgstr "了解 UFLinux 功能"
-
-msgid "Explore features"
-msgstr "探索功能"
-
-msgid "Features"
-msgstr "功能"
-
-msgid "Files puts folders, drives, and search within reach."
-msgstr "文件应用可轻松访问文件夹、驱动器并进行搜索。"
-
-msgid "Find and preview open apps"
-msgstr "查找并预览已打开的应用"
-
-msgid ""
-"Find apps and files from the taskbar, arrange windows side by side, and get "
-"to Wi-Fi or sound without leaving your work."
-msgstr "从任务栏查找应用和文件，并排排列窗口，无需离开当前工作即可访问 Wi-Fi 或声音设置。"
-
-msgid ""
-"Find apps, manage windows, and change everyday settings from a familiar "
-"taskbar on the Pila Wayland desktop."
-msgstr "在 Pila Wayland 桌面上，通过熟悉的任务栏查找应用、管理窗口并更改日常设置。"
-
-msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr "在设置中，选择哪些用户或组可以登录。设置会话限制，开启或关闭浏览器客户端，并为您的配置选择编解码器。"
-
-msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
-msgstr "已安装的系统使用基于可用内存的压缩交换空间。支持的机器提供电源配置文件，以实现更安静的运行、平衡使用或高性能。"
-
-msgid "Keep two windows in view"
-msgstr "同时查看两个窗口"
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"在版本下载中查找适用于 PC、UEFI 虚拟机和 Raspberry Pi 3–5 的预构建镜像。Dragon Q6A 系列和 SpacemiT K1 "
-"开发板镜像为实验性版本。请查阅设备指南和您的版本中可用的资源。"
-
-msgid "Manage memory and power"
-msgstr "管理内存和电源"
-
-msgid "Manage shows current and available versions alongside download sizes."
-msgstr "管理页面显示当前版本和可用版本以及下载大小。"
-
-msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
-msgstr "从面板打开网络、Bluetooth、声音或电源。在设置中排列显示器并调整其缩放比例。外观控制暗色和浅色样式，并允许您选择背景。"
-
-msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes in current builds."
-msgstr "打开系统信息以检查处理器、图形、存储和操作系统。任务中心在当前构建中显示实时资源使用和运行中的进程。"
-
-msgid "Organize files in one window"
-msgstr "在一个窗口中组织文件"
-
 msgid "PCs, virtual machines, and boards"
 msgstr "PC、虚拟机和开发板"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
+msgstr ""
+"使用 F3 将两个选项卡配对，以便在一个窗口中排序照片、移动下载或复制文件到驱动"
+"器。使用 Miller 列跟踪文件夹层次结构，同时不丢失其父级。"
 
 msgid "Pick a prebuilt image"
 msgstr "选择预构建镜像"
@@ -630,20 +670,63 @@ msgstr "选择预构建镜像"
 msgid "Pila previews the window position before you drop it."
 msgstr "Pila 会在您放置之前预览窗口位置。"
 
+msgid "Prepare your media"
+msgstr "准备您的介质"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"按 Super+S 或单击“搜索”以在“文件”使用的同一索引中查找应用程序和文件。将结果筛"
+"选为应用程序或文件，并使用方向键在打开结果之前查看详细信息。"
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"使用空格键预览选定的文件，收藏您经常访问的文件夹，并标记单个文件。将 ZIP、"
+"TAR 和 7z 归档作为文件夹浏览，并从文件管理器中提取它们。"
+
+msgid "Preview and organize files"
+msgstr "预览和组织文件"
+
+msgid "Preview files and work inside archives"
+msgstr "预览文件并在归档内工作"
+
 msgid "Print Screen opens the capture overlay."
 msgstr "打印屏幕键将打开屏幕捕获覆盖层。"
 
 msgid "Read about memory compression"
 msgstr "阅读有关内存压缩的内容"
 
+msgid "Read about software updates"
+msgstr "了解软件更新"
+
 msgid "Read about updates and packages"
 msgstr "阅读有关更新和软件包的内容"
+
+msgid "Read documentation"
+msgstr "阅读文档"
+
+msgid "Read the Files guide"
+msgstr "阅读文件管理器指南"
 
 msgid "Read the Remote Desktop guide"
 msgstr "阅读远程桌面指南"
 
+msgid "Read the Software centre guide"
+msgstr "阅读软件中心指南"
+
+msgid "Read the browser guide"
+msgstr "阅读浏览器指南"
+
 msgid "Read the desktop guide"
 msgstr "阅读桌面指南"
+
+msgid "Read the first-boot guide"
+msgstr "阅读首次启动指南"
 
 msgid "Read the installation guide"
 msgstr "阅读安装指南"
@@ -651,23 +734,37 @@ msgstr "阅读安装指南"
 msgid "Read the screen capture guide"
 msgstr "阅读屏幕捕获指南"
 
+msgid "Read the setup guide"
+msgstr "阅读设置指南"
+
+msgid "Read the upgrade guide"
+msgstr "阅读升级指南"
+
 msgid "Ready for browsing and email"
 msgstr "已准备好浏览网页和收发电子邮件"
+
+msgid "Recommended image"
+msgstr "推荐镜像"
 
 msgid "Record a walkthrough"
 msgstr "录制操作演示"
 
 msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
 "you choose audio and quality."
-msgstr "录制整个屏幕或选定区域，然后使用任务栏计时器停止或暂停。设置显示录制后端是否可用，并允许您选择音频和质量。"
-
-msgid "Release and development builds"
-msgstr "正式版和开发版构建"
+msgstr ""
+"录制整个屏幕或选定区域，然后使用任务栏计时器停止或暂停。设置显示录制后端是否"
+"可用，并允许您选择音频和质量。"
 
 msgid "Release downloads"
 msgstr "正式版下载"
+
+msgid "Release information from GitHub"
+msgstr "来自 GitHub 的发行信息"
+
+msgid "Release notes"
+msgstr "发布说明"
 
 msgid "Remote Desktop"
 msgstr "远程桌面"
@@ -679,8 +776,14 @@ msgid ""
 "Remote Desktop is off on a fresh install and can be enabled in Settings."
 msgstr "全新安装时远程桌面处于关闭状态，可在设置中启用。"
 
+msgid "Report an issue"
+msgstr "报告问题"
+
 msgid "Review the configuration"
 msgstr "查看配置"
+
+msgid "Saved release information"
+msgstr "已保存的发行版信息"
 
 msgid "Screenshots and screen recording"
 msgstr "屏幕截图和屏幕录制"
@@ -689,12 +792,30 @@ msgid ""
 "Search from Start, pin the apps you use most, and hover over a taskbar "
 "button to preview its windows. The clock opens a calendar and notification "
 "centre."
-msgstr "从开始菜单搜索，固定您最常用的应用，并将鼠标悬停在任务栏按钮上以预览其窗口。时钟将打开日历和通知中心。"
+msgstr ""
+"从开始菜单搜索，固定您最常用的应用，并将鼠标悬停在任务栏按钮上以预览其窗口。"
+"时钟将打开日历和通知中心。"
+
+msgid "Search from the taskbar"
+msgstr "从任务栏搜索"
+
+msgid "Search languages"
+msgstr "搜索语言"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr "搜索列表将匹配的应用程序显示在文件上方，并为选定的结果显示操作。"
 
 msgid ""
 "See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
 "and power settings to your machine."
-msgstr "了解 UFLinux 如何基于 Alpine Linux 构建、管理软件，并根据您的设备调整内存和电源设置。"
+msgstr ""
+"了解 UFLinux 如何基于 Alpine Linux 构建、管理软件，并根据您的设备调整内存和电"
+"源设置。"
+
+msgid "See more in the file list"
+msgstr "在文件列表中查看更多"
 
 msgid "See supported devices"
 msgstr "查看支持的设备"
@@ -702,7 +823,9 @@ msgstr "查看支持的设备"
 msgid ""
 "See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
 "options, and Alpine Linux foundation."
-msgstr "了解 UFLinux 的桌面、应用程序、屏幕捕获、远程桌面、硬件选项及 Alpine Linux 基础系统。"
+msgstr ""
+"了解 UFLinux 的桌面、应用程序、屏幕捕获、远程桌面、硬件选项及 Alpine Linux 基"
+"础系统。"
 
 msgid "See the desktop"
 msgstr "查看桌面"
@@ -713,23 +836,74 @@ msgstr "查看设备的运行状态"
 msgid "See where an app comes from"
 msgstr "查看应用的来源"
 
+msgid "Select a file and press Space to open the preview."
+msgstr "选择文件并按空格键打开预览。"
+
+msgid "Select language"
+msgstr "选择语言"
+
+msgid "Select several desktop icons to move them together."
+msgstr "选择多个桌面图标以一起移动它们。"
+
+msgid "Select the server type before entering the address."
+msgstr "输入地址前，请选择服务器类型。"
+
+msgid "Set up a preinstalled computer"
+msgstr "设置预装计算机"
+
+msgid "Set your language and region"
+msgstr "设置语言和地区"
+
+msgid "Single-board computer"
+msgstr "开发板"
+
+msgid "Skip to content"
+msgstr "跳转到内容"
+
 msgid ""
 "Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
-msgstr "将窗口拖至屏幕顶部或按 Super+Z 即可将其吸附到布局中。选择预设布局或自定义布局，然后调整窗口之间的间距。"
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
+msgstr ""
+"将窗口拖至屏幕顶部或按 Super+Z 即可将其吸附到布局中。选择预设布局或自定义布"
+"局，然后调整窗口之间的间距。"
 
-msgid "Software centre guide"
-msgstr "软件中心指南"
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"软件会保留从每个源下载的最后一个目录。如果某个软件源无法刷新，您仍然可以浏览"
+"其缓存的列表并查看刷新状态。"
+
+msgid "Source and attribution"
+msgstr "来源与署名"
 
 msgid "Start a private session"
 msgstr "开始私密会话"
 
-msgid "Start menu and pinned apps in a development build."
-msgstr "开发版中的开始菜单和固定应用。"
+msgid "Start again"
+msgstr "重新开始"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "任务栏上的开始菜单和固定应用。"
 
 msgid "Start menu and taskbar"
 msgstr "开始菜单和任务栏"
+
+msgid "Start with fewer distractions"
+msgstr "以更少的干扰开始"
+
+msgid "Store"
+msgstr "商店"
+
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
+msgstr ""
+"在“设置”→“桌面”中从单个桌面切换到动态桌面。使用 Super+Tab 打开“概览”，并在桌"
+"面之间拖动窗口。在动态模式下，Pila 会保留一个空的桌面备用。"
 
 msgid "System Information guide"
 msgstr "系统信息指南"
@@ -740,6 +914,21 @@ msgstr "系统信息显示当前机器的概览。"
 msgid "Take a screenshot without leaving the desktop"
 msgstr "不离开桌面即可截取屏幕截图"
 
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "任务栏搜索显示匹配的应用程序和一个文件"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr "感谢项目背后的贡献者及其艺术作品。"
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "UFLinux 文件管理器中的“应用程序”页面，显示已安装的应用程序"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "包含地址和登录字段的“连接到服务器”对话框"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "包含所选文件夹操作的文件右键菜单"
+
 msgid "The Network menu shows connection controls and a shortcut to Settings."
 msgstr "“网络”菜单显示连接控件和指向“设置”的快捷方式。"
 
@@ -747,13 +936,18 @@ msgid "The Pila tiling chooser with a highlighted window position"
 msgstr "高亮显示窗口位置的 Pila 平铺选择器"
 
 msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
 "device."
-msgstr "远程桌面服务会为每个用户启动一个独立的 Pila 会话。请使用原生 RDP 客户端或可选的浏览器客户端从其他设备打开它。"
+msgstr ""
+"远程桌面服务会为每个用户启动一个独立的 Pila 会话。请使用原生 RDP 客户端或可选"
+"的浏览器客户端从其他设备打开它。"
 
 msgid "The Start menu and taskbar on the UFLinux desktop"
 msgstr "UFLinux 桌面上的“开始”菜单和任务栏"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "带有显示语言选择器的 UFLinux 安装欢迎屏幕"
 
 msgid "The UFLinux Web Browser in its default dark appearance"
 msgstr "采用默认暗色外观的 UFLinux 网页浏览器"
@@ -771,15 +965,29 @@ msgid "The UFLinux taskbar with the Network menu open"
 msgstr "UFLinux 任务栏，网络菜单已展开"
 
 msgid ""
-"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
-"当前的构建矩阵在 BIOS 和 UEFI 中检查 x86_64 ISO，并使用针对其他 ISO "
-"的特定架构启动和安装测试。设备镜像具有单独的验证覆盖范围。"
+"编解码器过滤器根据可用的硬件解码能力，限制向网站宣传的视频格式。受支持的网站"
+"可以选择机器能够进行硬件解码的格式。"
 
 msgid ""
-"The graphical installer guides you through setup from the live session."
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
+msgstr ""
+"当前的构建矩阵在 BIOS 和 UEFI 中检查 x86_64 ISO，并使用针对其他 ISO 的特定架"
+"构启动和安装测试。设备镜像具有单独的验证覆盖范围。"
+
+msgid ""
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"默认的水平布局会隐藏侧边栏按钮。可以通过 about:config 中的 "
+"browser.uflinux.showSidebarButton 首选项启用它。"
+
+msgid "The graphical installer guides you through setup from the live session."
 msgstr "图形安装程序将引导您从实时会话中完成设置。"
 
 msgid "The system underneath"
@@ -790,8 +998,14 @@ msgid ""
 "derivatives retain the same license."
 msgstr "壁纸也会出现在 UFLinux 桌面的截图中。壁纸衍生作品保留相同的许可证。"
 
+msgid "This image matches your selected device and architecture."
+msgstr "此镜像与您选择的设备和架构匹配。"
+
 msgid "This release has no image for your selection."
 msgstr "此版本没有对应您选择的镜像。"
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "UFLinux 桌面上的三个选定图标"
 
 msgid "Try UFLinux"
 msgstr "试用 UFLinux"
@@ -804,8 +1018,11 @@ msgstr "试用实时桌面，在 PC 上安装，或从虚拟机或所列开发�
 msgid "Try the live desktop on a PC"
 msgstr "在 PC 上试用实时桌面"
 
-msgid "UFLinux Files guide"
-msgstr ""
+msgid "UFLinux Files"
+msgstr "UFLinux 文件管理器"
+
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr "UFLinux 文件管理器在文件夹旁边的预览窗格中显示照片"
 
 msgid "UFLinux Files with the Home folder, sidebar, and view controls"
 msgstr "UFLinux 文件，包含主文件夹、侧边栏和视图控件"
@@ -813,11 +1030,16 @@ msgstr "UFLinux 文件，包含主文件夹、侧边栏和视图控件"
 msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
 msgstr "UFLinux 屏幕截图覆盖层，包含屏幕、窗口和区域控件"
 
+msgid "UFLinux Software"
+msgstr "UFLinux 软件商店"
+
 msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
-msgstr "UFLinux 软件将已配置的 APK 仓库和 Flatpak 远程源整合到一个目录中。在应用页面选择一个可用源，并在“管理”下检查更新。"
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
+msgstr ""
+"UFLinux 软件将已配置的 APK 仓库和 Flatpak 远程源整合到一个目录中。在应用页面"
+"选择一个可用源，并在“管理”下检查更新。"
 
 msgid "UFLinux Software showing the Discover page and application categories"
 msgstr "UFLinux 软件，显示“发现”页面和应用分类"
@@ -828,184 +1050,6 @@ msgstr "UFLinux 软件，显示两个示例应用更新"
 msgid "UFLinux System Information showing the hardware overview"
 msgstr "显示硬件概览的 UFLinux 系统信息"
 
-msgid "UFLinux Web Browser guide"
-msgstr ""
-
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux 的基础系统使用 Alpine Linux、OpenRC 服务和 APK。项目提供经签名的系统及应用软件包，可通过 UFLinux "
-"软件商店的图形界面更新。"
-
-msgid "Use quick settings"
-msgstr "使用快速设置"
-
-msgid "Window tiling and displays"
-msgstr "窗口平铺和显示器"
-
-msgid "Browse and find files"
-msgstr "浏览和查找文件"
-
-msgid "Browse cached listings when a source is offline"
-msgstr "源离线时浏览缓存列表"
-
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr "浏览器以 Firefox ESR 为基础，内置 uBlock Origin，并预先配置了隐私设置。"
-
-msgid "Check versions and download sizes"
-msgstr "检查版本和下载大小"
-
-msgid "Choose a source on the app page"
-msgstr "在应用页面选择源"
-
-msgid "Connect drives and shares"
-msgstr "连接驱动器与共享"
-
-msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"连接 SMB、NFS、SFTP、WebDAV 或 FTP 共享，并从网络视图重新连接。USB 驱动器会显示在侧边栏中，并提供卸载和弹出控件。"
-
-msgid "Explore UFLinux Files"
-msgstr "了解 UFLinux 文件管理器"
-
-msgid "Explore UFLinux Software"
-msgstr "了解 UFLinux 软件商店"
-
-msgid "Explore UFLinux Web Browser"
-msgstr "了解 UFLinux 网页浏览器"
-
-msgid "Find and install an app"
-msgstr "查找并安装应用"
-
-msgid ""
-"Find apps, pick an APK or Flatpak source where available, and see what will "
-"change before you update."
-msgstr "查找应用，在可用时选择 APK 或 Flatpak 源，并在更新前查看将发生的变化。"
-
-msgid ""
-"Find processor, graphics, and storage details in System Information. Use "
-"Mission Center to see which apps are using CPU or memory in real time."
-msgstr "在系统信息中查看处理器、图形和存储详情。使用任务中心实时查看哪些应用正在使用 CPU 或内存。"
-
-msgid "Get to know your computer"
-msgstr "了解您的计算机"
-
-msgid "Keep source and destination side by side"
-msgstr "并排显示源和目标"
-
-msgid "Learn about browser extensions"
-msgstr "了解浏览器扩展"
-
-msgid ""
-"Manage shows installed software and available updates. Review versions and "
-"sizes, update individually or together, and follow progress in Tasks."
-msgstr "管理已安装的软件和可用更新。查看版本和大小，单独或批量更新，并在任务中跟踪进度。"
-
-msgid "Manage updates"
-msgstr "管理更新"
-
-msgid "Match video formats to your hardware"
-msgstr "将视频格式与您的硬件相匹配"
-
-msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
-msgstr "在文件管理器中，通过分屏视图、预览和归档工具，在本地文件夹、USB 驱动器和网络共享之间移动。"
-
-msgid ""
-"Offers for the same app can appear together on one page. See the repository "
-"or Flatpak remote, select the offer you want, and keep a preferred source "
-"for that app."
-msgstr "同一应用的多个提供源可能显示在同一页面上。查看软件源或 Flatpak 远程源，选择您想要的提供源，并为该应用保留首选源。"
-
-msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
-msgstr "打开系统信息以检查处理器、图形、存储和操作系统。任务中心显示实时资源使用和正在运行的进程。"
-
-msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
-msgstr "从上下文菜单中，在另一个选项卡、另一个窗格或终端中打开文件夹。"
-
-msgid "Open a shared folder from Files"
-msgstr "从文件管理器中打开共享文件夹"
-
-msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
-msgstr "组织文件，安装和更新软件，并探索 UFLinux 桌面应用。"
-
-msgid ""
-"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
-msgstr ""
-"使用 F3 将两个选项卡配对，以便在一个窗口中排序照片、移动下载或复制文件到驱动器。使用 Miller 列跟踪文件夹层次结构，同时不丢失其父级。"
-
-msgid ""
-"Preview a selected file with Space, bookmark folders you visit often, and "
-"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
-"extract them from Files."
-msgstr ""
-"使用空格键预览选定的文件，收藏您经常访问的文件夹，并标记单个文件。将 ZIP、TAR 和 7z 归档作为文件夹浏览，并从文件管理器中提取它们。"
-
-msgid "Preview and organize files"
-msgstr "预览和组织文件"
-
-msgid "Preview files and work inside archives"
-msgstr "预览文件并在归档内工作"
-
-msgid "Read the Files guide"
-msgstr "阅读文件管理器指南"
-
-msgid "Read the Software centre guide"
-msgstr "阅读软件中心指南"
-
-msgid "Read the browser guide"
-msgstr "阅读浏览器指南"
-
-msgid "Select the server type before entering the address."
-msgstr "输入地址前，请选择服务器类型。"
-
-msgid ""
-"Software keeps the last catalog it downloaded from each source. If a "
-"repository cannot refresh, you can still browse its cached listings and see "
-"the refresh status."
-msgstr "软件会保留从每个源下载的最后一个目录。如果某个软件源无法刷新，您仍然可以浏览其缓存的列表并查看刷新状态。"
-
-msgid "Start menu and pinned apps on the taskbar."
-msgstr "任务栏上的开始菜单和固定应用。"
-
-msgid "Start with fewer distractions"
-msgstr "以更少的干扰开始"
-
-msgid "The Connect to Server dialog with address and login fields"
-msgstr "包含地址和登录字段的“连接到服务器”对话框"
-
-msgid "The Files context menu with actions for a selected folder"
-msgstr "包含所选文件夹操作的文件右键菜单"
-
-msgid ""
-"The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
-msgstr "编解码器过滤器根据可用的硬件解码能力，限制向网站宣传的视频格式。受支持的网站可以选择机器能够进行硬件解码的格式。"
-
-msgid "UFLinux Files"
-msgstr "UFLinux 文件管理器"
-
-msgid "UFLinux Software"
-msgstr "UFLinux 软件商店"
-
 msgid "UFLinux Web Browser"
 msgstr "UFLinux 网页浏览器"
 
@@ -1014,91 +1058,42 @@ msgid ""
 "Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
 "PDFs, and images."
 msgstr ""
-"UFLinux 网页浏览器基于 Firefox ESR，内置 uBlock Origin 并支持仅 HTTPS 模式。Hylki 用于处理邮件，Text"
-" Editor、Papers 和 Loupe 分别用于处理文本、PDF 和图像。"
+"UFLinux 网页浏览器基于 Firefox ESR，内置 uBlock Origin 并支持仅 HTTPS 模式。"
+"Hylki 用于处理邮件，Text Editor、Papers 和 Loupe 分别用于处理文本、PDF 和图"
+"像。"
 
 msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
-msgstr "已包含 uBlock Origin。HTTPS 专用模式会优先尝试建立安全连接，并在打开仅支持 HTTP 的网站之前提示您。"
-
-msgid "1 language"
-msgstr "1 种语言"
-
-msgid "Back to the page"
-msgstr "返回页面"
-
-msgid "Current language"
-msgstr "当前语言"
-
-msgid "No languages found."
-msgstr "找不到符合条件的语言。"
-
-msgid "Search languages"
-msgstr "搜索语言"
-
-msgid "{count} languages"
-msgstr "{count} 种语言"
-
-msgid "Check for updates in the live session"
-msgstr "在实时会话中检查更新"
-
-msgid "Choose a display language on first boot."
-msgstr "首次启动时选择显示语言。"
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux 的基础系统使用 Alpine Linux、OpenRC 服务和 APK。项目提供经签名的系统"
+"及应用软件包，可通过 UFLinux 软件商店的图形界面更新。"
 
 msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr "在“设置”中选择显示语言、区域格式和键盘布局。当可用时，“开始”菜单会显示捆绑应用程序的翻译名称和描述。"
-
-msgid "Get system packages and apps from one repository"
-msgstr "从单一软件源获取系统包和应用程序"
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr "打开“软件”并选择“刷新”以在试用 UFlinux 时手动检查源。在已安装的系统上，如果在“首选项”中启用，将恢复自动检查。"
-
-msgid "Read about software updates"
-msgstr "了解软件更新"
-
-msgid "Read the first-boot guide"
-msgstr "阅读首次启动指南"
-
-msgid "Read the upgrade guide"
-msgstr "阅读升级指南"
-
-msgid "See more in the file list"
-msgstr "在文件列表中查看更多"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "选择文件并按空格键打开预览。"
-
-msgid "Set up a preinstalled computer"
-msgstr "设置预装计算机"
-
-msgid "Set your language and region"
-msgstr "设置语言和地区"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "带有显示语言选择器的 UFlinux 安装欢迎屏幕"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr "UFlinux 文件管理器在文件夹旁边的预览窗格中显示照片"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
-msgstr "UFlinux 安装程序会在设备镜像和通过 OEM 安装准备的计算机上打开。用户选择语言、测试键盘并创建账户。安装程序可以离线完成。"
+msgstr ""
+"UFLinux 安装程序会在设备镜像和通过 OEM 安装准备的计算机上打开。用户选择语言、"
+"测试键盘并创建账户。安装程序可以离线完成。"
+
+msgid "UFLinux contributors"
+msgstr "UFLinux 位贡献者"
 
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
-msgstr "UFlinux 在一个已签名的 APKv3 软件源中发布应用程序、系统包、GPU 驱动和内核。在将现有安装迁移到该源之前，请查阅升级指南。"
+msgstr ""
+"UFLinux 在一个已签名的 APKv3 软件源中发布应用程序、系统包、GPU 驱动和内核。在"
+"将现有安装迁移到该源之前，请查阅升级指南。"
+
+msgid "Unavailable in this release"
+msgstr "此版本中不可用"
+
+msgid "Use Start and taskbar Search"
+msgstr "使用“开始”和任务栏搜索"
 
 msgid ""
 "Use View and sort to resize icons independently in the grid, list, and "
@@ -1106,145 +1101,75 @@ msgid ""
 "album art. Press Space for a preview or right-click a local item to create a "
 "desktop shortcut."
 msgstr ""
-"使用“查看”和“排序”功能在网格、列表和列视图中独立调整图标大小。本地文件可以显示视频帧、PDF "
-"首页或嵌入的专辑封面。按空格键预览，或右键单击本地项目以创建桌面快捷方式。"
+"使用“查看”和“排序”功能在网格、列表和列视图中独立调整图标大小。本地文件可以显"
+"示视频帧、PDF 首页或嵌入的专辑封面。按空格键预览，或右键单击本地项目以创建桌"
+"面快捷方式。"
+
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"请使用兼容计算机的 Live ISO 或安装虚拟机。对于列出的开发板或 UEFI 虚拟机，请"
+"使用专用的已安装磁盘镜像。"
+
+msgid "Use quick settings"
+msgstr "使用快速设置"
 
 msgid "Use the desktop in your language"
 msgstr "使用您语言环境的桌面"
 
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr "选择要显示的任务栏控件以及虚拟桌面的管理方式。"
+msgid "Verification & installation guide"
+msgstr "验证与安装指南"
 
-msgid "Configure the desktop"
-msgstr "配置桌面"
+msgid "Verify before writing"
+msgstr "写入前请验证"
 
 msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr "包含任务栏、文件搜索和虚拟桌面控件的桌面设置"
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr "请验证您的 UFLinux 下载，并按照您的设备和版本说明执行安装步骤。"
 
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"按 Super+S 或单击“搜索”以在“文件”使用的同一索引中查找应用程序和文件。将结果筛选为应用程序或文件，并使用方向键在打开结果之前查看详细信息。"
+msgid "Virtual machine"
+msgstr "虚拟机"
 
-msgid "Search from the taskbar"
-msgstr "从任务栏搜索"
+msgid "Where will you run it?"
+msgstr "您将在哪里运行它？"
 
-msgid "Use Start and taskbar Search"
-msgstr "使用“开始”和任务栏搜索"
+msgid "Which board do you have?"
+msgstr "您使用的是哪块开发板？"
+
+msgid "Which guest architecture?"
+msgstr "哪种来宾架构？"
+
+msgid "Which processor does it use?"
+msgstr "它使用哪种处理器？"
+
+msgid "Window tiling and displays"
+msgstr "窗口平铺和显示器"
 
 msgid "Work across virtual desktops"
 msgstr "跨虚拟桌面工作"
 
-msgid ""
-"In Settings → Desktop, you can choose a single desktop, change the taskbar "
-"controls, or adjust motion effects."
-msgstr "在“设置”→“桌面”中，您可以选择单一桌面、更改任务栏控件或调整动画效果。"
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready."
-msgstr "按 Super+Tab 打开概览，并在桌面之间拖放窗口。Pila 会保留一个空的桌面备用。"
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr "选择搜索框或搜索图标，显示或隐藏概览，并选择在任务栏上显示哪些正在运行的应用。"
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"按 Super+Tab 打开概览，并在桌面之间拖放窗口。Pila "
-"会保留一个空的桌面备用。在“设置”→“桌面”中，您可以选择单一桌面、更改任务栏控件或调整动画效果。"
-
-msgid "Choose your desktop controls"
-msgstr "选择桌面控件"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr "概览显示一个桌面上有“文件”和“设置”，旁边是一个空桌面"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr "概览显示打开的窗口和桌面缩略图。将窗口拖到缩略图上即可移动它。"
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr "搜索列表将匹配的应用程序显示在文件上方，并为选定的结果显示操作。"
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr "任务栏搜索显示匹配的应用程序和一个文件"
-
-msgid "Adjust the browser toolbar"
-msgstr "调整浏览器工具栏"
-
-msgid "Arrange and pin apps"
-msgstr "排列并固定应用程序"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "排列桌面和任务栏上的快捷方式"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"两种设置流程均使用“设置”中的网络控件，包括隐藏 Wi-Fi、手动寻址和 WireGuard。个人安装会保留已保存的连接，而所有者在 OEM "
-"安装后的首次启动时配置网络。"
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr "在侧边栏中选择“应用程序”以浏览和启动已安装的应用程序。将应用程序拖到桌面或任务栏上，以便随时使用。"
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr "在侧边栏中选择“应用程序”以浏览已安装的应用程序。"
-
-msgid "Connect during installation or first boot"
-msgstr "在安装或首次启动期间连接"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr "从“开始”或“文件”中拖动应用程序以创建桌面快捷方式，或将其拖放到任务栏启动器之间以固定它。选择多个桌面图标以一起移动它们。"
-
-msgid "Open installed apps from Files"
-msgstr "从“文件”中打开已安装的应用程序"
-
-msgid "Select several desktop icons to move them together."
-msgstr "选择多个桌面图标以一起移动它们。"
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"在“设置”→“桌面”中从单个桌面切换到动态桌面。使用 Super+Tab 打开“概览”，并在桌面之间拖动窗口。在动态模式下，Pila "
-"会保留一个空的桌面备用。"
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr "UFLinux 文件管理器中的“应用程序”页面，显示已安装的应用程序"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"默认的水平布局会隐藏侧边栏按钮。可以通过 about:config 中的 browser.uflinux.showSidebarButton "
-"首选项启用它。"
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "UFLinux 桌面上的三个选定图标"
-
 msgid "XFS on thin LVM"
 msgstr "XFS 在精简 LVM 上"
+
+msgid "YOUR MATCH"
+msgstr "您的匹配项"
+
+msgid "Your hardware. Your Linux."
+msgstr "你的硬件，你的 Linux。"
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"已包含 uBlock Origin。HTTPS 专用模式会优先尝试建立安全连接，并在打开仅支持 "
+"HTTP 的网站之前提示您。"
+
+msgid "{count} languages"
+msgstr "{count} 种语言"
+
+msgid "← Back"
+msgstr "← 返回"
+
+# Matched against installed GNOME translation catalogs.

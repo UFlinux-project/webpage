@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "1 language"
+msgstr "Γλώσσα 1"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64-bit Arm (ARM64), όπως Cortex-A53, A55, A72 και A76."
 
@@ -24,14 +27,8 @@ msgstr ""
 msgid "A LITTLE GUIDANCE"
 msgstr "ΛΙΓΗ ΔΙΕΥΚΡΙΝΗΣΗ"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "Ένα γραφικό περιβάλλον για καθημερινή εργασία"
 
 msgid "A good first boot."
 msgstr "Μια καλή πρώτη εκκίνηση."
@@ -40,8 +37,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "Ένα μινιμαλιστικό γραφικό περιβάλλον Alpine Linux"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "Ένα μινιμαλιστικό γραφικό περιβάλλον Alpine Linux. Προσιτό στην επιφάνεια. "
 "Εκσυγχρονιστικά απλό στο εσωτερικό."
@@ -49,22 +46,35 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Ένα μικρό σύστημα. Στομβή για τις ιδέες σου."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "Προσαρμογή της γραμμής εργαλείων του περιηγητή"
+
+msgid "All features"
+msgstr "Όλες οι δυνατότητες"
 
 msgid "All images"
 msgstr "Όλες οι εικόνες"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC και APK"
+
 msgid "Another board / I’m not sure"
 msgstr "Μια άλλη πλατφόρμα / Δεν είμαι σίγουρος"
 
-msgid "Appearance"
-msgstr "Εμφάνιση"
+msgid "Apps and software"
+msgstr "Εφαρμογές και λογισμικό"
+
+msgid "Architecture and boot coverage"
+msgstr "Αρχιτεκτονική και κάλυψη εκκίνησης"
 
 msgid "Architecture help"
 msgstr "Βοήθεια αρχιτεκτονικής"
+
+msgid "Arrange and pin apps"
+msgstr "Διάταξη και προσαρμογή εφαρμογών"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "Διάταξη συντομεύσεων στην επιφάνεια εργασίας και τη γραμμή εργασιών"
 
 msgid "Artwork & licenses"
 msgstr "Σχεδιασμός και άδειες"
@@ -72,11 +82,11 @@ msgstr "Σχεδιασμός και άδειες"
 msgid "Artwork and licenses"
 msgstr "Σχεδιασμός και άδειες"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "Αναφορά σχεδιασμού και άδειες για την ιστοσελίδα UFlinux."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "Αναφορά σχεδιασμού και άδειες για την ιστοσελίδα UFLinux."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "Επιστροφή στη σελίδα"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
@@ -97,19 +107,62 @@ msgstr ""
 "γενικά ISO απαιτούν συμβατό firmware. Ελέγξτε τα έγγραφα κυκλοφορίας και "
 "επαληθεύστε τον checksum πριν από τη χρήση."
 
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Εκκινήστε ένα συμβατό ISO για να δοκιμάσετε το desktop πριν επιλέξετε δίσκο. "
+"Ο εγκαθιστούμενος δίνει τη δυνατότητα να ορίσετε τη γλώσσα, το πληκτρολόγιο, "
+"τον λογαριασμό και τις επιλέξιμες ομάδες λογισμικού πριν εξετάσετε τις "
+"αλλαγές."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"Και οι δύο διαδικασίες ρύθμισης χρησιμοποιούν τους ελέγχους δικτύου από τις "
+"Ρυθμίσεις, συμπεριλαμβανομένου του κρυφού Wi-Fi, της χειροκίνητης διεύθυνσης "
+"και του WireGuard. Οι προσωπικές εγκαταστάσεις διατηρούν τις αποθηκευμένες "
+"συνδέσεις, ενώ ο ιδιοκτήτης ρυθμίζει το δίκτυο κατά την πρώτη εκκίνηση μετά "
+"την εγκατάσταση OEM."
+
 msgid "Browse all images"
 msgstr "Επισκόπηση όλων των εικόνων"
+
+msgid "Browse and find files"
+msgstr "Επισκόπηση και αναζήτηση αρχείων"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Επισκόπηση καταχωρημένων καταλόγων όταν η πηγή είναι αποσυνδεδεμένη"
 
 msgid "Browse downloads"
 msgstr "Επισκόπηση αποθήκευσεων"
 
-msgid "Built in the open."
-msgstr "Στοιχεύτηκε στο open."
+msgid "Browse published packages"
+msgstr "Επισκόπηση δημοσιευμένων πακέτων"
+
+msgid "Browse the web Store"
+msgstr "Επισκόπηση του διαδικτυακού καταστήματος"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"Επισκόπηση με βάση το Firefox ESR, uBlock Origin και ρυθμίσεις ιδιωτικότητας "
+"ορισμένες από προεπιλογή."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Επισκόπηση με καρτέλες, διαχωρισμένα πάνελ ή στήλες Miller. Ανοίξτε τοπικούς "
+"δίσκους και συνδεθείτε σε διαδικτυακό μερίδιο από τα Files."
+
+msgid "Built in the open."
+msgstr "Στοιχεύτηκε στο open."
 
 msgid "Built on shared work."
 msgstr "Κατασκευάστηκε με κοινή εργασία."
@@ -118,13 +171,73 @@ msgid "CPU architecture examples"
 msgstr "Παραδείγματα αρχιτεκτονικής CPU"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "ΣΥΝΤΕΛΕΣΤΕΣ"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Αποτυπώστε οθόνη, παράθυρο ή περιοχή από το γραφικό πίνακα και καταγράψτε "
+"βίντεο σε υλικό με υποστηριζόμενο κωδικοποιητή."
+
+msgid "Change settings from the taskbar"
+msgstr "Να αλλάξετε ρυθμίσεις από την περιοχή εργασιών"
 
 msgid "Check firmware requirements first"
 msgstr "Να ελέγξετε πρώτα τις απαιτήσεις firmware"
 
+msgid "Check for updates in the live session"
+msgstr "Έλεγχος για ενημερώσεις στη ζωντανή συνεδρία"
+
+msgid "Check recording requirements"
+msgstr "Να ελέγξετε τις απαιτήσεις καταγραφής"
+
 msgid "Check the target architecture."
 msgstr "Ελέγξτε την αρχιτεκτονική στόχου."
+
+msgid "Check versions and download sizes"
+msgstr "Ελέγξτε τις εκδόσεις και το μέγεθος λήψης"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"Επιλέξτε Εφαρμογές στη πλευρική γραμμή για να περιηγηθείτε και να εκκινήσετε "
+"εγκατεστημένες εφαρμογές. Σύρετε μια εφαρμογή στην επιφάνεια εργασίας ή στη "
+"γραμμή εργασιών για να τη διατηρείτε κοντά."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr ""
+"Επιλέξτε Εφαρμογές στην πλαϊνή μπάρα για να περιηγηθείτε στις εγκατεστημένες "
+"εφαρμογές."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Επιλέξτε Σκίαση, Παράθυρο ή Επίπεδο στην υπερφύση. Ρυθμίστε καθυστέρηση αν "
+"χρειάζεται να ανοίξετε πρώτα μενού. Το εργαλείο μπορεί να αποθηκεύσει σε "
+"φάκελο και να αντιγράψει την εικόνα στιγμιότυπου στη λίστα μεταφοράς."
+
+msgid "Choose a display language on first boot."
+msgstr "Επιλέξτε μια γλώσσα οθόνης στην πρώτη εκκίνηση."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"Επιλέξτε ένα πλαίσιο ή εικονίδιο αναζήτησης, εμφανίστε ή αποκρύψτε την "
+"Επισκόπηση και ορίστε ποιες εκτελούμενες εφαρμογές εμφανίζονται στη γραμμή "
+"εργασιών."
+
+msgid "Choose a source on the app page"
+msgstr "Επιλέξτε πηγή στη σελίδα της εφαρμογής"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"Επιλέξτε εικόνα για PC, εικονική μηχανή ή μία από τις αναφερόμενες πλακέτες."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
@@ -133,31 +246,102 @@ msgstr ""
 "Επιλέξτε προσεκτικά. Ελέγξτε τη λήψη σας. Ακολουθήστε την τεκμηρίωση για το "
 "συσκευτικό σας."
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "Επιλέξτε τον υλικό στο οποίο θα εκτελείται UFlinux."
+msgid "Choose screenshot options"
+msgstr "Επιλέξτε επιλογές εικόνας στιγμιότυπου"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "Επιλέξτε τον υλικό στο οποίο θα εκτελείται UFLinux."
 
 msgid "Choose the right image"
 msgstr "Επιλέξτε τη σωστή εικόνα"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"Επιλέξτε ποια στοιχεία ελέγχου γραμμής εργασιών θα εμφανίζονται και πώς "
+"γίνεται η διαχείριση των εικονικών επιφανειών εργασίας."
+
+msgid "Choose who can connect"
+msgstr "Επιλέξτε ποιος μπορεί να συνδεθεί"
+
+msgid "Choose your desktop controls"
+msgstr "Επιλέξτε τους ελέγχους της επιφάνειας εργασίας"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"Επιλέξτε τη γλώσσα εμφάνισης, τις τοπικές μορφές και τη διάταξη "
+"πληκτρολογίου στις Ρυθμίσεις. Η Έναρξη εμφανίζει τα μεταφρασμένα ονόματα και "
+"τις περιγραφές των συνδυασμένων εφαρμογών, όταν είναι διαθέσιμα."
+
+msgid "Choose your hardware to see available images."
+msgstr "Επιλέξτε τον υλικό σας για να δείτε διαθέσιμες εικόνες."
+
 msgid "Choose your image"
 msgstr "Επιλέξτε την εικόνα σας"
+
+msgid "Compare device images"
+msgstr "Συγκρίνετε εικόνες συσκευών"
+
+msgid "Configure the desktop"
+msgstr "Ρύθμιση παραμέτρων της επιφάνειας εργασίας"
+
+msgid "Connect drives and shares"
+msgstr "Συνδέστε δίσκους και μοιρασμένες θύρες"
+
+msgid "Connect during installation or first boot"
+msgstr "Σύνδεση κατά την εγκατάσταση ή την πρώτη εκκίνηση"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Συνδέστε στις μοιρασμένες θύρες SMB, NFS, SFTP, WebDAV ή FTP και επανενώστε "
+"τη σύνδεση από την οπτική προβολή Δικτύου. Οι USB δίσκοι εμφανίζονται στην "
+"πλευρική γραμμή με κουμπιά αποσύνδεσης και εξαγωγής."
+
+msgid "Connect to a session"
+msgstr "Συνδέστε σε μία συνεδρία"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Συνδέστε στη συσκευή σας UFLinux από έναν πελάτη RDP ή περιηγητή. Κάθε "
+"χρήστης που εισέρχεται λαμβάνει μία ιδιωτική συνεδρία επίπεδου εργασίας."
+
+msgid "Current language"
+msgstr "Τρέχουσα γλώσσα"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "ΔΕΡΜΑΤΟΠΟΙΗΣΤΕ UFLINUX"
 
-msgid "Dark"
-msgstr ""
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "Ταπετσαρία Dark Ivy: σκούρα φύλλα με σταγόνες νερού"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"Ρυθμίσεις επιφάνειας εργασίας με γραμμή εργασιών, αναζήτηση αρχείων και "
+"στοιχεία ελέγχου εικονικής επιφάνειας δουλειάς"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"Ανακαλύψτε UFLinux, ένα ελάχιστο επίπεδο εργασίας Alpine Linux. Δεχτείτε "
+"εικόνες για υπολογιστές, εικονικές μηχανές και επιλεγμένους πυθμένα."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"Ανακαλύψτε στο λογισμικό UFLinux. Η διαθεσιμότητα καταλόγων εξαρτάται από "
+"τις πηγές και την αρχιτεκτονική σας."
 
 msgid "Documentation"
 msgstr "Διατύπωση"
@@ -167,372 +351,36 @@ msgstr "Λήψη"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"Δεχτείτε SHA256SUMS για ISO, ή το .sha256 sidecar για εικόνες δίσκου, από "
+"την ίδια έκδοση. Ελέγξτε την καταχώριση για τη λήψη σας και επαληθεύστε την "
+"επαλήθευση αποδείξεων GitHub του."
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
-"Δωρίστε το UFlinux ISO και εικόνες δίσκου. Επιλέξτε με βάση την "
+"Δωρίστε το UFLinux ISO και εικόνες δίσκου. Επιλέξτε με βάση την "
 "αρχιτεκτονική και το σύστημα, με συνδέσμους επαλήθευσης checksum και "
 "μαθητευτή επιλογής εικόνας."
 
 msgid "Downloads"
 msgstr "Λήψεις"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"Σύρετε μια εφαρμογή από το Μενού έναρξης ή τα Αρχεία για να δημιουργήσετε "
+"μια συντόμευση στην επιφάνεια εργασίας, ή αφήστε την μεταξύ των εκκινήσεων "
+"της γραμμής εργασιών για να την προσαρμόσετε. Επιλέξτε πολλά εικονίδια στην "
+"επιφάνεια εργασίας για να τα μετακινήσετε μαζί."
 
 msgid "Experimental"
 msgstr "Εκτεταμένη δοκιμή"
-
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "Βρείτε το εικόμα μου"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "Βρείτε την σωστή εικόνα, ή πηγαίνετε απευθείας στην πλήρη λίστα."
-
-msgid "Find your image"
-msgstr "Βρείτε την εικόνα σας"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "ΞΕΚΙΝΗΣΤΕ"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "Απαιτείται γενική ISO · συμβατό firmware"
-
-msgid "Get started"
-msgstr "Ξεκινήστε"
-
-msgid "Getting started"
-msgstr "Ξεκίνημα"
-
-msgid "Hard drives and SSDs"
-msgstr "Ρόλερ και SSD"
-
-msgid "How to check your architecture"
-msgstr "Πώς να ελέγξετε την αρχιτεκτονική σας"
-
-msgid "How would you like to start?"
-msgstr "Πώς θα ήθελατε να ξεκινήσετε;"
-
-msgid "IMAGE SELECTOR"
-msgstr "ΕΠΙΛΟΓΗ ΕΙΚΟΜΑΤΩΝ"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"Εγκατάσταση ISO και πρώτη εκκίνηση με εικόνα πλατινιού ακολουθούν "
-"διαφορετικές διαδικασίες. Διαβάστε τη τεκμηρίωση σχετικά με τις απαιτήσεις "
-"διαμερισμάτων, λεπτομέρειες εισόδου, ρύθμιση λογαριασμού και ενημερώσεις."
-
-msgid "Install and make it yours"
-msgstr "Εγκαταστήστε και κάντε το δικό σας"
-
-msgid "Installed PC, board & VM images"
-msgstr "Εγκατεστημένες εικόνες PC, πλατινιού και VM"
-
-msgid "Installed disk · F2FS"
-msgstr "Εγκατεστημένο δίσκο · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "Εγκατεστημένο δίσκο · XFS"
-
-msgid "Installed virtual disk"
-msgstr "Εγκατεστημένο εικονικό δίσκο"
-
-msgid "I’m not sure"
-msgstr "Δεν είμαι σίγουρος"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr ""
-"Φύλλο και κορμός ενωμένα σε μία συνεχή σιλουέτα βελονικού σχήματος· το "
-"αρχικό κυκλικό σήμα παραμένει."
-
-msgid "Less noise.<br>More Linux."
-msgstr "Λιγότερο θόρυβος.<br>Περισσότερο Linux."
-
-msgid "Live / installer ISOs"
-msgstr "ISO-δίσκοι ζωντανού λειτουργικού συστήματος / εγκατάστασης"
-
-msgid "Live desktop / installer"
-msgstr "Ζωντανό περιβάλλον επιφάνειας εργασίας / εγκατάστασης"
-
-msgid "Made to feel at home."
-msgstr "Δημιουργήθηκε ώστε να νιώθεις σαν στο σπίτι."
-
-msgid "Main navigation"
-msgstr "Κύριος διάδρομος πλοήγησης"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "Συμβατότητα της διαμόρφωσης του επισκέπτη, όχι του περιηγητή"
-
-msgid "Most modern PCs and laptops"
-msgstr "Τα περισσότερα σύγχρονα PC και λάπτοπ"
-
-msgid "Not sure where to start?"
-msgstr "Δεν είστε σίγουροι από πού να ξεκινήσετε;"
-
-msgid "Older releases"
-msgstr "Παλαιότερες έκδόσεις"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"Στο Linux, το <code>uname -m</code> αναφέρει την αρχιτεκτονική του "
-"εκτελούμενου κρυπτογράφητου. Για πλακέτες Arm, ελέγξτε το firmware της "
-"εκκίνησης και χρησιμοποιήστε εικόνα ειδική για την πλακέτα όταν διαθέσιμη."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"Στη Linux, εκτελέστε uname -m. Στη Windows, ανοίξτε Επιλογές → Σύστημα → "
-"Περισσότερα → Τύπος συστήματος. Τα πλαίσια ARM και RISC-V χρειάζονται "
-"συμβατό firmware· η CPU να ταιριάζει δεν είναι αρκετό. Αν δεν είστε "
-"σίγουροι, ελέγξτε το οδηγό υλικού του έργου πριν κατεβάσετε."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "Πρωτότυπη πηγή"
-
-msgid "Other hardware / I’m not sure"
-msgstr "Άλλο υλικό / Δεν είμαι σίγουρος"
-
-msgid "Overview"
-msgstr "Επισκόπηση"
-
-msgid "PC or laptop"
-msgstr "PC ή φορητός υπολογιστής"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "Προετοιμάστε τα μέσα σας"
-
-msgid "Read documentation"
-msgstr "Διαβάστε τον οδηγό"
-
-msgid "Read the setup guide"
-msgstr "Διαβάστε το οδηγό ρύθμισης"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "Συνιστώμενη εικόνα"
-
-msgid "Release information from GitHub"
-msgstr "Πληροφορίες εκδόσεων από GitHub"
-
-msgid "Release notes"
-msgstr "Σημειώσεις εκδόσεων"
-
-msgid "Report an issue"
-msgstr "Αναφέρετε πρόβλημα"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "Αποθηκευμένες πληροφορίες εκδόσεων"
-
-msgid "Select language"
-msgstr "Επιλέξτε γλώσσα"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "Ηλεκτρονικός υπολογιστής με μονό πλαίσιο"
-
-msgid "Skip to content"
-msgstr "Προχωρήστε στο περιεχόμενο"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "Πηγή και αναφορά"
-
-msgid "Start again"
-msgstr "Εκκινήστε ξανά"
-
-msgid "Store"
-msgstr "Κατάστημα"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
-"Ευχαριστώ τους ανθρώπους πίσω από το έργο και την καλλιτεχνική του "
-"δημιουργία."
-
-msgid "This image matches your selected device and architecture."
-msgstr ""
-"Αυτή η εικόνα ταιριάζει με το συσκευαστικό και την αρχιτεκτονική που "
-"επέλεξες."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux συνεισφέροντες"
-
-msgid "USB drives and SD cards"
-msgstr "USB δίσκοι και SD κάρτες"
-
-msgid "Unavailable in this release"
-msgstr "Απαγορευμένο σε αυτή την έκδοση"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"Χρησιμοποιήστε ζωντανό ISO για συμβατό υπολογιστή ή VM εγκατάστασης. "
-"Χρησιμοποιήστε το εξειδικευμένο αποθηκευμένο απεικόνισμα δίσκου για "
-"καταγραμμένο πλαίσιο ή VM UEFI."
-
-msgid "Verification & installation guide"
-msgstr "Οδηγός επαλήθευσης και εγκατάστασης"
-
-msgid "Verify before writing"
-msgstr "Ελέγξτε πριν γράψετε"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"Ελέγξτε το λήψη σας UFlinux και ακολουθήστε τις οδηγίες εγκατάστασης για το "
-"συσκευασία σας και την έκδοση."
-
-msgid "Virtual machine"
-msgstr "Εικονική μηχανή"
-
-msgid "Where will you run it?"
-msgstr "Πού θα το εκτελέσετε;"
-
-msgid "Which board do you have?"
-msgstr "Ποιο πλαίσιο έχετε;"
-
-msgid "Which guest architecture?"
-msgstr "Ποια αρχιτεκτονική καλοκαιρινού χρήστη;"
-
-msgid "Which processor does it use?"
-msgstr "Ποιο επεξεργαστή χρησιμοποιεί;"
-
-msgid "YOUR MATCH"
-msgstr "Η ΣΑΣ ΕΚΛΟΓΗ"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "Η υλικοτεχνική σας συσκευή. Ο Linux σας."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← Επιστροφή"
-
-msgid "Remote Desktop"
-msgstr "Απομακρυσμένη επιφάνεια εργασίας"
-
-msgid "Back to the page"
-msgstr "Επιστροφή στη σελίδα"
-
-msgid "Current language"
-msgstr "Τρέχουσα γλώσσα"
-
-msgid "No languages found."
-msgstr "Δεν βρέθηκαν γλώσσες."
-
-msgid "Search languages"
-msgstr "Αναζήτηση γλωσσών"
-
-msgid "1 language"
-msgstr "Γλώσσα 1"
-
-msgid "{count} languages"
-msgstr "Γλώσσες {count}"
-
-
-msgid "A desktop for everyday work"
-msgstr "Ένα γραφικό περιβάλλον για καθημερινή εργασία"
-
-msgid "All features"
-msgstr "Όλες οι δυνατότητες"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC και APK"
-
-msgid "Read the Files guide"
-msgstr "Διαβάστε το οδηγό Files"
-
-msgid "Read the Remote Desktop guide"
-msgstr "Διαβάστε το οδηγό Remote Desktop"
-
-msgid "Read the Software centre guide"
-msgstr "Διαβάστε το οδηγό Software centre"
-
-msgid "Read the browser guide"
-msgstr "Διαβάστε το οδηγό περιήγησης"
-
-msgid "Read the desktop guide"
-msgstr "Διαβάστε το οδηγό desktop"
-
-msgid "Read the installation guide"
-msgstr "Διαβάστε το οδηγό εγκατάστασης"
-
-msgid "Read the screen capture guide"
-msgstr "Διαβάστε το οδηγό καταγραφής οθόνης"
-
-msgid "Ready for browsing and email"
-msgstr "Προετοιμασμένο για περιήγηση και email"
-
-msgid "Record a walkthrough"
-msgstr "Ρεπορτάρετε μία διαδικασία χρήσης"
-
-msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
-"you choose audio and quality."
-msgstr ""
-"Ρεπορτάρετε την οθόνη ή μία επιλεγμένη περιοχή, στη συνέχεια χρησιμοποιήστε "
-"τον χρονόμετρο της διάταξης εργασιών για να σταματήσετε ή να διακόψετε. Οι "
-"ρυθμίσεις δείχνουν αν το περιβάλλον καταγραφής είναι διαθέσιμο και σας "
-"επιτρέπουν να επιλέξετε ηχητικό και ποιότητα."
 
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr ""
@@ -570,247 +418,6 @@ msgstr "Τα Αρχεία δίνουν φακέλους, δίσκους και �
 msgid "Find and install an app"
 msgstr "Βρείτε και εγκαταστήστε εφαρμογή"
 
-msgid "Browse published packages"
-msgstr "Επισκόπηση δημοσιευμένων πακέτων"
-
-msgid "Browse the web Store"
-msgstr "Επισκόπηση του διαδικτυακού καταστήματος"
-
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr ""
-"Επισκόπηση με βάση το Firefox ESR, uBlock Origin και ρυθμίσεις ιδιωτικότητας"
-" ορισμένες από προεπιλογή."
-
-msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
-msgstr ""
-"Επισκόπηση με καρτέλες, διαχωρισμένα πάνελ ή στήλες Miller. Ανοίξτε τοπικούς"
-" δίσκους και συνδεθείτε σε διαδικτυακό μερίδιο από τα Files."
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr ""
-"Αποτυπώστε οθόνη, παράθυρο ή περιοχή από το γραφικό πίνακα και καταγράψτε "
-"βίντεο σε υλικό με υποστηριζόμενο κωδικοποιητή."
-
-msgid "Change settings from the taskbar"
-msgstr "Να αλλάξετε ρυθμίσεις από την περιοχή εργασιών"
-
-msgid "Check recording requirements"
-msgstr "Να ελέγξετε τις απαιτήσεις καταγραφής"
-
-msgid "Start menu and pinned apps on the taskbar."
-msgstr "Εκκίνηση μενού και εγκαταστημένες εφαρμογές στη γραμμή εργασιών."
-
-msgid "Start menu and taskbar"
-msgstr "Εκκίνηση μενού και γραμμή εργασιών"
-
-msgid "Start with fewer distractions"
-msgstr "Εκκίνηση με λιγότερες παρεμβολές"
-
-msgid "System Information guide"
-msgstr "Οδηγός Πληροφοριών Συστήματος"
-
-msgid "System Information shows an overview of the current machine."
-msgstr ""
-"Οι Πληροφορίες Συστήματος παρουσιάζουν μια επισκόπηση του τρέχοντος "
-"υπολογιστή."
-
-msgid "Take a screenshot without leaving the desktop"
-msgstr ""
-"Τραβήξτε στιγμιότυπο οθόνης χωρίς να απομακρυνθείτε από το περιβάλλον "
-"εργασίας"
-
-msgid "The Connect to Server dialog with address and login fields"
-msgstr ""
-"Ο πλέγμας διαλόγου Σύνδεση με Σερβίς με πεδία διεύθυνσης και εισαγωγής"
-
-msgid "The Files context menu with actions for a selected folder"
-msgstr "Το μενού περιβάλλοντος Αρχεία με ενέργειες για επιλεγμένη φαλάκκα"
-
-msgid "The Network menu shows connection controls and a shortcut to Settings."
-msgstr ""
-"Το μενού Δίκτυο παρουσιάζει ελέγχους σύνδεσης και συντομότυπο προς Επιλογές."
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "Ο επιλογέας τοποθέτησης Pila με έντονα έγκειμενη θέση παράθυρου"
-
-msgid "Release downloads"
-msgstr "Αποστολή αποθηκεύσεων"
-
-msgid "Remote Desktop configuration in UFLinux Settings"
-msgstr "Κατανομή Remote Desktop στις ρυθμίσεις UFLinux"
-
-msgid ""
-"Remote Desktop is off on a fresh install and can be enabled in Settings."
-msgstr ""
-"Το Remote Desktop είναι απενεργοποιημένο κατά την νέα εγκατάσταση και μπορεί"
-" να ενεργοποιηθεί στις ρυθμίσεις."
-
-msgid "Review the configuration"
-msgstr "Εξετάστε τη διαμόρφωση"
-
-msgid "Screenshots and screen recording"
-msgstr "Στιγμιότυπα οθόνης και ηχογράφηση οθόνης"
-
-msgid ""
-"Search from Start, pin the apps you use most, and hover over a taskbar "
-"button to preview its windows. The clock opens a calendar and notification "
-"centre."
-msgstr ""
-"Αναζήτηση από το Start, σημειώστε τις εφαρμογές που χρησιμοποιείτε "
-"περισσότερο και κάντε κλικ πάνω από κουμπί στη γραμμή εργασιών για να δείτε "
-"προβολή των παράθυρών της. Ο ρολός ανοίγει ένα ημερολόγιο και κέντρο "
-"ειδοποιήσεων."
-
-msgid ""
-"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
-"and power settings to your machine."
-msgstr ""
-"Δείτε πώς το UFLinux βασίζεται στο Alpine Linux, διαχειρίζεται λογισμικό και"
-" προσαρμόζει ρυθμίσεις μνήμης και ενέργειας στη συσκευή σας."
-
-msgid "See supported devices"
-msgstr "Δείτε υποστηριζόμενες συσκευές"
-
-msgid "Check versions and download sizes"
-msgstr "Ελέγξτε τις εκδόσεις και το μέγεθος λήψης"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"Επιλέξτε Σκίαση, Παράθυρο ή Επίπεδο στην υπερφύση. Ρυθμίστε καθυστέρηση αν "
-"χρειάζεται να ανοίξετε πρώτα μενού. Το εργαλείο μπορεί να αποθηκεύσει σε "
-"φάκελο και να αντιγράψει την εικόνα στιγμιότυπου στη λίστα μεταφοράς."
-
-msgid "Choose a source on the app page"
-msgstr "Επιλέξτε πηγή στη σελίδα της εφαρμογής"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr ""
-"Επιλέξτε εικόνα για PC, εικονική μηχανή ή μία από τις αναφερόμενες πλακέτες."
-
-msgid "Choose screenshot options"
-msgstr "Επιλέξτε επιλογές εικόνας στιγμιότυπου"
-
-msgid "Choose who can connect"
-msgstr "Επιλέξτε ποιος μπορεί να συνδεθεί"
-
-msgid "Choose your hardware to see available images."
-msgstr "Επιλέξτε τον υλικό σας για να δείτε διαθέσιμες εικόνες."
-
-msgid "Keep source and destination side by side"
-msgstr "Κρατήστε την πηγή και το προορισμό δίπλα-δίπλα"
-
-msgid "Keep two windows in view"
-msgstr "Κρατήστε δύο παράθυρα στην οπτική γωνία"
-
-msgid "Learn about browser extensions"
-msgstr "Μάθετε για εξτρα-προγράμματα περιηγητή"
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"Αναζητήστε προμελετημένες εικόνες για υπολογιστές, UEFI εικονικές μηχανές "
-"και Raspberry Pi 3–5 στις αποστολές κυκλοφοριών. Οι εικόνες πλατφορμών τύπου"
-" Dragon Q6A και SpacemiT K1 είναι πειραματικές. Ελέγξτε το οδηγό συσκευής "
-"και τα διαθέσιμα στοιχεία για την κυκλοφορία σας."
-
-msgid ""
-"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
-"options, and Alpine Linux foundation."
-msgstr ""
-"Δείτε το desktop UFLinux, εφαρμογές, καταγραφή οθόνης, Remote Desktop, "
-"επιλογές υλικού και το ιδρύμα Alpine Linux."
-
-msgid "See the desktop"
-msgstr "Δείτε το desktop"
-
-msgid "See what the machine is doing"
-msgstr "Δείτε τι κάνει η μηχανή"
-
-msgid "See where an app comes from"
-msgstr "Δείτε από πού προέρχεται μία εφαρμογή"
-
-msgid "Select the server type before entering the address."
-msgstr "Επιλέξτε τον τύπο διακομιστή πριν εισάγετε τη διεύθυνση."
-
-msgid ""
-"Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
-msgstr ""
-"Σφίξτε ένα παράθυρο σε διάταξη κάνοντάς το να μετακινηθεί στην κορυφή της "
-"οθόνης ή πατώντας Super+Z. Επιλέξτε ένα προεπιλεγμένο σχέδιο ή δημιουργήστε "
-"τη δική σας διάταξη, στη συνέχεια προσαρμόστε τις κενές περιοχές μεταξύ "
-"παραθύρων."
-
-msgid ""
-"Software keeps the last catalog it downloaded from each source. If a "
-"repository cannot refresh, you can still browse its cached listings and see "
-"the refresh status."
-msgstr ""
-"Το λογισμικό διατηρεί το τελευταίο κατάλογο που κατέβασε από κάθε πηγή. Αν "
-"ένα αποθετήριο δεν μπορεί να ενημερωθεί, μπορείτε ακόμα να εξερευνήσετε τις "
-"καταχωρίσεις που έχουν αποθηκευτεί στο cache του και να δείτε την κατάσταση "
-"ενημέρωσης."
-
-msgid "Start a private session"
-msgstr "Άρχισε μία ιδιωτική συνεδρία"
-
-msgid "PCs, virtual machines, and boards"
-msgstr "Πακέτα υπολογιστών, εικονικές μηχανές και πλαίσια"
-
-msgid ""
-"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
-msgstr ""
-"Συνδυάστε δύο καρτέλες με F3 για ταξινόμηση φωτογραφιών, μετακίνηση "
-"αποθηκεύσεων ή αντιγραφή αρχείων σε δίσκο σε μία παράθυρο. Χρησιμοποιήστε τα"
-" πίνακα Miller για να ακολουθήσετε την ιεραρχία φακέλων χωρίς να χάσετε από "
-"τα μάτια το γονικό τους φάκελο."
-
-msgid "Pick a prebuilt image"
-msgstr "Επιλέξτε ένα προμηθευμένο αποτύπωμα"
-
-msgid "Pila previews the window position before you drop it."
-msgstr "Pila εμφανίζει τη θέση του παραθύρου πριν το ρίξετε."
-
-msgid ""
-"Preview a selected file with Space, bookmark folders you visit often, and "
-"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
-"extract them from Files."
-msgstr ""
-"Εμφανίστε προβολή ενός επιλεγμένου αρχείου με Space, καταγράψτε φακέλους που"
-" επισκέπτεστε συχνά και διακριτικά αναφέρετε μεγάλα αρχεία. Εξερευνήστε "
-"αρχεία ZIP, TAR και 7z ως φακέλους και εξαγάγετε τα από Files."
-
-msgid "Preview and organize files"
-msgstr "Εμφανίστε προβολή και οργανώστε αρχεία"
-
-msgid "Preview files and work inside archives"
-msgstr "Εμφανίστε προβολή αρχείων και δουλέψτε μέσα σε αρχεία"
-
-msgid "Print Screen opens the capture overlay."
-msgstr "Print Screen ανοίγει την επικάλυψη καταγραφής."
-
-msgid "Read about memory compression"
-msgstr "Διαβάστε για συμπίεση μνήμης"
-
-msgid "Read about updates and packages"
-msgstr "Διαβάστε για ενημερώσεις και πακέτα"
-
 msgid "Find and preview open apps"
 msgstr "Βρείτε και προβάλλετε ανοιχτές εφαρμογές"
 
@@ -837,6 +444,9 @@ msgstr ""
 "Βρείτε εφαρμογές, επιλέξτε ένα APK ή Flatpak πηγή όταν είναι διαθέσιμο και "
 "δείτε τι θα αλλάξει πριν ενημερώσετε."
 
+msgid "Find my image"
+msgstr "Βρείτε το εικόμα μου"
+
 msgid ""
 "Find processor, graphics, and storage details in System Information. Use "
 "Mission Center to see which apps are using CPU or memory in real time."
@@ -845,8 +455,47 @@ msgstr ""
 "Συστήματος. Χρησιμοποιήστε το Mission Center για να δείτε ποιες εφαρμογές "
 "χρησιμοποιούν CPU ή μνήμη σε πραγματικό χρόνο."
 
+msgid "Find the right image, or go straight to the complete list."
+msgstr "Βρείτε την σωστή εικόνα, ή πηγαίνετε απευθείας στην πλήρη λίστα."
+
+msgid "Find your image"
+msgstr "Βρείτε την εικόνα σας"
+
+msgid "GET STARTED"
+msgstr "ΞΕΚΙΝΗΣΤΕ"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "Απαιτείται γενική ISO · συμβατό firmware"
+
+msgid "Get started"
+msgstr "Ξεκινήστε"
+
+msgid "Get system packages and apps from one repository"
+msgstr "Λήψη πακέτων συστήματος και εφαρμογών από ένα αποθετήριο"
+
 msgid "Get to know your computer"
 msgstr "Γνωρίστε τον υπολογιστή σας"
+
+msgid "Getting started"
+msgstr "Ξεκίνημα"
+
+msgid "How to check your architecture"
+msgstr "Πώς να ελέγξετε την αρχιτεκτονική σας"
+
+msgid "How would you like to start?"
+msgstr "Πώς θα ήθελατε να ξεκινήσετε;"
+
+msgid "IMAGE SELECTOR"
+msgstr "ΕΠΙΛΟΓΗ ΕΙΚΟΜΑΤΩΝ"
+
+msgid ""
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
+msgstr ""
+"Εγκατάσταση ISO και πρώτη εκκίνηση με εικόνα πλατινιού ακολουθούν "
+"διαφορετικές διαδικασίες. Διαβάστε τη τεκμηρίωση σχετικά με τις απαιτήσεις "
+"διαμερισμάτων, λεπτομέρειες εισόδου, ρύθμιση λογαριασμού και ενημερώσεις."
 
 msgid ""
 "In Settings, choose which users or groups can sign in. Set session limits, "
@@ -855,6 +504,15 @@ msgstr ""
 "Στις Ρυθμίσεις, επιλέξτε ποιοι χρήστες ή ομάδες μπορούν να συνδεθούν. "
 "Προσδιορίστε τα όρια συνεδριών, ενεργοποιήστε ή απενεργοποιήστε το πρόσωπο "
 "του περιηγητή και επιλέξτε κωδικοποιητές για τη ρύθμισή σας."
+
+msgid "Install and make it yours"
+msgstr "Εγκαταστήστε και κάντε το δικό σας"
+
+msgid "Installed PC, board & VM images"
+msgstr "Εγκατεστημένες εικόνες PC, πλατινιού και VM"
+
+msgid "Installed disk · XFS"
+msgstr "Εγκατεστημένο δίσκο · XFS"
 
 msgid ""
 "Installed systems use compressed swap based on available RAM. Supported "
@@ -865,113 +523,53 @@ msgstr ""
 "την διαθέσιμη RAM. Οι υποστηριζόμενες μηχανές προσφέρουν ρυθμίσεις ισχύος "
 "για πιο ήρεμη λειτουργία, ισορροπημένη χρήση ή απόδοση."
 
-msgid "Compare device images"
-msgstr "Συγκρίνετε εικόνες συσκευών"
+msgid "Installed virtual disk"
+msgstr "Εγκατεστημένο εικονικό δίσκο"
 
-msgid "Connect drives and shares"
-msgstr "Συνδέστε δίσκους και μοιρασμένες θύρες"
+msgid "I’m not sure"
+msgstr "Δεν είμαι σίγουρος"
 
-msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"Συνδέστε στις μοιρασμένες θύρες SMB, NFS, SFTP, WebDAV ή FTP και επανενώστε "
-"τη σύνδεση από την οπτική προβολή Δικτύου. Οι USB δίσκοι εμφανίζονται στην "
-"πλευρική γραμμή με κουμπιά αποσύνδεσης και εξαγωγής."
+msgid "Keep source and destination side by side"
+msgstr "Κρατήστε την πηγή και το προορισμό δίπλα-δίπλα"
 
-msgid "Connect to a session"
-msgstr "Συνδέστε σε μία συνεδρία"
+msgid "Keep two windows in view"
+msgstr "Κρατήστε δύο παράθυρα στην οπτική γωνία"
 
 msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
 msgstr ""
-"Συνδέστε στη συσκευή σας UFLinux από έναν πελάτη RDP ή περιηγητή. Κάθε "
-"χρήστης που εισέρχεται λαμβάνει μία ιδιωτική συνεδρία επίπεδου εργασίας."
+"Φύλλο και κορμός ενωμένα σε μία συνεχή σιλουέτα βελονικού σχήματος· το "
+"αρχικό κυκλικό σήμα παραμένει."
+
+msgid "Learn about browser extensions"
+msgstr "Μάθετε για εξτρα-προγράμματα περιηγητή"
+
+msgid "Less noise.<br>More Linux."
+msgstr "Λιγότερο θόρυβος.<br>Περισσότερο Linux."
+
+msgid "Live / installer ISOs"
+msgstr "ISO-δίσκοι ζωντανού λειτουργικού συστήματος / εγκατάστασης"
+
+msgid "Live desktop / installer"
+msgstr "Ζωντανό περιβάλλον επιφάνειας εργασίας / εγκατάστασης"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
 msgstr ""
-"Ανακαλύψτε UFlinux, ένα ελάχιστο επίπεδο εργασίας Alpine Linux. Δεχτείτε "
-"εικόνες για υπολογιστές, εικονικές μηχανές και επιλεγμένους πυθμένα."
+"Αναζητήστε προμελετημένες εικόνες για υπολογιστές, UEFI εικονικές μηχανές "
+"και Raspberry Pi 3–5 στις αποστολές κυκλοφοριών. Οι εικόνες πλατφορμών τύπου "
+"Dragon Q6A και SpacemiT K1 είναι πειραματικές. Ελέγξτε το οδηγό συσκευής και "
+"τα διαθέσιμα στοιχεία για την κυκλοφορία σας."
 
-msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
-msgstr ""
-"Ανακαλύψτε στο λογισμικό UFLinux. Η διαθεσιμότητα καταλόγων εξαρτάται από "
-"τις πηγές και την αρχιτεκτονική σας."
+msgid "Made to feel at home."
+msgstr "Δημιουργήθηκε ώστε να νιώθεις σαν στο σπίτι."
 
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
-msgstr ""
-"Δεχτείτε SHA256SUMS για ISO, ή το .sha256 sidecar για εικόνες δίσκου, από "
-"την ίδια έκδοση. Ελέγξτε την καταχώριση για τη λήψη σας και επαληθεύστε την "
-"επαλήθευση αποδείξεων GitHub του."
-
-msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
-msgstr ""
-"Ανοίξτε Διαδίκτυο, Bluetooth, Ήχο ή Ένέργεια από το πάνελ. Συντάξτε τα "
-"μονιτζέρ και προσαρμόστε τη διάσταση τους στις Επιλογές. Η εμφάνιση ελέγχει "
-"τα στυλ σκοτεινού και φωτεινού, και σας επιτρέπει να επιλέξετε ένα φόντο."
-
-msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
-msgstr ""
-"Ανοίξτε Πληροφορίες Συστήματος για να εξετάσετε τον επεξεργαστή, το γραφικό "
-"σύστημα, τη μνήμη και το λειτουργικό σύστημα. Το Mission Center δείχνει την "
-"τρέχουσα χρήση πόρων και τις εκτελούμενες διαδικασίες."
-
-msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
-msgstr ""
-"Ανοίξτε ένα φάκελο σε άλλη γραμμή, το άλλο παράθυρο ή ένα τερματικό από το "
-"μενού περιβάλλοντος του."
-
-msgid "Open a shared folder from Files"
-msgstr "Ανοίξτε ένα κοινό φάκελο από Files"
-
-msgid "Organize files in one window"
-msgstr "Διατάξτε αρχεία σε ένα παράθυρο"
-
-msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
-msgstr ""
-"Διατάξτε αρχεία, εγκαταστήστε και ενημερώστε λογισμικό, και εξερευνήστε τις "
-"εφαρμογές desktop UFLinux."
-
-msgid "Apps and software"
-msgstr "Εφαρμογές και λογισμικό"
-
-msgid "Architecture and boot coverage"
-msgstr "Αρχιτεκτονική και κάλυψη εκκίνησης"
-
-msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
-msgstr ""
-"Εκκινήστε ένα συμβατό ISO για να δοκιμάσετε το desktop πριν επιλέξετε δίσκο."
-" Ο εγκαθιστούμενος δίνει τη δυνατότητα να ορίσετε τη γλώσσα, το "
-"πληκτρολόγιο, τον λογαριασμό και τις επιλέξιμες ομάδες λογισμικού πριν "
-"εξετάσετε τις αλλαγές."
-
-msgid "Browse and find files"
-msgstr "Επισκόπηση και αναζήτηση αρχείων"
-
-msgid "Browse cached listings when a source is offline"
-msgstr "Επισκόπηση καταχωρημένων καταλόγων όταν η πηγή είναι αποσυνδεδεμένη"
+msgid "Main navigation"
+msgstr "Κύριος διάδρομος πλοήγησης"
 
 msgid "Manage memory and power"
 msgstr "Διαχείριση μνήμης και ισχύος"
@@ -985,23 +583,35 @@ msgid ""
 "Manage shows installed software and available updates. Review versions and "
 "sizes, update individually or together, and follow progress in Tasks."
 msgstr ""
-"Διαχείριση εγκατεστημένου λογισμικού και διαθέσιμων ενημερώσεων. Ελέγξτε τις"
-" εκδόσεις και τα μεγέθη, ενημερώστε μεμονωμένα ή μαζί, και παρακολουθήστε "
-"την πρόοδο στις Εργασίες."
+"Διαχείριση εγκατεστημένου λογισμικού και διαθέσιμων ενημερώσεων. Ελέγξτε τις "
+"εκδόσεις και τα μεγέθη, ενημερώστε μεμονωμένα ή μαζί, και παρακολουθήστε την "
+"πρόοδο στις Εργασίες."
 
 msgid "Manage updates"
 msgstr "Διαχείριση ενημερώσεων"
 
+msgid "Match the guest configuration, not the browser"
+msgstr "Συμβατότητα της διαμόρφωσης του επισκέπτη, όχι του περιηγητή"
+
 msgid "Match video formats to your hardware"
 msgstr "Συμβατότητα βίντεο μορφών με το υλικό σας"
 
+msgid "Most modern PCs and laptops"
+msgstr "Τα περισσότερα σύγχρονα PC και λάπτοπ"
+
 msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
 msgstr ""
 "Μετακίνηση μεταξύ τοπικών φακέλων, USB δίσκων και δικτυακών κοινοτήτων σε "
 "διαχειριστή αρχείων με διαιρεμένες προβολές, προβλέψεις και εργαλεία "
 "αρχειοθέτησης."
+
+msgid "No languages found."
+msgstr "Δεν βρέθηκαν γλώσσες."
+
+msgid "Not sure where to start?"
+msgstr "Δεν είστε σίγουροι από πού να ξεκινήσετε;"
 
 msgid ""
 "Offers for the same app can appear together on one page. See the repository "
@@ -1012,16 +622,487 @@ msgstr ""
 "Δείτε το αποθετήριο ή το Flatpak remote, επιλέξτε την προσφορά που θέλετε "
 "και διατηρήστε ένα προτιμώμενο πηγαίο στοιχείο για εκείνη την εφαρμογή."
 
-msgid "Window tiling and displays"
-msgstr "Τοποθέτηση παραθύρων και οθόνες"
+msgid "Older releases"
+msgstr "Παλαιότερες έκδόσεις"
 
 msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
 msgstr ""
-"Περιλαμβάνεται uBlock Origin. Το μόνο πρότυπο HTTPS δοκιμάζει πρώτα μία "
-"ασφαλή σύνδεση και σας ζητά συγχαρητήρια πριν ανοίξετε ιστότοπο που "
-"υποστηρίζει μόνο HTTP."
+"Στο Linux, το <code>uname -m</code> αναφέρει την αρχιτεκτονική του "
+"εκτελούμενου κρυπτογράφητου. Για πλακέτες Arm, ελέγξτε το firmware της "
+"εκκίνησης και χρησιμοποιήστε εικόνα ειδική για την πλακέτα όταν διαθέσιμη."
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"Στη Linux, εκτελέστε uname -m. Στη Windows, ανοίξτε Επιλογές → Σύστημα → "
+"Περισσότερα → Τύπος συστήματος. Τα πλαίσια ARM και RISC-V χρειάζονται "
+"συμβατό firmware· η CPU να ταιριάζει δεν είναι αρκετό. Αν δεν είστε "
+"σίγουροι, ελέγξτε το οδηγό υλικού του έργου πριν κατεβάσετε."
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"Ανοίξτε Διαδίκτυο, Bluetooth, Ήχο ή Ένέργεια από το πάνελ. Συντάξτε τα "
+"μονιτζέρ και προσαρμόστε τη διάσταση τους στις Επιλογές. Η εμφάνιση ελέγχει "
+"τα στυλ σκοτεινού και φωτεινού, και σας επιτρέπει να επιλέξετε ένα φόντο."
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"Ανοίξτε το Λογισμικό και επιλέξτε Ανανέωση για να ελέγξετε τις πηγές "
+"χειροκίνητα ενώ δοκιμάζετε το UFLinux. Οι αυτόματοι έλεγχοι συνεχίζονται σε "
+"ένα εγκατεστημένο σύστημα όταν είναι ενεργοποιημένοι στις Προτιμήσεις."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Ανοίξτε Πληροφορίες Συστήματος για να εξετάσετε τον επεξεργαστή, το γραφικό "
+"σύστημα, τη μνήμη και το λειτουργικό σύστημα. Το Mission Center δείχνει την "
+"τρέχουσα χρήση πόρων και τις εκτελούμενες διαδικασίες."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr ""
+"Ανοίξτε ένα φάκελο σε άλλη γραμμή, το άλλο παράθυρο ή ένα τερματικό από το "
+"μενού περιβάλλοντος του."
+
+msgid "Open a shared folder from Files"
+msgstr "Ανοίξτε ένα κοινό φάκελο από Files"
+
+msgid "Open installed apps from Files"
+msgstr "Άνοιγμα εγκατεστημένων εφαρμογών από τα Αρχεία"
+
+msgid "Organize files in one window"
+msgstr "Διατάξτε αρχεία σε ένα παράθυρο"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"Διατάξτε αρχεία, εγκαταστήστε και ενημερώστε λογισμικό, και εξερευνήστε τις "
+"εφαρμογές desktop UFLinux."
+
+msgid "Original source"
+msgstr "Πρωτότυπη πηγή"
+
+msgid "Other hardware / I’m not sure"
+msgstr "Άλλο υλικό / Δεν είμαι σίγουρος"
+
+msgid "Overview"
+msgstr "Επισκόπηση"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"Επισκόπηση που εμφανίζει τα Αρχεία και τις Ρυθμίσεις σε μία επιφάνεια "
+"εργασίας και μια κενή επιφάνεια εργασίας δίπλα της"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"Η Επισκόπηση εμφανίζει ανοιχτά παράθυρα και μικρογραφίες επιφάνειας "
+"εργασίας. Σύρετε ένα παράθυρο σε μια μικρογραφία για να το μετακινήσετε."
+
+msgid "PC or laptop"
+msgstr "PC ή φορητός υπολογιστής"
+
+msgid "PCs, virtual machines, and boards"
+msgstr "Πακέτα υπολογιστών, εικονικές μηχανές και πλαίσια"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
+msgstr ""
+"Συνδυάστε δύο καρτέλες με F3 για ταξινόμηση φωτογραφιών, μετακίνηση "
+"αποθηκεύσεων ή αντιγραφή αρχείων σε δίσκο σε μία παράθυρο. Χρησιμοποιήστε τα "
+"πίνακα Miller για να ακολουθήσετε την ιεραρχία φακέλων χωρίς να χάσετε από "
+"τα μάτια το γονικό τους φάκελο."
+
+msgid "Pick a prebuilt image"
+msgstr "Επιλέξτε ένα προμηθευμένο αποτύπωμα"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "Pila εμφανίζει τη θέση του παραθύρου πριν το ρίξετε."
+
+msgid "Prepare your media"
+msgstr "Προετοιμάστε τα μέσα σας"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Πατήστε Super+S ή κάντε κλικ στην Αναζήτηση για να βρείτε εφαρμογές και "
+"αρχεία στον ίδιο κατάλογο που χρησιμοποιεί τα Αρχεία. Φιλτράρετε τα "
+"αποτελέσματα σε εφαρμογές ή αρχεία και χρησιμοποιήστε τα βέλη για να δείτε "
+"λεπτομέρειες πριν ανοίξετε ένα αποτέλεσμα."
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Εμφανίστε προβολή ενός επιλεγμένου αρχείου με Space, καταγράψτε φακέλους που "
+"επισκέπτεστε συχνά και διακριτικά αναφέρετε μεγάλα αρχεία. Εξερευνήστε "
+"αρχεία ZIP, TAR και 7z ως φακέλους και εξαγάγετε τα από Files."
+
+msgid "Preview and organize files"
+msgstr "Εμφανίστε προβολή και οργανώστε αρχεία"
+
+msgid "Preview files and work inside archives"
+msgstr "Εμφανίστε προβολή αρχείων και δουλέψτε μέσα σε αρχεία"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Print Screen ανοίγει την επικάλυψη καταγραφής."
+
+msgid "Read about memory compression"
+msgstr "Διαβάστε για συμπίεση μνήμης"
+
+msgid "Read about software updates"
+msgstr "Διαβάστε σχετικά με τις ενημερώσεις λογισμικού"
+
+msgid "Read about updates and packages"
+msgstr "Διαβάστε για ενημερώσεις και πακέτα"
+
+msgid "Read documentation"
+msgstr "Διαβάστε τον οδηγό"
+
+msgid "Read the Files guide"
+msgstr "Διαβάστε το οδηγό Files"
+
+msgid "Read the Remote Desktop guide"
+msgstr "Διαβάστε το οδηγό Remote Desktop"
+
+msgid "Read the Software centre guide"
+msgstr "Διαβάστε το οδηγό Software centre"
+
+msgid "Read the browser guide"
+msgstr "Διαβάστε το οδηγό περιήγησης"
+
+msgid "Read the desktop guide"
+msgstr "Διαβάστε το οδηγό desktop"
+
+msgid "Read the first-boot guide"
+msgstr "Διαβάστε τον οδηγό πρώτης εκκίνησης"
+
+msgid "Read the installation guide"
+msgstr "Διαβάστε το οδηγό εγκατάστασης"
+
+msgid "Read the screen capture guide"
+msgstr "Διαβάστε το οδηγό καταγραφής οθόνης"
+
+msgid "Read the setup guide"
+msgstr "Διαβάστε το οδηγό ρύθμισης"
+
+msgid "Read the upgrade guide"
+msgstr "Διαβάστε τον οδηγό αναβάθμισης"
+
+msgid "Ready for browsing and email"
+msgstr "Προετοιμασμένο για περιήγηση και email"
+
+msgid "Recommended image"
+msgstr "Συνιστώμενη εικόνα"
+
+msgid "Record a walkthrough"
+msgstr "Ρεπορτάρετε μία διαδικασία χρήσης"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr ""
+"Ρεπορτάρετε την οθόνη ή μία επιλεγμένη περιοχή, στη συνέχεια χρησιμοποιήστε "
+"τον χρονόμετρο της διάταξης εργασιών για να σταματήσετε ή να διακόψετε. Οι "
+"ρυθμίσεις δείχνουν αν το περιβάλλον καταγραφής είναι διαθέσιμο και σας "
+"επιτρέπουν να επιλέξετε ηχητικό και ποιότητα."
+
+msgid "Release downloads"
+msgstr "Αποστολή αποθηκεύσεων"
+
+msgid "Release information from GitHub"
+msgstr "Πληροφορίες εκδόσεων από GitHub"
+
+msgid "Release notes"
+msgstr "Σημειώσεις εκδόσεων"
+
+msgid "Remote Desktop"
+msgstr "Απομακρυσμένη επιφάνεια εργασίας"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "Κατανομή Remote Desktop στις ρυθμίσεις UFLinux"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr ""
+"Το Remote Desktop είναι απενεργοποιημένο κατά την νέα εγκατάσταση και μπορεί "
+"να ενεργοποιηθεί στις ρυθμίσεις."
+
+msgid "Report an issue"
+msgstr "Αναφέρετε πρόβλημα"
+
+msgid "Review the configuration"
+msgstr "Εξετάστε τη διαμόρφωση"
+
+msgid "Saved release information"
+msgstr "Αποθηκευμένες πληροφορίες εκδόσεων"
+
+msgid "Screenshots and screen recording"
+msgstr "Στιγμιότυπα οθόνης και ηχογράφηση οθόνης"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"Αναζήτηση από το Start, σημειώστε τις εφαρμογές που χρησιμοποιείτε "
+"περισσότερο και κάντε κλικ πάνω από κουμπί στη γραμμή εργασιών για να δείτε "
+"προβολή των παράθυρών της. Ο ρολός ανοίγει ένα ημερολόγιο και κέντρο "
+"ειδοποιήσεων."
+
+msgid "Search from the taskbar"
+msgstr "Αναζήτηση από τη γραμμή εργασιών"
+
+msgid "Search languages"
+msgstr "Αναζήτηση γλωσσών"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"Η αναζήτηση εμφανίζει τις ταιριασμένες εφαρμογές πάνω από τα αρχεία και "
+"δείχνει ενέργειες για το επιλεγμένο αποτέλεσμα."
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"Δείτε πώς το UFLinux βασίζεται στο Alpine Linux, διαχειρίζεται λογισμικό και "
+"προσαρμόζει ρυθμίσεις μνήμης και ενέργειας στη συσκευή σας."
+
+msgid "See more in the file list"
+msgstr "Δείτε περισσότερα στη λίστα αρχείων"
+
+msgid "See supported devices"
+msgstr "Δείτε υποστηριζόμενες συσκευές"
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"Δείτε το desktop UFLinux, εφαρμογές, καταγραφή οθόνης, Remote Desktop, "
+"επιλογές υλικού και το ιδρύμα Alpine Linux."
+
+msgid "See the desktop"
+msgstr "Δείτε το desktop"
+
+msgid "See what the machine is doing"
+msgstr "Δείτε τι κάνει η μηχανή"
+
+msgid "See where an app comes from"
+msgstr "Δείτε από πού προέρχεται μία εφαρμογή"
+
+msgid "Select a file and press Space to open the preview."
+msgstr ""
+"Επιλέξτε ένα αρχείο και πατήστε το πλήκτρο διαστήματος για να ανοίξετε την "
+"προεπισκόπηση."
+
+msgid "Select language"
+msgstr "Επιλέξτε γλώσσα"
+
+msgid "Select several desktop icons to move them together."
+msgstr ""
+"Επιλέξτε πολλά εικονίδια επιφάνειας εργασίας για να τα μετακινήσετε μαζί."
+
+msgid "Select the server type before entering the address."
+msgstr "Επιλέξτε τον τύπο διακομιστή πριν εισάγετε τη διεύθυνση."
+
+msgid "Set up a preinstalled computer"
+msgstr "Ρύθμιση προεγκατεστημένου υπολογιστή"
+
+msgid "Set your language and region"
+msgstr "Ορισμός της γλώσσας και της περιοχής σας"
+
+msgid "Single-board computer"
+msgstr "Ηλεκτρονικός υπολογιστής με μονό πλαίσιο"
+
+msgid "Skip to content"
+msgstr "Προχωρήστε στο περιεχόμενο"
+
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
+msgstr ""
+"Σφίξτε ένα παράθυρο σε διάταξη κάνοντάς το να μετακινηθεί στην κορυφή της "
+"οθόνης ή πατώντας Super+Z. Επιλέξτε ένα προεπιλεγμένο σχέδιο ή δημιουργήστε "
+"τη δική σας διάταξη, στη συνέχεια προσαρμόστε τις κενές περιοχές μεταξύ "
+"παραθύρων."
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"Το λογισμικό διατηρεί το τελευταίο κατάλογο που κατέβασε από κάθε πηγή. Αν "
+"ένα αποθετήριο δεν μπορεί να ενημερωθεί, μπορείτε ακόμα να εξερευνήσετε τις "
+"καταχωρίσεις που έχουν αποθηκευτεί στο cache του και να δείτε την κατάσταση "
+"ενημέρωσης."
+
+msgid "Source and attribution"
+msgstr "Πηγή και αναφορά"
+
+msgid "Start a private session"
+msgstr "Άρχισε μία ιδιωτική συνεδρία"
+
+msgid "Start again"
+msgstr "Εκκινήστε ξανά"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Εκκίνηση μενού και εγκαταστημένες εφαρμογές στη γραμμή εργασιών."
+
+msgid "Start menu and taskbar"
+msgstr "Εκκίνηση μενού και γραμμή εργασιών"
+
+msgid "Start with fewer distractions"
+msgstr "Εκκίνηση με λιγότερες παρεμβολές"
+
+msgid "Store"
+msgstr "Κατάστημα"
+
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
+msgstr ""
+"Εναλλαγή από μία επιφάνεια εργασίας σε δυναμικές επιφάνειες εργασίας στις "
+"Ρυθμίσεις → Επιφάνεια Εργασίας. Ανοίξτε την Επισκόπηση με το Super+Tab και "
+"σύρετε τα παράθυρα μεταξύ επιφανειών εργασίας. Το Pila διατηρεί μία κενή "
+"επιφάνεια εργασίας έτοιμη σε δυναμική λειτουργία."
+
+msgid "System Information guide"
+msgstr "Οδηγός Πληροφοριών Συστήματος"
+
+msgid "System Information shows an overview of the current machine."
+msgstr ""
+"Οι Πληροφορίες Συστήματος παρουσιάζουν μια επισκόπηση του τρέχοντος "
+"υπολογιστή."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr ""
+"Τραβήξτε στιγμιότυπο οθόνης χωρίς να απομακρυνθείτε από το περιβάλλον "
+"εργασίας"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr ""
+"Αναζήτηση στη γραμμή εργασιών που εμφανίζει ταιριασμένες εφαρμογές και ένα "
+"αρχείο"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr ""
+"Ευχαριστώ τους ανθρώπους πίσω από το έργο και την καλλιτεχνική του "
+"δημιουργία."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr ""
+"Η σελίδα Εφαρμογές στα Αρχεία UFLinux που δείχνει τις εγκατεστημένες "
+"εφαρμογές"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "Ο πλέγμας διαλόγου Σύνδεση με Σερβίς με πεδία διεύθυνσης και εισαγωγής"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "Το μενού περιβάλλοντος Αρχεία με ενέργειες για επιλεγμένη φαλάκκα"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr ""
+"Το μενού Δίκτυο παρουσιάζει ελέγχους σύνδεσης και συντομότυπο προς Επιλογές."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "Ο επιλογέας τοποθέτησης Pila με έντονα έγκειμενη θέση παράθυρου"
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"Η υπηρεσία Remote Desktop ξεκινά μια ξεχωριστή συνεδρία Pila για κάθε "
+"χρήστη. Χρησιμοποιήστε έναν εγγενή πελάτη RDP ή τον προαιρετικό πελάτη "
+"περιηγητή για να την ανοίξετε από άλλο συσκευή."
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr ""
+"Το μενού Start και το παραθύρι εργασιών στην επιφάνεια εργασίας UFLinux"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr ""
+"Η οθόνη καλωσορίσματος της Ρύθμισης UFLinux με τον επιλογέα γλώσσας οθόνης"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr ""
+"Ο UFLinux ιστότοπος περιήγησης με τη δυνατή του συμπαθητική εμφάνιση "
+"σκοτεινού χρώματος"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr ""
+"Ο UFLinux ιστότοπος περιήγησης χρησιμοποιεί ένα συμπαγές μενού εργαλείων και "
+"οριζόντιες καρτέλες."
+
+msgid "The UFLinux desktop"
+msgstr "Η επιφάνεια εργασίας UFLinux"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "Το οθόνη χαιρετισμού του γραφικού εγκαταστάτη UFLinux"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "Το παραθύρι εργασιών UFLinux με το μενού Δίκτυο ανοιχτό"
+
+msgid ""
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
+msgstr ""
+"Ο φίλτρος κωδικοποιητή περιορίζει τα μορφές βίντεο που διαφημίζονται σε "
+"ιστότοπους με βάση την διαθέσιμη αναγνώριση κώδικα υλικού. Οι "
+"υποστηριζόμενοι ιστότοποι μπορούν να επιλέξουν μορφή που η συσκευή μπορεί να "
+"αναγνωρίσει στο υλικό."
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
+msgstr ""
+"Η τρέχουσα μητρική διάταξη ελέγχει τα ISO x86_64 στις BIOS και UEFI και "
+"χρησιμοποιεί δοκιμές εκκίνησης και εγκατάστασης που είναι ειδικές για την "
+"αρχιτεκτονική για τα άλλα ISO. Τα αποτυπώματα συσκευών έχουν ξεχωριστή "
+"κάλυψη επαλήθευσης."
+
+msgid ""
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"Η προεπιλεγμένη οριζόντια διάταξη κρατάει το κουμπί της πλαϊνής γραμμής "
+"κρυφό. Ενεργοποιήστε το από το about:config με την προτίμηση "
+"browser.uflinux.showSidebarButton."
+
+msgid "The graphical installer guides you through setup from the live session."
+msgstr ""
+"Ο γραφικός εγκαταστάτη σας καθοδηγεί στην εγκατάσταση από τη ζωντανή "
+"συνεδρία."
 
 msgid "The system underneath"
 msgstr "Το σύστημα που βρίσκεται κάτω από αυτό"
@@ -1033,8 +1114,16 @@ msgstr ""
 "Η οθόνη είναι επίσης διαθέσιμη σε σκίτσα οθόνης του desktop UFLinux. Τα "
 "προϊόντα της οθόνης διατηρούν την ίδια άδεια."
 
+msgid "This image matches your selected device and architecture."
+msgstr ""
+"Αυτή η εικόνα ταιριάζει με το συσκευαστικό και την αρχιτεκτονική που "
+"επέλεξες."
+
 msgid "This release has no image for your selection."
 msgstr "Αυτή η έκδοση δεν διαθέτει εικόνα για τη διαλογή σου."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "Τρία επιλεγμένα εικονίδια στην επιφάνεια εργασίας του UFLinux"
 
 msgid "Try UFLinux"
 msgstr "Δοκίμασε UFLinux"
@@ -1052,6 +1141,11 @@ msgstr "Δοκίμασε το live desktop σε PC"
 msgid "UFLinux Files"
 msgstr "UFLinux Αρχεία"
 
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr ""
+"Τα Αρχεία UFLinux που εμφανίζουν μια φωτογραφία στο παράθυρο προεπισκόπησης "
+"δίπλα στον φάκελό της"
+
 msgid "UFLinux Files with the Home folder, sidebar, and view controls"
 msgstr "UFLinux Αρχεία με φάκελο Home, πλευρική γραμμή και ελέγχους προβολής"
 
@@ -1063,76 +1157,18 @@ msgid "UFLinux Software"
 msgstr "UFLinux Λογισμικό"
 
 msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
 msgstr ""
 "Το λογισμικό UFLinux συγκεντρώνει τα ρυθμισμένα αποθετήρια APK και τους "
 "Flatpak τηλεχειριστές σε έναν κατάλογο. Επιλέξτε μία διαθέσιμη πηγή στη "
 "σελίδα εφαρμογών και ελέγξτε ενημερώσεις στο Manage."
 
-msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
-"device."
-msgstr ""
-"Η υπηρεσία Remote Desktop ξεκινά μια ξεχωριστή συνεδρία Pila για κάθε "
-"χρήστη. Χρησιμοποιήστε έναν εγγενή πελάτη RDP ή τον προαιρετικό πελάτη "
-"περιηγητή για να την ανοίξετε από άλλο συσκευή."
-
-msgid "The Start menu and taskbar on the UFLinux desktop"
-msgstr ""
-"Το μενού Start και το παραθύρι εργασιών στην επιφάνεια εργασίας UFLinux"
-
-msgid "The UFLinux Web Browser in its default dark appearance"
-msgstr ""
-"Ο UFLinux ιστότοπος περιήγησης με τη δυνατή του συμπαθητική εμφάνιση "
-"σκοτεινού χρώματος"
-
-msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
-msgstr ""
-"Ο UFLinux ιστότοπος περιήγησης χρησιμοποιεί ένα συμπαγές μενού εργαλείων και"
-" οριζόντιες καρτέλες."
-
-msgid "The UFLinux desktop"
-msgstr "Η επιφάνεια εργασίας UFLinux"
-
-msgid "The UFLinux graphical installer welcome screen"
-msgstr "Το οθόνη χαιρετισμού του γραφικού εγκαταστάτη UFLinux"
-
-msgid "The UFLinux taskbar with the Network menu open"
-msgstr "Το παραθύρι εργασιών UFLinux με το μενού Δίκτυο ανοιχτό"
-
-msgid ""
-"The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
-msgstr ""
-"Ο φίλτρος κωδικοποιητή περιορίζει τα μορφές βίντεο που διαφημίζονται σε "
-"ιστότοπους με βάση την διαθέσιμη αναγνώριση κώδικα υλικού. Οι "
-"υποστηριζόμενοι ιστότοποι μπορούν να επιλέξουν μορφή που η συσκευή μπορεί να"
-" αναγνωρίσει στο υλικό."
-
-msgid ""
-"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
-msgstr ""
-"Η τρέχουσα μητρική διάταξη ελέγχει τα ISO x86_64 στις BIOS και UEFI και "
-"χρησιμοποιεί δοκιμές εκκίνησης και εγκατάστασης που είναι ειδικές για την "
-"αρχιτεκτονική για τα άλλα ISO. Τα αποτυπώματα συσκευών έχουν ξεχωριστή "
-"κάλυψη επαλήθευσης."
-
-msgid ""
-"The graphical installer guides you through setup from the live session."
-msgstr ""
-"Ο γραφικός εγκαταστάτη σας καθοδηγεί στην εγκατάσταση από τη ζωντανή "
-"συνεδρία."
-
 msgid "UFLinux Software showing the Discover page and application categories"
 msgstr ""
-"UFLinux Προγραμματιστικό λογισμικό που εμφανίζει τη σελίδα Ανακάλυψη και τις"
-" κατηγορίες εφαρμογών"
+"UFLinux Προγραμματιστικό λογισμικό που εμφανίζει τη σελίδα Ανακάλυψη και τις "
+"κατηγορίες εφαρμογών"
 
 msgid "UFLinux Software showing two example application updates"
 msgstr ""
@@ -1155,133 +1191,41 @@ msgstr ""
 "Editor, Papers και Loupe καλύπτουν κείμενο, PDFs και εικόνες."
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux χρησιμοποιεί Alpine Linux, υπηρεσίες OpenRC και APK ως βασικό "
 "σύστημα. Το έργο δημοσιεύει υπογεγραμμένα συστήματα και εφαρμογικά πακέτα, "
-"με γραφικές ενημερώσεις διαθέσιμες μέσω UFLinux Προγραμματιστικού "
-"λογισμικού."
-
-msgid "Use quick settings"
-msgstr "Χρησιμοποιήστε γρήγορες ρυθμίσεις"
-
-msgid "Check for updates in the live session"
-msgstr "Έλεγχος για ενημερώσεις στη ζωντανή συνεδρία"
-
-msgid "Choose a display language on first boot."
-msgstr "Επιλέξτε μια γλώσσα οθόνης στην πρώτη εκκίνηση."
+"με γραφικές ενημερώσεις διαθέσιμες μέσω UFLinux Προγραμματιστικού λογισμικού."
 
 msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"Επιλέξτε ποια στοιχεία ελέγχου γραμμής εργασιών θα εμφανίζονται και πώς "
-"γίνεται η διαχείριση των εικονικών επιφανειών εργασίας."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"Επιλέξτε τη γλώσσα εμφάνισης, τις τοπικές μορφές και τη διάταξη πληκτρολογίου"
-" στις Ρυθμίσεις. Η Έναρξη εμφανίζει τα μεταφρασμένα ονόματα και τις "
-"περιγραφές των συνδυασμένων εφαρμογών, όταν είναι διαθέσιμα."
-
-msgid "Configure the desktop"
-msgstr "Ρύθμιση παραμέτρων της επιφάνειας εργασίας"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"Ρυθμίσεις επιφάνειας εργασίας με γραμμή εργασιών, αναζήτηση αρχείων και "
-"στοιχεία ελέγχου εικονικής επιφάνειας δουλειάς"
-
-msgid "Get system packages and apps from one repository"
-msgstr "Λήψη πακέτων συστήματος και εφαρμογών από ένα αποθετήριο"
-
-msgid "Read about software updates"
-msgstr "Διαβάστε σχετικά με τις ενημερώσεις λογισμικού"
-
-msgid "Read the first-boot guide"
-msgstr "Διαβάστε τον οδηγό πρώτης εκκίνησης"
-
-msgid "Read the upgrade guide"
-msgstr "Διαβάστε τον οδηγό αναβάθμισης"
-
-msgid "Search from the taskbar"
-msgstr "Αναζήτηση από τη γραμμή εργασιών"
-
-msgid "See more in the file list"
-msgstr "Δείτε περισσότερα στη λίστα αρχείων"
-
-msgid "Select a file and press Space to open the preview."
-msgstr ""
-"Επιλέξτε ένα αρχείο και πατήστε το πλήκτρο διαστήματος για να ανοίξετε την "
-"προεπισκόπηση."
-
-msgid "Set up a preinstalled computer"
-msgstr "Ρύθμιση προεγκατεστημένου υπολογιστή"
-
-msgid "Set your language and region"
-msgstr "Ορισμός της γλώσσας και της περιοχής σας"
-
-msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
-"one signed APKv3 repository. Check the upgrade guide before moving an "
-"existing installation to it."
-msgstr ""
-"Το UFlinux δημοσιεύει εφαρμογές, πακέτα συστήματος, οδηγούς GPU και πυρήνες "
-"σε ένα υπογεγραμμένο αποθετήριο APKv3. Ελέγξτε τον οδηγό αναβάθμισης πριν "
-"μετακινήσετε μια υπάρχουσα εγκατάσταση σε αυτό."
-
-msgid "Use Start and taskbar Search"
-msgstr "Χρήση της Έναρξης και της γραμμής εργασιών Αναζήτηση"
-
-msgid "Use the desktop in your language"
-msgstr "Χρήση της επιφάνειας εργασίας στη γλώσσα σας"
-
-msgid "Work across virtual desktops"
-msgstr "Εργασία σε εικονικές επιφάνειες εργασίας"
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"Ανοίξτε το Λογισμικό και επιλέξτε Ανανέωση για να ελέγξετε τις πηγές "
-"χειροκίνητα ενώ δοκιμάζετε το UFlinux. Οι αυτόματοι έλεγχοι συνεχίζονται σε "
-"ένα εγκατεστημένο σύστημα όταν είναι ενεργοποιημένοι στις Προτιμήσεις."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Πατήστε Super+S ή κάντε κλικ στην Αναζήτηση για να βρείτε εφαρμογές και "
-"αρχεία στον ίδιο κατάλογο που χρησιμοποιεί τα Αρχεία. Φιλτράρετε τα "
-"αποτελέσματα σε εφαρμογές ή αρχεία και χρησιμοποιήστε τα βέλη για να δείτε "
-"λεπτομέρειες πριν ανοίξετε ένα αποτέλεσμα."
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr ""
-"Η οθόνη καλωσορίσματος της Ρύθμισης UFlinux με τον επιλογέα γλώσσας οθόνης"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"Τα Αρχεία UFlinux που εμφανίζουν μια φωτογραφία στο παράθυρο προεπισκόπησης "
-"δίπλα στον φάκελό της"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
 msgstr ""
-"Η Ρύθμιση UFlinux ανοίγει σε εικόνες συσκευών και υπολογιστές που έχουν "
+"Η Ρύθμιση UFLinux ανοίγει σε εικόνες συσκευών και υπολογιστές που έχουν "
 "προετοιμαστεί με εγκατάσταση OEM. Ο ιδιοκτήτης επιλέγει τη γλώσσα του, "
-"δοκιμάζει το πληκτρολόγιο και δημιουργεί έναν λογαριασμό. Η ρύθμιση μπορεί να"
-" ολοκληρωθεί εκτός σύνδεσης."
+"δοκιμάζει το πληκτρολόγιο και δημιουργεί έναν λογαριασμό. Η ρύθμιση μπορεί "
+"να ολοκληρωθεί εκτός σύνδεσης."
+
+msgid "UFLinux contributors"
+msgstr "UFLinux συνεισφέροντες"
+
+msgid ""
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
+"one signed APKv3 repository. Check the upgrade guide before moving an "
+"existing installation to it."
+msgstr ""
+"Το UFLinux δημοσιεύει εφαρμογές, πακέτα συστήματος, οδηγούς GPU και πυρήνες "
+"σε ένα υπογεγραμμένο αποθετήριο APKv3. Ελέγξτε τον οδηγό αναβάθμισης πριν "
+"μετακινήσετε μια υπάρχουσα εγκατάσταση σε αυτό."
+
+msgid "Unavailable in this release"
+msgstr "Απαγορευμένο σε αυτή την έκδοση"
+
+msgid "Use Start and taskbar Search"
+msgstr "Χρήση της Έναρξης και της γραμμής εργασιών Αναζήτηση"
 
 msgid ""
 "Use View and sort to resize icons independently in the grid, list, and "
@@ -1296,147 +1240,72 @@ msgstr ""
 "στοιχείο για να δημιουργήσετε μια συντόμευση επιφάνειας εργασίας."
 
 msgid ""
-"In Settings → Desktop, you can choose a single desktop, change the taskbar "
-"controls, or adjust motion effects."
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
 msgstr ""
-"Στις Ρυθμίσεις → Επιφάνεια Εργασίας, μπορείτε να επιλέξετε μία επιφάνεια "
-"εργασίας, να αλλάξετε τους ελέγχους της γραμμής εργασιών ή να προσαρμόσετε "
-"τις εφέ κίνησης."
+"Χρησιμοποιήστε ζωντανό ISO για συμβατό υπολογιστή ή VM εγκατάστασης. "
+"Χρησιμοποιήστε το εξειδικευμένο αποθηκευμένο απεικόνισμα δίσκου για "
+"καταγραμμένο πλαίσιο ή VM UEFI."
+
+msgid "Use quick settings"
+msgstr "Χρησιμοποιήστε γρήγορες ρυθμίσεις"
+
+msgid "Use the desktop in your language"
+msgstr "Χρήση της επιφάνειας εργασίας στη γλώσσα σας"
+
+msgid "Verification & installation guide"
+msgstr "Οδηγός επαλήθευσης και εγκατάστασης"
+
+msgid "Verify before writing"
+msgstr "Ελέγξτε πριν γράψετε"
 
 msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready."
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
 msgstr ""
-"Ανοίξτε την Επισκόπηση με το Super+Tab και σύρετε τα παράθυρα μεταξύ των "
-"επιφανειών εργασίας. Το Pila διατηρεί έτοιμη μια κενή επιφάνεια εργασίας."
+"Ελέγξτε το λήψη σας UFLinux και ακολουθήστε τις οδηγίες εγκατάστασης για το "
+"συσκευασία σας και την έκδοση."
 
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Ανοίξτε την Επισκόπηση με το Super+Tab και σύρετε τα παράθυρα μεταξύ των "
-"επιφανειών εργασίας. Το Pila διατηρεί έτοιμη μια κενή επιφάνεια εργασίας. "
-"Στις Ρυθμίσεις → Επιφάνεια Εργασίας, μπορείτε να επιλέξετε μία επιφάνεια "
-"εργασίας, να αλλάξετε τους ελέγχους της γραμμής εργασιών ή να προσαρμόσετε "
-"τις εφέ κίνησης."
+msgid "Virtual machine"
+msgstr "Εικονική μηχανή"
 
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"Επιλέξτε ένα πλαίσιο ή εικονίδιο αναζήτησης, εμφανίστε ή αποκρύψτε την "
-"Επισκόπηση και ορίστε ποιες εκτελούμενες εφαρμογές εμφανίζονται στη γραμμή "
-"εργασιών."
+msgid "Where will you run it?"
+msgstr "Πού θα το εκτελέσετε;"
 
-msgid "Choose your desktop controls"
-msgstr "Επιλέξτε τους ελέγχους της επιφάνειας εργασίας"
+msgid "Which board do you have?"
+msgstr "Ποιο πλαίσιο έχετε;"
 
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"Επισκόπηση που εμφανίζει τα Αρχεία και τις Ρυθμίσεις σε μία επιφάνεια "
-"εργασίας και μια κενή επιφάνεια εργασίας δίπλα της"
+msgid "Which guest architecture?"
+msgstr "Ποια αρχιτεκτονική καλοκαιρινού χρήστη;"
 
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"Η Επισκόπηση εμφανίζει ανοιχτά παράθυρα και μικρογραφίες επιφάνειας εργασίας."
-" Σύρετε ένα παράθυρο σε μια μικρογραφία για να το μετακινήσετε."
+msgid "Which processor does it use?"
+msgstr "Ποιο επεξεργαστή χρησιμοποιεί;"
 
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"Η αναζήτηση εμφανίζει τις ταιριασμένες εφαρμογές πάνω από τα αρχεία και "
-"δείχνει ενέργειες για το επιλεγμένο αποτέλεσμα."
+msgid "Window tiling and displays"
+msgstr "Τοποθέτηση παραθύρων και οθόνες"
 
-msgid "Taskbar Search showing matching apps and a file"
-msgstr ""
-"Αναζήτηση στη γραμμή εργασιών που εμφανίζει ταιριασμένες εφαρμογές και ένα "
-"αρχείο"
-
-msgid "Adjust the browser toolbar"
-msgstr "Προσαρμογή της γραμμής εργαλείων του περιηγητή"
-
-msgid "Arrange and pin apps"
-msgstr "Διάταξη και προσαρμογή εφαρμογών"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "Διάταξη συντομεύσεων στην επιφάνεια εργασίας και τη γραμμή εργασιών"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"Και οι δύο διαδικασίες ρύθμισης χρησιμοποιούν τους ελέγχους δικτύου από τις "
-"Ρυθμίσεις, συμπεριλαμβανομένου του κρυφού Wi-Fi, της χειροκίνητης διεύθυνσης "
-"και του WireGuard. Οι προσωπικές εγκαταστάσεις διατηρούν τις αποθηκευμένες "
-"συνδέσεις, ενώ ο ιδιοκτήτης ρυθμίζει το δίκτυο κατά την πρώτη εκκίνηση μετά "
-"την εγκατάσταση OEM."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"Επιλέξτε Εφαρμογές στη πλευρική γραμμή για να περιηγηθείτε και να εκκινήσετε "
-"εγκατεστημένες εφαρμογές. Σύρετε μια εφαρμογή στην επιφάνεια εργασίας ή στη "
-"γραμμή εργασιών για να τη διατηρείτε κοντά."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr ""
-"Επιλέξτε Εφαρμογές στην πλαϊνή μπάρα για να περιηγηθείτε στις εγκατεστημένες "
-"εφαρμογές."
-
-msgid "Connect during installation or first boot"
-msgstr "Σύνδεση κατά την εγκατάσταση ή την πρώτη εκκίνηση"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"Σύρετε μια εφαρμογή από το Μενού έναρξης ή τα Αρχεία για να δημιουργήσετε μια"
-" συντόμευση στην επιφάνεια εργασίας, ή αφήστε την μεταξύ των εκκινήσεων της "
-"γραμμής εργασιών για να την προσαρμόσετε. Επιλέξτε πολλά εικονίδια στην "
-"επιφάνεια εργασίας για να τα μετακινήσετε μαζί."
-
-msgid "Open installed apps from Files"
-msgstr "Άνοιγμα εγκατεστημένων εφαρμογών από τα Αρχεία"
-
-msgid "Select several desktop icons to move them together."
-msgstr ""
-"Επιλέξτε πολλά εικονίδια επιφάνειας εργασίας για να τα μετακινήσετε μαζί."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"Εναλλαγή από μία επιφάνεια εργασίας σε δυναμικές επιφάνειες εργασίας στις "
-"Ρυθμίσεις → Επιφάνεια Εργασίας. Ανοίξτε την Επισκόπηση με το Super+Tab και "
-"σύρετε τα παράθυρα μεταξύ επιφανειών εργασίας. Το Pila διατηρεί μία κενή "
-"επιφάνεια εργασίας έτοιμη σε δυναμική λειτουργία."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr ""
-"Η σελίδα Εφαρμογές στα Αρχεία UFlinux που δείχνει τις εγκατεστημένες "
-"εφαρμογές"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"Η προεπιλεγμένη οριζόντια διάταξη κρατάει το κουμπί της πλαϊνής γραμμής "
-"κρυφό. Ενεργοποιήστε το από το about:config με την προτίμηση "
-"browser.uflinux.showSidebarButton."
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "Τρία επιλεγμένα εικονίδια στην επιφάνεια εργασίας του UFLinux"
+msgid "Work across virtual desktops"
+msgstr "Εργασία σε εικονικές επιφάνειες εργασίας"
 
 msgid "XFS on thin LVM"
 msgstr "XFS σε λεπτό LVM"
+
+msgid "YOUR MATCH"
+msgstr "Η ΣΑΣ ΕΚΛΟΓΗ"
+
+msgid "Your hardware. Your Linux."
+msgstr "Η υλικοτεχνική σας συσκευή. Ο Linux σας."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"Περιλαμβάνεται uBlock Origin. Το μόνο πρότυπο HTTPS δοκιμάζει πρώτα μία "
+"ασφαλή σύνδεση και σας ζητά συγχαρητήρια πριν ανοίξετε ιστότοπο που "
+"υποστηρίζει μόνο HTTP."
+
+msgid "{count} languages"
+msgstr "Γλώσσες {count}"
+
+msgid "← Back"
+msgstr "← Επιστροφή"

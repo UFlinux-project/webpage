@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
+msgid "1 language"
+msgstr "1 լեզու"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64-բիթանոց Arm (ARM64), ինչպիսիք են Cortex-A53, A55, A72 և A76։"
 
@@ -18,20 +21,14 @@ msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
-"64-բիթանոց Intel և AMD համակարգիչներ, ինչպիսիք են Intel Core 2 Duo, Core "
-"i3/i5/i7/i9, AMD Athlon 64 և Ryzen։"
+"64-բիթանոց Intel և AMD համակարգիչներ, ինչպիսիք են Intel Core 2 Duo, Core i3/"
+"i5/i7/i9, AMD Athlon 64 և Ryzen։"
 
 msgid "A LITTLE GUIDANCE"
 msgstr "ՄԻ ՔԻՉ ՈՒՂԵՑՈՒՅՑ"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "Աշխատասեղան առօրյա աշխատանքի համար"
 
 msgid "A good first boot."
 msgstr "Լավ առաջին բեռնում։"
@@ -40,8 +37,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "Նվազագույն Alpine Linux աշխատասեղան"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "Նվազագույն Alpine Linux աշխատասեղան։ Արտաքինից ծանոթ։ Ներսում՝ թարմացնող "
 "պարզություն։"
@@ -49,22 +46,36 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Փոքր համակարգ։ Տեղ քո գաղափարների համար։"
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "Կարգավորել դիտարկիչի գործիքների տողը"
+
+msgid "All features"
+msgstr "Բոլոր գործառ"
 
 msgid "All images"
 msgstr "Բոլոր պատկերները"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC և APK"
+
 msgid "Another board / I’m not sure"
 msgstr "Մեկ այլ սալիկ / վստահ չեմ"
 
-msgid "Appearance"
-msgstr ""
+msgid "Apps and software"
+msgstr "Գործառակալություններ և ծրագրաշար"
+
+msgid "Architecture and boot coverage"
+msgstr "Ճարտարապետություն և բուտի ընդգրկվածություն"
 
 msgid "Architecture help"
 msgstr "Ճարտարապետության օգնություն"
+
+msgid "Arrange and pin apps"
+msgstr "Կարգավորել և ամրացնել հավելվածները"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr ""
+"Կարգավորեք կարճ ճանապարհները ձեր աշխատասեղանի և առաջադրանքների տողի վրա"
 
 msgid "Artwork & licenses"
 msgstr "Գեղարվեստական աշխատանքներ և լիցենզիաներ"
@@ -72,11 +83,11 @@ msgstr "Գեղարվեստական աշխատանքներ և լիցենզիան�
 msgid "Artwork and licenses"
 msgstr "Գեղարվեստական նյութեր և լիցենզիաներ"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "Գեղարվեստական նյութերի վերագրում և լիցենզիաներ UFlinux կայքի համար։"
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "Գեղարվեստական նյութերի վերագրում և լիցենզիաներ UFLinux կայքի համար։"
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "Հետ վերադառնալ էջը"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
@@ -97,19 +108,60 @@ msgstr ""
 "ները պահանջում են համատեղելի ֆիրմվեր։ Ուսումնասիրեք թողարկման փաստաթղթերը և "
 "օգտագործումից առաջ ստուգեք չեկսումը։"
 
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Մեկնարկեք համատեղելի ISO, որպեսզի փորձեք աշխատասեղանը սկավառակ ընտրելուց "
+"առաջ։ Տեղադրիչը թույլ է տալիս սահմանել լեզուն, ստեղնաշարը, հաշիվը և ըստ "
+"ցանկության ծրագրային խմբերը՝ փոփոխությունները վերանայելուց առաջ։"
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"Երկու հաջորդականություններն էլ օգտագործում են Կարգավորումներից ցանցի "
+"վերահսկիչները, ներառյալ թաքնված Wi-Fi, ձեռքով հասցեների նշում և WireGuard։ "
+"Անձնական տեղադրումները պահպանում են պահված կապերը, մինչդեռ սեփականատերը "
+"կարգավորում է ցանցը առաջին միացման ժամանակ OEM տեղադրումից հետո։"
+
 msgid "Browse all images"
 msgstr "Դիտել բոլոր պատկերները"
+
+msgid "Browse and find files"
+msgstr "Դիտել և գտ"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Դիտել քեշավորված ցանկերը, երբ աղբյուրը օֆլայն է"
 
 msgid "Browse downloads"
 msgstr "Դիտել ներբեռնումները"
 
-msgid "Built in the open."
-msgstr "Ներկառուցված է բաց հիմքի վրա։"
+msgid "Browse published packages"
+msgstr "Դիտել հրապարակված փաթեթները"
+
+msgid "Browse the web Store"
+msgstr "Դիտել վեբ-խանութը"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"Դիտեք Firefox ESR հիմքով՝ uBlock Origin-ով և գաղտնիության կարգավորումները "
+"լռելյայն կարգավորված։"
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Դիտեք ներդիրներով, բաժանված պանելներով կամ Miller սյուներով։ Բացեք տեղական "
+"սկավառակները և միացեք ցանցային համօգտագործվող ռեսուրսին «Ֆայլեր»-ից։"
+
+msgid "Built in the open."
+msgstr "Ներկառուցված է բաց հիմքի վրա։"
 
 msgid "Built on shared work."
 msgstr "Կառուցված է համօգտագործվող աշխատանքի վրա։"
@@ -118,13 +170,71 @@ msgid "CPU architecture examples"
 msgstr "CPU-ի ճարտարապետության օրինակներ"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "ՇՆՈՐՀԱԿԱԼՈՒԹՅՒՆ"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Սկրինշոթ արեք աշխատասեղանից, պատուհան կամ տարածք, և տեսանյութ ձայնագրեք "
+"սարքավորման վրա աջակցվող կոդեկով։"
+
+msgid "Change settings from the taskbar"
+msgstr "Փոխիր կարգավորումները առաջադրանքների տողից"
 
 msgid "Check firmware requirements first"
 msgstr "Նախ ստուգիր ծրագրային ապահովման պահանջները"
 
+msgid "Check for updates in the live session"
+msgstr "Ստուգել` արդյոք առկա է նորացում"
+
+msgid "Check recording requirements"
+msgstr "Ստուգիր ձայնագրմ"
+
 msgid "Check the target architecture."
 msgstr "Ստուգեք թիրախային ճարտարապետությունը։"
+
+msgid "Check versions and download sizes"
+msgstr "Ստուգեք տարբերակները և �երբեռնման չափերը"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"Ընտրեք Հավելվածները կողային տողում՝ տեղադրված հավելվածներն զննելու և "
+"գործարկելու համար։ Քաշեք հավելվածը աշխատասեղան կամ առաջադրանքների տող՝ այն "
+"մատչելի պահելու համար։"
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr ""
+"Ընտրեք Հավելվածները օժանդակ պանելում՝ տեղադրված հավելվածներն զննելու համար։"
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Ընտրեք Էկրան, Պատուհան կամ Տարածք վերադրվող շերտում։ Սահմանեք ուշացում, եթե "
+"նախ պետք է բացեք ընտրացանկ։ Գործիքը կարող է պահել ֆայլը պանակում և սքրինշոթը "
+"պատճենել կտրոնատախտակ։"
+
+msgid "Choose a display language on first boot."
+msgstr "Ընտրեք առաջին բեռնման ժամանակ ցուցադրելու լեզուն։"
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"Ընտրեք որոնման դաշտ կամ պատկերակ, ցուցադրեք կամ թաքցրեք Ակնարկը և ընտրեք, թե "
+"որ գործող հավելվածները կցուցադրվեն առաջադրանքների տողում։"
+
+msgid "Choose a source on the app page"
+msgstr "Ընտրեք աղբյուր հավելվածի էջում"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"Ընտրեք պատկեր PC-ի, վիրտուալ մեքենայի կամ թվարկված սալիկներից մեկի համար։"
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
@@ -132,31 +242,102 @@ msgid ""
 msgstr ""
 "Ընտրեք զգույշ։ Ստուգեք ձեր ներբեռնումը։ Հետևեք ձեր սարքի փաստաթղթավորմանը։"
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "Ընտրեք այն սարքավորումը, որի վրա կգործարկեք UFlinux։"
+msgid "Choose screenshot options"
+msgstr "Ընտրեք էկրանի պատկերի ընտրանքները"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "Ընտրեք այն սարքավորումը, որի վրա կգործարկեք UFLinux։"
 
 msgid "Choose the right image"
 msgstr "Ընտրեք ճիշտ պատկերը"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"Ընտրեք, թե որ գործառույթների վահանակները պետք է ցուցադրվեն և ինչպես են "
+"կառավարվում վիրտուալ աշխատասեղանները։"
+
+msgid "Choose who can connect"
+msgstr "Ընտրեք, թե ովքեր կարող են միանալ"
+
+msgid "Choose your desktop controls"
+msgstr "Ընտրեք ձեր աշխատասեղանի կառավարման տարրերը"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"Ընտրեք ձեր ցուցադրման լեզուն, տարածաշրջանային ձևաչափերը և ստեղնաշարի "
+"կառույցը Փոխադրություններում։ Ընթացիկը ցույց է տալիս բեռնված ծրագրերի "
+"թարգմանված անունները և նկարագրությունները, երբ դրանք հասանելի են։"
+
+msgid "Choose your hardware to see available images."
+msgstr "Ընտրեք ձեր սարքավո"
+
 msgid "Choose your image"
 msgstr "Ընտրեք ձեր պատկերը"
+
+msgid "Compare device images"
+msgstr "Համեմա"
+
+msgid "Configure the desktop"
+msgstr "Կապել աշխատասեղանը"
+
+msgid "Connect drives and shares"
+msgstr "Միացրեք վահանակները և համօգտագործվող ռեսուրսները"
+
+msgid "Connect during installation or first boot"
+msgstr "Միացեք տեղադրման կամ առաջին միացման ժամանակ"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Միացեք SMB, NFS, SFTP, WebDAV կամ FTP համօգտագործվող ռեսուրսներին և "
+"վերամիացեք «Ցանց» տեսքից։ USB սկավառակները հայտնվում են կողային վահանակում՝ "
+"ապամոնտաժման և դուրսբերման կառավարման տարրերով։"
+
+msgid "Connect to a session"
+msgstr "Միացեք սեսիային"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Միացեք ձեր UFLinux մեքենային RDP կլիենտից կամ բրաուզերից։ Յուրաքանչյուր "
+"մուտք գործած օգտատեր ստանում է առանձնական աշխատասեղանի սեսիա։"
+
+msgid "Current language"
+msgstr "Կիրառվող լեզուն"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "ՆԵՐԲԱԾՈՒՄ UFLINUX"
 
-msgid "Dark"
-msgstr ""
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "Dark Ivy պաստառ՝ մուգ տերևներ ջրի կաթիլներով"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"Աշխատանքի սեղանի պարամետրեր՝ գործառույթների վահանակով, ֆայլերի որոնում և "
+"վիրտուալ աշխատասեղանի կառավարում"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"Գտեք UFLinux՝ Alpine Linux-ի մինիմալիստական աշխատասեղան։ Ներբեռնեք պատկերներ "
+"PC-ների, վիրտուալ մեքենաների և ընտրված սալիկների համար։"
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"Գտեք UFLinux-ում՝ ծրագրաշարում։ Կատալոգի հասանելիությունը կախված է ձեր "
+"աղբյուրներից և ճարտարապետությունից։"
 
 msgid "Documentation"
 msgstr "Փաստաթղթավորում"
@@ -166,44 +347,109 @@ msgstr "Ներբեռնում"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"Ներբեռնեք SHA256SUMS-ը ISO-ների համար կամ .sha256 sidecar-ը սկավառակային "
+"պատկերների համար նույն թողարկումից։ Ստուգեք ձեր ներբեռնման գրառումը և "
+"ստուգեք դրա GitHub artifact-ի հավաստումը։"
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
-"Ներբեռնեք UFlinux ISO-ն և սկավառակի պատկերները։ Ընտրեք ըստ ճարտարապետության "
+"Ներբեռնեք UFLinux ISO-ն և սկավառակի պատկերները։ Ընտրեք ըստ ճարտարապետության "
 "և սարքի՝ չեկսումների հղումներով և պատկերի ընտրության վիզարդով։"
 
 msgid "Downloads"
 msgstr "Ներբեռնումներ"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"Քաշեք հավելվածը Սկսել կամ Ֆայլերից՝ աշխատասեղանի կարճ ճանապարհ ստեղծելու "
+"համար, կամ դրեք այն առաջադրանքների տողի գործարկիչների միջև՝ ամրացնելու "
+"համար։ Ընտրեք մի քանի աշխատասեղանի պատկերակներ՝ դրանք միասին տեղափոխելու "
+"համար։"
 
 msgid "Experimental"
 msgstr "Փորձնական"
 
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr ""
+"Փորձնական պատկեր։ Պլանավորում եք օգտագործել սերիական կոնսոլ SpacemiT K1-ում։"
+
+msgid ""
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
+msgstr "Փորձնական պատկեր։ Ներկայիս Dragon Q6A բուտային շղթան դե"
+
+msgid "Explore UFLinux Files"
+msgstr "Ուսումնասիրել UFLinux ֆայլերը"
+
+msgid "Explore UFLinux Software"
+msgstr "Ուսումնասիրել UFLinux ծրագրաշարը"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "Ուսումնասիրել UFLinux վեբ զննարկիչը"
+
+msgid "Explore UFLinux features"
+msgstr "Ընդհանրացրու UFLinux գործառու"
+
+msgid "Explore features"
+msgstr "Ուսումնասիրել գործառույթները"
+
+msgid "Features"
+msgstr "Գործառույթներ"
+
+msgid "Files puts folders, drives, and search within reach."
+msgstr "Ֆայլերը պանակները, սկավառակները և որոնումը դարձնում են հասանելի։"
+
+msgid "Find and install an app"
+msgstr "Գտիր և տեղադրիր հավելված"
+
+msgid "Find and preview open apps"
+msgstr "Գտնել և նախադիտել բաց հավելվածները"
+
+msgid ""
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
+msgstr ""
+"Գտնել հավելվածներ և ֆայլեր առաջադրանքների տողից, պատուհանները դասավորել կողք-"
+"կողքի և հասնել Wi-Fi կամ ձայնին՝ առանց ձեր աշխատանքը լքելու։"
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr ""
+"Գտեք հավելվածներ, կառավարեք պատուհաններ և փոխեք առօրյա կարգավորումները Pila "
+"Wayland աշխատասեղանի ծանոթ առաջադրանքների տողից։"
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr ""
+"Գտիր հավելվածներ, ընտրիր APK կամ Flatpak աղբյուր, եթե հասանելի է, և տես, թե "
+"ինչ կփոխվի նախքան թարմացումը։"
 
 msgid "Find my image"
 msgstr "Գտիր իմ պատկերը"
+
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
+msgstr ""
+"Համակարգի տեղեկատվության մեջ գտիր պրոցեսորի, գրաֆիկայի և պահպանման "
+"մանրամասները։ Օգտագործիր Mission Center-ը՝ իրական ժամանակում տեսնելու, թե որ "
+"հավելվածներն են օգտագործում CPU-ն կամ հիշողությունը։"
 
 msgid "Find the right image, or go straight to the complete list."
 msgstr "Գտ"
 
 msgid "Find your image"
 msgstr "Գտեք ձեր պատկերը"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
 
 msgid "GET STARTED"
 msgstr "ՍԿՍԵԼ"
@@ -214,11 +460,14 @@ msgstr "Ընդհանուր ISO · պահանջվում է համատեղելի f
 msgid "Get started"
 msgstr "Սկսել"
 
+msgid "Get system packages and apps from one repository"
+msgstr "Ստեղծել համակարգային փաթեթներ և ծրագրեր մեկ ռեպորտաժից"
+
+msgid "Get to know your computer"
+msgstr "Գիտեք ձեր համակարգիչը"
+
 msgid "Getting started"
 msgstr "Սկսելը"
-
-msgid "Hard drives and SSDs"
-msgstr "Կոշտ սկավառակներ և SSD-ներ"
 
 msgid "How to check your architecture"
 msgstr "Ինչպես ստուգել ձեր ճարտարապետությունը"
@@ -238,17 +487,31 @@ msgstr ""
 "ընթացակարգերի։ Կարդացեք փաստաթղթերը՝ պարտիշոնների պահանջների, մուտքի "
 "տվյալների, հաշվի կարգավորման և թարմացումների վերաբերյալ։"
 
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"Կարգավորումներում ընտրեք, թե որ օգտատերերը կամ խմբերը կարող են մուտք գործել։ "
+"Սահմանեք սեսիայի սահմանափակումներ, միացրեք կամ անջատեք զննարկիչի կլիենտը և "
+"ընտրեք կոդեկներ ձեր կարգավորումների համար։"
+
 msgid "Install and make it yours"
 msgstr "Տեղադրիր և դարձրու քոնը"
 
 msgid "Installed PC, board & VM images"
 msgstr "Տեղադրված PC, սալիկ և VM պատկերներ"
 
-msgid "Installed disk · F2FS"
-msgstr "Տեղադրված սկավառակ · F2FS"
-
 msgid "Installed disk · XFS"
 msgstr "Տեղադրված սկավառակ · XFS"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"Տեղադրված համակարգերը օգտագործում են սեղմված swap՝ հիմնված առկա RAM-ի վրա։ "
+"Աջակցվող մեքենաները առաջարկում են էներգիայի պրոֆիլներ՝ ավելի հանգիստ "
+"աշխատանքի, հավասարակշռված օգտագործման կամ արդյունավետության համար։"
 
 msgid "Installed virtual disk"
 msgstr "Տեղադր"
@@ -256,12 +519,21 @@ msgstr "Տեղադր"
 msgid "I’m not sure"
 msgstr "Վստահ չեմ"
 
+msgid "Keep source and destination side by side"
+msgstr "Պահիր աղբյուրը և նպատակակետը կողք կողքի"
+
+msgid "Keep two windows in view"
+msgstr "Պահիր երկու պատուհան տեսադաշտում"
+
 msgid ""
 "Leaf and stem merged into one continuous vector silhouette; original "
 "circular badge retained."
 msgstr ""
 "Տերևը և ցողունը միաձուլվել են մեկ շարունակական վեկտորային ուրվագծի մեջ. "
 "բնօրինակ շրջանաձև դրոշակը պահպանվել է։"
+
+msgid "Learn about browser extensions"
+msgstr "Ուսումնասիրեք զննարկչի �նդլայնումները"
 
 msgid "Less noise.<br>More Linux."
 msgstr "Ավելի քիչ աղմուկ։<br>Ավելի շատ Linux։"
@@ -272,20 +544,72 @@ msgstr "Կենդանի / տեղադրիչ ISO-ներ"
 msgid "Live desktop / installer"
 msgstr "Կենդանի աշխատասեղան / տեղադրիչ"
 
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"Տեղաբաշխման ներբեռնումներում փնտրեք նախապես կառուցված պատկերներ PC-ների, "
+"UEFI վիրտուալ մեքենաների և Raspberry Pi 3–5-ի համար։ Dragon Q6A-դասի և "
+"SpacemiT K1 սալիկների պատկերները փորձնական են։ Ստուգեք սարքի ուղեցույցը և "
+"ձեր տեղաբաշխման համար հասանելի ռեսուրսները։"
+
 msgid "Made to feel at home."
 msgstr "Նախատեսված է, որ ձեզ ինչպես տանը զգացնի։"
 
 msgid "Main navigation"
 msgstr "Հիմնական նավիգացիա"
 
+msgid "Manage memory and power"
+msgstr "Կառավարեք հիշողությունը և սնուցումը"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr ""
+"Ցուցադրեք տեղադրված և հասանելի տարբերակները՝ միաժամանակ ներբեռնման չափե"
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"Կառավարել շոուները, տեղադրված ծրագրաշարը և հասանելի թարմացումները։ Դիտարկել "
+"տարբերակները և չափերը, թարմացնել առանձին կամ միասին, և հետևել առաջընթացին "
+"Առաջա"
+
+msgid "Manage updates"
+msgstr "Կառավարել թարմացումները"
+
 msgid "Match the guest configuration, not the browser"
 msgstr "Համապատասխանեցրու հյուրի կարգավորումը, ոչ թե զննարկիչը"
+
+msgid "Match video formats to your hardware"
+msgstr "Համապատասխանեցրեք վիդեո ձևաչափերը ձեր սարքավորումներին"
 
 msgid "Most modern PCs and laptops"
 msgstr "Ժամանակակից համակարգիչների և նոութբուքների մեծ մասը"
 
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
+msgstr ""
+"Տեղաշարժվեք տեղական պանակների, USB սկավառակների և ցանցային համօգտագործվող "
+"ռեսուրսների միջև ֆայլերի կառավարիչում՝ բաժանված դիտումներով, նախադիտումներով "
+"և արխիվացման գործիքներով։"
+
+msgid "No languages found."
+msgstr "Լեզուներ չեն գտնվել։"
+
 msgid "Not sure where to start?"
 msgstr "Չգիտե՞ք, թե որտեղից սկսել։"
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"Նույն հավելվածի առաջարկները կարող են միասին հայտնվել մեկ էջում։ Դիտեք "
+"ռեպոզիտորիան կամ Flatpak հեռավոր ռեպոզիտորիան, ընտրեք ցանկալի առաջարկը և "
+"պահեք այդ հավելվածի համար նախընտրելի աղբյուր։"
 
 msgid "Older releases"
 msgstr "Ավելի հին թողարկումներ"
@@ -310,10 +634,54 @@ msgstr ""
 "ներբեռնումը ստուգեք նախագծի ապարատային ուղեցույցը։"
 
 msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
 msgstr ""
+"Բաց ցանց, Bluetooth, Ձայն կամ Հզորություն՝ վահանակից։ Տեղադրեք մոնիտորները և "
+"կարգավորեք դրանց մասշտաբը «Կարգավորումներ»-ում։ Արտաքին տեսքը կառավարում է "
+"մուգ և բաց ոճերը և թույլ է տալիս ընտրել ֆոն։"
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"UFLinux-ը փորձարկելու ժամանակ ձեռքով ստուգելու համար բացեք «Ծրագրային "
+"ապահովում» և ընտրեք «Անջատել» Ավտոմատ ստուգումները վերսկսվում են տեղադրված "
+"համակարգում, երբ այն ներառված է Հատկություններում։"
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Բացեք «Համակարգի տեղեկություններ»-ը՝ պրոցեսորը, գրաֆիկան, պահոցը և օպերացիոն "
+"համակարգը ստուգելու համար։ «Mission Center»-ը ցույց է տալիս ռեսուրսների "
+"օգտագործումը իրական ժամանակում և աշխատող գործընթացները։"
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr ""
+"Բացեք պանակ մեկ այլ ներդիրում, մյուս վահանակում կամ տերմինալ՝ դրա "
+"համատեքստային ընտրացանկից։"
+
+msgid "Open a shared folder from Files"
+msgstr "Բացեք համօգտագործվող պանակ «Ֆայլեր»-ից։"
+
+msgid "Open installed apps from Files"
+msgstr "Բացեք տեղադրված հավելվածները Ֆայլերից"
+
+msgid "Organize files in one window"
+msgstr "Կազմակերպեք ֆայլերը մեկ պատուհանում։"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"Կազմակերպեք ֆայլերը, տեղադրեք և թարմացրեք ծրագրաշարը, ինչպես նաև "
+"ուսումնասիրեք UFLinux աշխատասեղանի հավելվածները։"
 
 msgid "Original source"
 msgstr "Բնօրինակ աղբյուր"
@@ -324,28 +692,135 @@ msgstr "Այլ սարքավորում / վստահ չեմ"
 msgid "Overview"
 msgstr "Ակնարկ"
 
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"Ակնարկը ցուցադրում է Ֆայլեր և Կարգավորումներ մեկ աշխատասեղանում և դատարկ "
+"աշխատասեղ՝ կողքին"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"Ակնարկը ցուցադրում է բաց պատուհաններն ու աշխատասեղանների նախշերը։ Պատուհանը "
+"տեղափոխելու համար քաշեք այն նախշի վրա։"
+
 msgid "PC or laptop"
 msgstr "Համակարգիչ կամ նոթբ"
 
+msgid "PCs, virtual machines, and boards"
+msgstr "Համակարգիչներ, վիրտուալ մեքենաներ և սալիկներ"
+
 msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
 msgstr ""
+"F3-ով զուգակցեք երկու ներդիր՝ լուսանկարները դասավորելու, ներբեռնումները "
+"տեղափոխելու կամ ֆայլերը սկավառակ պատճենելու համար մեկ պատուհանում։ "
+"Օգտագործեք Միլլերի սյունակները"
+
+msgid "Pick a prebuilt image"
+msgstr "Ընտրեք նախապես կառուցված պատկեր"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "Փիլան նախադիտում է պատուհանի դիրքը մինչև այն իջեցնելը։"
 
 msgid "Prepare your media"
 msgstr "Պատրաստեք ձեր մեդիան"
 
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Սեղմեք Super+S կոճակը կամ սեղմեք Փնտրել կոճակը՝ փնտրել ծրագրեր և ֆայլեր "
+"նույն ինդեքսում, որը օգտագործվում է Ֆայլեր ծրագրում։ Փաթեթավորել "
+"արդյունքները ծրագրերի կամ ֆայլերի մեջ և օգտագործել սեղմակները արդյունքը "
+"բացելուց առաջ մանրամասները տեսնելու համար։"
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Ընտրված ֆայլը նախադիտեք Space-ով, էջանիշեր ավելացրեք հաճախ այցելած "
+"պանակներին և աստղանիշեր դրեք առանձին ֆայլերին։ ZIP, TAR և 7z արխիվները դիտեք "
+"որպես պանակներ և դրանք արտահանեք Files-ից։"
+
+msgid "Preview and organize files"
+msgstr "Նախադիտեք և կազմակերպեք ֆայլերը"
+
+msgid "Preview files and work inside archives"
+msgstr "Նախադիտեք ֆայլերը և աշխատեք արխիվների ներսում"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Print Screen-ը բացում է գրավման վերածածկույթը։"
+
+msgid "Read about memory compression"
+msgstr "Կարդացեք հիշողութ"
+
+msgid "Read about software updates"
+msgstr "Կարդալ ծրագրային ապահովման նորացումների մասին"
+
+msgid "Read about updates and packages"
+msgstr "Կարդացեք թարմացումների և փաթեթների մասին"
+
 msgid "Read documentation"
 msgstr "Կարդացեք փաստաթղթերը"
+
+msgid "Read the Files guide"
+msgstr "Կարդացեք «Ֆայլեր» ուղեցույցը"
+
+msgid "Read the Remote Desktop guide"
+msgstr "Կարդացեք «Հեռավոր աշխատասեղան» ուղեցույց"
+
+msgid "Read the Software centre guide"
+msgstr "Կարդացեք ծրագրային ապահովման կենտրոնի ուղեցույցը"
+
+msgid "Read the browser guide"
+msgstr "Կարդացեք զննարկչի ուղեցույցը"
+
+msgid "Read the desktop guide"
+msgstr "Կարդացեք աշխատասեղանի ուղեցույցը"
+
+msgid "Read the first-boot guide"
+msgstr "Կարդալ առաջին բեռնման ուղեցույցը"
+
+msgid "Read the installation guide"
+msgstr "Կարդացեք տեղադրման ուղեցույցը"
+
+msgid "Read the screen capture guide"
+msgstr "Կարդացեք էկրանի պատկերի ուղեցույցը"
 
 msgid "Read the setup guide"
 msgstr "Կարդացեք կարգավորման ուղեցույցը"
 
-msgid "Ready for the everyday"
-msgstr ""
+msgid "Read the upgrade guide"
+msgstr "Կարդալ նորացման ուղեցույցը"
+
+msgid "Ready for browsing and email"
+msgstr "Պատրաստ է զննարկման և էլ. փոստի համար"
 
 msgid "Recommended image"
 msgstr "Առաջարկվող պատկեր"
+
+msgid "Record a walkthrough"
+msgstr "Գրանցեք քայլ առ քայլ ուղեցույց"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr ""
+"Գրանցեք էկրանը կամ ընտրված տարածքը, ապա օգտագործեք առաջադրանքների տողի "
+"ժամաչափը՝ դադարեցնելու կամ դադար տալու համար։ «Կարգավորումները» ցույց են "
+"տալիս՝ արդյոք գրանցման բեքենդը հասանելի է, և թույլ են տալիս ընտրել ձայնը և "
+"որակը։"
+
+msgid "Release downloads"
+msgstr "Արձակեք ներբեռնումները"
 
 msgid "Release information from GitHub"
 msgstr "Արձակեք տեղեկատվությունը GitHub-ից"
@@ -353,22 +828,99 @@ msgstr "Արձակեք տեղեկատվությունը GitHub-ից"
 msgid "Release notes"
 msgstr "Արձակման ծանոթագ"
 
+msgid "Remote Desktop"
+msgstr "Հեռավոր աշխատասեղան"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "Հեռավոր աշխատասեղանի կարգավորումը UFLinux Settings-ում"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr ""
+"Հեռավոր աշխատասեղանը անջատված է նոր տեղադրման ժամանակ և կարող է միացվել "
+"Կարգավորումներում։"
+
 msgid "Report an issue"
 msgstr "Հաղորդիր խնդիր"
 
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
+msgid "Review the configuration"
+msgstr "Ծանոթացեք կոնֆիգուրացիային"
 
 msgid "Saved release information"
 msgstr "Պահպանված թողարկման տեղեկատվություն"
 
+msgid "Screenshots and screen recording"
+msgstr "Էկրանի պատկերներ և էկրանի ձայնագրում"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"Որոնեք «Սկսել»-ից, ամրացրեք ձեր ամենաշատ օգտագործած հավելվածները և սահեցրեք "
+"մկնիկը առաջադրանքների տողի կոճակի վրա՝ նախադիտելու դրա պատուհանները։ "
+"Ժամացույցը բացում է օրացույց և ծանուցումների կենտրոն։"
+
+msgid "Search from the taskbar"
+msgstr "Փնտրել գործողությունների վահանակից"
+
+msgid "Search languages"
+msgstr "Որոնել լեզուներ"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"Որոնումը համապատասխան հավելվածները ցուցադրում է ֆայլերից վերև և ցուցադրում "
+"գործողություններ ընտրված արդյունքի համար։"
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"Տեսեք, թե ինչպես UFLinux-ը կառուցվում է Alpine Linux-ի վրա, կառավարում է "
+"ծրագրաշարը և հարմարեցնում է հիշո"
+
+msgid "See more in the file list"
+msgstr "Տեսնել ավելին ֆայլերի ցանկում"
+
+msgid "See supported devices"
+msgstr "Դիտեք աջակցվող սարքերը"
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"Տե՛ս UFLinux աշխատասեղանը, հավելվածները, էկրանի պատկերը, Հեռավոր "
+"աշխատասեղանը, սարքավորումների ընտրանքները և Alpine Linux-ի հիմքը։"
+
+msgid "See the desktop"
+msgstr "Տես աշխատասեղանը"
+
+msgid "See what the machine is doing"
+msgstr "Տես, թե ինչ է անում մեքենան"
+
+msgid "See where an app comes from"
+msgstr "Տես, թե որտեղից է գալիս հավելվածը"
+
+msgid "Select a file and press Space to open the preview."
+msgstr "Ընտրեք ֆայլ և սեղմեք Space կոճակը՝ բացելու համար նախնական տեսքը։"
+
 msgid "Select language"
 msgstr "Ընտրել լեզուն"
 
-msgid "Simple by design."
+msgid "Select several desktop icons to move them together."
 msgstr ""
+"Ընտրեք մի քանի աշխատասեղանի պատկերակներ՝ դրանք միասին տեղափոխելու համար։"
+
+msgid "Select the server type before entering the address."
+msgstr "Ընտրեք սերվերի տեսակը հասցեն մուտքագրելուց առաջ։"
+
+msgid "Set up a preinstalled computer"
+msgstr "Կառավարել նախօրոք տեղադրված համակարգիչը"
+
+msgid "Set your language and region"
+msgstr "Ընտրեք ձեր լեզուն և տարածաշրջանը"
 
 msgid "Single-board computer"
 msgstr "Մեկ սալիկային համակարգիչ"
@@ -376,36 +928,284 @@ msgstr "Մեկ սալիկային համակարգիչ"
 msgid "Skip to content"
 msgstr "Անցնել բով"
 
-msgid "Small at the core"
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
+"Փակուղի պատուհանը դասավորության մեջ՝ քաշելով այն էկրանի վերևը կամ սեղմելով "
+"Super+Z։ Ընտրեք նախապես սահմանված դասավորություն կամ ձևավորեք ձեր սեփականը, "
+"ապա կարգավորեք պատուհանների միջև ընկած բացվածքները։"
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"Ծրագիրը պահում է յուրաքանչյուր աղբյուրից ներբեռնած վերջին կատալոգը։ Եթե "
+"պահոցը չի կարող թարմացվել, դուք դեռ կարող եք դիտել դրա քեշավորված ցանկերը և "
+"տեսնել թարմացման կարգավիճակը։"
 
 msgid "Source and attribution"
 msgstr "Աղբյուր և վերագրում"
 
+msgid "Start a private session"
+msgstr "Սկսիր մասնավոր սեսիա"
+
 msgid "Start again"
 msgstr "Նորից սկսել"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Սկսելու ընտրացանկը և առաջադրանքների տողում ամրացված հավելվածները։"
+
+msgid "Start menu and taskbar"
+msgstr "Սկսելու ընտրացանկը և առաջադրանքների տողը"
+
+msgid "Start with fewer distractions"
+msgstr "Սկսել ավելի քիչ շեղող գործոններով։"
 
 msgid "Store"
 msgstr "Պահել"
 
-msgid "THE DESKTOP, RECONSIDERED"
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
 msgstr ""
+"Անցեք մեկ աշխատասեղանից դինամիկ աշխատասեղնի Կարգավորումներ → Աշխատասեղան։ "
+"Բացեք Ակնարկը Super+Tab-ով և քաշեք պատուհանները աշխատասեղների միջև։ Pila-ն "
+"պահում է մեկ դատարկ աշխատասեղան պատրաստ դինամիկ ռեժիմում։"
+
+msgid "System Information guide"
+msgstr "Համակարգի տեղեկատվութ"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "Համակարգի տեղեկատվությունը ցույց է տալիս ընթացիկ մեքենայի ակնարկը։"
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "Երկրաչափ սքրինշոթ արեք՝ աշխատասեղանը չլքելով։"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr ""
+"Առաջադրանքների տողի որոնումը ցուցադրելով համապատասխան հավելվածներ և ֆայլ"
 
 msgid "Thank you to the people behind the project and its artwork."
 msgstr ""
 "Շնորհակալություն նախագծի և դրա գրաֆիկական նյութերի հետևում գտնվող մարդկանց։"
 
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "Հավելվածների էջը UFLinux Ֆայլերում՝ ցույց տալով տեղադրված հավելվածները"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "«Կապվել սերվերի հետ» երկխոսությունը՝ հասցեի և մուտքի դաշտերով։"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr ""
+"Ֆայլերի համատեքստային ընտրացանկը՝ ընտրված պանակի համար գործողություններով"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr ""
+"Ցանցի ընտրացանկը ցույց է տալիս միացման կառավարման տարրեր և դեպի "
+"Կարգավորումներ դյուրանցում։"
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "Pila-ի սալարկման ընտրիչը՝ ընդգծված պատուհանի դիրքով"
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"Հեռավոր աշխատասեղանի ծառայությունը յուրաքանչյուր օգտատիրոջ համար սկսում է "
+"առանձին Pila նստաշրջան։ Դա բացելու համար այլ սարքից օգտագործեք բնիկ RDP "
+"կլիենտ կամ ըստ ցանկության դիտարկիչի կլիենտ։"
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "UFLinux աշխատասեղանի «Սկսել» ը"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr ""
+"UFLinux-ի տեղադրման ընդունելության էկրանը՝ լեզվի ընտրության ցուցադրմամբ"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "UFLinux Վեբ զննարկիչը իր լռելյայն մուգ տեսքով"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr ""
+"UFLinux Վեբ զննարկիչը օգտագործում է կոմպակտ գործիքագոտի և հորիզոնական "
+"ներդիրներ։"
+
+msgid "The UFLinux desktop"
+msgstr "UFLinux աշխատասեղանը"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "UFLinux գրաֆիկական տեղադրիչի ողջույնի էկրանը"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "UFLinux Առաջադրանքների տողը՝ «Ցանց» ընտրացանկը բացված"
+
+msgid ""
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
+msgstr ""
+"Կոդեկի զտիչը սահմանափակում է կայքերին առաջարկվող վիդեո ձևաչափերը՝ հիմնվելով "
+"հասանելի ապարատային ապակոդավորման վրա։ Աջակցվող կայքերը կարող են ընտրել "
+"ձևաչափ, որը մեքենան կարող է"
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
+msgstr ""
+"Ներկա բիլդի մատրիցան ստուգում է x86_64 ISO-ները BIOS-ում և UEFI-ում, իսկ "
+"մյուս ISO-ների համար օգտագործում է ճարտարապետությանը հատուկ բուտի և "
+"տեղադրման թեստեր։ Սարքերի պատկերներն ունեն առանձին վալիդացման ծածկույթ։"
+
+msgid ""
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"Լռելյայն հորիզոնական դասավորությունը կողային տողի կոճակը թաքցրած է պահում։ "
+"Ակտիվացրեք այն about:config-ից՝ browser.uflinux.showSidebarButton "
+"նախընտրությամբ։"
+
+msgid "The graphical installer guides you through setup from the live session."
+msgstr ""
+"Գրաֆիկական տեղադրիչը ձեզ ուղեկցում է կարգավորման ընթացքում լայվ սեսիայից։"
+
+msgid "The system underneath"
+msgstr "Հիմքում ընկած համակարգը"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr ""
+"Վահանակի ֆոնը նույնպես հայտնվում է UFLinux աշխատասեղանի սքրինշոթներում։ "
+"Վահանակի ֆոնի ածանցյալները պահպանում են նույն լիցենզիան։"
+
 msgid "This image matches your selected device and architecture."
 msgstr "Այս պատկերը"
 
-msgid "UFlinux contributors"
-msgstr "UFlinux-ի ներդրողներ"
+msgid "This release has no image for your selection."
+msgstr "Այս թողարկումը ձեր ընտրության համար պատկեր չունի։"
 
-msgid "USB drives and SD cards"
-msgstr "USB սկավառակներ և SD քարտեր"
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "UFLinux աշխատասեղնի վրա ընտրված երեք պատկերակ"
+
+msgid "Try UFLinux"
+msgstr "Փորձիր UFLinux"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr ""
+"Փորձեք ուղիղ աշխատասեղան, տեղադրեք PC-ում կամ սկսեք նախապես կառուցված "
+"պատկերով՝ վիրտուալ մեքենայի կամ ցանկում նշված սալիկի համար։"
+
+msgid "Try the live desktop on a PC"
+msgstr "Փորձեք կենդանի աշխատասեղանը PC-ում"
+
+msgid "UFLinux Files"
+msgstr "UFLinux Ֆայլեր"
+
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr ""
+"UFLinux ֆայլերը, որոնք նկար են ցույց տալիս նախընտրելի ցուցակում՝ պանակի "
+"կողքին"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr ""
+"UFLinux Files-ը Home պանակով, կողային վահանակով և դիտման կառավարման "
+"միջոցներով"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux Էկրանի պատկերի վերածածկույթ՝ էկրանի, պատուհանի և տարածքի կառավարման "
+"տարրերով"
+
+msgid "UFLinux Software"
+msgstr "UFLinux ծրագրաշար"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
+msgstr ""
+"UFLinux ծրագրաշարը կարգավորված APK պահոցները և Flatpak հեռակա միավորները "
+"միավորում է մեկ կատալոգում։ Ընտրեք հասանելի աղբյուր հավելվածի էջում և "
+"«Կառավարել» բաժնում ստուգեք թարմացումները։"
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr ""
+"UFLinux ծրագրաշար՝ ցուցադրելով «Գտնել» էջը և հավելվածների կատեգորիաները"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr "UFLinux ծրագրաշար՝ ցուցադրելով հավելվածների երկու օրինակելի թարմացում"
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr "UFLinux Համակարգի տեղեկատվություն՝ ցուցադրելով սարքավորումների ակնարկը"
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux Վեբ զննարկիչ"
+
+msgid ""
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux Web Browser-ը Firefox ESR-ը զուգակցում է uBlock Origin-ի և HTTPS-"
+"Only Mode-ի հետ։ Hylki-ն կառավարում է էլ. փոստը, մինչդեռ Text Editor-ը, "
+"Papers-ը և Loupe-ը ծածկում են տեքստը, PDF-ները և պատկերները։"
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux-ը որպես հիմնական համակարգ օգտագործում է Alpine Linux, OpenRC "
+"ծառայություններ և APK։ Նախագիծը հրապարակում է ստորագրված համակարգային և "
+"հավելվածային փաթեթներ, ընդ որում գրաֆիկական թարմացումները հասանելի են "
+"UFLinux Software-ի միջոցով։"
+
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"UFLinux Setup-ը բացվում է OEM տեղադրմամբ պատրաստված սարքերի և համակարգիչների "
+"պատկերների վրա։ Օգտագործողը ընտրում է իր լեզուն, փորձարկում ստեղնաշարը և "
+"ստեղծում հաշիվ։ Կարգավորումը կարող է ավարտվել օֆլայն"
+
+msgid "UFLinux contributors"
+msgstr "UFLinux-ի ներդրողներ"
+
+msgid ""
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
+"one signed APKv3 repository. Check the upgrade guide before moving an "
+"existing installation to it."
+msgstr ""
+"UFLinux-ը հրապարակում է հավելվածներ, համակարգային փաթեթներ, GPU դրայվերներ և "
+"միջուկներ մեկ ստորագրված APKv3 պահոցում։ Նախքան գոյություն ունեցող "
+"տեղադրումը այնտեղ տեղափոխելը՝ ստուգեք թարմացման ուղեցույցը։"
 
 msgid "Unavailable in this release"
 msgstr "Հասանելի չէ այս թողարկման մեջ"
+
+msgid "Use Start and taskbar Search"
+msgstr "Օգտագործեք Սկսել և առաջադրանքների տողի Որոնումը"
+
+msgid ""
+"Use View and sort to resize icons independently in the grid, list, and "
+"columns. Local files can show video frames, PDF first pages, or embedded "
+"album art. Press Space for a preview or right-click a local item to create a "
+"desktop shortcut."
+msgstr ""
+"Օգտագործելով Դիտում և դասավորում՝ անկախ կերպով փոխեք պատկերակների չափսը "
+"ցանցում, ցուցակում և սյունակներում։ Տեղական ֆայլերը կարող են ցուցադրել "
+"տեսանյութի կադրեր, PDF-ի առաջին էջերը կամ ներկառուցված ալբոմի պատկերները։ "
+"Սեղմեք Space՝ նախադիտման համար, կամ աջ սեղմեք տեղական տարրի վրա՝ "
+"աշխատասեղանի կարճ ճանապարհ ստեղծելու համար։"
 
 msgid ""
 "Use a live ISO for a compatible computer or an installer VM. Use the "
@@ -415,6 +1215,12 @@ msgstr ""
 "Օգտագործեք հատուկ տեղադրված սկավառակի պատկերը թվարկված բորդի կամ UEFI VM-ի "
 "համար։"
 
+msgid "Use quick settings"
+msgstr "Օգտագործեք արագ կարգավորումներ"
+
+msgid "Use the desktop in your language"
+msgstr "Օգտագործեք աշխատասեղանը ձեր լեզվով"
+
 msgid "Verification & installation guide"
 msgstr "Ստուգման և տեղադրման ուղեցույց"
 
@@ -422,10 +1228,10 @@ msgid "Verify before writing"
 msgstr "Ստուգեք նախքան գրելը"
 
 msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
+"Verify your UFLinux download and follow the installation instructions for "
 "your device and release."
 msgstr ""
-"Ստուգեք ձեր UFlinux ներբեռնումը և հետևեք ձեր սարքի և թողարկման համար "
+"Ստուգեք ձեր UFLinux ներբեռնումը և հետևեք ձեր սարքի և թողարկման համար "
 "նախատեսված տեղադրման ցուցումներին։"
 
 msgid "Virtual machine"
@@ -443,517 +1249,20 @@ msgstr "Ո՞ր հյուր ճարտարապետությունը։"
 msgid "Which processor does it use?"
 msgstr "Ո՞ր պրոցեսորն է օգտագործվում դրանում։"
 
+msgid "Window tiling and displays"
+msgstr "Պատուհանների սալիկավորում և ցուցադրումներ"
+
+msgid "Work across virtual desktops"
+msgstr "Աշխատեք վիրտուալ աշխատասեղներով"
+
+msgid "XFS on thin LVM"
+msgstr "XFS-ը բարակ LVM-ի վրա"
+
 msgid "YOUR MATCH"
 msgstr "ՁԵՐ ՄԱՏՉ"
 
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
 msgid "Your hardware. Your Linux."
 msgstr "Ձեր ապարատային բաղադրիչները։ Ձեր Linux-ը։"
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← Հետ"
-
-msgid "1 language"
-msgstr "1 լեզու"
-
-msgid "Back to the page"
-msgstr "Հետ վերադառնալ էջը"
-
-msgid "Current language"
-msgstr "Կիրառվող լեզուն"
-
-msgid "No languages found."
-msgstr "Լեզուներ չեն գտնվել։"
-
-msgid "Search languages"
-msgstr "Որոնել լեզուներ"
-
-msgid "{count} languages"
-msgstr "{count} լեզուներ"
-
-
-msgid "Browse and find files"
-msgstr "Դիտել և գտ"
-
-msgid "Explore UFLinux features"
-msgstr "Ընդհանրացրու UFLinux գործառու"
-
-msgid "Find and install an app"
-msgstr "Գտիր և տեղադրիր հավելված"
-
-msgid "Remote Desktop"
-msgstr "Հեռավոր աշխատասեղան"
-
-msgid "Remote Desktop configuration in UFLinux Settings"
-msgstr "Հեռավոր աշխատասեղանի կարգավորումը UFLinux Settings-ում"
-
-msgid "Start menu and taskbar"
-msgstr "Սկսելու ընտրացանկը և առաջադրանքների տողը"
-
-msgid "A desktop for everyday work"
-msgstr "Աշխատասեղան առօրյա աշխատանքի համար"
-
-msgid "All features"
-msgstr "Բոլոր գործառ"
-
-msgid ""
-"Preview a selected file with Space, bookmark folders you visit often, and "
-"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
-"extract them from Files."
-msgstr ""
-"Ընտրված ֆայլը նախադիտեք Space-ով, էջանիշեր ավելացրեք հաճախ այցելած "
-"պանակներին և աստղանիշեր դրեք առանձին ֆայլերին։ ZIP, TAR և 7z արխիվները դիտեք"
-" որպես պանակներ և դրանք արտահանեք Files-ից։"
-
-msgid "Preview and organize files"
-msgstr "Նախադիտեք և կազմակերպեք ֆայլերը"
-
-msgid "Preview files and work inside archives"
-msgstr "Նախադիտեք ֆայլերը և աշխատեք արխիվների ներսում"
-
-msgid "Print Screen opens the capture overlay."
-msgstr "Print Screen-ը բացում է գրավման վերածածկույթը։"
-
-msgid "Read about memory compression"
-msgstr "Կարդացեք հիշողութ"
-
-msgid "Get to know your computer"
-msgstr "Գիտեք ձեր համակարգիչը"
-
-msgid "Choose a source on the app page"
-msgstr "Ընտրեք աղբյուր հավելվածի էջում"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr ""
-"Ընտրեք պատկեր PC-ի, վիրտուալ մեքենայի կամ թվարկված սալիկներից մեկի համար։"
-
-msgid "Choose screenshot options"
-msgstr "Ընտրեք էկրանի պատկերի ընտրանքները"
-
-msgid "Choose who can connect"
-msgstr "Ընտրեք, թե ովքեր կարող են միանալ"
-
-msgid "Choose your hardware to see available images."
-msgstr "Ընտրեք ձեր սարքավո"
-
-msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
-msgstr ""
-"Տեղադրված համակարգերը օգտագործում են սեղմված swap՝ հիմնված առկա RAM-ի վրա։ "
-"Աջակցվող մեքենաները առաջարկում են էներգիայի պրոֆիլներ՝ ավելի հանգիստ "
-"աշխատանքի, հավասարակշռված օգտագործման կամ արդյունավետության համար։"
-
-msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
-msgstr ""
-"Բացեք պանակ մեկ այլ ներդիրում, մյուս վահանակում կամ տերմինալ՝ դրա "
-"համատեքստային ընտրացանկից։"
-
-msgid "Open a shared folder from Files"
-msgstr "Բացեք համօգտագործվող պանակ «Ֆայլեր»-ից։"
-
-msgid "Organize files in one window"
-msgstr "Կազմակերպեք ֆայլերը մեկ պատուհանում։"
-
-msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
-msgstr ""
-"Կազմակերպեք ֆայլերը, տեղադրեք և թարմացրեք ծրագրաշարը, ինչպես նաև "
-"ուսումնասիրեք UFLinux աշխատասեղանի հավելվածները։"
-
-msgid "Explore UFLinux Software"
-msgstr "Ուսումնասիրել UFLinux ծրագրաշարը"
-
-msgid "Explore UFLinux Web Browser"
-msgstr "Ուսումնասիրել UFLinux վեբ զննարկիչը"
-
-msgid "Explore features"
-msgstr "Ուսումնասիրել գործառույթները"
-
-msgid "Features"
-msgstr "Գործառույթներ"
-
-msgid "Files puts folders, drives, and search within reach."
-msgstr "Ֆայլերը պանակները, սկավառակները և որոնումը դարձնում են հասանելի։"
-
-msgid "Find and preview open apps"
-msgstr "Գտնել և նախադիտել բաց հավելվածները"
-
-msgid ""
-"Find apps and files from the taskbar, arrange windows side by side, and get "
-"to Wi-Fi or sound without leaving your work."
-msgstr ""
-"Գտնել հավելվածներ և ֆայլեր առաջադրանքների տողից, պատուհանները դասավորել "
-"կողք-կողքի և հասնել Wi-Fi կամ ձայնին՝ առանց ձեր աշխատանքը լքելու։"
-
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr ""
-"Դիտեք Firefox ESR հիմքով՝ uBlock Origin-ով և գաղտնիության կարգավորումները "
-"լռելյայն կարգավորված։"
-
-msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
-msgstr ""
-"Դիտեք ներդիրներով, բաժանված պանելներով կամ Miller սյուներով։ Բացեք տեղական "
-"սկավառակները և միացեք ցանցային համօգտագործվող ռեսուրսին «Ֆայլեր»-ից։"
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr ""
-"Սկրինշոթ արեք աշխատասեղանից, պատուհան կամ տարածք, և տեսանյութ ձայնագրեք "
-"սարքավորման վրա աջակցվող կոդեկով։"
-
-msgid "Architecture and boot coverage"
-msgstr "Ճարտարապետություն և բուտի ընդգրկվածություն"
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"Տեղաբաշխման ներբեռնումներում փնտրեք նախապես կառուցված պատկերներ PC-ների, "
-"UEFI վիրտուալ մեքենաների և Raspberry Pi 3–5-ի համար։ Dragon Q6A-դասի և "
-"SpacemiT K1 սալիկների պատկերները փորձնական են։ Ստուգեք սարքի ուղեցույցը և "
-"ձեր տեղաբաշխման համար հասանելի ռեսուրսները։"
-
-msgid "Manage memory and power"
-msgstr "Կառավարեք հիշողությունը և սնուցումը"
-
-msgid "Manage shows current and available versions alongside download sizes."
-msgstr ""
-"Ցուցադրեք տեղադրված և հասանելի տարբերակները՝ միաժամանակ ներբեռնման չափե"
-
-msgid ""
-"Offers for the same app can appear together on one page. See the repository "
-"or Flatpak remote, select the offer you want, and keep a preferred source "
-"for that app."
-msgstr ""
-"Նույն հավելվածի առաջարկները կարող են միասին հայտնվել մեկ էջում։ Դիտեք "
-"ռեպոզիտորիան կամ Flatpak հեռավոր ռեպոզիտորիան, ընտրեք ցանկալի առաջարկը և "
-"պահեք այդ հավելվածի համար նախընտրելի աղբյուր։"
-
-msgid "Connect to a session"
-msgstr "Միացեք սեսիային"
-
-msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
-msgstr ""
-"Միացեք ձեր UFLinux մեքենային RDP կլիենտից կամ բրաուզերից։ Յուրաքանչյուր "
-"մուտք գործած օգտատեր ստանում է առանձնական աշխատասեղանի սեսիա։"
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
-msgstr ""
-"Գտեք UFlinux՝ Alpine Linux-ի մինիմալիստական աշխատասեղան։ Ներբեռնեք պատկերներ"
-" PC-ների, վիրտուալ մեքենաների և ընտրված սալիկների համար։"
-
-msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
-msgstr ""
-"Գտեք UFLinux-ում՝ ծրագրաշարում։ Կատալոգի հասանելիությունը կախված է ձեր "
-"աղբյուրներից և ճարտարապետությունից։"
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
-msgstr ""
-"Ներբեռնեք SHA256SUMS-ը ISO-ների համար կամ .sha256 sidecar-ը սկավառակային "
-"պատկերների համար նույն թողարկումից։ Ստուգեք ձեր ներբեռնման գրառումը և "
-"ստուգեք դրա GitHub artifact-ի հավաստումը։"
-
-msgid "Read the installation guide"
-msgstr "Կարդացեք տեղադրման ուղեցույցը"
-
-msgid "Read the screen capture guide"
-msgstr "Կարդացեք էկրանի պատկերի ուղեցույցը"
-
-msgid "Ready for browsing and email"
-msgstr "Պատրաստ է զննարկման և էլ. փոստի համար"
-
-msgid "Record a walkthrough"
-msgstr "Գրանցեք քայլ առ քայլ ուղեցույց"
-
-msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
-"you choose audio and quality."
-msgstr ""
-"Գրանցեք էկրանը կամ ընտրված տարածքը, ապա օգտագործեք առաջադրանքների տողի "
-"ժամաչափը՝ դադարեցնելու կամ դադար տալու համար։ «Կարգավորումները» ցույց են "
-"տալիս՝ արդյոք գրանցման բեքենդը հասանելի է, և թույլ են տալիս ընտրել ձայնը և "
-"որակը։"
-
-msgid "Screenshots and screen recording"
-msgstr "Էկրանի պատկերներ և էկրանի ձայնագրում"
-
-msgid ""
-"Search from Start, pin the apps you use most, and hover over a taskbar "
-"button to preview its windows. The clock opens a calendar and notification "
-"centre."
-msgstr ""
-"Որոնեք «Սկսել»-ից, ամրացրեք ձեր ամենաշատ օգտագործած հավելվածները և սահեցրեք "
-"մկնիկը առաջադրանքների տողի կոճակի վրա՝ նախադիտելու դրա պատուհանները։ "
-"Ժամացույցը բացում է օրացույց և ծանուցումների կենտրոն։"
-
-msgid ""
-"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
-"and power settings to your machine."
-msgstr ""
-"Տեսեք, թե ինչպես UFLinux-ը կառուցվում է Alpine Linux-ի վրա, կառավարում է "
-"ծրագրաշարը և հարմարեցնում է հիշո"
-
-msgid "Use quick settings"
-msgstr "Օգտագործեք արագ կարգավորումներ"
-
-msgid ""
-"Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
-msgstr ""
-"Փակուղի պատուհանը դասավորության մեջ՝ քաշելով այն էկրանի վերևը կամ սեղմելով "
-"Super+Z։ Ընտրեք նախապես սահմանված դասավորություն կամ ձևավորեք ձեր սեփականը, "
-"ապա կարգավորեք պատուհանների միջև ընկած բացվածքները։"
-
-msgid ""
-"Software keeps the last catalog it downloaded from each source. If a "
-"repository cannot refresh, you can still browse its cached listings and see "
-"the refresh status."
-msgstr ""
-"Ծրագիրը պահում է յուրաքանչյուր աղբյուրից ներբեռնած վերջին կատալոգը։ Եթե "
-"պահոցը չի կարող թարմացվել, դուք դեռ կարող եք դիտել դրա քեշավորված ցանկերը և "
-"տեսնել թարմացման կարգավիճակը։"
-
-msgid "The Files context menu with actions for a selected folder"
-msgstr ""
-"Ֆայլերի համատեքստային ընտրացանկը՝ ընտրված պանակի համար գործողություններով"
-
-msgid "The Network menu shows connection controls and a shortcut to Settings."
-msgstr ""
-"Ցանցի ընտրացանկը ցույց է տալիս միացման կառավարման տարրեր և դեպի "
-"Կարգավորումներ դյուրանցում։"
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "Pila-ի սալարկման ընտրիչը՝ ընդգծված պատուհանի դիրքով"
-
-msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
-"device."
-msgstr ""
-"Հեռավոր աշխատասեղանի ծառայությունը յուրաքանչյուր օգտատիրոջ համար սկսում է "
-"առանձին Pila նստաշրջան։ Դա բացելու համար այլ սարքից օգտագործեք բնիկ RDP "
-"կլիենտ կամ ըստ ցանկության դիտարկիչի կլիենտ։"
-
-msgid ""
-"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
-msgstr ""
-"Ներկա բիլդի մատրիցան ստուգում է x86_64 ISO-ները BIOS-ում և UEFI-ում, իսկ "
-"մյուս ISO-ների համար օգտագործում է ճարտարապետությանը հատուկ բուտի և "
-"տեղադրման թեստեր։ Սարքերի պատկերներն ունեն առանձին վալիդացման ծածկույթ։"
-
-msgid ""
-"The graphical installer guides you through setup from the live session."
-msgstr ""
-"Գրաֆիկական տեղադրիչը ձեզ ուղեկցում է կարգավորման ընթացքում լայվ սեսիայից։"
-
-msgid "The system underneath"
-msgstr "Հիմքում ընկած համակարգը"
-
-msgid ""
-"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
-"derivatives retain the same license."
-msgstr ""
-"Վահանակի ֆոնը նույնպես հայտնվում է UFLinux աշխատասեղանի սքրինշոթներում։ "
-"Վահանակի ֆոնի ածանցյալները պահպանում են նույն լիցենզիան։"
-
-msgid "UFLinux Software"
-msgstr "UFLinux ծրագրաշար"
-
-msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
-msgstr ""
-"UFLinux ծրագրաշարը կարգավորված APK պահոցները և Flatpak հեռակա միավորները "
-"միավորում է մեկ կատալոգում։ Ընտրեք հասանելի աղբյուր հավելվածի էջում և "
-"«Կառավարել» բաժնում ստուգեք թարմացումները։"
-
-msgid "UFLinux Software showing the Discover page and application categories"
-msgstr ""
-"UFLinux ծրագրաշար՝ ցուցադրելով «Գտնել» էջը և հավելվածների կատեգորիաները"
-
-msgid "UFLinux Software showing two example application updates"
-msgstr "UFLinux ծրագրաշար՝ ցուցադրելով հավելվածների երկու օրինակելի թարմացում"
-
-msgid "UFLinux System Information showing the hardware overview"
-msgstr ""
-"UFLinux Համակարգի տեղեկատվություն՝ ցուցադրելով սարքավորումների ակնարկը"
-
-msgid "UFLinux Web Browser"
-msgstr "UFLinux Վեբ զննարկիչ"
-
-
-msgid "Explore UFLinux Files"
-msgstr "Ուսումնասիրել UFLinux ֆայլերը"
-
-msgid "The UFLinux graphical installer welcome screen"
-msgstr "UFLinux գրաֆիկական տեղադրիչի ողջույնի էկրանը"
-
-msgid "The UFLinux taskbar with the Network menu open"
-msgstr "UFLinux Առաջադրանքների տողը՝ «Ցանց» ընտրացանկը բացված"
-
-msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
-msgstr ""
-"UFLinux Էկրանի պատկերի վերածածկույթ՝ էկրանի, պատուհանի և տարածքի կառավարման "
-"տարրերով"
-
-msgid "Read the Files guide"
-msgstr "Կարդացեք «Ֆայլեր» ուղեցույցը"
-
-msgid "Read the Remote Desktop guide"
-msgstr "Կարդացեք «Հեռավոր աշխատասեղան» ուղեցույց"
-
-msgid "Browse cached listings when a source is offline"
-msgstr "Դիտել քեշավորված ցանկերը, երբ աղբյուրը օֆլայն է"
-
-msgid "Read the desktop guide"
-msgstr "Կարդացեք աշխատասեղանի ուղեցույցը"
-
-msgid "Release downloads"
-msgstr "Արձակեք ներբեռնումները"
-
-msgid "Change settings from the taskbar"
-msgstr "Փոխիր կարգավորումները առաջադրանքների տողից"
-
-msgid "Check recording requirements"
-msgstr "Ստուգիր ձայնագրմ"
-
-msgid "Keep source and destination side by side"
-msgstr "Պահիր աղբյուրը և նպատակակետը կողք կողքի"
-
-msgid "Keep two windows in view"
-msgstr "Պահիր երկու պատուհան տեսադաշտում"
-
-msgid ""
-"Manage shows installed software and available updates. Review versions and "
-"sizes, update individually or together, and follow progress in Tasks."
-msgstr ""
-"Կառավարել շոուները, տեղադրված ծրագրաշարը և հասանելի թարմացումները։ Դիտարկել "
-"տարբերակները և չափերը, թարմացնել առանձին կամ միասին, և հետևել առաջընթացին "
-"Առաջա"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC և APK"
-
-msgid "Apps and software"
-msgstr "Գործառակալություններ և ծրագրաշար"
-
-msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
-msgstr ""
-"Մեկնարկեք համատեղելի ISO, որպեսզի փորձեք աշխատասեղանը սկավառակ ընտրելուց "
-"առաջ։ Տեղադրիչը թույլ է տալիս սահմանել լեզուն, ստեղնաշարը, հաշիվը և ըստ "
-"ցանկության ծրագրային խմբերը՝ փոփոխությունները վերանայելուց առաջ։"
-
-msgid ""
-"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
-msgstr ""
-"F3-ով զուգակցեք երկու ներդիր՝ լուսանկարները դասավորելու, ներբեռնումները "
-"տեղափոխելու կամ ֆայլերը սկավառակ պատճենելու համար մեկ պատուհանում։ "
-"Օգտագործեք Միլլերի սյունակները"
-
-msgid "See where an app comes from"
-msgstr "Տես, թե որտեղից է գալիս հավելվածը"
-
-msgid "Select the server type before entering the address."
-msgstr "Ընտրեք սերվերի տեսակը հասցեն մուտքագրելուց առաջ։"
-
-msgid ""
-"Find processor, graphics, and storage details in System Information. Use "
-"Mission Center to see which apps are using CPU or memory in real time."
-msgstr ""
-"Համակարգի տեղեկատվության մեջ գտիր պրոցեսորի, գրաֆիկայի և պահպանման "
-"մանրամասները։ Օգտագործիր Mission Center-ը՝ իրական ժամանակում տեսնելու, թե որ"
-" հավելվածներն են օգտագործում CPU-ն կամ հիշողությունը։"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"Ընտրեք Էկրան, Պատուհան կամ Տարածք վերադրվող շերտում։ Սահմանեք ուշացում, եթե "
-"նախ պետք է բացեք ընտրացանկ։ Գործիքը կարող է պահել ֆայլը պանակում և սքրինշոթը"
-" պատճենել կտրոնատախտակ։"
-
-msgid "Compare device images"
-msgstr "Համեմա"
-
-msgid "Review the configuration"
-msgstr "Ծանոթացեք կոնֆիգուրացիային"
-
-msgid "See supported devices"
-msgstr "Դիտեք աջակցվող սարքերը"
-
-msgid ""
-"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
-"options, and Alpine Linux foundation."
-msgstr ""
-"Տե՛ս UFLinux աշխատասեղանը, հավելվածները, էկրանի պատկերը, Հեռավոր "
-"աշխատասեղանը, սարքավորումների ընտրանքները և Alpine Linux-ի հիմքը։"
-
-msgid "Start menu and pinned apps on the taskbar."
-msgstr "Սկսելու ընտրացանկը և առաջադրանքների տողում ամրացված հավելվածները։"
-
-msgid "Start with fewer distractions"
-msgstr "Սկսել ավելի քիչ շեղող գործոններով։"
-
-msgid "System Information guide"
-msgstr "Համակարգի տեղեկատվութ"
-
-msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
-msgstr ""
-"Տեղաշարժվեք տեղական պանակների, USB սկավառակների և ցանցային համօգտագործվող "
-"ռեսուրսների միջև ֆայլերի կառավարիչում՝ բաժանված դիտումներով, նախադիտումներով"
-" և արխիվացման գործիքներով։"
-
-msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
-msgstr ""
-"Փորձնական պատկեր։ Պլանավորում եք օգտագործել սերիական կոնսոլ SpacemiT K1-ում։"
-
-msgid ""
-"Experimental image. The current Dragon Q6A boot chain still needs physical "
-"validation."
-msgstr "Փորձնական պատկեր։ Ներկայիս Dragon Q6A բուտային շղթան դե"
 
 msgid ""
 "uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
@@ -962,432 +1271,8 @@ msgstr ""
 "uBlock Origin-ը ներառված է։ HTTPS-Միայն ռեժիմը նախ փորձում է ապահով կապ և "
 "նախքան HTTP-ը միայն աջակցող կայքը բացելը ձեզ հարցում է։"
 
-msgid "The Connect to Server dialog with address and login fields"
-msgstr "«Կապվել սերվերի հետ» երկխոսությունը՝ հասցեի և մուտքի դաշտերով։"
-
-msgid "The Start menu and taskbar on the UFLinux desktop"
-msgstr "UFLinux աշխատասեղանի «Սկսել» ը"
-
-msgid "The UFLinux desktop"
-msgstr "UFLinux աշխատասեղանը"
-
-msgid ""
-"The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
-msgstr ""
-"Կոդեկի զտիչը սահմանափակում է կայքերին առաջարկվող վիդեո ձևաչափերը՝ հիմնվելով "
-"հասանելի ապարատային ապակոդավորման վրա։ Աջակցվող կայքերը կարող են ընտրել "
-"ձևաչափ, որը մեքենան կարող է"
-
-msgid "Try the live desktop on a PC"
-msgstr "Փորձեք կենդանի աշխատասեղանը PC-ում"
-
-msgid "UFLinux Files with the Home folder, sidebar, and view controls"
-msgstr ""
-"UFLinux Files-ը Home պանակով, կողային վահանակով և դիտման կառավարման "
-"միջոցներով"
-
-msgid ""
-"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
-"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
-"PDFs, and images."
-msgstr ""
-"UFLinux Web Browser-ը Firefox ESR-ը զուգակցում է uBlock Origin-ի և HTTPS-"
-"Only Mode-ի հետ։ Hylki-ն կառավարում է էլ. փոստը, մինչդեռ Text Editor-ը, "
-"Papers-ը և Loupe-ը ծածկում են տեքստը, PDF-ները և պատկերները։"
-
-
-msgid "Browse the web Store"
-msgstr "Դիտել վեբ-խանութը"
-
-msgid "Browse published packages"
-msgstr "Դիտել հրապարակված փաթեթները"
-
-msgid "Manage updates"
-msgstr "Կառավարել թարմացումները"
-
-msgid "Learn about browser extensions"
-msgstr "Ուսումնասիրեք զննարկչի �նդլայնումները"
-
-msgid "Check versions and download sizes"
-msgstr "Ստուգեք տարբերակները և �երբեռնման չափերը"
-
-msgid "Connect drives and shares"
-msgstr "Միացրեք վահանակները և համօգտագործվող ռեսուրսները"
-
-msgid "Pick a prebuilt image"
-msgstr "Ընտրեք նախապես կառուցված պատկեր"
-
-msgid "PCs, virtual machines, and boards"
-msgstr "Համակարգիչներ, վիրտուալ մեքենաներ և սալիկներ"
-
-msgid "Match video formats to your hardware"
-msgstr "Համապատասխանեցրեք վիդեո ձևաչափերը ձեր սարքավորումներին"
-
-msgid ""
-"Find apps, pick an APK or Flatpak source where available, and see what will "
-"change before you update."
-msgstr ""
-"Գտիր հավելվածներ, ընտրիր APK կամ Flatpak աղբյուր, եթե հասանելի է, և տես, թե "
-"ինչ կփոխվի նախքան թարմացումը։"
-
-msgid "Pila previews the window position before you drop it."
-msgstr "Փիլան նախադիտում է պատուհանի դիրքը մինչև այն իջեցնելը։"
-
-msgid "See the desktop"
-msgstr "Տես աշխատասեղանը"
-
-msgid "Read the browser guide"
-msgstr "Կարդացեք զննարկչի ուղեցույցը"
-
-msgid "Read about updates and packages"
-msgstr "Կարդացեք թարմացումների և փաթեթների մասին"
-
-msgid ""
-"Find apps, manage windows, and change everyday settings from a familiar "
-"taskbar on the Pila Wayland desktop."
-msgstr ""
-"Գտեք հավելվածներ, կառավարեք պատուհաններ և փոխեք առօրյա կարգավորումները Pila "
-"Wayland աշխատասեղանի ծանոթ առաջադրանքների տողից։"
-
-msgid "See what the machine is doing"
-msgstr "Տես, թե ինչ է անում մեքենան"
-
-msgid "Start a private session"
-msgstr "Սկսիր մասնավոր սեսիա"
-
-msgid "Read the Software centre guide"
-msgstr "Կարդացեք ծրագրային ապահովման կենտրոնի ուղեցույցը"
-
-msgid "Try UFLinux"
-msgstr "Փորձիր UFLinux"
-
-msgid "UFLinux Files"
-msgstr "UFLinux Ֆայլեր"
-
-msgid "The UFLinux Web Browser in its default dark appearance"
-msgstr "UFLinux Վեբ զննարկիչը իր լռելյայն մուգ տեսքով"
-
-msgid "Take a screenshot without leaving the desktop"
-msgstr "Երկրաչափ սքրինշոթ արեք՝ աշխատասեղանը չլքելով։"
-
-msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"Միացեք SMB, NFS, SFTP, WebDAV կամ FTP համօգտագործվող ռեսուրսներին և "
-"վերամիացեք «Ցանց» տեսքից։ USB սկավառակները հայտնվում են կողային վահանակում՝ "
-"ապամոնտաժման և դուրսբերման կառավարման տարրերով։"
-
-msgid "This release has no image for your selection."
-msgstr "Այս թողարկումը ձեր ընտրության համար պատկեր չունի։"
-
-msgid ""
-"Remote Desktop is off on a fresh install and can be enabled in Settings."
-msgstr ""
-"Հեռավոր աշխատասեղանը անջատված է նոր տեղադրման ժամանակ և կարող է միացվել "
-"Կարգավորումներում։"
-
-msgid "System Information shows an overview of the current machine."
-msgstr "Համակարգի տեղեկատվությունը ցույց է տալիս ընթացիկ մեքենայի ակնարկը։"
-
-msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
-msgstr ""
-"UFLinux Վեբ զննարկիչը օգտագործում է կոմպակտ գործիքագոտի և հորիզոնական "
-"ներդիրներ։"
-
-msgid "Window tiling and displays"
-msgstr "Պատուհանների սալիկավորում և ցուցադրումներ"
-
-msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
-msgstr ""
-"Բաց ցանց, Bluetooth, Ձայն կամ Հզորություն՝ վահանակից։ Տեղադրեք մոնիտորները և"
-" կարգավորեք դրանց մասշտաբը «Կարգավորումներ»-ում։ Արտաքին տեսքը կառավարում է "
-"մուգ և բաց ոճերը և թույլ է տալիս ընտրել ֆոն։"
-
-msgid ""
-"Try a live desktop, install on a PC, or start with a prebuilt image for a "
-"virtual machine or a listed board."
-msgstr ""
-"Փորձեք ուղիղ աշխատասեղան, տեղադրեք PC-ում կամ սկսեք նախապես կառուցված "
-"պատկերով՝ վիրտուալ մեքենայի կամ ցանկում նշված սալիկի համար։"
-
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux-ը որպես հիմնական համակարգ օգտագործում է Alpine Linux, OpenRC "
-"ծառայություններ և APK։ Նախագիծը հրապարակում է ստորագրված համակարգային և "
-"հավելվածային փաթեթներ, ընդ որում գրաֆիկական թարմացումները հասանելի են "
-"UFLinux Software-ի միջոցով։"
-
-msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr ""
-"Կարգավորումներում ընտրեք, թե որ օգտատերերը կամ խմբերը կարող են մուտք գործել։"
-" Սահմանեք սեսիայի սահմանափակումներ, միացրեք կամ անջատեք զննարկիչի կլիենտը և "
-"ընտրեք կոդեկներ ձեր կարգավորումների համար։"
-
-msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
-msgstr ""
-"Բացեք «Համակարգի տեղեկություններ»-ը՝ պրոցեսորը, գրաֆիկան, պահոցը և օպերացիոն"
-" համակարգը ստուգելու համար։ «Mission Center»-ը ցույց է տալիս ռեսուրսների "
-"օգտագործումը իրական ժամանակում և աշխատող գործընթացները։"
-
-msgid "Check for updates in the live session"
-msgstr "Ստուգել` արդյոք առկա է նորացում"
-
-msgid "Choose a display language on first boot."
-msgstr "Ընտրեք առաջին բեռնման ժամանակ ցուցադրելու լեզուն։"
-
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"Ընտրեք, թե որ գործառույթների վահանակները պետք է ցուցադրվեն և ինչպես են "
-"կառավարվում վիրտուալ աշխատասեղանները։"
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"Ընտրեք ձեր ցուցադրման լեզուն, տարածաշրջանային ձևաչափերը և ստեղնաշարի կառույցը"
-" Փոխադրություններում։ Ընթացիկը ցույց է տալիս բեռնված ծրագրերի թարգմանված "
-"անունները և նկարագրությունները, երբ դրանք հասանելի են։"
-
-msgid "Configure the desktop"
-msgstr "Կապել աշխատասեղանը"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"Աշխատանքի սեղանի պարամետրեր՝ գործառույթների վահանակով, ֆայլերի որոնում և "
-"վիրտուալ աշխատասեղանի կառավարում"
-
-msgid "Get system packages and apps from one repository"
-msgstr "Ստեղծել համակարգային փաթեթներ և ծրագրեր մեկ ռեպորտաժից"
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"UFlinux-ը փորձարկելու ժամանակ ձեռքով ստուգելու համար բացեք «Ծրագրային "
-"ապահովում» և ընտրեք «Անջատել» Ավտոմատ ստուգումները վերսկսվում են տեղադրված "
-"համակարգում, երբ այն ներառված է Հատկություններում։"
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Սեղմեք Super+S կոճակը կամ սեղմեք Փնտրել կոճակը՝ փնտրել ծրագրեր և ֆայլեր նույն"
-" ինդեքսում, որը օգտագործվում է Ֆայլեր ծրագրում։ Փաթեթավորել արդյունքները "
-"ծրագրերի կամ ֆայլերի մեջ և օգտագործել սեղմակները արդյունքը բացելուց առաջ "
-"մանրամասները տեսնելու համար։"
-
-msgid "Read about software updates"
-msgstr "Կարդալ ծրագրային ապահովման նորացումների մասին"
-
-msgid "Read the first-boot guide"
-msgstr "Կարդալ առաջին բեռնման ուղեցույցը"
-
-msgid "Read the upgrade guide"
-msgstr "Կարդալ նորացման ուղեցույցը"
-
-msgid "Search from the taskbar"
-msgstr "Փնտրել գործողությունների վահանակից"
-
-msgid "See more in the file list"
-msgstr "Տեսնել ավելին ֆայլերի ցանկում"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "Ընտրեք ֆայլ և սեղմեք Space կոճակը՝ բացելու համար նախնական տեսքը։"
-
-msgid "Set up a preinstalled computer"
-msgstr "Կառավարել նախօրոք տեղադրված համակարգիչը"
-
-msgid "Set your language and region"
-msgstr "Ընտրեք ձեր լեզուն և տարածաշրջանը"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr ""
-"UFLinux-ի տեղադրման ընդունելության էկրանը՝ լեզվի ընտրության ցուցադրմամբ"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"UFLinux ֆայլերը, որոնք նկար են ցույց տալիս նախընտրելի ցուցակում՝ պանակի "
-"կողքին"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"UFlinux Setup-ը բացվում է OEM տեղադրմամբ պատրաստված սարքերի և համակարգիչների "
-"պատկերների վրա։ Օգտագործողը ընտրում է իր լեզուն, փորձարկում ստեղնաշարը և "
-"ստեղծում հաշիվ։ Կարգավորումը կարող է ավարտվել օֆլայն"
-
-msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
-"one signed APKv3 repository. Check the upgrade guide before moving an "
-"existing installation to it."
-msgstr ""
-"UFlinux-ը հրապարակում է հավելվածներ, համակարգային փաթեթներ, GPU դրայվերներ և "
-"միջուկներ մեկ ստորագրված APKv3 պահոցում։ Նախքան գոյություն ունեցող տեղադրումը"
-" այնտեղ տեղափոխելը՝ ստուգեք թարմացման ուղեցույցը։"
-
-msgid "Use Start and taskbar Search"
-msgstr "Օգտագործեք Սկսել և առաջադրանքների տողի Որոնումը"
-
-msgid ""
-"Use View and sort to resize icons independently in the grid, list, and "
-"columns. Local files can show video frames, PDF first pages, or embedded "
-"album art. Press Space for a preview or right-click a local item to create a "
-"desktop shortcut."
-msgstr ""
-"Օգտագործելով Դիտում և դասավորում՝ անկախ կերպով փոխեք պատկերակների չափսը "
-"ցանցում, ցուցակում և սյունակներում։ Տեղական ֆայլերը կարող են ցուցադրել "
-"տեսանյութի կադրեր, PDF-ի առաջին էջերը կամ ներկառուցված ալբոմի պատկերները։ "
-"Սեղմեք Space՝ նախադիտման համար, կամ աջ սեղմեք տեղական տարրի վրա՝ աշխատասեղանի"
-" կարճ ճանապարհ ստեղծելու համար։"
-
-msgid "Use the desktop in your language"
-msgstr "Օգտագործեք աշխատասեղանը ձեր լեզվով"
-
-msgid "Work across virtual desktops"
-msgstr "Աշխատեք վիրտուալ աշխատասեղներով"
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Բացեք Ակնարկը Super+Tab-ով և տեղափոխեք պատուհանները աշխատասեղանների միջև։ "
-"Pila-ն պահում է դատարկ աշխատասեղան պատրաստ։ Կարգավորումներ → Աշխատասեղան "
-"բաժնում կարող եք ընտրել մեկ աշխատասեղն, փոխել առաջադրանքների տողի կառավարման "
-"տարրերը կամ կարգավորել շարժման էֆեկտները։"
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"Ընտրեք որոնման դաշտ կամ պատկերակ, ցուցադրեք կամ թաքցրեք Ակնարկը և ընտրեք, թե "
-"որ գործող հավելվածները կցուցադրվեն առաջադրանքների տողում։"
-
-msgid "Choose your desktop controls"
-msgstr "Ընտրեք ձեր աշխատասեղանի կառավարման տարրերը"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"Ակնարկը ցուցադրում է Ֆայլեր և Կարգավորումներ մեկ աշխատասեղանում և դատարկ "
-"աշխատասեղ՝ կողքին"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"Ակնարկը ցուցադրում է բաց պատուհաններն ու աշխատասեղանների նախշերը։ Պատուհանը "
-"տեղափոխելու համար քաշեք այն նախշի վրա։"
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"Որոնումը համապատասխան հավելվածները ցուցադրում է ֆայլերից վերև և ցուցադրում "
-"գործողություններ ընտրված արդյունքի համար։"
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr ""
-"Առաջադրանքների տողի որոնումը ցուցադրելով համապատասխան հավելվածներ և ֆայլ"
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr ""
-"Ընտրեք Հավելվածները օժանդակ պանելում՝ տեղադրված հավելվածներն զննելու համար։"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"Լռելյայն հորիզոնական դասավորությունը կողային տողի կոճակը թաքցրած է պահում։ "
-"Ակտիվացրեք այն about:config-ից՝ browser.uflinux.showSidebarButton "
-"նախընտրությամբ։"
-
-msgid "Adjust the browser toolbar"
-msgstr "Կարգավորել դիտարկիչի գործիքների տողը"
-
-msgid "Arrange and pin apps"
-msgstr "Կարգավորել և ամրացնել հավելվածները"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr ""
-"Կարգավորեք կարճ ճանապարհները ձեր աշխատասեղանի և առաջադրանքների տողի վրա"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"Երկու հաջորդականություններն էլ օգտագործում են Կարգավորումներից ցանցի "
-"վերահսկիչները, ներառյալ թաքնված Wi-Fi, ձեռքով հասցեների նշում և WireGuard։ "
-"Անձնական տեղադրումները պահպանում են պահված կապերը, մինչդեռ սեփականատերը "
-"կարգավորում է ցանցը առաջին միացման ժամանակ OEM տեղադրումից հետո։"
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"Ընտրեք Հավելվածները կողային տողում՝ տեղադրված հավելվածներն զննելու և "
-"գործարկելու համար։ Քաշեք հավելվածը աշխատասեղան կամ առաջադրանքների տող՝ այն "
-"մատչելի պահելու համար։"
-
-msgid "Connect during installation or first boot"
-msgstr "Միացեք տեղադրման կամ առաջին միացման ժամանակ"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"Քաշեք հավելվածը Սկսել կամ Ֆայլերից՝ աշխատասեղանի կարճ ճանապարհ ստեղծելու "
-"համար, կամ դրեք այն առաջադրանքների տողի գործարկիչների միջև՝ ամրացնելու համար։"
-" Ընտրեք մի քանի աշխատասեղանի պատկերակներ՝ դրանք միասին տեղափոխելու համար։"
-
-msgid "Open installed apps from Files"
-msgstr "Բացեք տեղադրված հավելվածները Ֆայլերից"
-
-msgid "Select several desktop icons to move them together."
-msgstr ""
-"Ընտրեք մի քանի աշխատասեղանի պատկերակներ՝ դրանք միասին տեղափոխելու համար։"
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"Անցեք մեկ աշխատասեղանից դինամիկ աշխատասեղնի Կարգավորումներ → Աշխատասեղան։ "
-"Բացեք Ակնարկը Super+Tab-ով և քաշեք պատուհանները աշխատասեղների միջև։ Pila-ն "
-"պահում է մեկ դատարկ աշխատասեղան պատրաստ դինամիկ ռեժիմում։"
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr "Հավելվածների էջը UFLinux Ֆայլերում՝ ցույց տալով տեղադրված հավելվածները"
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "UFLinux աշխատասեղնի վրա ընտրված երեք պատկերակ"
-
-msgid "XFS on thin LVM"
-msgstr "XFS-ը բարակ LVM-ի վրա"
+msgid "{count} languages"
+msgstr "{count} լեզուներ"
+
+msgid "← Back"
+msgstr "← Հետ"

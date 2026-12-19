@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
+msgid "1 language"
+msgstr "1 ቋንቋ"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64-ቢት Arm (ARM64)፣ ለምሳሌ Cortex-A53፣ A55፣ A72 እና A76።"
 
@@ -24,14 +27,8 @@ msgstr ""
 msgid "A LITTLE GUIDANCE"
 msgstr "ትንሽ መመሪያ"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "ለዕለት ተዕለት ሥራ የሚሆን ዴስክቶፕ"
 
 msgid "A good first boot."
 msgstr "ጥሩ የመጀመሪያ ማስጀመር።"
@@ -42,28 +39,40 @@ msgstr "አነስተኛ Alpine Linux ዴስክቶፕ"
 msgid ""
 "A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
 "underneath."
-msgstr ""
-"አነስተኛ Alpine Linux ዴስክቶፕ። በላይኛው ገጽታ የተለመደ። ከውስጥ ደግሞ አዲስ ንፅፅር የሚሰጥ ቀላል።"
+msgstr "አነስተኛ Alpine Linux ዴስክቶፕ። በላይኛው ገጽታ የተለመደ። ከውስጥ ደግሞ አዲስ ንፅፅር የሚሰጥ ቀላል።"
 
 msgid "A small system. Room for your ideas."
 msgstr "ትንሽ ሲስተም። ለሃሳቦችዎ ቦታ።"
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your way."
-" Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "የብራውዘር መሳሪያ አሞሌን ያስተካክሉ"
+
+msgid "All features"
+msgstr "ሁሉም ባህሪያት"
 
 msgid "All images"
 msgstr "ሁሉም ምስሎች"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux፣ OpenRC እና APK"
+
 msgid "Another board / I’m not sure"
 msgstr "ሌላ ቦርድ / እርግጠኛ አይደለሁም"
 
-msgid "Appearance"
-msgstr ""
+msgid "Apps and software"
+msgstr "መተግበሪያዎች እና ሶፍትዌር"
+
+msgid "Architecture and boot coverage"
+msgstr "አርክቴክቸር እና የቡት ሽፋን"
 
 msgid "Architecture help"
 msgstr "የአርክቴክቸር እርዳታ"
+
+msgid "Arrange and pin apps"
+msgstr "መተግበሪያዎችን ያስተዋወቁ እና ያጥብቁ"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "በሠሌዳዎ እና በስራ አሞሌ ላይ አጭር መንገዶችን ያስተዋወቁ"
 
 msgid "Artwork & licenses"
 msgstr "የጥበብ ሥራዎች እና ፈቃዶች"
@@ -71,412 +80,55 @@ msgstr "የጥበብ ሥራዎች እና ፈቃዶች"
 msgid "Artwork and licenses"
 msgstr "የጥበብ ሥራዎች እና ፈቃዶች"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "ለUFlinux ድረ-ገጽ የጥበብ ሥራ መመደብና ፈቃዶች።"
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "ለUFLinux ድረ-ገጽ የጥበብ ሥራ መመደብና ፈቃዶች።"
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "ወደ ገጹ መልሰህ"
 
 msgid ""
-"Back up the target drive. Writing an image replaces its contents. Disk images"
-" must be decompressed from Zstandard first. Confirm the exact device and "
-"follow the release guide; Secure Boot signatures are not supplied."
+"Back up the target drive. Writing an image replaces its contents. Disk "
+"images must be decompressed from Zstandard first. Confirm the exact device "
+"and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
 "ዒላማውን ድራይቭ ዳግም ምት አድርግ። ምስል መጻፍ ይዘቱን ይተካል። የዲስክ ምስሎች መጀመሪያ ከZstandard መፍታት "
 "አለባቸው። ትክክለኛውን መሣሪያ አረጋግጥ እና የልቀት መመሪያውን ተከተል፤ የSecure Boot ፊርማዎች አይቀርቡም።"
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
-"compatible firmware. Review the release documentation and verify the checksum"
-" before use."
+"compatible firmware. Review the release documentation and verify the "
+"checksum before use."
 msgstr "የቦርድ ምስሎች ለመሣሪያው ልዩ የሆኑ የቡት ፋይሎችን ይይዛሉ። አጠቃ"
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"ዲስክ ከመምረጥዎ በፊት ዴስክቶፕን ለመሞከር ተኳኋኝ ISO ያስጀምሩ። አስተካካዩ ለውጦቹን ከመገምገምዎ በፊት ቋንቋ፣ "
+"ኪቦርድ፣"
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"ሁለቱም የማዋቀር ሂደቶች ከቅንብሮች የኔትወርክ ቁጥጥሮችን ይጠቀማሉ፣ ይህም የተደበቁ Wi-Fi፣ የእጅ አድራሻ እና "
+"WireGuardን ያካትታል። የግል ማስገቢያዎች የተቀመጡ ግንኙነቶችን ይጠብቃሉ፣ እና ባለቤቱ ከ OEM ማስገባት በኋላ "
+"በመጀመሪያው ማብራት ላይ ኔትወርክን ያዋቅራል።"
 
 msgid "Browse all images"
 msgstr "ሁሉንም ምስሎች ተመልከት"
-
-msgid "Browse downloads"
-msgstr "የተወረዱ ፋይሎችን ያስሱ"
-
-msgid "Built in the open."
-msgstr "በክፍት መልኩ የተገነባ።"
-
-msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
-msgstr ""
-
-msgid "Built on shared work."
-msgstr "በተጋራ ሥራ ላይ የተገ"
-
-msgid "CPU architecture examples"
-msgstr "የCPU አርክቴክቸር ምሳሌዎች"
-
-msgid "CREDITS"
-msgstr "CREDITS"
-
-msgid "Check firmware requirements first"
-msgstr "በመጀመሪያ የፈርምዌር መስፈርቶችን ያረጋግጡ"
-
-msgid "Check the target architecture."
-msgstr "የዒላማውን አርክቴክቸር ያረጋግጡ።"
-
-msgid ""
-"Choose carefully. Verify your download. Follow the documentation for your "
-"device."
-msgstr "በጥንቃቄ ይምረጡ። የዲያብ"
-
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "UFlinux ላይ የምትጫነውን ሃርድዌር መምረጥ።"
-
-msgid "Choose the right image"
-msgstr "ትክክለኛውን ምስል መምረጥ።"
-
-msgid "Choose your image"
-msgstr "ምስልዎን ይምረጡ"
-
-msgid "DOWNLOAD UFLINUX"
-msgstr "UFLINUX ያውርዱ"
-
-msgid "Dark"
-msgstr ""
-
-msgid "Dark Ivy wallpaper: dark leaves with water droplets"
-msgstr "ዳርክ አይ"
-
-msgid "Different hardware.<br>Same quiet confidence."
-msgstr ""
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
-msgstr ""
-
-msgid "Documentation"
-msgstr "ሰነድ ማዘጋጀት"
-
-msgid "Download"
-msgstr "ማውረድ"
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
-msgstr ""
-
-msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, with"
-" checksum links and an image selection wizard."
-msgstr ""
-"UFlinux ISO እና የዲስክ ምስሎችን ያውርዱ። በአርክቴክቸር እና በመሣሪያ ይምረጡ፣ ከchecksum አገናኞች እና "
-"ከምስል ምርጫ ዊዘርድ ጋር።"
-
-msgid "Downloads"
-msgstr "ማውረዶች"
-
-msgid "Everything in its place."
-msgstr ""
-
-msgid "Experimental"
-msgstr "ሙከራዊ"
-
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "ምስሌን ፈልግ"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "ትክክለኛውን ምስል ያግኙ፣ ወይም በቀጥታ ወደ ሙሉ ዝርዝሩ ይሂዱ።"
-
-msgid "Find your image"
-msgstr "ምስልዎን ያግኙ"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A "
-"consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "መጀመር"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "ጂነሪክ ISO · ተኳኋኝ ፈርምዌር ያስፈልጋል"
-
-msgid "Get started"
-msgstr "መጀመር"
-
-msgid "Getting started"
-msgstr "መጀመር"
-
-msgid "Hard drives and SSDs"
-msgstr "ሃርድ ድራይቮች እና SSDs"
-
-msgid "How to check your architecture"
-msgstr "አርኪቴክቸርህን እንዴት መፈተሽ እንደሚቻል"
-
-msgid "How would you like to start?"
-msgstr "እንዴት መጀመር ትፈልጋለህ?"
-
-msgid "IMAGE SELECTOR"
-msgstr "የምስል ምርጫ"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. Read"
-" the documentation for partition requirements, login details, account setup "
-"and updates."
-msgstr ""
-"የISO መጫን እና የቦርድ-ምስል የመጀመሪያ ማስጀመር የተለያዩ ሂደቶችን ይከተላሉ። ለፓርቲሽን መስፈርቶች፣ የመግቢያ "
-"ዝርዝሮች፣ የሂሳብ ማዋቀር እና ማዘመን ሰነዱን አንብብ።"
-
-msgid "Install and make it yours"
-msgstr "ጫን እና የአንተ ያድርገው"
-
-msgid "Installed PC, board & VM images"
-msgstr "የተጫኑ PC፣ ቦርድ እና VM ምስሎች"
-
-msgid "Installed disk · F2FS"
-msgstr "የተጫነ ዲስክ · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "የተጫነ ዲስክ · XFS"
-
-msgid "Installed virtual disk"
-msgstr "የተጫነ ምናባዊ ዲስክ"
-
-msgid "I’m not sure"
-msgstr "እርግጠኛ አይደለሁም"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original circular"
-" badge retained."
-msgstr "ቅጠልና ግንድ በአንድ ቀጣይ ቬክተር"
-
-msgid "Less noise.<br>More Linux."
-msgstr "ያነሰ ጫጫታ።<br>በበለጠ ሊኑክስ።"
-
-msgid "Live / installer ISOs"
-msgstr "ላይቭ / ኢንስታለር ISOዎች"
-
-msgid "Live desktop / installer"
-msgstr "ላይቭ ዴስክቶፕ / ኢንስታለር"
-
-msgid "Made to feel at home."
-msgstr "በቤት ውስጥ እንደሆንክ የሚያሰማው ሁኔታ።"
-
-msgid "Main navigation"
-msgstr "ዋና ኒቭጌሽን"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "የጎስት ቅንብርን ያመሳስሉ፣ ብራውዘሩን አይ"
-
-msgid "Most modern PCs and laptops"
-msgstr "አብዛኞቹ ዘመናዊ ፒሲዎች እና ላፕቶፖች"
-
-msgid "Not sure where to start?"
-msgstr "ከየት መጀመር እንዳለብህ እርግጠኛ አይደለህም?"
-
-msgid "Older releases"
-msgstr "የቆዩ ስሪቶች"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"በLinux ላይ፣ <code>uname -m</code> የሚሠራውን ኬርነል አርክቴክቸር ይዘግባል። ለArm ቦርዶች፣ የቡት "
-"ፈርምዌርን ያረጋግጡ እና ካለ ለቦርዱ ልዩ የሆነ ኢሜጅ ይጠቀሙ።"
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"በLinux ላይ uname -m ያስሩ። በWindows ላይ፣ Settings → System → About → System type"
-" ይክፈቱ። ARM እና RISC-V ቦርዶች ተኳኋኝ ፈርምዌር ያስፈልጋቸዋል፤ ተመሳሳይ CPU ብቻ በቂ አይደለም። እርግጠኛ "
-"ካልሆኑ፣ ከማውረድዎ በፊት የፕሮጀክቱ"
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "ዋና ምንጭ"
-
-msgid "Other hardware / I’m not sure"
-msgstr "ሌላ ሃርድዌር / እርግጠኛ አይደለሁም"
-
-msgid "Overview"
-msgstr "አጠቃላይ እይታ"
-
-msgid "PC or laptop"
-msgstr "ፒሲ ወይም ላፕቶፕ"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "ሚዲያዎን ያዘጋጁ"
-
-msgid "Read documentation"
-msgstr "ሰነዶችን ያንብቡ"
-
-msgid "Read the setup guide"
-msgstr "የማዋቀሪያ መመሪያውን ያንብቡ"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "የሚመከር ምስል"
-
-msgid "Release information from GitHub"
-msgstr "መረጃን ከGitHub ያስረክቡ"
-
-msgid "Release notes"
-msgstr "የልቀት ማስታወሻዎች"
-
-msgid "Report an issue"
-msgstr "ችግር ዘግበው"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "የተቀመጠ የልቀት መረጃ"
-
-msgid "Select language"
-msgstr "ቋንቋ ይምረጡ"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "ነጠላ-ቦርድ ኮምፒውተር"
-
-msgid "Skip to content"
-msgstr "ወደ ይዘት ያልፉ"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "ምንጭ እና መመዝገቢያ"
-
-msgid "Start again"
-msgstr "እንደገና ጀምር"
-
-msgid "Store"
-msgstr "መጋዘን"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr "ለፕሮጀክቱ እና ለጥበባቸው ጀርባ ላሉት ሰዎች አመሰግናለሁ።"
-
-msgid "This image matches your selected device and architecture."
-msgstr "ይህ ምስል ከመረጡት መሣሪያ እና አርክቴክቸር ጋር ይጣጣማል።"
-
-msgid "UFlinux contributors"
-msgstr "UFlinux አስተዋጽኦ ሰጪዎች"
-
-msgid "USB drives and SD cards"
-msgstr "USB ድራይቮች እና SD ካርዶች"
-
-msgid "Unavailable in this release"
-msgstr "በዚህ ልቀት ውስጥ አይገኝም"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"ለተኳኋኝ ኮምፒውተር ወይም ለኢንስታለር VM ቀጥተኛ ISO ይጠቀሙ። ለተዘረዘረ ቦርድ ወይም ለUEFI VM የተመደበውን "
-"የተጫነ ዲስክ ምስል ይጠቀሙ።"
-
-msgid "Verification & installation guide"
-msgstr "የማረጋገጫ እና የመጫኛ መመሪያ"
-
-msgid "Verify before writing"
-msgstr "ከመጻፍዎ በፊት"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr "UFlinux የመተየዝዎን ያረጋግጡ፣ እንዲሁም ለመሣሪያዎና ለስሪትዎ ያሉትን የመጫኛ መመሪያዎች ይከተሉ።"
-
-msgid "Virtual machine"
-msgstr "ምናባዊ ማሽን"
-
-msgid "Where will you run it?"
-msgstr "የት ያስኬዳሉት?"
-
-msgid "Which board do you have?"
-msgstr "የትኛው ቦርድ አለዎት?"
-
-msgid "Which guest architecture?"
-msgstr "የትኛው የእንግዳ አርክቴክቸር?"
-
-msgid "Which processor does it use?"
-msgstr "የትኛውን ፕሮሰሰር ይጠቀማል?"
-
-msgid "YOUR MATCH"
-msgstr "የአንተ ማጣመር"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "የአንተ ሃርድዌር። የአንተ ሊኑክስ።"
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← ወደ ኋላ"
-
-
-msgid "Remote Desktop"
-msgstr "የርቀት ዴስክቶፕ"
-
-msgid "1 language"
-msgstr "1 ቋንቋ"
-
-msgid "A desktop for everyday work"
-msgstr "ለዕለት ተዕለት ሥራ የሚሆን ዴስክቶፕ"
-
-msgid "All features"
-msgstr "ሁሉም ባህሪያት"
-
-msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
-msgstr ""
-"የተጫኑ ሲስተሞች በሚገኘው RAM ላይ ተመስርተው የተጨመቀ swap ይጠቀማሉ። የሚደገፉ ማሽኖች ለዝቅተኛ ጫጫታ አሠራር፣ "
-"ሚዛናዊ አጠቃቀም ወይም አፈጻጸም የኃይል መገለጫዎችን ያቀርባሉ።"
-
-msgid "Keep source and destination side by side"
-msgstr "ምንጭንና መዳረሻን አጎራባች አድርገህ አቆይ"
-
-msgid "Keep two windows in view"
-msgstr "ሁለት መስኮቶችን በእይታ ውስጥ አቆይ"
 
 msgid "Browse and find files"
 msgstr "ፋይሎችን በመፈለግ ያስሱ"
 
 msgid "Browse cached listings when a source is offline"
 msgstr "ምንጭ ኦፍላይን ሲሆን በካሽ የተቀመጡ ዝርዝሮችን ያስሱ"
+
+msgid "Browse downloads"
+msgstr "የተወረዱ ፋይሎችን ያስሱ"
 
 msgid "Browse published packages"
 msgstr "የታተሙ ፓኬጆችን ያስሱ"
@@ -498,52 +150,68 @@ msgstr ""
 "በታቦች፣ በተከፋፈሉ መስኮቶች ወይም በMiller columns ያስሱ። የአካባቢ ድራይቮችን ይክፈቱ እና ከFiles በኩል "
 "ከኔትወርክ ማጋራት ጋር ይገናኙ።"
 
-msgid "Get to know your computer"
-msgstr "ኮምፒውተርህን አውቃ"
+msgid "Built in the open."
+msgstr "በክፍት መልኩ የተገነባ።"
+
+msgid "Built on shared work."
+msgstr "በተጋራ ሥራ ላይ የተገ"
+
+msgid "CPU architecture examples"
+msgstr "የCPU አርክቴክቸር ምሳሌዎች"
+
+msgid "CREDITS"
+msgstr "ክሬዲቶች"
 
 msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr "በቅንብሮች ውስጥ፣ የትኞቹ ተጠቃሚዎች ወይም ቡድኖ"
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr "ከዴስክቶፕ ስክሪን፣ መስኮት ወይም ክልል ይያዙ እና በሚደገፍ ኢንኮደር በሃርድዌር ላይ ቪዲዮ ይቀርጹ።"
 
-msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
-msgstr "በሌላ ታብ፣ በሌላ ፓን ወይም ከአውድ ምናሌው በመነሳት ተርሚናል ይክፈቱ።"
+msgid "Change settings from the taskbar"
+msgstr "ቅንብሮችን ከታስክባር ይለውጡ"
 
-msgid "Open a shared folder from Files"
-msgstr "ከፋይሎች የተጋራ ፎልደር ይክፈቱ።"
+msgid "Check firmware requirements first"
+msgstr "በመጀመሪያ የፈርምዌር መስፈርቶችን ያረጋግጡ"
 
-msgid "Organize files in one window"
-msgstr "ፋይሎችን በአንድ መስኮት ውስጥ ያደራጁ።"
-
-msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
-msgstr "ፋይሎችን ያደራጁ፣ ሶፍትዌር ይጫኑ እና ያዘምኑ፣ እንዲሁም UFLinux የዴስክቶፕ መተግበሪያዎችን ይመርምሩ።"
-
-msgid "PCs, virtual machines, and boards"
-msgstr "ፒሲዎች፣ ምናባዊ ማሽኖች እና ቦርዶች"
-
-msgid ""
-"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
-msgstr "ፎቶዎችን ለማደራጀት፣ የተወረዱ ፋይሎ"
+msgid "Check for updates in the live session"
+msgstr "በቀጥታ ክፍለ ጊዜ ውስጥ ለዝማኔዎች ይፈትሹ"
 
 msgid "Check recording requirements"
 msgstr "የቀረጻ መስፈርቶችን ያረጋግጡ"
 
+msgid "Check the target architecture."
+msgstr "የዒላማውን አርክቴክቸር ያረጋግጡ።"
+
 msgid "Check versions and download sizes"
 msgstr "ስሪቶችንና የማውረድ መጠኖችን ያረጋግጡ"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"የተጫኑ መተግበሪያዎችን ለመመልከት እና ለመጀመር በጎን ላይ መጠቀሚያ ፕሮግራሞችን ይምረጡ። አንድን መተግበሪያ ወደ ሠሌዳ "
+"ወይም ወደ ስራ አሞሌ ይጎትቱት ለመጠበቅ።"
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "የተጫኑ መተግበሪያዎችን ለመመልከት በጎን ለጎን መጠቀሚያ ፕሮግራሞችን ይምረጡ።"
 
 msgid ""
 "Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
 "open a menu first. The tool can save to a folder and copy the screenshot to "
 "the clipboard."
 msgstr ""
-"በኦቨርሌይ ውስጥ ስክሪን፣ ዊንዶው ወይም አሪያ ይምረጡ። መጀመሪያ ምናሌ መክፈት ካስፈለገዎት መዘግየት ያዘጋጁ። መሣሪያው"
-" ወደ ፎልደር ማስቀመጥና የስክሪን ምስሉን ወደ ክሊፕቦርድ ማባዛት ይችላል።"
+"በኦቨርሌይ ውስጥ ስክሪን፣ ዊንዶው ወይም አሪያ ይምረጡ። መጀመሪያ ምናሌ መክፈት ካስፈለገዎት መዘግየት ያዘጋጁ። መሣሪያው "
+"ወደ ፎልደር ማስቀመጥና የስክሪን ምስሉን ወደ ክሊፕቦርድ ማባዛት ይችላል።"
+
+msgid "Choose a display language on first boot."
+msgstr "በመጀመሪያው ጊዜ ሲነሳ የማሳያ ቋንቋ ይምረጡ።"
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"የፍለጋ ሳጥን ወይም አይኮን ይምረጡ፣ አጠቃላይ እይታን ያሳዩ ወይም ያደብቁ፣ እና በስራ አሞሌ ላይ የትኞቹ የሚሰሩ "
+"መተግበሪያዎች እንደሚታዩ ይምረጡ።"
 
 msgid "Choose a source on the app page"
 msgstr "በመተግበሪያ ገጹ ላይ ምንጭ ይምረጡ"
@@ -553,12 +221,133 @@ msgid ""
 msgstr "ለፒሲ፣ ለምናባዊ ማሽን ወይም ከተዘረ"
 
 msgid ""
+"Choose carefully. Verify your download. Follow the documentation for your "
+"device."
+msgstr "በጥንቃቄ ይምረጡ። የዲያብ"
+
+msgid "Choose screenshot options"
+msgstr "የስክሪንሽት አማራጮችን ይምረጡ"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "UFLinux ላይ የምትጫነውን ሃርድዌር መምረጥ።"
+
+msgid "Choose the right image"
+msgstr "ትክክለኛውን ምስል መምረጥ።"
+
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr "የስራ-ባር ቁጥጥርን ለማሳየት እና ቨርቹዋል ዴስክቶፖች እንዴት እንደሚስተዳደሩ መምረጥ"
+
+msgid "Choose who can connect"
+msgstr "ማን መገናኘት እንደሚችል መምረጥ።"
+
+msgid "Choose your desktop controls"
+msgstr "የሠሌዳ ቁጥጥሮችዎን ይምረጡ"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"ቋንቋዎን፣ የክልል ቅርጾችን እና የቁልፍ ሰሌዳ አቀማመጥ በቅንብሮች ውስጥ ያስተካክሉ። ጀምር የተጠቃለሉ መተግበሪያዎችን "
+"የተተረጎሙ ስሞችን እና መግለጫዎችን ያሳያል።"
+
+msgid "Choose your hardware to see available images."
+msgstr "ያሉትን ምስሎች ለማየት ሃርድዌርዎን ይምረጡ።"
+
+msgid "Choose your image"
+msgstr "ምስልዎን ይምረጡ"
+
+msgid "Compare device images"
+msgstr "የመሣሪያ ምስሎችን ያወዳድሩ"
+
+msgid "Configure the desktop"
+msgstr "የስራ столን ያስተካክሉ"
+
+msgid "Connect drives and shares"
+msgstr "ድራይቮችንና ሻርሶችን ያገናኙ"
+
+msgid "Connect during installation or first boot"
+msgstr "በማስገባት ወቅት ወይም በመጀመሪያው ማብራት ላይ ይገናኙ"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"ከSMB፣ NFS፣ SFTP፣ WebDAV ወይም FTP ሻርሶች ጋር ያገናኙ፤ ከኔትወርክ እይታም እንደገና ያገናኙ። የUSB "
+"ድራይቮች የመንቀሳቀስ እና የማውጣት መቆጣጠሪያዎች ካሏቸው በጎን ምሰሶ ላይ ይታያሉ።"
+
+msgid "Connect to a session"
+msgstr "ከሴሽን ጋር ያገናኙ"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"ከRDP ክላይንት ወይም ከብራውዘር ጋር ወደ UFLinux ማሽንዎ ያገናኙ። እያንዳንዱ የገባ ተጠቃሚ የግል ዴስክቶፕ ሴሽን "
+"ያገኛል።"
+
+msgid "Current language"
+msgstr "አሁናዊ ቋንቋ"
+
+msgid "DOWNLOAD UFLINUX"
+msgstr "UFLINUX ያውርዱ"
+
+msgid "Dark Ivy wallpaper: dark leaves with water droplets"
+msgstr "ዳርክ አይ"
+
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
+msgstr "የስራ መስኮት ምርጫዎች"
+
+msgid ""
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
+msgstr ""
+"UFLinux የሚባለውን አነስተኛ የAlpine Linux ዴስክቶፕ ያግኙ። ለፒሲዎች፣ ለቨርቹዋል ማሽኖች እና ለተመረጡ "
+"ቦርዶች ምስሎችን ያውርዱ።"
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr "በUFLinux ሶፍትዌር ውስጥ ያግኙ። የካታሎግ ተገኝነት በምንጮችዎ እና በአርክቴክቸርዎ ላይ ይመሰረታል።"
+
+msgid "Documentation"
+msgstr "ሰነድ ማዘጋጀት"
+
+msgid "Download"
+msgstr "ማውረድ"
+
+msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
 "the same release. Check the entry for your download and verify its GitHub "
 "artifact attestation."
 msgstr ""
-"ለISOs SHA256SUMS፣ ወይም ለዲስክ ምስሎች .sha256 sidecarን፣ ከዚያው ሪሌዝ ያውርዱ። ለማውረድዎ ያለውን"
-" መዝገብ ያረጋግጡ እና የGitHub artifact attestation-ውን ያረጋግጡ።"
+"ለISOs SHA256SUMS፣ ወይም ለዲስክ ምስሎች .sha256 sidecarን፣ ከዚያው ሪሌዝ ያውርዱ። ለማውረድዎ ያለውን "
+"መዝገብ ያረጋግጡ እና የGitHub artifact attestation-ውን ያረጋግጡ።"
+
+msgid ""
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
+"with checksum links and an image selection wizard."
+msgstr ""
+"UFLinux ISO እና የዲስክ ምስሎችን ያውርዱ። በአርክቴክቸር እና በመሣሪያ ይምረጡ፣ ከchecksum አገናኞች እና "
+"ከምስል ምርጫ ዊዘርድ ጋር።"
+
+msgid "Downloads"
+msgstr "ማውረዶች"
+
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
+msgstr ""
+"አንድን መተግበሪያ ከጀምር ወይም ከፋይሎች ይጎትቱት ለሠሌዳ አጭር መንገድ ለመፍጠር፣ ወይም በስራ አሞሌ መነሻዎች መካከል "
+"ያረፉት ለማጥበብ። በአንድ ጊዜ ለመንቀሳቀስ ብዙ ሠሌዳ አዶዎችን ይምረጡ።"
+
+msgid "Experimental"
+msgstr "ሙከራዊ"
 
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr "ሙከራዊ ምስል። በSpacemiT K1 ላይ ተከታታይ ኮንሶል መጠቀም ያቅዱ።"
@@ -570,6 +359,18 @@ msgstr "ሙከራዊ ምስል። አሁን ያለው Dragon Q6A boot chain አ�
 
 msgid "Explore UFLinux Files"
 msgstr "UFLinux ፋይሎችን ይመ"
+
+msgid "Explore UFLinux Software"
+msgstr "UFLinux ሶፍትዌርን መመርመር"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "UFLinux የድር ብራ"
+
+msgid "Explore UFLinux features"
+msgstr "UFLinux ባህሪያትን መመርመር"
+
+msgid "Explore features"
+msgstr "ባህሪያትን ፍለግ"
 
 msgid "Features"
 msgstr "ባህሪያት"
@@ -594,53 +395,131 @@ msgid ""
 "Find apps, manage windows, and change everyday settings from a familiar "
 "taskbar on the Pila Wayland desktop."
 msgstr ""
-"መተግበሪያዎችን ፈልግ፣ መስኮቶችን ያስተዳድር፣ እና በPila Wayland ዴስክቶፕ ላይ ካለው የተለመደ ታስክባር ዕለታዊ"
-" ቅንብሮችን ቀይር።"
+"መተግበሪያዎችን ፈልግ፣ መስኮቶችን ያስተዳድር፣ እና በPila Wayland ዴስክቶፕ ላይ ካለው የተለመደ ታስክባር ዕለታዊ "
+"ቅንብሮችን ቀይር።"
 
 msgid ""
 "Find apps, pick an APK or Flatpak source where available, and see what will "
 "change before you update."
 msgstr "መተግበሪያዎችን ፈልግ፣ APK ወይም Flatpak ምንጭ ካለ መምረጥ፣ እና ከማዘመንህ"
 
-msgid "Choose your hardware to see available images."
-msgstr "ያሉትን ምስሎች ለማየት ሃርድዌርዎን ይምረጡ።"
-
-msgid "Compare device images"
-msgstr "የመሣሪያ ምስሎችን ያወዳድሩ"
-
-msgid "Connect drives and shares"
-msgstr "ድራይቮችንና ሻርሶችን ያገናኙ"
+msgid "Find my image"
+msgstr "ምስሌን ፈልግ"
 
 msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
 msgstr ""
-"ከSMB፣ NFS፣ SFTP፣ WebDAV ወይም FTP ሻርሶች ጋር ያገናኙ፤ ከኔትወርክ እይታም እንደገና ያገናኙ። የUSB "
-"ድራይቮች የመንቀሳቀስ እና የማውጣት መቆጣጠሪያዎች ካሏቸው በጎን ምሰሶ ላይ ይታያሉ።"
+"በሲስተም መረጃ ውስጥ የፕሮሰሰር፣ የግራፊክስ እና የማከማቻ ዝርዝሮችን ፈልግ። የትኞቹ መተግበሪያዎች CPU ወይም ማህደረ "
+"ትውስታ በእውነተኛ ጊዜ እ"
 
-msgid "Connect to a session"
-msgstr "ከሴሽን ጋር ያገናኙ"
+msgid "Find the right image, or go straight to the complete list."
+msgstr "ትክክለኛውን ምስል ያግኙ፣ ወይም በቀጥታ ወደ ሙሉ ዝርዝሩ ይሂዱ።"
+
+msgid "Find your image"
+msgstr "ምስልዎን ያግኙ"
+
+msgid "GET STARTED"
+msgstr "መጀመር"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "ጂነሪክ ISO · ተኳኋኝ ፈርምዌር ያስፈልጋል"
+
+msgid "Get started"
+msgstr "መጀመር"
+
+msgid "Get system packages and apps from one repository"
+msgstr "ስርዓት ጥቅልሎችን እና መተግበሪያዎችን ከአንድ ምንጭ ያግኙ"
+
+msgid "Get to know your computer"
+msgstr "ኮምፒውተርህን አውቃ"
+
+msgid "Getting started"
+msgstr "መጀመር"
+
+msgid "How to check your architecture"
+msgstr "አርኪቴክቸርህን እንዴት መፈተሽ እንደሚቻል"
+
+msgid "How would you like to start?"
+msgstr "እንዴት መጀመር ትፈልጋለህ?"
+
+msgid "IMAGE SELECTOR"
+msgstr "የምስል ምርጫ"
 
 msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
 msgstr ""
-"ከRDP ክላይንት ወይም ከብራውዘር ጋር ወደ UFLinux ማሽንዎ ያገናኙ። እያንዳንዱ የገባ ተጠቃሚ የግል ዴስክቶፕ ሴሽን"
-" ያገኛል።"
-
-msgid "Current language"
-msgstr "አሁናዊ ቋንቋ"
+"የISO መጫን እና የቦርድ-ምስል የመጀመሪያ ማስጀመር የተለያዩ ሂደቶችን ይከተላሉ። ለፓርቲሽን መስፈርቶች፣ የመግቢያ "
+"ዝርዝሮች፣ የሂሳብ ማዋቀር እና ማዘመን ሰነዱን አንብብ።"
 
 msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr "በቅንብሮች ውስጥ፣ የትኞቹ ተጠቃሚዎች ወይም ቡድኖ"
+
+msgid "Install and make it yours"
+msgstr "ጫን እና የአንተ ያድርገው"
+
+msgid "Installed PC, board & VM images"
+msgstr "የተጫኑ PC፣ ቦርድ እና VM ምስሎች"
+
+msgid "Installed disk · XFS"
+msgstr "የተጫነ ዲስክ · XFS"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"የተጫኑ ሲስተሞች በሚገኘው RAM ላይ ተመስርተው የተጨመቀ swap ይጠቀማሉ። የሚደገፉ ማሽኖች ለዝቅተኛ ጫጫታ አሠራር፣ "
+"ሚዛናዊ አጠቃቀም ወይም አፈጻጸም የኃይል መገለጫዎችን ያቀርባሉ።"
+
+msgid "Installed virtual disk"
+msgstr "የተጫነ ምናባዊ ዲስክ"
+
+msgid "I’m not sure"
+msgstr "እርግጠኛ አይደለሁም"
+
+msgid "Keep source and destination side by side"
+msgstr "ምንጭንና መዳረሻን አጎራባች አድርገህ አቆይ"
+
+msgid "Keep two windows in view"
+msgstr "ሁለት መስኮቶችን በእይታ ውስጥ አቆይ"
+
+msgid ""
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
+msgstr "ቅጠልና ግንድ በአንድ ቀጣይ ቬክተር"
+
+msgid "Learn about browser extensions"
+msgstr "ስለ ብራውዘር ማስፋፊያዎች ያግኙ"
+
+msgid "Less noise.<br>More Linux."
+msgstr "ያነሰ ጫጫታ።<br>በበለጠ ሊኑክስ።"
+
+msgid "Live / installer ISOs"
+msgstr "ላይቭ / ኢንስታለር ISOዎች"
+
+msgid "Live desktop / installer"
+msgstr "ላይቭ ዴስክቶፕ / ኢንስታለር"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
 "are experimental. Check the device guide and available assets for your "
 "release."
 msgstr ""
 "ለPCs፣ UEFI ምናባዊ ማሽኖች እና Raspberry Pi 3–5 አስቀድመው የተገነቡ ምስሎችን በሪሊዝ ዲውኖዶች ውስጥ "
 "ፈልግ። የDragon Q6A-ክፍል እና የSpacemiT K1 ቦርድ ምስሎች ሙከራዊ ናቸው። ለሪሊዝህ የመሣሪያ መመሪያውን "
 "እና ያሉትን ሀብቶች ይመልከት።"
+
+msgid "Made to feel at home."
+msgstr "በቤት ውስጥ እንደሆንክ የሚያሰማው ሁኔታ።"
+
+msgid "Main navigation"
+msgstr "ዋና ኒቭጌሽን"
 
 msgid "Manage memory and power"
 msgstr "ማህደረ ትውስታን እና ኃይልን ያስተዳድር"
@@ -655,14 +534,30 @@ msgstr ""
 "የፕሮግራሞችን የተጫነ ሶፍትዌር እና ያሉ ዝመናዎች ያስተዳድር። ቅጂዎችን እና መጠኖችን ይገመግም፣ በተናጠል ወይም አንድ "
 "ላይ ያዘም"
 
-msgid "Apps and software"
-msgstr "መተግበሪያዎች እና ሶፍትዌር"
+msgid "Manage updates"
+msgstr "ዝመናዎችን ያስተዳድሩ"
 
-msgid "Architecture and boot coverage"
-msgstr "አርክቴክቸር እና የቡት ሽፋን"
+msgid "Match the guest configuration, not the browser"
+msgstr "የጎስት ቅንብርን ያመሳስሉ፣ ብራውዘሩን አይ"
 
-msgid "Back to the page"
-msgstr "ወደ ገጹ መልሰህ"
+msgid "Match video formats to your hardware"
+msgstr "የቪዲዮ ቅርጸቶችን ከሃርድዌርዎ ጋር አስማምጡ"
+
+msgid "Most modern PCs and laptops"
+msgstr "አብዛኞቹ ዘመናዊ ፒሲዎች እና ላፕቶፖች"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
+msgstr ""
+"በተከፋፈሉ እይታዎች፣ ቅድመ-እይታዎች እና የመዝገብ መሣሪያዎች ባሉት የፋይል አስተዳዳሪ ውስጥ በአካባቢ ፎልደሮች፣ "
+"በዩኤስቢ ድራይቮች እና በኔትወርክ መጋራቶች መካከል ይንቀሳቀሱ።"
+
+msgid "No languages found."
+msgstr "ምንም ቋንቋዎች አልተገኙም።"
+
+msgid "Not sure where to start?"
+msgstr "ከየት መጀመር እንዳለብህ እርግጠኛ አይደለህም?"
 
 msgid ""
 "Offers for the same app can appear together on one page. See the repository "
@@ -672,8 +567,118 @@ msgstr ""
 "ለተመሳሳዩ አፕ የሚቀርቡ አማራጮች በአንድ ገጽ ላይ አብረው ሊታዩ ይችላሉ። ሪፖዚቶሪውን ወይም Flatpak ሪሞትን "
 "ይመልከቱ፣ የሚፈልጉትን አማራጭ ይምረጡ፣ እና ለዚያ አፕ ተመራጭ ምንጭ ያስቀምጡ።"
 
-msgid "Window tiling and displays"
-msgstr "የመስኮት ታይሊንግ እና ማሳያዎች"
+msgid "Older releases"
+msgstr "የቆዩ ስሪቶች"
+
+msgid ""
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
+msgstr ""
+"በLinux ላይ፣ <code>uname -m</code> የሚሠራውን ኬርነል አርክቴክቸር ይዘግባል። ለArm ቦርዶች፣ የቡት "
+"ፈርምዌርን ያረጋግጡ እና ካለ ለቦርዱ ልዩ የሆነ ኢሜጅ ይጠቀሙ።"
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"በLinux ላይ uname -m ያስሩ። በWindows ላይ፣ Settings → System → About → System type "
+"ይክፈቱ። ARM እና RISC-V ቦርዶች ተኳኋኝ ፈርምዌር ያስፈልጋቸዋል፤ ተመሳሳይ CPU ብቻ በቂ አይደለም። እርግጠኛ "
+"ካልሆኑ፣ ከማውረድዎ በፊት የፕሮጀክቱ"
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"ከፓነሉ የሚመጣ Open Network፣ Bluetooth፣ Sound ወይም Power። ማያ ገጾችን ያስተካክሉ እና መጠናቸውን "
+"በSettings ውስጥ ያስተካክሉ። Appearance ጨለማ እና ብሩህ ዘይቤዎችን ይቆጣጠራል እንዲሁም ዳራ መምረጥ "
+"ይፈቅድልዎታል።"
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"ሶፍትዌርን ይክፈቱ እና ምንጮችን በእጅ ለመፈተሽ ዝማኔ ይምረጡ። በምርጫዎች ውስጥ ሲነቃቀር በተጭነ ስርዓት ላይ ራስ-ሰር "
+"ፍተሻ ይቀጥላል።"
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"ፕሮሰሰርን፣ ግራፊክስን፣ ማከማቻን እና የኦፕሬቲንግ ሲስተምን ለመመርመር የሲስተም መረጃን ይክፈቱ። የሚሽን ማዕከል "
+"በቀጥታ የሀብት አጠቃቀምን እና እየሰሩ ያሉ ሂደቶችን ያሳያል።"
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr "በሌላ ታብ፣ በሌላ ፓን ወይም ከአውድ ምናሌው በመነሳት ተርሚናል ይክፈቱ።"
+
+msgid "Open a shared folder from Files"
+msgstr "ከፋይሎች የተጋራ ፎልደር ይክፈቱ።"
+
+msgid "Open installed apps from Files"
+msgstr "ከፋይሎች የተጫኑ መተግበሪያዎችን ክፈት"
+
+msgid "Organize files in one window"
+msgstr "ፋይሎችን በአንድ መስኮት ውስጥ ያደራጁ።"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr "ፋይሎችን ያደራጁ፣ ሶፍትዌር ይጫኑ እና ያዘምኑ፣ እንዲሁም UFLinux የዴስክቶፕ መተግበሪያዎችን ይመርምሩ።"
+
+msgid "Original source"
+msgstr "ዋና ምንጭ"
+
+msgid "Other hardware / I’m not sure"
+msgstr "ሌላ ሃርድዌር / እርግጠኛ አይደለሁም"
+
+msgid "Overview"
+msgstr "አጠቃላይ እይታ"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr "አጠቃላይ እይታ በአንድ ሠሌዳ ላይ ፋይሎችን እና ቅንብሮችን ያሳያል እና በጎ በኩል ባዶ ሠሌዳ"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"አጠቃላይ እይታ ክፍት ማሞሌዎችን እና የሠሌዳ ትንሽ ምስሎችን ያሳያል። ማሞሌን ወደ ትንሽ ስዕል ለመንቀሳቀስ ይጎትቱ።"
+
+msgid "PC or laptop"
+msgstr "ፒሲ ወይም ላፕቶፕ"
+
+msgid "PCs, virtual machines, and boards"
+msgstr "ፒሲዎች፣ ምናባዊ ማሽኖች እና ቦርዶች"
+
+msgid ""
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
+msgstr "ፎቶዎችን ለማደራጀት፣ የተወረዱ ፋይሎ"
+
+msgid "Pick a prebuilt image"
+msgstr "አስቀድመው የተገነባ ምስል ይምረጡ"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "Pila ምስሉን ከማስቀመጥዎ በፊት የመስኮቱን ቦታ ቅድመ እይታ ያሳያል።"
+
+msgid "Prepare your media"
+msgstr "ሚዲያዎን ያዘጋጁ"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Super+Sን ይጫኑ ወይም ፈልግ በምትለው ፋይል ውስጥ ያሉትን ፕሮግራሞችና ፋይሎችን ለማግኘት ጠቅ ያድርጉ ውጤቶችን ወደ "
+"ፕሮግራሞች ወይም ፋይሎች አጣራ፣ ውጤትን ከመክፈት በፊት ዝርዝሮችን ለማየት ቀስት ቁልፎችን ይጠቀሙ"
 
 msgid ""
 "Preview a selected file with Space, bookmark folders you visit often, and "
@@ -695,8 +700,32 @@ msgstr "Print Screen የመያዝ ኦቨርሌይን ይከፍታል።"
 msgid "Read about memory compression"
 msgstr "ስለ ማህ"
 
+msgid "Read about software updates"
+msgstr "ስለ ሶፍትዌር ዝማኔዎች ያንብቡ"
+
+msgid "Read about updates and packages"
+msgstr "ስለ ዝመናዎችና ጥቅሎች"
+
+msgid "Read documentation"
+msgstr "ሰነዶችን ያንብቡ"
+
+msgid "Read the Files guide"
+msgstr "የፋይሎች መመሪያን ያንብቡ"
+
+msgid "Read the Remote Desktop guide"
+msgstr "የሩቅ ዴስክቶፕ መመሪያን ያንብቡ"
+
+msgid "Read the Software centre guide"
+msgstr "የሶፍትዌር ማዕከል መመሪያን ያንብቡ"
+
+msgid "Read the browser guide"
+msgstr "የብራውዘር መመሪያን ያንብቡ"
+
 msgid "Read the desktop guide"
 msgstr "የዴስክቶፕ መመሪያውን ያንብቡ"
+
+msgid "Read the first-boot guide"
+msgstr "የመጀመሪያ ጊዜ መነሻ መመሪያውን ያንብቡ"
 
 msgid "Read the installation guide"
 msgstr "የመጫኛ መመሪያውን ያንብቡ"
@@ -704,46 +733,56 @@ msgstr "የመጫኛ መመሪያውን ያንብቡ"
 msgid "Read the screen capture guide"
 msgstr "የስክሪን ካፕቸር መመሪያውን ያንብቡ"
 
+msgid "Read the setup guide"
+msgstr "የማዋቀሪያ መመሪያውን ያንብቡ"
+
+msgid "Read the upgrade guide"
+msgstr "የዝማኔ መመሪያውን ያንብቡ"
+
 msgid "Ready for browsing and email"
 msgstr "ለብራውዝንግ እና ለኢሜይል ዝግጁ"
+
+msgid "Recommended image"
+msgstr "የሚመከር ምስል"
 
 msgid "Record a walkthrough"
 msgstr "የመመሪያ ትራክ ቀረጻ ያድርጉ"
 
 msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
 "you choose audio and quality."
 msgstr ""
-"ማሳያውን ወይም የተመረጠ አካባቢ ያቀርጹ፣ ከዚያም ለማቆም ወይም ለማቆሚያ የታስክባር ታይመርን ይጠቀሙ። ቅንብሮች የቀረጻ"
-" ባክኤንድ ይገኛ መሆኑን ያ"
+"ማሳያውን ወይም የተመረጠ አካባቢ ያቀርጹ፣ ከዚያም ለማቆም ወይም ለማቆሚያ የታስክባር ታይመርን ይጠቀሙ። ቅንብሮች የቀረጻ "
+"ባክኤንድ ይገኛ መሆኑን ያ"
 
-msgid "See where an app comes from"
-msgstr "አፕ ከየት እንደመጣ ይመልከቱ"
+msgid "Release downloads"
+msgstr "የዲያብሎችን ማ"
 
-msgid "Select the server type before entering the address."
-msgstr "አድራሻውን ከመግባትዎ በፊት የአገልጋይ ዓይነቱን ይምረጡ።"
+msgid "Release information from GitHub"
+msgstr "መረጃን ከGitHub ያስረክቡ"
 
-msgid ""
-"Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
-msgstr ""
-"መስኮትን ወደ አቀማመጥ ለማስተካከል ወደ ማሳያው የላይኛው ክፍል በመጎተት ወይም Super+Z በመጫን ያስተካክሉት። "
-"አስቀድመው የተዘጋጀን ይምረጡ ወይም የራስዎን አቀማመጥ ይነድፉ፣ ከዚያም በመስኮቶች መካከል ያሉትን ክፍተቶች ያስተካክሉ።"
+msgid "Release notes"
+msgstr "የልቀት ማስታወሻዎች"
 
-msgid ""
-"Software keeps the last catalog it downloaded from each source. If a "
-"repository cannot refresh, you can still browse its cached listings and see "
-"the refresh status."
-msgstr "ሶፍትዌሩ ከእያንዳንዱ ምንጭ የወረደውን የመጨረ"
+msgid "Remote Desktop"
+msgstr "የርቀት ዴስክቶፕ"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "በUFLinux ቅንብሮች ውስጥ የሩቅ ዴስክቶፕ ውቅር"
 
 msgid ""
 "Remote Desktop is off on a fresh install and can be enabled in Settings."
 msgstr "ሪሞት ዴስክቶፕ በአዲስ ጭነት ላይ የተገለለ ነው፤ በቅንብሮች ውስጥ ሊነቃ ይችላል።"
 
+msgid "Report an issue"
+msgstr "ችግር ዘግበው"
+
 msgid "Review the configuration"
 msgstr "ውቅሩን ያጤኑ"
+
+msgid "Saved release information"
+msgstr "የተቀመጠ የልቀት መረጃ"
 
 msgid "Screenshots and screen recording"
 msgstr "የስክሪን ምስሎች እና የስክሪን ቀረጻ"
@@ -756,16 +795,110 @@ msgstr ""
 "ከመጀመሪያ ማያ ገጽ ይፈልጉ፣ በብዛት ከሚጠቀሙባቸው መተግበሪያዎች ላይ ፒን ያድርጉ፣ እና የተግባር ሰሌዳ ቁልፍ ላይ "
 "አውሮ የመስኮቶቹን ቅድመ እይታ ያዩ። ሰዓቱ የቀን መቁጠሪያ እና የማሳወቂያ ማዕከል ይከፍታል።"
 
+msgid "Search from the taskbar"
+msgstr "ከታስስትባሩ ፈልግ"
+
 msgid "Search languages"
 msgstr "ቋንቋዎችን ይፈልጉ"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr "ፍለጋ ከፋይሎች በላይ ተዛማጅ መተግበሪያዎችን ይዘረዝራል እና ለተመረጠው ውጤት ተግባራትን ያሳያል።"
 
 msgid ""
 "See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
 "and power settings to your machine."
 msgstr "UFLinux በAlpine Linux ላይ እንዴት እንደሚገነባ፣ ሶፍት"
 
+msgid "See more in the file list"
+msgstr "በፋይል ዝርዝር ውስጥ ተጨማሪ ይመልከቱ"
+
+msgid "See supported devices"
+msgstr "የሚደገፉ መሣሪያዎችን ይመልከቱ"
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"UFLinux ዴስክቶፕ፣ መተግበሪያዎች፣ የስክሪን መያዝ፣ ሩቅ ዴስክቶፕ፣ የሃርድዌር አማራጮች እና የAlpine Linux "
+"መሠረትን ይመልከቱ።"
+
+msgid "See the desktop"
+msgstr "ዴስክቶፕን ይመልከቱ"
+
+msgid "See what the machine is doing"
+msgstr "ማሽኑ ምን እያደረገ እንደሆነ ተመልከት"
+
+msgid "See where an app comes from"
+msgstr "አፕ ከየት እንደመጣ ይመልከቱ"
+
+msgid "Select a file and press Space to open the preview."
+msgstr "ፋይል ይምረጡ እና ለማስታወስ ስፔስን ይጫኑ።"
+
+msgid "Select language"
+msgstr "ቋንቋ ይምረጡ"
+
+msgid "Select several desktop icons to move them together."
+msgstr "አብረው ለማንቀሳቀስ በርካታ የዴስክቶፕ አይኮኖችን ይምረጡ።"
+
+msgid "Select the server type before entering the address."
+msgstr "አድራሻውን ከመግባትዎ በፊት የአገልጋይ ዓይነቱን ይምረጡ።"
+
+msgid "Set up a preinstalled computer"
+msgstr "ቅድመ-ተጭን ኮምፒውተር ያዘጋጁ"
+
+msgid "Set your language and region"
+msgstr "ቋንቋዎን እና ክልልዎን ያስተካክሉ"
+
+msgid "Single-board computer"
+msgstr "ነጠላ-ቦርድ ኮምፒውተር"
+
+msgid "Skip to content"
+msgstr "ወደ ይዘት ያልፉ"
+
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
+msgstr ""
+"መስኮትን ወደ አቀማመጥ ለማስተካከል ወደ ማሳያው የላይኛው ክፍል በመጎተት ወይም Super+Z በመጫን ያስተካክሉት። "
+"አስቀድመው የተዘጋጀን ይምረጡ ወይም የራስዎን አቀማመጥ ይነድፉ፣ ከዚያም በመስኮቶች መካከል ያሉትን ክፍተቶች ያስተካክሉ።"
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr "ሶፍትዌሩ ከእያንዳንዱ ምንጭ የወረደውን የመጨረ"
+
+msgid "Source and attribution"
+msgstr "ምንጭ እና መመዝገቢያ"
+
+msgid "Start a private session"
+msgstr "የግል ሴሽን ጀምር"
+
+msgid "Start again"
+msgstr "እንደገና ጀምር"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "የመጀመሪያ ምናሌ እ"
+
+msgid "Start menu and taskbar"
+msgstr "የመጀመሪያ ምናሌ እና የተግባር አሞሌ"
+
 msgid "Start with fewer distractions"
 msgstr "በአነስተኛ ትኩረት መስበር ጋር ጀምር"
+
+msgid "Store"
+msgstr "መጋዘን"
+
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
+msgstr ""
+"ከቅንብሮች → ሠሌዳ ወደ ተለዋዋጭ ሠሌዳዎች ከአንድ ሠሌዳ ለመቀየር። Super+Tab በመጠቀም አጠቃላይ እይታን ክፈት "
+"እና መስኮቶችን በሠሌዳዎች መካከል ይጎትቱ። Pila በተለዋዋጭ ሁነታ አንድ ባዶ ሠሌዳ ያዘጋጃል።"
 
 msgid "System Information guide"
 msgstr "የሲስተም መረጃ መመሪያ"
@@ -775,6 +908,15 @@ msgstr "የሲስተም መረጃ የአሁኑን ማሽን አጠቃላይ እ�
 
 msgid "Take a screenshot without leaving the desktop"
 msgstr "ዴስክቶፕን ሳትለቅ ስክሪን ምስል ውሰድ"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "የስራ አሞሌ ፍለጋ ተዛማጅ መተግበሪያዎችን እና ፋይልን ያሳያል"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr "ለፕሮጀክቱ እና ለጥበባቸው ጀርባ ላሉት ሰዎች አመሰግናለሁ።"
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "በUFLinux ፋይሎች ውስጥ የተጫኑ መተግበሪያዎችን የሚያሳይ የመተግበሪያ ገጽ"
 
 msgid "The Connect to Server dialog with address and login fields"
 msgstr "የአድራሻ እና የመግቢያ መስኮች ያሉት ከአገልጋይ ጋር ይገናኙ የሚለው ዲያሎግ"
@@ -788,8 +930,81 @@ msgstr "የኔትወርክ ምናሌ የግንኙነት መቆጣጠሪያዎች
 msgid "The Pila tiling chooser with a highlighted window position"
 msgstr "የፒላ ታይሊንግ መምረጫ የተለየ የመስኮት ቦ"
 
-msgid "Use quick settings"
-msgstr "ፈጣን ቅንብሮችን ይጠቀሙ"
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"የሩቅ ዴስክቶፕ አገልግሎት ለእያንዳንዱ ተጠቃሚ የተለየ የPila ሴሽን ይጀምራል። ከሌላ መሣሪያ ለመክፈት ተፈጥሯዊ "
+"የRDP ክላይንት ወይም አማራጭ የብራውዘር ክላይንት ይጠቀሙ።"
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "በUFLinux ዴስክቶፕ ላይ ያለው የመጀመሪያ ምናሌ እና የተግባር ሰሌዳ"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "የ UFLinux ማዘጋጀት መግባባት ማሳያ ማሳያ ቋንቋ ምርጫ ማሳያ"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "UFLinux ዌብ ብራውዘር በመደበኛው ጨለማ ገጽታው"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr "UFLinux ዌብ ብራውዘር አጭር የመሣሪያ አሞሌ እና አግድም ታቦችን ይጠቀማል።"
+
+msgid "The UFLinux desktop"
+msgstr "የUFLinux ዴስክቶፕ"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "UFLinux ግራፊካዊ አቃኝ የእንኳን ደህና መጣህ ማያ ገጽ"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "የኔትወርክ ምናሌው ክፍት ያለው UFLinux የተግባር አሞሌ"
+
+msgid ""
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
+msgstr ""
+"የኮድክ ማጣሪያው ለጣቢያዎች የሚታወቁትን የቪዲዮ ቅርጸቶች በሚገኝ የሃርድዌር ዲኮዲንግ መሰረት ይገድባል። የሚደገፉ "
+"ጣቢያዎች ማሽኑ በሃርድዌር መፍታት የሚችለውን ቅርጸት መምረጥ ይችላሉ።"
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
+msgstr ""
+"የአሁኑ የብሊድ ማትሪክስ x86_64 ISOዎችን በBIOS እና በUEFI ውስጥ ይመረምራል፣ ለሌሎቹ ISOዎች ደግሞ "
+"ከአርክቴክቸር ጋር የተያያዙ የቡት እና የመጫኛ ፈተናዎችን ይጠቀማል። የመሣሪያ ምስሎች ለየብቻ የማረጋገጫ ሽፋን አላቸው።"
+
+msgid ""
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"ነባሩ አግድም አቀማመጥ የጎን ገጽ ቁልፉን ይደብቃል። በ about:config ከ "
+"browser.uflinux.showSidebarButton ቅድሚያ አንቃው።"
+
+msgid "The graphical installer guides you through setup from the live session."
+msgstr "ግራፊካዊው ኢንስቶለር ከላይቭ ሴሽን ጀምሮ በማዋቀር ሂደት ውስጥ ያመራልዎታል።"
+
+msgid "The system underneath"
+msgstr "ከታች"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr ""
+"የግድግዳ ስእል በUFLinux ዴስክቶፕ ስክሪንሾች ላይም ይታያል። የግድግዳ ስእል ተዋጽኦዎች ተመሳሳይ ፈቃድ ይጠብቃሉ።"
+
+msgid "This image matches your selected device and architecture."
+msgstr "ይህ ምስል ከመረጡት መሣሪያ እና አርክቴክቸር ጋር ይጣጣማል።"
+
+msgid "This release has no image for your selection."
+msgstr "ይህ ስሪት ለምርጫዎ ምንም ምስል የለውም።"
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "በ UFLinux ሠሌዳ ላይ የተመረጡ ሶስት አዶዎች"
+
+msgid "Try UFLinux"
+msgstr "UFLinux ሞክር"
 
 msgid ""
 "Try a live desktop, install on a PC, or start with a prebuilt image for a "
@@ -804,6 +1019,9 @@ msgstr "ሕያው ዴስክቶፕን በPC ላይ ሞክር።"
 msgid "UFLinux Files"
 msgstr "UFLinux ፋይሎች"
 
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr "UFLinux ፋይሎች በፎልደሩ ዳር ላይ ማስታወሻ ማሳያ ውስጥ ፎቶ ማሳያ"
+
 msgid "UFLinux Files with the Home folder, sidebar, and view controls"
 msgstr "UFLinux የHome ፎልደር፣ የጎን ምናሌ እና የእይታ መቆጣጠሪያዎች ያላቸው ፋይሎች"
 
@@ -814,42 +1032,15 @@ msgid "UFLinux Software"
 msgstr "UFLinux ሶፍትዌር"
 
 msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
 msgstr ""
 "UFLinux ሶፍትዌሩ የተዋቀሩ የAPK ሪፖዚቶሪዎችን እና Flatpak ሪሞቶችን በአንድ ካታሎግ ውስጥ ያስገባል። በአፕ "
 "ገጽ ላይ ያለ የሚገኝ ምንጭ ይምረጥ እና በManage ስር ለማዘመን ይፈትን።"
 
 msgid "UFLinux Software showing the Discover page and application categories"
 msgstr "UFLinux የDiscover ገጽን እና የመተግበሪያ ምድቦችን የሚያሳይ ሶፍት"
-
-msgid ""
-"The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
-msgstr ""
-"የኮድክ ማጣሪያው ለጣቢያዎች የሚታወቁትን የቪዲዮ ቅርጸቶች በሚገኝ የሃርድዌር ዲኮዲንግ መሰረት ይገድባል። የሚደገፉ "
-"ጣቢያዎች ማሽኑ በሃርድዌር መፍታት የሚችለውን ቅርጸት መምረጥ ይችላሉ።"
-
-
-msgid "Explore UFLinux Software"
-msgstr "UFLinux ሶፍትዌርን መመርመር"
-
-msgid "Explore UFLinux Web Browser"
-msgstr "UFLinux የድር ብራ"
-
-msgid "Explore UFLinux features"
-msgstr "UFLinux ባህሪያትን መመርመር"
-
-msgid "Start menu and taskbar"
-msgstr "የመጀመሪያ ምናሌ እና የተግባር አሞሌ"
-
-msgid "The UFLinux graphical installer welcome screen"
-msgstr "UFLinux ግራፊካዊ አቃኝ የእንኳን ደህና መጣህ ማያ ገጽ"
-
-msgid "The UFLinux taskbar with the Network menu open"
-msgstr "የኔትወርክ ምናሌው ክፍት ያለው UFLinux የተግባር አሞሌ"
 
 msgid "UFLinux Software showing two example application updates"
 msgstr "UFLinux ሁለት የምሳሌ የአፕሊኬሽን ዝመናዎችን የሚያሳይ"
@@ -860,283 +1051,46 @@ msgstr "UFLinux የሃርድዌር አጠቃላይ እይታን የሚያሳይ"
 msgid "UFLinux Web Browser"
 msgstr "UFLinux የድር ብራውዘር"
 
-msgid "{count} languages"
-msgstr "{count} ቋንቋዎች"
-
-msgid "Learn about browser extensions"
-msgstr "ስለ ብራውዘር ማስፋፊያዎች ያግኙ"
-
-msgid "See what the machine is doing"
-msgstr "ማሽኑ ምን እያደረገ እንደሆነ ተመልከት"
-
-msgid "Start a private session"
-msgstr "የግል ሴሽን ጀምር"
-
-msgid "Start menu and pinned apps on the taskbar."
-msgstr "የመጀመሪያ ምናሌ እ"
-
-msgid "Read the Remote Desktop guide"
-msgstr "የሩቅ ዴስክቶፕ መመሪያን ያንብቡ"
-
-msgid "Read the Software centre guide"
-msgstr "የሶፍትዌር ማዕከል መመሪያን ያንብቡ"
-
-msgid "Read the browser guide"
-msgstr "የብራውዘር መመሪያን ያንብቡ"
-
-msgid "Release downloads"
-msgstr "የዲያብሎችን ማ"
-
-msgid "Manage updates"
-msgstr "ዝመናዎችን ያስተዳድሩ"
-
-msgid "Pick a prebuilt image"
-msgstr "አስቀድመው የተገነባ ምስል ይምረጡ"
-
-msgid "Pila previews the window position before you drop it."
-msgstr "Pila ምስሉን ከማስቀመጥዎ በፊት የመስኮቱን ቦታ ቅድመ እይታ ያሳያል።"
-
-msgid "Read about updates and packages"
-msgstr "ስለ ዝመናዎችና ጥቅሎች"
-
-msgid "See supported devices"
-msgstr "የሚደገፉ መሣሪያዎችን ይመልከቱ"
-
-msgid "Explore features"
-msgstr "ባህሪያትን ፍለግ"
-
-msgid ""
-"Find processor, graphics, and storage details in System Information. Use "
-"Mission Center to see which apps are using CPU or memory in real time."
-msgstr ""
-"በሲስተም መረጃ ውስጥ የፕሮሰሰር፣ የግራፊክስ እና የማከማቻ ዝርዝሮችን ፈልግ። የትኞቹ መተግበሪያዎች CPU ወይም ማህደረ"
-" ትውስታ በእውነተኛ ጊዜ እ"
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr "ከዴስክቶፕ ስክሪን፣ መስኮት ወይም ክልል ይያዙ እና በሚደገፍ ኢንኮደር በሃርድዌር ላይ ቪዲዮ ይቀርጹ።"
-
-msgid "Change settings from the taskbar"
-msgstr "ቅንብሮችን ከታስክባር ይለውጡ"
-
-msgid "Choose who can connect"
-msgstr "ማን መገናኘት እንደሚችል መምረጥ።"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux፣ OpenRC እና APK"
-
-msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
-msgstr ""
-"ዲስክ ከመምረጥዎ በፊት ዴስክቶፕን ለመሞከር ተኳኋኝ ISO ያስጀምሩ። አስተካካዩ ለውጦቹን ከመገምገምዎ በፊት ቋንቋ፣ "
-"ኪቦርድ፣"
-
-msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
-"device."
-msgstr ""
-"የሩቅ ዴስክቶፕ አገልግሎት ለእያንዳንዱ ተጠቃሚ የተለየ የPila ሴሽን ይጀምራል። ከሌላ መሣሪያ ለመክፈት ተፈጥሯዊ "
-"የRDP ክላይንት ወይም አማራጭ የብራውዘር ክላይንት ይጠቀሙ።"
-
-msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
-msgstr ""
-"በተከፋፈሉ እይታዎች፣ ቅድመ-እይታዎች እና የመዝገብ መሣሪያዎች ባሉት የፋይል አስተዳዳሪ ውስጥ በአካባቢ ፎልደሮች፣ "
-"በዩኤስቢ ድራይቮች እና በኔትወርክ መጋራቶች መካከል ይንቀሳቀሱ።"
-
-msgid "No languages found."
-msgstr "ምንም ቋንቋዎች አልተገኙም።"
-
-msgid ""
-"The graphical installer guides you through setup from the live session."
-msgstr "ግራፊካዊው ኢንስቶለር ከላይቭ ሴሽን ጀምሮ በማዋቀር ሂደት ውስጥ ያመራልዎታል።"
-
-msgid "The system underneath"
-msgstr "ከታች"
-
-msgid "This release has no image for your selection."
-msgstr "ይህ ስሪት ለምርጫዎ ምንም ምስል የለውም።"
-
-
-msgid "Choose screenshot options"
-msgstr "የስክሪንሽት አማራጮችን ይምረጡ"
-
-msgid "Read the Files guide"
-msgstr "የፋይሎች መመሪያን ያንብቡ"
-
-msgid "Match video formats to your hardware"
-msgstr "የቪዲዮ ቅርጸቶችን ከሃርድዌርዎ ጋር አስማምጡ"
-
-msgid "See the desktop"
-msgstr "ዴስክቶፕን ይመልከቱ"
-
-msgid "Try UFLinux"
-msgstr "UFLinux ሞክር"
-
-msgid "The UFLinux Web Browser in its default dark appearance"
-msgstr "UFLinux ዌብ ብራውዘር በመደበኛው ጨለማ ገጽታው"
-
-msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
-msgstr "UFLinux ዌብ ብራውዘር አጭር የመሣሪያ አሞሌ እና አግድም ታቦችን ይጠቀማል።"
-
-msgid ""
-"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
-"options, and Alpine Linux foundation."
-msgstr ""
-"UFLinux ዴስክቶፕ፣ መተግበሪያዎች፣ የስክሪን መያዝ፣ ሩቅ ዴስክቶፕ፣ የሃርድዌር አማራጮች እና የAlpine Linux "
-"መሠረትን ይመልከቱ።"
-
-msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
-msgstr ""
-"ከፓነሉ የሚመጣ Open Network፣ Bluetooth፣ Sound ወይም Power። ማያ ገጾችን ያስተካክሉ እና መጠናቸውን"
-" በSettings ውስጥ ያስተካክሉ። Appearance ጨለማ እና ብሩህ ዘይቤዎችን ይቆጣጠራል እንዲሁም ዳራ መምረጥ "
-"ይፈቅድልዎታል።"
-
-msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
-msgstr ""
-"ፕሮሰሰርን፣ ግራፊክስን፣ ማከማቻን እና የኦፕሬቲንግ ሲስተምን ለመመርመር የሲስተም መረጃን ይክፈቱ። የሚሽን ማዕከል "
-"በቀጥታ የሀብት አጠቃቀምን እና እየሰሩ ያሉ ሂደቶችን ያሳያል።"
-
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
-msgstr ""
-"UFlinux የሚባለውን አነስተኛ የAlpine Linux ዴስክቶፕ ያግኙ። ለፒሲዎች፣ ለቨርቹዋል ማሽኖች እና ለተመረጡ "
-"ቦርዶች ምስሎችን ያውርዱ።"
-
-
-msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
-msgstr ""
-"uBlock Origin ተካቷል። HTTPS-ብቻ ሁነታ መጀመሪያ ደህንነቱ የተጠበቀ ግንኙነትን ይሞክራል፣ እና HTTP ብቻ "
-"የሚደግፍ ጣቢያ ከመክፈቱ በፊት ያሳውቃል።"
-
-
-msgid "Remote Desktop configuration in UFLinux Settings"
-msgstr "በUFLinux ቅንብሮች ውስጥ የሩቅ ዴስክቶፕ ውቅር"
-
-msgid "The Start menu and taskbar on the UFLinux desktop"
-msgstr "በUFLinux ዴስክቶፕ ላይ ያለው የመጀመሪያ ምናሌ እና የተግባር ሰሌዳ"
-
-msgid "The UFLinux desktop"
-msgstr "የUFLinux ዴስክቶፕ"
-
-msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
-msgstr "በUFLinux ሶፍትዌር ውስጥ ያግኙ። የካታሎግ ተገኝነት በምንጮችዎ እና በአርክቴክቸርዎ ላይ ይመሰረታል።"
-
-msgid ""
-"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
-"derivatives retain the same license."
-msgstr ""
-"የግድግዳ ስእል በUFLinux ዴስክቶፕ ስክሪንሾች ላይም ይታያል። የግድግዳ ስእል ተዋጽኦዎች ተመሳሳይ ፈቃድ ይጠብቃሉ።"
-
 msgid ""
 "UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
 "Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
 "PDFs, and images."
 msgstr ""
 "UFLinux የድር ብራውዘር Firefox ESRን ከuBlock Origin እና ከHTTPS-Only Mode ጋር ያጣምራል። "
-"Hylki ኢሜይልን ይይዛል፤ Text Editor፣ Papers እና Loupe ደግሞ ጽሑፍ፣ PDFዎች እና ምስሎችን "
-"ይሸፍናሉ።"
+"Hylki ኢሜይልን ይይዛል፤ Text Editor፣ Papers እና Loupe ደግሞ ጽሑፍ፣ PDFዎች እና ምስሎችን ይሸፍናሉ።"
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux ለመሠረታዊ ሲስተሙ Alpine Linux፣ OpenRC አገልግሎቶች እና APK ይጠቀማል። ፕሮጀክቱ የተፈረመ "
 "የሲስተም እና የመተግበሪያ ጥቅሎችን ያትማል፣ ግራፊካዊ ዝመናዎችም በUFLinux Software በኩል ይገኛሉ።"
 
 msgid ""
-"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
-msgstr ""
-"የአሁኑ የብሊድ ማትሪክስ x86_64 ISOዎችን በBIOS እና በUEFI ውስጥ ይመረምራል፣ ለሌሎቹ ISOዎች ደግሞ "
-"ከአርክቴክቸር ጋር የተያያዙ የቡት እና የመጫኛ ፈተናዎችን ይጠቀማል። የመሣሪያ ምስሎች ለየብቻ የማረጋገጫ ሽፋን አላቸው።"
-
-msgid "Check for updates in the live session"
-msgstr "በቀጥታ ክፍለ ጊዜ ውስጥ ለዝማኔዎች ይፈትሹ"
-
-msgid "Choose a display language on first boot."
-msgstr "በመጀመሪያው ጊዜ ሲነሳ የማሳያ ቋንቋ ይምረጡ።"
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"ቋንቋዎን፣ የክልል ቅርጾችን እና የቁልፍ ሰሌዳ አቀማመጥ በቅንብሮች ውስጥ ያስተካክሉ። ጀምር የተጠቃለሉ መተግበሪያዎችን "
-"የተተረጎሙ ስሞችን እና መግለጫዎችን ያሳያል።"
-
-msgid "Get system packages and apps from one repository"
-msgstr "ስርዓት ጥቅልሎችን እና መተግበሪያዎችን ከአንድ ምንጭ ያግኙ"
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"ሶፍትዌርን ይክፈቱ እና ምንጮችን በእጅ ለመፈተሽ ዝማኔ ይምረጡ። በምርጫዎች ውስጥ ሲነቃቀር በተጭነ ስርዓት ላይ ራስ-ሰር "
-"ፍተሻ ይቀጥላል።"
-
-msgid "Read about software updates"
-msgstr "ስለ ሶፍትዌር ዝማኔዎች ያንብቡ"
-
-msgid "Read the first-boot guide"
-msgstr "የመጀመሪያ ጊዜ መነሻ መመሪያውን ያንብቡ"
-
-msgid "Read the upgrade guide"
-msgstr "የዝማኔ መመሪያውን ያንብቡ"
-
-msgid "See more in the file list"
-msgstr "በፋይል ዝርዝር ውስጥ ተጨማሪ ይመልከቱ"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "ፋይል ይምረጡ እና ለማስታወስ ስፔስን ይጫኑ።"
-
-msgid "Set up a preinstalled computer"
-msgstr "ቅድመ-ተጭን ኮምፒውተር ያዘጋጁ"
-
-msgid "Set your language and region"
-msgstr "ቋንቋዎን እና ክልልዎን ያስተካክሉ"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "የ UFLinux ማዘጋጀት መግባባት ማሳያ ማሳያ ቋንቋ ምርጫ ማሳያ"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr "UFLinux ፋይሎች በፎልደሩ ዳር ላይ ማስታወሻ ማሳያ ውስጥ ፎቶ ማሳያ"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
 msgstr ""
-"UFlinux ማዘጋጀት በ ODM ማስገቢያ ላይ የተዘጋጁ የመሳሪያ ምስሎች እና ኮምፒውተሮች ላይ ይከፈታል። ባለቤቱ ቋንቋውን"
-" ይምረጣል፣ የቁልፍ ሰሌዳውን ይፈትሻል እና መለያ ይፍጠራል። ማዘጋጀት ያለ ኢንተርኔት ሊጠናቀቅ ይችላል።"
+"UFLinux ማዘጋጀት በ ODM ማስገቢያ ላይ የተዘጋጁ የመሳሪያ ምስሎች እና ኮምፒውተሮች ላይ ይከፈታል። ባለቤቱ "
+"ቋንቋውን ይምረጣል፣ የቁልፍ ሰሌዳውን ይፈትሻል እና መለያ ይፍጠራል። ማዘጋጀት ያለ ኢንተርኔት ሊጠናቀቅ ይችላል።"
+
+msgid "UFLinux contributors"
+msgstr "UFLinux አስተዋጽኦ ሰጪዎች"
 
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"UFLinux መተግበሪያዎችን፣ ስርዓት ጥቅልሎችን፣ GPU ደረጃዎችን እና ከርኔሎችን በአንድ የተፈለገ APKv3 ምንጭ ውስጥ"
-" ያሳልፋል። ከአሁን ባለው ማስገቢያ ወደዚህ ሲቀያየሩ የዝማኔ መመሪያውን ይፈትሹ።"
+"UFLinux መተግበሪያዎችን፣ ስርዓት ጥቅልሎችን፣ GPU ደረጃዎችን እና ከርኔሎችን በአንድ የተፈለገ APKv3 ምንጭ "
+"ውስጥ ያሳልፋል። ከአሁን ባለው ማስገቢያ ወደዚህ ሲቀያየሩ የዝማኔ መመሪያውን ይፈትሹ።"
+
+msgid "Unavailable in this release"
+msgstr "በዚህ ልቀት ውስጥ አይገኝም"
+
+msgid "Use Start and taskbar Search"
+msgstr "የስራ ባር ፈልግ"
 
 msgid ""
 "Use View and sort to resize icons independently in the grid, list, and "
@@ -1148,142 +1102,69 @@ msgstr ""
 "ፍሬሞችን፣ የ PDF መጀመሪያ ገጾችን ወይም የተካተተ አልባሳት ማሳያ ሊያሳዩ ይችላሉ። ለማስታወሻ ስፔስን ይጫኑ ወይም "
 "የአካባቢ ነገርን በቀኝ ጠቅ ያድርጉ ለዴስክቶፕ አጭር መንገድ ለመፍጠር።"
 
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"ለተኳኋኝ ኮምፒውተር ወይም ለኢንስታለር VM ቀጥተኛ ISO ይጠቀሙ። ለተዘረዘረ ቦርድ ወይም ለUEFI VM የተመደበውን "
+"የተጫነ ዲስክ ምስል ይጠቀሙ።"
+
+msgid "Use quick settings"
+msgstr "ፈጣን ቅንብሮችን ይጠቀሙ"
+
 msgid "Use the desktop in your language"
 msgstr "ዴስክቶፕን በቋንቋዎ ይጠቀሙ"
 
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr "የስራ-ባር ቁጥጥርን ለማሳየት እና ቨርቹዋል ዴስክቶፖች እንዴት እንደሚስተዳደሩ መምረጥ"
+msgid "Verification & installation guide"
+msgstr "የማረጋገጫ እና የመጫኛ መመሪያ"
 
-msgid "Configure the desktop"
-msgstr "የስራ столን ያስተካክሉ"
+msgid "Verify before writing"
+msgstr "ከመጻፍዎ በፊት"
 
 msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr "የስራ መስኮት ምርጫዎች"
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr "UFLinux የመተየዝዎን ያረጋግጡ፣ እንዲሁም ለመሣሪያዎና ለስሪትዎ ያሉትን የመጫኛ መመሪያዎች ይከተሉ።"
 
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"በ Super+Tab አጠቃላይ እይታን ክፈት እና መስኮቶችን በዴስክቶፖች መካከል አስቀምጥ Pila ባዶ ዴስክቶፕን አዘጋጅቷል"
-" በምርጫዎች → ዴስክቶፕ፣ አንድ ዴስክተን መምረጥ፣ የታስስባር ቁጥጥርን መቀየር ወይም የሙዚቃ ውጤቶችን ማስተካከል "
-"ይችላሉ።"
+msgid "Virtual machine"
+msgstr "ምናባዊ ማሽን"
 
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Super+Sን ይጫኑ ወይም ፈልግ በምትለው ፋይል ውስጥ ያሉትን ፕሮግራሞችና ፋይሎችን ለማግኘት ጠቅ ያድርጉ ውጤቶችን ወደ "
-"ፕሮግራሞች ወይም ፋይሎች አጣራ፣ ውጤትን ከመክፈት በፊት ዝርዝሮችን ለማየት ቀስት ቁልፎችን ይጠቀሙ"
+msgid "Where will you run it?"
+msgstr "የት ያስኬዳሉት?"
 
-msgid "Search from the taskbar"
-msgstr "ከታስስትባሩ ፈልግ"
+msgid "Which board do you have?"
+msgstr "የትኛው ቦርድ አለዎት?"
 
-msgid "Use Start and taskbar Search"
-msgstr "የስራ ባር ፈልግ"
+msgid "Which guest architecture?"
+msgstr "የትኛው የእንግዳ አርክቴክቸር?"
+
+msgid "Which processor does it use?"
+msgstr "የትኛውን ፕሮሰሰር ይጠቀማል?"
+
+msgid "Window tiling and displays"
+msgstr "የመስኮት ታይሊንግ እና ማሳያዎች"
 
 msgid "Work across virtual desktops"
 msgstr "በተለያዩ ቨርቹዋል ዴስክቶፖች ላይ ይሥራ"
 
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"የፍለጋ ሳጥን ወይም አይኮን ይምረጡ፣ አጠቃላይ እይታን ያሳዩ ወይም ያደብቁ፣ እና በስራ አሞሌ ላይ የትኞቹ የሚሰሩ "
-"መተግበሪያዎች እንደሚታዩ ይምረጡ።"
-
-msgid "Choose your desktop controls"
-msgstr "የሠሌዳ ቁጥጥሮችዎን ይምረጡ"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr "አጠቃላይ እይታ በአንድ ሠሌዳ ላይ ፋይሎችን እና ቅንብሮችን ያሳያል እና በጎ በኩል ባዶ ሠሌዳ"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"አጠቃላይ እይታ ክፍት ማሞሌዎችን እና የሠሌዳ ትንሽ ምስሎችን ያሳያል። ማሞሌን ወደ ትንሽ ስዕል ለመንቀሳቀስ ይጎትቱ።"
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr "ፍለጋ ከፋይሎች በላይ ተዛማጅ መተግበሪያዎችን ይዘረዝራል እና ለተመረጠው ውጤት ተግባራትን ያሳያል።"
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr "የስራ አሞሌ ፍለጋ ተዛማጅ መተግበሪያዎችን እና ፋይልን ያሳያል"
-
-msgid "Adjust the browser toolbar"
-msgstr "የብራውዘር መሳሪያ አሞሌን ያስተካክሉ"
-
-msgid "Arrange and pin apps"
-msgstr "መተግበሪያዎችን ያስተዋወቁ እና ያጥብቁ"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "በሠሌዳዎ እና በስራ አሞሌ ላይ አጭር መንገዶችን ያስተዋወቁ"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"ሁለቱም የማዋቀር ሂደቶች ከቅንብሮች የኔትወርክ ቁጥጥሮችን ይጠቀማሉ፣ ይህም የተደበቁ Wi-Fi፣ የእጅ አድራሻ እና "
-"WireGuardን ያካትታል። የግል ማስገቢያዎች የተቀመጡ ግንኙነቶችን ይጠብቃሉ፣ እና ባለቤቱ ከ OEM ማስገባት በኋላ "
-"በመጀመሪያው ማብራት ላይ ኔትወርክን ያዋቅራል።"
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"የተጫኑ መተግበሪያዎችን ለመመልከት እና ለመጀመር በጎን ላይ መጠቀሚያ ፕሮግራሞችን ይምረጡ። አንድን መተግበሪያ ወደ ሠሌዳ "
-"ወይም ወደ ስራ አሞሌ ይጎትቱት ለመጠበቅ።"
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr "የተጫኑ መተግበሪያዎችን ለመመልከት በጎን ለጎን መጠቀሚያ ፕሮግራሞችን ይምረጡ።"
-
-msgid "Connect during installation or first boot"
-msgstr "በማስገባት ወቅት ወይም በመጀመሪያው ማብራት ላይ ይገናኙ"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"አንድን መተግበሪያ ከጀምር ወይም ከፋይሎች ይጎትቱት ለሠሌዳ አጭር መንገድ ለመፍጠር፣ ወይም በስራ አሞሌ መነሻዎች መካከል "
-"ያረፉት ለማጥበብ። በአንድ ጊዜ ለመንቀሳቀስ ብዙ ሠሌዳ አዶዎችን ይምረጡ።"
-
-msgid "Open installed apps from Files"
-msgstr "ከፋይሎች የተጫኑ መተግበሪያዎችን ክፈት"
-
-msgid "Select several desktop icons to move them together."
-msgstr "አብረው ለማንቀሳቀስ በርካታ የዴስክቶፕ አይኮኖችን ይምረጡ።"
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"ከቅንብሮች → ሠሌዳ ወደ ተለዋዋጭ ሠሌዳዎች ከአንድ ሠሌዳ ለመቀየር። Super+Tab በመጠቀም አጠቃላይ እይታን ክፈት እና"
-" መስኮቶችን በሠሌዳዎች መካከል ይጎትቱ። Pila በተለዋዋጭ ሁነታ አንድ ባዶ ሠሌዳ ያዘጋጃል።"
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr "በUFLinux ፋይሎች ውስጥ የተጫኑ መተግበሪያዎችን የሚያሳይ የመተግበሪያ ገጽ"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"ነባሩ አግድም አቀማመጥ የጎን ገጽ ቁልፉን ይደብቃል። በ about:config ከ "
-"browser.uflinux.showSidebarButton ቅድሚያ አንቃው።"
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "በ UFlinux ሠሌዳ ላይ የተመረጡ ሶስት አዶዎች"
-
 msgid "XFS on thin LVM"
 msgstr "በሰፊ LVM ላይ XFS"
+
+msgid "YOUR MATCH"
+msgstr "የአንተ ማጣመር"
+
+msgid "Your hardware. Your Linux."
+msgstr "የአንተ ሃርድዌር። የአንተ ሊኑክስ።"
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin ተካቷል። HTTPS-ብቻ ሁነታ መጀመሪያ ደህንነቱ የተጠበቀ ግንኙነትን ይሞክራል፣ እና HTTP ብቻ "
+"የሚደግፍ ጣቢያ ከመክፈቱ በፊት ያሳውቃል።"
+
+msgid "{count} languages"
+msgstr "{count} ቋንቋዎች"
+
+msgid "← Back"
+msgstr "← ወደ ኋላ"

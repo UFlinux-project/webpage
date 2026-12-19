@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "1 language"
+msgstr "1 ژبه"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64-بټ Arm (ARM64)، لکه Cortex-A53، A55، A72 او A76."
 
@@ -24,14 +27,8 @@ msgstr ""
 msgid "A LITTLE GUIDANCE"
 msgstr "لږ لارښوونه"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "د ورځني کار لپاره یو ډیسکټاپ"
 
 msgid "A good first boot."
 msgstr "یو ښه لومړنی بوټ."
@@ -40,8 +37,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "یو لږترلږه Alpine Linux ډیسکټاپ"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "یو لږترلږه Alpine Linux ډیسکټاپ. په سطحه باندې آشنا. له لاندې خوا تازه "
 "کوونکی ساده."
@@ -49,22 +46,35 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "یو کوچنی سیستم. د ستاسو د نظرونو لپاره ځای."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "د براوزر ټولبار تنظیم کړئ"
+
+msgid "All features"
+msgstr "ټولې ځانګړنې"
 
 msgid "All images"
 msgstr "ټول انځورونه"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux، OpenRC، او APK"
+
 msgid "Another board / I’m not sure"
 msgstr "بل بورډ / زه ډاډه نه یم"
 
-msgid "Appearance"
-msgstr ""
+msgid "Apps and software"
+msgstr "اپلیکیشنونه او سافټویر"
+
+msgid "Architecture and boot coverage"
+msgstr "معماري او د بوټ پوښښ"
 
 msgid "Architecture help"
 msgstr "د معمارۍ مرسته"
+
+msgid "Arrange and pin apps"
+msgstr "اپلیکیشنونه ترتیب او پین کړئ"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "په خپل ډیسکټاپ او دنده بار کې لنډ لارې ترتیب کړئ"
 
 msgid "Artwork & licenses"
 msgstr "هنري کارونه او جوازونه"
@@ -72,11 +82,11 @@ msgstr "هنري کارونه او جوازونه"
 msgid "Artwork and licenses"
 msgstr "هنري کارونه او جوازونه"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "د هنري کارونو منسوبیت او جوازونه د UFlinux وېبسایټ لپاره."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "د هنري کارونو منسوبیت او جوازونه د UFLinux وېبسایټ لپاره."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "بېرته پاڼې ته"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
@@ -95,19 +105,59 @@ msgstr ""
 "د بورډ ایمیجونه د وسیلې ځانګړي د بوټ فایلونه لري. عمومي ISOs سره سازګار "
 "فرمور ته اړتیا لري. د خپرېدو اسناد وګورئ او د کارولو دمخه چیکسم تایید کړئ."
 
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"د ډسک د ټاکلو دمخه د ډیسکټاپ ازمویلو لپاره سره سازګار ISO بوټ کړئ. انسټالر "
+"تاسو ته اجازه درکوي چې د بدلونونو له کتنې مخکې ژبه، کیبورډ، حساب او اختیاري "
+"سافټویر ګروپونه تنظیم کړئ."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"دواړه د ترتیب جریانونه د تنظیماتو څخه د ځال کنټرولونه کاروي، پکې پټ Wi-Fi، "
+"منځګړي آدرسونه، او WireGuard شامل دي. شخصي نصبونه خوندي شوي اړیکې ساتي، "
+"پداسې حال کې چې مالک د OEM نصب وروسته د لومړي بولټ په وخت کې ځال ترتیبوي."
+
 msgid "Browse all images"
 msgstr "ټول ایمیجونه وګورئ"
+
+msgid "Browse and find files"
+msgstr "فایلونه وګورئ او ومومئ"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "کله چې سرچینه آفلاین وي، کیش شوي لیستونه وګورئ"
 
 msgid "Browse downloads"
 msgstr "د ډاونلوډونو کتنه وکړئ"
 
-msgid "Built in the open."
-msgstr "په خلاص ډول جوړ شوی."
+msgid "Browse published packages"
+msgstr "خپاره شوي پیکیجونه وګورئ"
+
+msgid "Browse the web Store"
+msgstr "ویب پلورنځی وګورئ"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"د Firefox ESR بنسټ، uBlock Origin او له پیل څخه تنظیم شوو محرمیت تنظیماتو "
+"سره کتنه وکړئ."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"د ټبونو، وېشل شوو پینونو یا Miller کالمونو سره کتنه وکړئ. محلي ډرایوونه خلاص "
+"کړئ او له Files څخه له شبکې شریکې سره ونښلئ."
+
+msgid "Built in the open."
+msgstr "په خلاص ډول جوړ شوی."
 
 msgid "Built on shared work."
 msgstr "پر شریکه کار ولاړ دی."
@@ -116,13 +166,69 @@ msgid "CPU architecture examples"
 msgstr "د CPU معمارۍ بېلګې"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "مننه"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"له ډیسکټاپ څخه سکرین، کړکۍ یا سیمه ثبت کړئ او په هارډویر باندې د ملاتړ شوي "
+"انکوډر سره ویډیو ثبت کړئ."
+
+msgid "Change settings from the taskbar"
+msgstr "تنظیمات له Taskbar څخه بدل کړئ"
 
 msgid "Check firmware requirements first"
 msgstr "لومړی د فرمور اړتیاوې وګورئ"
 
+msgid "Check for updates in the live session"
+msgstr "په ژوندۍ سیشن کې د تازه کولو لپاره وګورئ"
+
+msgid "Check recording requirements"
+msgstr "د ثبتولو اړتیاوې وګورئ"
+
 msgid "Check the target architecture."
 msgstr "د هدف معماري وګوره."
+
+msgid "Check versions and download sizes"
+msgstr "نسخې او د ډاونلوډ اندازې وګوره"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"د نصب شویو اپلیکیشنونو لیدلو او پیل کولو لپاره په سایدبار کې اپلیکیشنونه "
+"وټاکئ. یو اپلیکیشن ډیسکټاپ یا دنده بار ته راوباسئ ترڅو دا په لاس کې وساتئ."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "د نصب شویو اپلیکیشنونو د لیدلو لپاره په سایډبار کې اپلیکیشنونه وټاکئ."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"په اوورلې کې سکرین، کړکۍ یا سیمه غوره کړه. که اړتیا وي چې لومړی مینو خلاص "
+"کړې، ځنډ وټاکه. وسیله کولای شي په یوه فولډر کې خوندي کړي او سکرین شاټ "
+"کلپبورډ ته کاپي کړي."
+
+msgid "Choose a display language on first boot."
+msgstr "لومړی بټ کولو پر مهال د ښودنې ژبه وټاکئ."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"د لټون بکس يا انځورن غوره کړئ، وښيئ یا پټ کړئ او غوره کړئ چې کوم چلوونکي "
+"غوښتنلیکونه په دنده پټې کې ښکاري."
+
+msgid "Choose a source on the app page"
+msgstr "د اپلیکیشن په پاڼه کې یو سرچینه غوره کړه"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"د PC، مجازي ماشین یا د لیست شوو بورډونو له ډلې یو لپاره انځور غوره کړه."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
@@ -131,31 +237,98 @@ msgstr ""
 "په احتیاط سره غوره کړه. خپل ډاونلوډ تایید کړه. د خپل وسیلې لپاره مستندات "
 "تعقیب کړه."
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "هغه هارډویر غوره کړه چې UFlinux به پرې چلوې."
+msgid "Choose screenshot options"
+msgstr "د سکرین شاټ اختیارونه غوره کړه"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "هغه هارډویر غوره کړه چې UFLinux به پرې چلوې."
 
 msgid "Choose the right image"
 msgstr "سم انځور غوره کړه"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr "ټاکئ چې کوم دنده بار کنټرولونه وښودل شي او څنګه مجازی سرپاڼې اداره شي."
+
+msgid "Choose who can connect"
+msgstr "غوره کړه چې څوک کولای شي نښلي"
+
+msgid "Choose your desktop controls"
+msgstr "خپل سرپاڼې کنټرولونه وټاکﺉ"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"په تنظیماتو کې خپله د ښودنې ژبه، سیمه ییز فارمټونه، او د کیبورډ ترتیب وټاکئ. "
+"کله چې شتون ولري، پیل د بسته بندۍ شویو اپلیکیشنونو ژباړل شوي نومونه او "
+"تشریحات ښیي."
+
+msgid "Choose your hardware to see available images."
+msgstr "د موجودو انځورونو لیدلو لپاره خپل هارډویر غوره کړه."
+
 msgid "Choose your image"
 msgstr "خپل انځور غوره کړه"
+
+msgid "Compare device images"
+msgstr "د وسایلو انځورونه پرتله کړئ"
+
+msgid "Configure the desktop"
+msgstr "سرپاڼه ترتیب کړئ"
+
+msgid "Connect drives and shares"
+msgstr "ډرایوونه او شیرونه ونښلوئ"
+
+msgid "Connect during installation or first boot"
+msgstr "د نصب یا لومړي بولټ پر مهال وصل شئ"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"له SMB، NFS، SFTP، WebDAV یا FTP شیرونو سره ونښلوئ او له شبکې لید څخه بیا "
+"ونښلوئ. USB ډرایوونه په اړخ کرښه کې د unmount او eject کنټرولونو سره ښکاري."
+
+msgid "Connect to a session"
+msgstr "له یوې سیشن سره ونښلوئ"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"له RDP کلاینټ یا براوزر څخه خپل UFLinux ماشین ته ونښلوئ. هر ننوتلی کاروونکی "
+"یو خصوصي ډیسکټاپ سیشن ترلاسه کوي."
+
+msgid "Current language"
+msgstr "اوسنۍ ژبه"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "UFLINUX ډاونلوډ کړئ"
 
-msgid "Dark"
-msgstr ""
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "د Dark Ivy والپیپر: تورې پاڼې د اوبو د څاڅکو سره"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"د سرپاڼې تنظیمات د دنده بار، د فایلونو لټون، او مجازي سرپاڼو کنټرولونو سره"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"UFLinux ومومئ، یو لږترلږه Alpine Linux ډیسکټاپ. د PC، مجازي ماشینونو او ټاکل "
+"شوو بورډونو لپاره انځورونه ډاونلوډ کړئ."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"په UFLinux Software کې ومومئ. د کتلاګ شتون ستاسو پر سرچینو او معمارۍ پورې "
+"اړه لري."
 
 msgid "Documentation"
 msgstr "اسناد"
@@ -165,328 +338,33 @@ msgstr "ډاونلوډ"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"د ISOs لپاره SHA256SUMS، یا د ډیسک انځورونو لپاره .sha256 sidecar، له هماغه "
+"خپرېدنې څخه ډاونلوډ کړئ. د خپل ډاونلوډ لپاره مدخل وګورئ او د هغې د GitHub "
+"artifact تصدیق تایید کړئ."
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
-"UFlinux ISO او د ډیسک انځورونه ډاونلوډ کړئ. د معمارۍ او وسیلې له مخې غوره "
+"UFLinux ISO او د ډیسک انځورونه ډاونلوډ کړئ. د معمارۍ او وسیلې له مخې غوره "
 "کړئ، د چیکسم ګډونونو لینکونو او د انځور د ټاکلو جادوګر سره."
 
 msgid "Downloads"
 msgstr "ډاونلوډونه"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"د ډیسکټاپ لنډ لاره د پیل یا دوتنو څخه یو اپلیکیشن راوباسئ، یا دا د دنده بار "
+"لانچرونو ترمنځ پین کړئ. څو ډیسکټاپ آیکونونه وټاکئ ترڅو یوځای یې لیږدوئ."
 
 msgid "Experimental"
 msgstr "تجربي"
-
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "زما انځور ومومئ"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "سم انځور ومومئ، یا مستقیم بشپړ لیست ته لاړ شئ."
-
-msgid "Find your image"
-msgstr "خپل انځور ومومئ"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "پیل وکړئ"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "عمومي ISO · د مطابقت وړ فرم ویئر ته اړتیا ده"
-
-msgid "Get started"
-msgstr "پیل وکړئ"
-
-msgid "Getting started"
-msgstr "پیل کول"
-
-msgid "Hard drives and SSDs"
-msgstr "هارډ ډرایوونه او SSDs"
-
-msgid "How to check your architecture"
-msgstr "څنګه خپل معماري وګورئ"
-
-msgid "How would you like to start?"
-msgstr "تاسو غواړئ څنګه پیل وکړئ؟"
-
-msgid "IMAGE SELECTOR"
-msgstr "د انځور ټاکونکی"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"د ISO نصبول او د بورډ-انځور لومړنی بوټ مختلفې پروسې لري. د پارټیشن اړتیاوو، "
-"د ننوتلو معلوماتو، د حساب تنظیم او تازه کولو لپاره اسناد ولولئ."
-
-msgid "Install and make it yours"
-msgstr "نصب کړئ او د خپل ځان کړئ"
-
-msgid "Installed PC, board & VM images"
-msgstr "نصب شوي PC، بورډ او VM انځورونه"
-
-msgid "Installed disk · F2FS"
-msgstr "نصب شوی ډیسک · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "نصب شوی ډیسک · XFS"
-
-msgid "Installed virtual disk"
-msgstr "نصب شوی مجازي ډیسک"
-
-msgid "I’m not sure"
-msgstr "زه ډاډه نه یم"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr ""
-"پاڼه او ساقه په یوه دوامداره ویکتوري سیلویټ کې یوځای شوې؛ اصلي ګرد نښان ساتل"
-" شوی."
-
-msgid "Less noise.<br>More Linux."
-msgstr "لږ شور.<br>ډېر لینکس."
-
-msgid "Live / installer ISOs"
-msgstr "Live / د نصبولو ISOs"
-
-msgid "Live desktop / installer"
-msgstr "Live ډیسکټاپ / نصبوونکی"
-
-msgid "Made to feel at home."
-msgstr "داسې جوړ شوی چې په کور کې احساس وکړې."
-
-msgid "Main navigation"
-msgstr "اصلي نیویګیشن"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "د میلمه ترتیب سره سمون ورکړئ، نه د براوزر سره"
-
-msgid "Most modern PCs and laptops"
-msgstr "ډېری عصري کمپیوټرونه او لپ ټاپونه"
-
-msgid "Not sure where to start?"
-msgstr "نه پوهېږئ چې له کوم ځایه پیل وکړئ؟"
-
-msgid "Older releases"
-msgstr "زوړ خپرونې"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"په لینکس کې، <code>uname -m</code> د روان کرنل معماري راپور ورکوي. د Arm "
-"بورډونو لپاره، د بوټ فریمور وګورئ او کله چې شته وي، د بورډ ځانګړی ایمیج "
-"وکاروئ."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"په لینکس کې، uname -m وچلوئ. په وینډوز کې، Settings → System → About → "
-"System type خلاص کړئ. د ARM او RISC-V بورډونو ته مطابق فرمور ته اړتیا ده؛ یو"
-" سم CPU بس نه دی. که ناڅرګندتیا وي، له ډاونلوډ کولو مخکې د پروژې د هارډویر "
-"لارښود وګورئ."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "اصلي سرچینه"
-
-msgid "Other hardware / I’m not sure"
-msgstr "نور هارډویر / زه ډاډه نه یم"
-
-msgid "Overview"
-msgstr "لنډیز"
-
-msgid "PC or laptop"
-msgstr "PC یا لیپټاپ"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "خپل میډیا چمتو کړئ"
-
-msgid "Read documentation"
-msgstr "مستندات ولولئ"
-
-msgid "Read the setup guide"
-msgstr "د تنظیماتو لارښود ولولئ"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "سپارښتل شوې انځور"
-
-msgid "Release information from GitHub"
-msgstr "د GitHub څخه د خپرېدو معلومات"
-
-msgid "Release notes"
-msgstr "د خپرېدو یادښتونه"
-
-msgid "Report an issue"
-msgstr "یوه ستونزه راپور کړئ"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "خوندي شوي د خپرېدو معلومات"
-
-msgid "Select language"
-msgstr "ژبه غوره کړئ"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "یو-بورډ کمپیوټر"
-
-msgid "Skip to content"
-msgstr "محتوا ته ولاړ شئ"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "سرچینه او منسوبیت"
-
-msgid "Start again"
-msgstr "بیا پیل کړه"
-
-msgid "Store"
-msgstr "ذخیره"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr "د پروژې او د هغې د آرټ ورک شاته خلکو ته مننه."
-
-msgid "This image matches your selected device and architecture."
-msgstr "دا انځور ستاسو له ټاکل شوي وسیلې او معمارۍ سره سمون لري."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux مرسته کوونکي"
-
-msgid "USB drives and SD cards"
-msgstr "USB ډرایوونه او SD کارتونه"
-
-msgid "Unavailable in this release"
-msgstr "په دې خپرونه کې نشته"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"د مطابق کمپیوټر یا د انسټالر VM لپاره live ISO وکاروئ. د لیست شوي بورډ یا "
-"UEFI VM لپاره ځانګړی نصب شوی د ډیسک انځور وکاروئ."
-
-msgid "Verification & installation guide"
-msgstr "د تصدیق او نصب لارښود"
-
-msgid "Verify before writing"
-msgstr "د لیکلو دمخه تصدیق کړئ"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"خپل UFlinux ډاونلوډ تصدیق کړئ او د خپل وسیلې او نسخې لپاره د نصب لارښوونې "
-"تعقیب کړئ."
-
-msgid "Virtual machine"
-msgstr "مجازي ماشین"
-
-msgid "Where will you run it?"
-msgstr "تاسو به یې چیرته چل کړئ؟"
-
-msgid "Which board do you have?"
-msgstr "تاسو کوم بورډ لرئ؟"
-
-msgid "Which guest architecture?"
-msgstr "کومه د مېلمه معماري؟"
-
-msgid "Which processor does it use?"
-msgstr "دا کوم پروسیسر کاروي؟"
-
-msgid "YOUR MATCH"
-msgstr "ستاسو سمون"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "ستاسو هارډویر. ستاسو لینکس."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← بیرته"
-
-msgid "1 language"
-msgstr "1 ژبه"
-
-msgid "Back to the page"
-msgstr "بېرته پاڼې ته"
-
-msgid "Current language"
-msgstr "اوسنۍ ژبه"
-
-msgid "No languages found."
-msgstr "هیڅ ژبه ونه موندل شوه."
-
-msgid "Search languages"
-msgstr "ژبوې لټول"
-
-msgid "{count} languages"
-msgstr "{count} ژبې"
-
-
-msgid "Remote Desktop"
-msgstr "لیرې ډیسکټاپ"
-
-msgid "A desktop for everyday work"
-msgstr "د ورځني کار لپاره یو ډیسکټاپ"
-
-msgid "All features"
-msgstr "ټولې ځانګړنې"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux، OpenRC، او APK"
 
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr "تجربي انځور. پلان لرئ چې په SpacemiT K1 کې سیریل کنسول وکاروئ."
@@ -521,103 +399,6 @@ msgstr "فایلونه فولډرونه، ډرایوونه او لټون په ل
 msgid "Find and install an app"
 msgstr "یو اپلیکیشن ومومئ او نصب کړئ"
 
-msgid "Browse published packages"
-msgstr "خپاره شوي پیکیجونه وګورئ"
-
-msgid "Browse the web Store"
-msgstr "ویب پلورنځی وګورئ"
-
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr ""
-"د Firefox ESR بنسټ، uBlock Origin او له پیل څخه تنظیم شوو محرمیت تنظیماتو "
-"سره کتنه وکړئ."
-
-msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
-msgstr ""
-"د ټبونو، وېشل شوو پینونو یا Miller کالمونو سره کتنه وکړئ. محلي ډرایوونه خلاص"
-" کړئ او له Files څخه له شبکې شریکې سره ونښلئ."
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr ""
-"له ډیسکټاپ څخه سکرین، کړکۍ یا سیمه ثبت کړئ او په هارډویر باندې د ملاتړ شوي "
-"انکوډر سره ویډیو ثبت کړئ."
-
-msgid "Change settings from the taskbar"
-msgstr "تنظیمات له Taskbar څخه بدل کړئ"
-
-msgid "Check recording requirements"
-msgstr "د ثبتولو اړتیاوې وګورئ"
-
-msgid "Keep source and destination side by side"
-msgstr "سرچینه او منزل دواړه تر څنګ وساته"
-
-msgid "Keep two windows in view"
-msgstr "دوه کړکۍ په لید کې وساته"
-
-msgid "Learn about browser extensions"
-msgstr "د براوزر پراخونو په اړه زده کړه وکړه"
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"د خپرونې په ډاونلوډونو کې د PC، UEFI مجازي ماشینونو او Raspberry Pi 3–5 "
-"لپاره مخکې جوړ شوي ایمیجونه ولټوه. د Dragon Q6A-کلاس او SpacemiT K1 بورډ "
-"ایمیجونه تجربي دي. د خپلې خپرونې لپاره د وسیلې لارښود او شته سرچینې وګوره."
-
-msgid "Check versions and download sizes"
-msgstr "نسخې او د ډاونلوډ اندازې وګوره"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"په اوورلې کې سکرین، کړکۍ یا سیمه غوره کړه. که اړتیا وي چې لومړی مینو خلاص "
-"کړې، ځنډ وټاکه. وسیله کولای شي په یوه فولډر کې خوندي کړي او سکرین شاټ "
-"کلپبورډ ته کاپي کړي."
-
-msgid "Choose a source on the app page"
-msgstr "د اپلیکیشن په پاڼه کې یو سرچینه غوره کړه"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr ""
-"د PC، مجازي ماشین یا د لیست شوو بورډونو له ډلې یو لپاره انځور غوره کړه."
-
-msgid "Choose screenshot options"
-msgstr "د سکرین شاټ اختیارونه غوره کړه"
-
-msgid "Choose who can connect"
-msgstr "غوره کړه چې څوک کولای شي نښلي"
-
-msgid "Choose your hardware to see available images."
-msgstr "د موجودو انځورونو لیدلو لپاره خپل هارډویر غوره کړه."
-
-msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr ""
-"په ترتیباتو کې غوره کړئ چې کوم کاروونکي یا ګروپونه کولی شي ننوځي. د سیشن "
-"محدودیتونه وټاکئ، د براوزر کلاینټ فعال یا غیرفعال کړئ، او د خپل تنظیم لپاره "
-"کوډیکونه غوره کړئ."
-
-msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
-msgstr ""
-"نصب شوي سیستمونه د شته RAM پر بنسټ فشرده swap کاروي. ملاتړ شوې ماشینونه د "
-"آرام عملیاتو، متوازن کارونې یا فعالیت لپاره د پاور پروفایلونه وړاندې کوي."
-
 msgid "Find and preview open apps"
 msgstr "خلاصې اپلیکیشنونه ومومئ او مخکتنه یې وکړئ"
 
@@ -642,63 +423,198 @@ msgstr ""
 "اپلیکیشنونه ومومئ، یو APK یا Flatpak سرچینه غوره کړئ چې شته وي، او مخکې له "
 "تازه کولو وګورئ چې څه به بدل شي."
 
+msgid "Find my image"
+msgstr "زما انځور ومومئ"
+
 msgid ""
 "Find processor, graphics, and storage details in System Information. Use "
 "Mission Center to see which apps are using CPU or memory in real time."
 msgstr ""
-"د پروسیسر، ګرافیکس او ذخیره کولو معلومات په سیستم معلوماتو کې ومومئ. Mission"
-" Center وکاروئ ترڅو وګورئ چې کوم اپلیکیشنونه په ریښتیني وخت کې CPU یا حافظه "
+"د پروسیسر، ګرافیکس او ذخیره کولو معلومات په سیستم معلوماتو کې ومومئ. Mission "
+"Center وکاروئ ترڅو وګورئ چې کوم اپلیکیشنونه په ریښتیني وخت کې CPU یا حافظه "
 "کاروي."
+
+msgid "Find the right image, or go straight to the complete list."
+msgstr "سم انځور ومومئ، یا مستقیم بشپړ لیست ته لاړ شئ."
+
+msgid "Find your image"
+msgstr "خپل انځور ومومئ"
+
+msgid "GET STARTED"
+msgstr "پیل وکړئ"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "عمومي ISO · د مطابقت وړ فرم ویئر ته اړتیا ده"
+
+msgid "Get started"
+msgstr "پیل وکړئ"
+
+msgid "Get system packages and apps from one repository"
+msgstr "سیسټم پیکجونه او اپلیکیشنونه له یو مخزن څخه ترلاسه کړئ"
 
 msgid "Get to know your computer"
 msgstr "خپل کمپیوټر وپېژنئ"
 
-msgid "Compare device images"
-msgstr "د وسایلو انځورونه پرتله کړئ"
+msgid "Getting started"
+msgstr "پیل کول"
 
-msgid "Connect drives and shares"
-msgstr "ډرایوونه او شیرونه ونښلوئ"
+msgid "How to check your architecture"
+msgstr "څنګه خپل معماري وګورئ"
 
-msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"له SMB، NFS، SFTP، WebDAV یا FTP شیرونو سره ونښلوئ او له شبکې لید څخه بیا "
-"ونښلوئ. USB ډرایوونه په اړخ کرښه کې د unmount او eject کنټرولونو سره ښکاري."
+msgid "How would you like to start?"
+msgstr "تاسو غواړئ څنګه پیل وکړئ؟"
 
-msgid "Connect to a session"
-msgstr "له یوې سیشن سره ونښلوئ"
+msgid "IMAGE SELECTOR"
+msgstr "د انځور ټاکونکی"
 
 msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
 msgstr ""
-"له RDP کلاینټ یا براوزر څخه خپل UFLinux ماشین ته ونښلوئ. هر ننوتلی کاروونکی "
-"یو خصوصي ډیسکټاپ سیشن ترلاسه کوي."
+"د ISO نصبول او د بورډ-انځور لومړنی بوټ مختلفې پروسې لري. د پارټیشن اړتیاوو، "
+"د ننوتلو معلوماتو، د حساب تنظیم او تازه کولو لپاره اسناد ولولئ."
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
 msgstr ""
-"UFlinux ومومئ، یو لږترلږه Alpine Linux ډیسکټاپ. د PC، مجازي ماشینونو او ټاکل"
-" شوو بورډونو لپاره انځورونه ډاونلوډ کړئ."
+"په ترتیباتو کې غوره کړئ چې کوم کاروونکي یا ګروپونه کولی شي ننوځي. د سیشن "
+"محدودیتونه وټاکئ، د براوزر کلاینټ فعال یا غیرفعال کړئ، او د خپل تنظیم لپاره "
+"کوډیکونه غوره کړئ."
+
+msgid "Install and make it yours"
+msgstr "نصب کړئ او د خپل ځان کړئ"
+
+msgid "Installed PC, board & VM images"
+msgstr "نصب شوي PC، بورډ او VM انځورونه"
+
+msgid "Installed disk · XFS"
+msgstr "نصب شوی ډیسک · XFS"
 
 msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
 msgstr ""
-"په UFLinux Software کې ومومئ. د کتلاګ شتون ستاسو پر سرچینو او معمارۍ پورې "
-"اړه لري."
+"نصب شوي سیستمونه د شته RAM پر بنسټ فشرده swap کاروي. ملاتړ شوې ماشینونه د "
+"آرام عملیاتو، متوازن کارونې یا فعالیت لپاره د پاور پروفایلونه وړاندې کوي."
+
+msgid "Installed virtual disk"
+msgstr "نصب شوی مجازي ډیسک"
+
+msgid "I’m not sure"
+msgstr "زه ډاډه نه یم"
+
+msgid "Keep source and destination side by side"
+msgstr "سرچینه او منزل دواړه تر څنګ وساته"
+
+msgid "Keep two windows in view"
+msgstr "دوه کړکۍ په لید کې وساته"
 
 msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
 msgstr ""
-"د ISOs لپاره SHA256SUMS، یا د ډیسک انځورونو لپاره .sha256 sidecar، له هماغه "
-"خپرېدنې څخه ډاونلوډ کړئ. د خپل ډاونلوډ لپاره مدخل وګورئ او د هغې د GitHub "
-"artifact تصدیق تایید کړئ."
+"پاڼه او ساقه په یوه دوامداره ویکتوري سیلویټ کې یوځای شوې؛ اصلي ګرد نښان ساتل "
+"شوی."
+
+msgid "Learn about browser extensions"
+msgstr "د براوزر پراخونو په اړه زده کړه وکړه"
+
+msgid "Less noise.<br>More Linux."
+msgstr "لږ شور.<br>ډېر لینکس."
+
+msgid "Live / installer ISOs"
+msgstr "Live / د نصبولو ISOs"
+
+msgid "Live desktop / installer"
+msgstr "Live ډیسکټاپ / نصبوونکی"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"د خپرونې په ډاونلوډونو کې د PC، UEFI مجازي ماشینونو او Raspberry Pi 3–5 "
+"لپاره مخکې جوړ شوي ایمیجونه ولټوه. د Dragon Q6A-کلاس او SpacemiT K1 بورډ "
+"ایمیجونه تجربي دي. د خپلې خپرونې لپاره د وسیلې لارښود او شته سرچینې وګوره."
+
+msgid "Made to feel at home."
+msgstr "داسې جوړ شوی چې په کور کې احساس وکړې."
+
+msgid "Main navigation"
+msgstr "اصلي نیویګیشن"
+
+msgid "Manage memory and power"
+msgstr "حافظه او بریښنا مدیریت کړئ"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr "خپرونې د اوسنیو او شته نسخو سره، د ډاونلوډ اندازو ترڅنګ مدیریت کړئ."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"خپرونې نصب شوي سافټویر او شته تازه معلومات مدیریت کړئ. نسخې او اندازې وګورئ، "
+"په جلا یا یوځای تازه کړئ، او په دندو کې پرمختګ تعقیب کړئ."
+
+msgid "Manage updates"
+msgstr "تازه معلومات مدیریت کړئ"
+
+msgid "Match the guest configuration, not the browser"
+msgstr "د میلمه ترتیب سره سمون ورکړئ، نه د براوزر سره"
+
+msgid "Match video formats to your hardware"
+msgstr "د ویډیو فارمټونه ستاسو له هارډویر سره سمون ورکړئ"
+
+msgid "Most modern PCs and laptops"
+msgstr "ډېری عصري کمپیوټرونه او لپ ټاپونه"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
+msgstr ""
+"په یو فایل مدیر کې چې وېشل شوي لیدونه، مخکتنې او آرشیف وسایل لري، د محلي "
+"فولډرونو، USB ډرایوونو او شبکې شریکو ترمنځ حرکت وکړئ."
+
+msgid "No languages found."
+msgstr "هیڅ ژبه ونه موندل شوه."
+
+msgid "Not sure where to start?"
+msgstr "نه پوهېږئ چې له کوم ځایه پیل وکړئ؟"
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"د هماغه اپلیکیشن وړاندیزونه کولای شي په یوه پاڼه کې یوځای ښکاره شي. "
+"ریپوزیټري یا Flatpak لیرې سرور وګورئ، هغه وړاندیز غوره کړئ چې غواړئ، او د "
+"هغه اپلیکیشن لپاره یو غوره سرچینه وساتئ."
+
+msgid "Older releases"
+msgstr "زوړ خپرونې"
+
+msgid ""
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
+msgstr ""
+"په لینکس کې، <code>uname -m</code> د روان کرنل معماري راپور ورکوي. د Arm "
+"بورډونو لپاره، د بوټ فریمور وګورئ او کله چې شته وي، د بورډ ځانګړی ایمیج "
+"وکاروئ."
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"په لینکس کې، uname -m وچلوئ. په وینډوز کې، Settings → System → About → "
+"System type خلاص کړئ. د ARM او RISC-V بورډونو ته مطابق فرمور ته اړتیا ده؛ یو "
+"سم CPU بس نه دی. که ناڅرګندتیا وي، له ډاونلوډ کولو مخکې د پروژې د هارډویر "
+"لارښود وګورئ."
 
 msgid ""
 "Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
@@ -710,6 +626,15 @@ msgstr ""
 "سټایلونه کنټرولوي او تاسو ته اجازه درکوي شالید غوره کړئ."
 
 msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"نرم افزار خلاص کړئ او تازه کول وټاکئ ترڅو کله چې تاسو UFLinux ازموئې، سرچینې "
+"په لاسي ډول وګورئ. اتوماتیک ګڼې هغه وخت بیا پیل کیږي کله چې په غوره ټاکونو "
+"کې فعالې شي."
+
+msgid ""
 "Open System Information to inspect the processor, graphics, storage, and "
 "operating system. Mission Center shows live resource use and running "
 "processes."
@@ -718,51 +643,58 @@ msgstr ""
 "خلاص کړئ. Mission Center د سرچینو ریښتینی کارونه او روان پروسې ښیي."
 
 msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
 msgstr "په بل ټب، بل پین، یا د هغې له کانټیکسټ مینو څخه یو فولډر خلاص کړئ."
 
 msgid "Open a shared folder from Files"
 msgstr "له Files څخه یو شریک شوی فولډر خلاص کړئ"
 
+msgid "Open installed apps from Files"
+msgstr "نصب شوي اپلیکیشنونه د دوتنو څخه خلاص کړئ"
+
 msgid "Organize files in one window"
 msgstr "فایلونه په یوه کړکۍ کې تنظیم کړئ"
 
 msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
 msgstr ""
-"فایلونه تنظیم کړئ، سافټویر نصب او تازه کړئ، او UFLinux د ډیسکټاپ اپلیکیشنونه"
-" وپلټئ."
+"فایلونه تنظیم کړئ، سافټویر نصب او تازه کړئ، او UFLinux د ډیسکټاپ اپلیکیشنونه "
+"وپلټئ."
 
-msgid "Apps and software"
-msgstr "اپلیکیشنونه او سافټویر"
+msgid "Original source"
+msgstr "اصلي سرچینه"
 
-msgid "Architecture and boot coverage"
-msgstr "معماري او د بوټ پوښښ"
+msgid "Other hardware / I’m not sure"
+msgstr "نور هارډویر / زه ډاډه نه یم"
+
+msgid "Overview"
+msgstr "لنډیز"
 
 msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
 msgstr ""
-"د ډسک د ټاکلو دمخه د ډیسکټاپ ازمویلو لپاره سره سازګار ISO بوټ کړئ. انسټالر "
-"تاسو ته اجازه درکوي چې د بدلونونو له کتنې مخکې ژبه، کیبورډ، حساب او اختیاري "
-"سافټویر ګروپونه تنظیم کړئ."
+"دوتنې او امستنې په يوه سرپاڼه او د هغې سره يوه تشه سرپاڼه ښودونکی ټوليز"
 
-msgid "Browse and find files"
-msgstr "فایلونه وګورئ او ومومئ"
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+".څرګندونه پرانيستې کړکۍ او سرپاڼې ټيټ انځورونه ښيي. د خوځولو لپاره يوه کړکۍ "
+"ته ټيټانځور کې وغورځوﺉ"
 
-msgid "Browse cached listings when a source is offline"
-msgstr "کله چې سرچینه آفلاین وي، کیش شوي لیستونه وګورئ"
+msgid "PC or laptop"
+msgstr "PC یا لیپټاپ"
 
 msgid "PCs, virtual machines, and boards"
 msgstr "PCونه، مجازي ماشینونه او بورډونه"
 
 msgid ""
 "Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
 msgstr ""
 "د F3 په کارولو سره دوه ټبونه جوړه کړئ ترڅو په یوه کړکۍ کې عکسونه ترتیب کړئ، "
 "ډاونلوډونه ولېږدوئ، یا فایلونه یو ډرایو ته کاپي کړئ. د میلر کالمونه وکاروئ "
@@ -776,14 +708,27 @@ msgid "Pila previews the window position before you drop it."
 msgstr ""
 "Pila ستاسو د کړکۍ موقعیت مخکې له دې چې تاسو یې ځای پرځای کړئ، مخکې لید ښیي."
 
+msgid "Prepare your media"
+msgstr "خپل میډیا چمتو کړئ"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"د Super+S فشار ورکړئ یا د لټون کلیک وکړئ ترڅو هغه اپلیکیشنونه او فایلونه "
+"ومومئ چې د فایلونو لخوا کارول شوی ورته انډیکس لري. پایلې اپلیکیشنونو یا "
+"فایلونو ته فلټر کړئ، او د یوې پایلې خلاصولو دمخه تفصیلات وګورئ د تیرې تورو "
+"کلیدونو په کارولو سره."
+
 msgid ""
 "Preview a selected file with Space, bookmark folders you visit often, and "
 "star individual files. Browse ZIP, TAR, and 7z archives as folders and "
 "extract them from Files."
 msgstr ""
 "د Space په کارولو سره یو غوره شوی فایل مخکې وګورئ، هغه فولډرونه چې ډېری "
-"وختونه ته ځئ په بوکمارک کې وساتئ، او جلا فایلونه ستوري ورکړئ. ZIP، TAR او 7z"
-" آرشیفونه د فولډرونو په توګه وپلټئ او له Files څخه یې استخراج کړئ."
+"وختونه ته ځئ په بوکمارک کې وساتئ، او جلا فایلونه ستوري ورکړئ. ZIP، TAR او 7z "
+"آرشیفونه د فولډرونو په توګه وپلټئ او له Files څخه یې استخراج کړئ."
 
 msgid "Preview and organize files"
 msgstr "فایلونه مخکې وګورئ او ترتیب یې کړئ"
@@ -797,8 +742,14 @@ msgstr "Print Screen د کیپچر اوورلېی پرانیزي."
 msgid "Read about memory compression"
 msgstr "د حافظې د فشرولو په اړه ولولئ"
 
+msgid "Read about software updates"
+msgstr "د نرم افزار تازه کولو په اړه ولولئ"
+
 msgid "Read about updates and packages"
 msgstr "د تازه‌کولو او پیکجونو په اړه ولولئ"
+
+msgid "Read documentation"
+msgstr "مستندات ولولئ"
 
 msgid "Read the Files guide"
 msgstr "د فایلونو لارښود ولولئ"
@@ -815,94 +766,50 @@ msgstr "د براوزر لارښود ولولئ"
 msgid "Read the desktop guide"
 msgstr "د ډیسکټاپ لارښود ولولئ"
 
+msgid "Read the first-boot guide"
+msgstr "د لومړي بټ لارښود ولولئ"
+
 msgid "Read the installation guide"
 msgstr "د نصبولو لارښود ولولئ"
 
 msgid "Read the screen capture guide"
 msgstr "د سکرین د ثبت لارښود ولولئ"
 
+msgid "Read the setup guide"
+msgstr "د تنظیماتو لارښود ولولئ"
+
+msgid "Read the upgrade guide"
+msgstr "د پورته کولو لارښود ولولئ"
+
 msgid "Ready for browsing and email"
 msgstr "د براوز کولو او ایمیل لپاره چمتو"
+
+msgid "Recommended image"
+msgstr "سپارښتل شوې انځور"
 
 msgid "Record a walkthrough"
 msgstr "د ګام په ګام تشریح ثبت کړئ"
 
 msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
 "you choose audio and quality."
 msgstr ""
 "ډسپلې یا ټاکل شوې سیمه ثبت کړئ، بیا د ټاسکبار ټایمر وکاروئ ترڅو ودروئ یا "
 "وځنډوئ. تنظیمات ښیي چې آیا د ثبت بیک اینډ شته که نه، او تاسو ته اجازه درکوي "
 "غږ او کیفیت وټاکئ."
 
-msgid "Manage memory and power"
-msgstr "حافظه او بریښنا مدیریت کړئ"
-
-msgid "Manage shows current and available versions alongside download sizes."
-msgstr "خپرونې د اوسنیو او شته نسخو سره، د ډاونلوډ اندازو ترڅنګ مدیریت کړئ."
-
-msgid ""
-"Manage shows installed software and available updates. Review versions and "
-"sizes, update individually or together, and follow progress in Tasks."
-msgstr ""
-"خپرونې نصب شوي سافټویر او شته تازه معلومات مدیریت کړئ. نسخې او اندازې وګورئ،"
-" په جلا یا یوځای تازه کړئ، او په دندو کې پرمختګ تعقیب کړئ."
-
-msgid "Manage updates"
-msgstr "تازه معلومات مدیریت کړئ"
-
-msgid "Match video formats to your hardware"
-msgstr "د ویډیو فارمټونه ستاسو له هارډویر سره سمون ورکړئ"
-
-msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
-msgstr ""
-"په یو فایل مدیر کې چې وېشل شوي لیدونه، مخکتنې او آرشیف وسایل لري، د محلي "
-"فولډرونو، USB ډرایوونو او شبکې شریکو ترمنځ حرکت وکړئ."
-
-msgid ""
-"Offers for the same app can appear together on one page. See the repository "
-"or Flatpak remote, select the offer you want, and keep a preferred source "
-"for that app."
-msgstr ""
-"د هماغه اپلیکیشن وړاندیزونه کولای شي په یوه پاڼه کې یوځای ښکاره شي. "
-"ریپوزیټري یا Flatpak لیرې سرور وګورئ، هغه وړاندیز غوره کړئ چې غواړئ، او د "
-"هغه اپلیکیشن لپاره یو غوره سرچینه وساتئ."
-
-msgid "Start menu and pinned apps on the taskbar."
-msgstr "د پیل مینو او په ټاسکبار کې نښلول شوي اپلیکیشنونه."
-
-msgid "Start menu and taskbar"
-msgstr "د پیل مینو او ټاسکبار"
-
-msgid "Start with fewer distractions"
-msgstr "په لږو حواس‌پریشونو سره پیل کړه"
-
-msgid "System Information guide"
-msgstr "د سیسټم معلوماتو لارښود"
-
-msgid "System Information shows an overview of the current machine."
-msgstr "د سیسټم معلومات د اوسني ماشین لنډیز ښیي."
-
-msgid "Take a screenshot without leaving the desktop"
-msgstr "پرته له دې چې ډیسکټاپ پرېږدې، سکرین شاټ واخله"
-
-msgid "The Connect to Server dialog with address and login fields"
-msgstr "د سرور سره د نښلولو ډایلاګ چې د پتې او لاګین ساحې لري"
-
-msgid "The Files context menu with actions for a selected folder"
-msgstr "د فایلونو کانټیکسټ مینو چې د غوره شوي فولډر لپاره عملونه لري"
-
-msgid "The Network menu shows connection controls and a shortcut to Settings."
-msgstr "د شبکې مینو د نښلونې کنټرولونه او د تنظیماتو ته لنډ لار ښیي."
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "د پیلا ټایلینګ غوره کوونکی چې د کړکۍ روښانه شوې موقعیت لري"
-
 msgid "Release downloads"
 msgstr "ډاونلوډونه خوشې کړئ"
+
+msgid "Release information from GitHub"
+msgstr "د GitHub څخه د خپرېدو معلومات"
+
+msgid "Release notes"
+msgstr "د خپرېدو یادښتونه"
+
+msgid "Remote Desktop"
+msgstr "لیرې ډیسکټاپ"
 
 msgid "Remote Desktop configuration in UFLinux Settings"
 msgstr "په UFLinux تنظیماتو کې د ریموټ ډیسکټاپ تنظیم"
@@ -911,8 +818,14 @@ msgid ""
 "Remote Desktop is off on a fresh install and can be enabled in Settings."
 msgstr "ریموټ ډیسکټاپ په نوي نصب کې بند دی او په تنظیماتو کې فعالول کېدای شي."
 
+msgid "Report an issue"
+msgstr "یوه ستونزه راپور کړئ"
+
 msgid "Review the configuration"
 msgstr "تنظیمات وګورئ"
+
+msgid "Saved release information"
+msgstr "خوندي شوي د خپرېدو معلومات"
 
 msgid "Screenshots and screen recording"
 msgstr "اسکرین شاټونه او د سکرین ثبت"
@@ -926,6 +839,19 @@ msgstr ""
 "ټاسکبار پر یوه تڼۍ ماوس وګرځوئ ترڅو د هغې کړکۍ مخکتنه وکړئ. ساعت یو کالنډر "
 "او د خبرتیاوو مرکز پرانیزي."
 
+msgid "Search from the taskbar"
+msgstr "له دنده بار څخه لټون وکړئ"
+
+msgid "Search languages"
+msgstr "ژبوې لټول"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"پلټون دوتنې پورته د برابرو کاريالونو لړونه او د ټاکل شوي پایلې لپاره کړنې "
+"ښيي."
+
 msgid ""
 "See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
 "and power settings to your machine."
@@ -933,18 +859,11 @@ msgstr ""
 "وګورئ چې UFLinux څنګه پر Alpine Linux جوړېږي، سافټویر اداره کوي، او د حافظې "
 "او بریښنا تنظیمات ستاسو ماشین ته تطبیقوي."
 
+msgid "See more in the file list"
+msgstr "په فایل لیست کې نور وګورئ"
+
 msgid "See supported devices"
 msgstr "ملاتړ شوي وسایل وګورئ"
-
-msgid "Window tiling and displays"
-msgstr "د وینډوز ټایلینګ او ښودنې"
-
-msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
-msgstr ""
-"uBlock Origin شامل دی. HTTPS-یوازې حالت لومړی خوندي اړیکه آزموي او مخکې له "
-"دې چې هغه سایټ پرانیزي چې یوازې HTTP ملاتړ کوي، تاسو ته خبرتیا درکوي."
 
 msgid ""
 "See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
@@ -962,13 +881,34 @@ msgstr "وګورئ چې ماشین څه کوي"
 msgid "See where an app comes from"
 msgstr "وګورئ چې یوه اپلیکیشن له کوم ځایه راغلې ده"
 
+msgid "Select a file and press Space to open the preview."
+msgstr "یو فایل وټاکئ او Space فشار ورکړئ ترڅو مخکتنه خلاصه کړئ."
+
+msgid "Select language"
+msgstr "ژبه غوره کړئ"
+
+msgid "Select several desktop icons to move them together."
+msgstr "د څو ډیسکټاپ آیکونونو انتخاب وکړئ ترڅو یې یوځای لیږدول."
+
 msgid "Select the server type before entering the address."
 msgstr "د پتې له ننوتلو مخکې د سرور ډول غوره کړئ."
 
+msgid "Set up a preinstalled computer"
+msgstr "یو مخکې نصب شوی کمپیوټر ترتیب کړئ"
+
+msgid "Set your language and region"
+msgstr "خپله ژبه او سیمه وټاکئ"
+
+msgid "Single-board computer"
+msgstr "یو-بورډ کمپیوټر"
+
+msgid "Skip to content"
+msgstr "محتوا ته ولاړ شئ"
+
 msgid ""
 "Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
 "یوه کړکۍ په یوه ترتیب کې ځای پرځای کړئ، د هغې د ښودنې په پورتنۍ برخه کې "
 "کشولو یا Super+Z فشارولو سره. یو مخکې ټاکل شوی ترتیب غوره کړئ یا خپل ترتیب "
@@ -983,60 +923,69 @@ msgstr ""
 "ریپوزیټري نشي تازه کېدای، تاسو لا هم کولی شئ د هغې کیش شوي لیستونه وګورئ او "
 "د تازه کولو حالت وګورئ."
 
+msgid "Source and attribution"
+msgstr "سرچینه او منسوبیت"
+
 msgid "Start a private session"
 msgstr "یو خصوصي سیشن پیل کړئ"
 
-msgid "The system underneath"
-msgstr "لاندې سیستم"
+msgid "Start again"
+msgstr "بیا پیل کړه"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "د پیل مینو او په ټاسکبار کې نښلول شوي اپلیکیشنونه."
+
+msgid "Start menu and taskbar"
+msgstr "د پیل مینو او ټاسکبار"
+
+msgid "Start with fewer distractions"
+msgstr "په لږو حواس‌پریشونو سره پیل کړه"
+
+msgid "Store"
+msgstr "ذخیره"
 
 msgid ""
-"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
-"derivatives retain the same license."
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
 msgstr ""
-"والپیپر هم د UFLinux ډیسکټاپ په اسکرین شاټونو کې ښکاري. د والپیپر مشتقات "
-"هماغه جواز ساتي."
+"د تنظیماتو → ډیسکټاپ کې له یو ډیسکټاپ څخه ډاینامیک ډیسکټیپونو ته بدلول. د "
+"Super+Tab سره لنډیز خلاص کړئ او کړکۍ د ډیسکټایپونو ترمنځ راوباسئ. Pila په "
+"ډاینامیک حالت کې یو خالي ډیسکټاپ چمتو ساتي."
 
-msgid "This release has no image for your selection."
-msgstr "دا خپرونه ستاسو د ټاکنې لپاره هیڅ انځور نلري."
+msgid "System Information guide"
+msgstr "د سیسټم معلوماتو لارښود"
 
-msgid "Try UFLinux"
-msgstr "UFLinux وآزموئ"
+msgid "System Information shows an overview of the current machine."
+msgstr "د سیسټم معلومات د اوسني ماشین لنډیز ښیي."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "پرته له دې چې ډیسکټاپ پرېږدې، سکرین شاټ واخله"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "د دندوپټې پلټون چې د کاريالونو او دوتنې سره سمون لري"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr "د پروژې او د هغې د آرټ ورک شاته خلکو ته مننه."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "په UFLinux دوتنو کې د اپلیکیشنونو پاڼه چې نصب شوي اپلیکیشنونه ښیي"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "د سرور سره د نښلولو ډایلاګ چې د پتې او لاګین ساحې لري"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "د فایلونو کانټیکسټ مینو چې د غوره شوي فولډر لپاره عملونه لري"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr "د شبکې مینو د نښلونې کنټرولونه او د تنظیماتو ته لنډ لار ښیي."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "د پیلا ټایلینګ غوره کوونکی چې د کړکۍ روښانه شوې موقعیت لري"
 
 msgid ""
-"Try a live desktop, install on a PC, or start with a prebuilt image for a "
-"virtual machine or a listed board."
-msgstr ""
-"ژوندی ډیسکټاپ وآزموئ، په PC کې نصب کړئ، یا د مجازي ماشین یا لیست شوي بورډ "
-"لپاره د مخکې جوړ شوي انځور سره پیل وکړئ."
-
-msgid "Try the live desktop on a PC"
-msgstr "ژوندی ډیسکټاپ په PC کې وآزموئ"
-
-msgid "UFLinux Files"
-msgstr "UFLinux فایلونه"
-
-msgid "UFLinux Files with the Home folder, sidebar, and view controls"
-msgstr "UFLinux فایلونه د Home فولډر، سایډبار او د لید کنټرولونو سره"
-
-msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
-msgstr ""
-"UFLinux د سکرین د نیولو اوورلې، چې د سکرین، کړکۍ او ساحې کنټرولونه لري"
-
-msgid "UFLinux Software"
-msgstr "UFLinux سافټویر"
-
-msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
-msgstr ""
-"UFLinux سافټویر تنظیم شوي APK ریپوزیټوریونه او Flatpak ریموټونه په یو کتلاګ "
-"کې راټولوي. د اپلیکیشن په پاڼه کې یو شته سرچینه غوره کړئ او د مدیریت لاندې د"
-" تازه معلوماتو لپاره وګورئ."
-
-msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
 "device."
 msgstr ""
 "د Remote Desktop خدمت د هر کاروونکي لپاره جلا Pila سیشن پیلوي. د بل وسیلې "
@@ -1044,6 +993,9 @@ msgstr ""
 
 msgid "The Start menu and taskbar on the UFLinux desktop"
 msgstr "د Start مینو او taskbar په UFLinux ډیسکټاپ باندې"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "د UFLinux ترتیب د ښودنې ژبې ټاکونکي سره د ښه راغلاست سکرین"
 
 msgid "The UFLinux Web Browser in its default dark appearance"
 msgstr "UFLinux ویب براوزر په خپل ډیفالټ تیاره بڼه کې"
@@ -1062,8 +1014,8 @@ msgstr "UFLinux taskbar چې د Network مینو پرانیستی دی"
 
 msgid ""
 "The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
 "د کوډیک فلټر هغه ویډیو فارمټونه چې سایټونو ته اعلانیږي، د شته هارډویر "
 "ډیکوډینګ له مخې محدودوي. ملاتړ شوي سایټونه کولی شي هغه فارمټ غوره کړي چې "
@@ -1071,17 +1023,79 @@ msgstr ""
 
 msgid ""
 "The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
 msgstr ""
 "اوسنۍ د بلډ میټریکس x86_64 ISOs په BIOS او UEFI کې چیکوي او د نورو ISOs "
-"لپاره د معمارۍ ځانګړي بوټ او انسټالیشن ازموینې کاروي. د وسیلو ایمیجونه جلا د"
-" تصدیق پوښښ لري."
+"لپاره د معمارۍ ځانګړي بوټ او انسټالیشن ازموینې کاروي. د وسیلو ایمیجونه جلا د "
+"تصدیق پوښښ لري."
 
 msgid ""
-"The graphical installer guides you through setup from the live session."
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"پیشنیوریز افقي ترتیب د سایدبار تڼۍ پټه ساتي. د about:config څخه د "
+"browser.uflinux.showSidebarButton ترجیح په کارولو سره فعاله کړئ."
+
+msgid "The graphical installer guides you through setup from the live session."
 msgstr ""
 "ګرافیکي انسټالر تاسو ته د لایو سیشن څخه د تنظیماتو په بهیر کې لارښوونه کوي."
+
+msgid "The system underneath"
+msgstr "لاندې سیستم"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr ""
+"والپیپر هم د UFLinux ډیسکټاپ په اسکرین شاټونو کې ښکاري. د والپیپر مشتقات "
+"هماغه جواز ساتي."
+
+msgid "This image matches your selected device and architecture."
+msgstr "دا انځور ستاسو له ټاکل شوي وسیلې او معمارۍ سره سمون لري."
+
+msgid "This release has no image for your selection."
+msgstr "دا خپرونه ستاسو د ټاکنې لپاره هیڅ انځور نلري."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "په UFLinux ډیسکټاپ درې ټاکلي آیکونونه"
+
+msgid "Try UFLinux"
+msgstr "UFLinux وآزموئ"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr ""
+"ژوندی ډیسکټاپ وآزموئ، په PC کې نصب کړئ، یا د مجازي ماشین یا لیست شوي بورډ "
+"لپاره د مخکې جوړ شوي انځور سره پیل وکړئ."
+
+msgid "Try the live desktop on a PC"
+msgstr "ژوندی ډیسکټاپ په PC کې وآزموئ"
+
+msgid "UFLinux Files"
+msgstr "UFLinux فایلونه"
+
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr "UFLinux فایلونه د خپل فولډر په څنګ کې په مخکتنې برخه کې یوه انځور ښیي"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr "UFLinux فایلونه د Home فولډر، سایډبار او د لید کنټرولونو سره"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr "UFLinux د سکرین د نیولو اوورلې، چې د سکرین، کړکۍ او ساحې کنټرولونه لري"
+
+msgid "UFLinux Software"
+msgstr "UFLinux سافټویر"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
+msgstr ""
+"UFLinux سافټویر تنظیم شوي APK ریپوزیټوریونه او Flatpak ریموټونه په یو کتلاګ "
+"کې راټولوي. د اپلیکیشن په پاڼه کې یو شته سرچینه غوره کړئ او د مدیریت لاندې د "
+"تازه معلوماتو لپاره وګورئ."
 
 msgid "UFLinux Software showing the Discover page and application categories"
 msgstr "UFLinux سافټویر چې د Discover پاڼه او د اپلیکیشنونو کټګورۍ ښیي"
@@ -1100,30 +1114,42 @@ msgid ""
 "Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
 "PDFs, and images."
 msgstr ""
-"UFLinux ویب براوزر Firefox ESR له uBlock Origin او HTTPS-Only Mode سره یوځای"
-" کوي. Hylki د برېښنالیک مدیریت کوي، په داسې حال کې چې Text Editor، Papers او"
-" Loupe متن، PDFs او انځورونه پوښي."
+"UFLinux ویب براوزر Firefox ESR له uBlock Origin او HTTPS-Only Mode سره یوځای "
+"کوي. Hylki د برېښنالیک مدیریت کوي، په داسې حال کې چې Text Editor، Papers او "
+"Loupe متن، PDFs او انځورونه پوښي."
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux د بنسټیز سیستم لپاره Alpine Linux، OpenRC خدمات او APK کاروي. پروژه "
 "لاسلیک شوي د سیستم او اپلیکیشن بستې خپروي، چې ګرافیکي تازه کولونه د UFLinux "
 "سافټویر له لارې شتون لري."
 
-msgid "Use quick settings"
-msgstr "چټک تنظیمات وکاروئ"
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"UFLinux ترتیب د وسیلې انځورونو او د OEM نصب سره چمتو شویو کمپیوټرونو پر مخ "
+"خلاصیږي. مالک خپله ژبه ټاکي، کیبورډ ازموي، او حساب جوړوي. ترتیب کولی شي "
+"آفلاین پای ته ورسېږي."
+
+msgid "UFLinux contributors"
+msgstr "UFLinux مرسته کوونکي"
 
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"UFlinux اپلیکیشنونه، سیسټم پیکجونه، GPU درایورونه، او کرنلونه په یوه لاسلیک "
+"UFLinux اپلیکیشنونه، سیسټم پیکجونه، GPU درایورونه، او کرنلونه په یوه لاسلیک "
 "شوي APKv3 ریپوزټوري کې خپروي. د شتون لرونکي انسټالیشن د دې ته لیږدولو دمخه د "
 "اپګریډ لارښود وګورئ."
+
+msgid "Unavailable in this release"
+msgstr "په دې خپرونه کې نشته"
 
 msgid "Use Start and taskbar Search"
 msgstr "د پیل او د دنده بار لټون وکاروئ"
@@ -1139,210 +1165,71 @@ msgstr ""
 "پر ځای شوی البم هنر وښیي. د پیشانی لپاره Space ووهئ یا د ډیسکټاپ لنډیز د "
 "جوړولو لپاره په یو ځایي عنصر باندې ښي کلیک وکړئ."
 
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"د مطابق کمپیوټر یا د انسټالر VM لپاره live ISO وکاروئ. د لیست شوي بورډ یا "
+"UEFI VM لپاره ځانګړی نصب شوی د ډیسک انځور وکاروئ."
+
+msgid "Use quick settings"
+msgstr "چټک تنظیمات وکاروئ"
+
 msgid "Use the desktop in your language"
 msgstr "ډیسکټاپ په خپله ژبه کې وکاروئ"
+
+msgid "Verification & installation guide"
+msgstr "د تصدیق او نصب لارښود"
+
+msgid "Verify before writing"
+msgstr "د لیکلو دمخه تصدیق کړئ"
+
+msgid ""
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr ""
+"خپل UFLinux ډاونلوډ تصدیق کړئ او د خپل وسیلې او نسخې لپاره د نصب لارښوونې "
+"تعقیب کړئ."
+
+msgid "Virtual machine"
+msgstr "مجازي ماشین"
+
+msgid "Where will you run it?"
+msgstr "تاسو به یې چیرته چل کړئ؟"
+
+msgid "Which board do you have?"
+msgstr "تاسو کوم بورډ لرئ؟"
+
+msgid "Which guest architecture?"
+msgstr "کومه د مېلمه معماري؟"
+
+msgid "Which processor does it use?"
+msgstr "دا کوم پروسیسر کاروي؟"
+
+msgid "Window tiling and displays"
+msgstr "د وینډوز ټایلینګ او ښودنې"
 
 msgid "Work across virtual desktops"
 msgstr "د مجازي ډیسکټاپونو په اوږدو کې کار وکړئ"
 
-msgid "Check for updates in the live session"
-msgstr "په ژوندۍ سیشن کې د تازه کولو لپاره وګورئ"
-
-msgid "Choose a display language on first boot."
-msgstr "لومړی بټ کولو پر مهال د ښودنې ژبه وټاکئ."
-
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr "ټاکئ چې کوم دنده بار کنټرولونه وښودل شي او څنګه مجازی سرپاڼې اداره شي."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"په تنظیماتو کې خپله د ښودنې ژبه، سیمه ییز فارمټونه، او د کیبورډ ترتیب وټاکئ. "
-"کله چې شتون ولري، پیل د بسته بندۍ شویو اپلیکیشنونو ژباړل شوي نومونه او "
-"تشریحات ښیي."
-
-msgid "Configure the desktop"
-msgstr "سرپاڼه ترتیب کړئ"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"د سرپاڼې تنظیمات د دنده بار، د فایلونو لټون، او مجازي سرپاڼو کنټرولونو سره"
-
-msgid "Get system packages and apps from one repository"
-msgstr "سیسټم پیکجونه او اپلیکیشنونه له یو مخزن څخه ترلاسه کړئ"
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"د Super+Tab سره لنډیز خلاص کړئ او تڼۍ د سرپاڼو ترمنځ کش کړئ. پیلای یوه خالي "
-"سرپاڼه چمتو ساتي. په تنظیماتو → سرپاڼه کې، تاسو کولی شئ یوه سرپاڼه وټاکئ، د "
-"دنده بار کنټرولونه بدل کړئ، یا د حرکت اغیزې تنظیم کړئ."
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"نرم افزار خلاص کړئ او تازه کول وټاکئ ترڅو کله چې تاسو UFlinux ازموئې، سرچینې "
-"په لاسي ډول وګورئ. اتوماتیک ګڼې هغه وخت بیا پیل کیږي کله چې په غوره ټاکونو کې"
-" فعالې شي."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"د Super+S فشار ورکړئ یا د لټون کلیک وکړئ ترڅو هغه اپلیکیشنونه او فایلونه "
-"ومومئ چې د فایلونو لخوا کارول شوی ورته انډیکس لري. پایلې اپلیکیشنونو یا "
-"فایلونو ته فلټر کړئ، او د یوې پایلې خلاصولو دمخه تفصیلات وګورئ د تیرې تورو "
-"کلیدونو په کارولو سره."
-
-msgid "Read about software updates"
-msgstr "د نرم افزار تازه کولو په اړه ولولئ"
-
-msgid "Read the first-boot guide"
-msgstr "د لومړي بټ لارښود ولولئ"
-
-msgid "Read the upgrade guide"
-msgstr "د پورته کولو لارښود ولولئ"
-
-msgid "Search from the taskbar"
-msgstr "له دنده بار څخه لټون وکړئ"
-
-msgid "See more in the file list"
-msgstr "په فایل لیست کې نور وګورئ"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "یو فایل وټاکئ او Space فشار ورکړئ ترڅو مخکتنه خلاصه کړئ."
-
-msgid "Set up a preinstalled computer"
-msgstr "یو مخکې نصب شوی کمپیوټر ترتیب کړئ"
-
-msgid "Set your language and region"
-msgstr "خپله ژبه او سیمه وټاکئ"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "د UFlinux ترتیب د ښودنې ژبې ټاکونکي سره د ښه راغلاست سکرین"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr "UFlinux فایلونه د خپل فولډر په څنګ کې په مخکتنې برخه کې یوه انځور ښیي"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"UFlinux ترتیب د وسیلې انځورونو او د OEM نصب سره چمتو شویو کمپیوټرونو پر مخ "
-"خلاصیږي. مالک خپله ژبه ټاکي، کیبورډ ازموي، او حساب جوړوي. ترتیب کولی شي "
-"آفلاین پای ته ورسېږي."
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"د لټون بکس يا انځورن غوره کړئ، وښيئ یا پټ کړئ او غوره کړئ چې کوم چلوونکي "
-"غوښتنلیکونه په دنده پټې کې ښکاري."
-
-msgid "Choose your desktop controls"
-msgstr "خپل سرپاڼې کنټرولونه وټاکﺉ"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"دوتنې او امستنې په يوه سرپاڼه او د هغې سره يوه تشه سرپاڼه ښودونکی ټوليز"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-".څرګندونه پرانيستې کړکۍ او سرپاڼې ټيټ انځورونه ښيي. د خوځولو لپاره يوه کړکۍ "
-"ته ټيټانځور کې وغورځوﺉ"
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"پلټون دوتنې پورته د برابرو کاريالونو لړونه او د ټاکل شوي پایلې لپاره کړنې "
-"ښيي."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr "د دندوپټې پلټون چې د کاريالونو او دوتنې سره سمون لري"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"پیشنیوریز افقي ترتیب د سایدبار تڼۍ پټه ساتي. د about:config څخه د "
-"browser.uflinux.showSidebarButton ترجیح په کارولو سره فعاله کړئ."
-
-msgid "Adjust the browser toolbar"
-msgstr "د براوزر ټولبار تنظیم کړئ"
-
-msgid "Arrange and pin apps"
-msgstr "اپلیکیشنونه ترتیب او پین کړئ"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "په خپل ډیسکټاپ او دنده بار کې لنډ لارې ترتیب کړئ"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"دواړه د ترتیب جریانونه د تنظیماتو څخه د ځال کنټرولونه کاروي، پکې پټ Wi-Fi، "
-"منځګړي آدرسونه، او WireGuard شامل دي. شخصي نصبونه خوندي شوي اړیکې ساتي، پداسې"
-" حال کې چې مالک د OEM نصب وروسته د لومړي بولټ په وخت کې ځال ترتیبوي."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"د نصب شویو اپلیکیشنونو لیدلو او پیل کولو لپاره په سایدبار کې اپلیکیشنونه "
-"وټاکئ. یو اپلیکیشن ډیسکټاپ یا دنده بار ته راوباسئ ترڅو دا په لاس کې وساتئ."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr "د نصب شویو اپلیکیشنونو د لیدلو لپاره په سایډبار کې اپلیکیشنونه وټاکئ."
-
-msgid "Connect during installation or first boot"
-msgstr "د نصب یا لومړي بولټ پر مهال وصل شئ"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"د ډیسکټاپ لنډ لاره د پیل یا دوتنو څخه یو اپلیکیشن راوباسئ، یا دا د دنده بار "
-"لانچرونو ترمنځ پین کړئ. څو ډیسکټاپ آیکونونه وټاکئ ترڅو یوځای یې لیږدوئ."
-
-msgid "Open installed apps from Files"
-msgstr "نصب شوي اپلیکیشنونه د دوتنو څخه خلاص کړئ"
-
-msgid "Select several desktop icons to move them together."
-msgstr "د څو ډیسکټاپ آیکونونو انتخاب وکړئ ترڅو یې یوځای لیږدول."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"د تنظیماتو → ډیسکټاپ کې له یو ډیسکټاپ څخه ډاینامیک ډیسکټیپونو ته بدلول. د "
-"Super+Tab سره لنډیز خلاص کړئ او کړکۍ د ډیسکټایپونو ترمنځ راوباسئ. Pila په "
-"ډاینامیک حالت کې یو خالي ډیسکټاپ چمتو ساتي."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr "په UFlinux دوتنو کې د اپلیکیشنونو پاڼه چې نصب شوي اپلیکیشنونه ښیي"
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "په UFlinux ډیسکټاپ درې ټاکلي آیکونونه"
-
 msgid "XFS on thin LVM"
 msgstr "XFS په نازک LVM باندې"
+
+msgid "YOUR MATCH"
+msgstr "ستاسو سمون"
+
+msgid "Your hardware. Your Linux."
+msgstr "ستاسو هارډویر. ستاسو لینکس."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin شامل دی. HTTPS-یوازې حالت لومړی خوندي اړیکه آزموي او مخکې له "
+"دې چې هغه سایټ پرانیزي چې یوازې HTTP ملاتړ کوي، تاسو ته خبرتیا درکوي."
+
+msgid "{count} languages"
+msgstr "{count} ژبې"
+
+msgid "← Back"
+msgstr "← بیرته"

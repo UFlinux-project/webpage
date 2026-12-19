@@ -9,7 +9,12 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n % 10 == 1 && (n % 100 < 11 || n % 100 > 19) ? 0 : n % 10 >= 2 && n % 10 <= 9 && (n % 100 < 11 || n % 100 > 19) ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && (n % 100 < 11 || n % 100 > "
+"19) ? 0 : n % 10 >= 2 && n % 10 <= 9 && (n % 100 < 11 || n % 100 > 19) ? 1 : "
+"2;\n"
+
+msgid "1 language"
+msgstr "1 kalba"
 
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64 bitų Arm (ARM64), pavyzdžiui, Cortex-A53, A55, A72 ir A76."
@@ -18,20 +23,14 @@ msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
-"64 bitų Intel ir AMD kompiuteriai, pavyzdžiui, Intel Core 2 Duo, Core "
-"i3/i5/i7/i9, AMD Athlon 64 ir Ryzen."
+"64 bitų Intel ir AMD kompiuteriai, pavyzdžiui, Intel Core 2 Duo, Core i3/i5/"
+"i7/i9, AMD Athlon 64 ir Ryzen."
 
 msgid "A LITTLE GUIDANCE"
 msgstr "TRUPAS VADOVYMAS"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "Darbalapis kasdieniam darbui"
 
 msgid "A good first boot."
 msgstr "Geras pirmasis paleidimas."
@@ -40,8 +39,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "Minimalus Alpine Linux darbalapis"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "Minimalus Alpine Linux darbalapis. Iš pirmo žvilgsnio pažįstamas. Iš vidaus "
 "atnaujinamai paprastas."
@@ -49,22 +48,35 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Mažas sistemos modulis. Vietos jūsų idėjoms."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "Derinti naršyklės įrankių juostą"
+
+msgid "All features"
+msgstr "Visi funkcijos"
 
 msgid "All images"
 msgstr "Visos nuotraukos"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC ir APK"
+
 msgid "Another board / I’m not sure"
 msgstr "Kitas planas / Nežinau"
 
-msgid "Appearance"
-msgstr "Išvaizda"
+msgid "Apps and software"
+msgstr "Programos ir programinė įranga"
+
+msgid "Architecture and boot coverage"
+msgstr "Architektūra ir paleidimo aprėptis"
 
 msgid "Architecture help"
 msgstr "Architektūros pagalba"
+
+msgid "Arrange and pin apps"
+msgstr "Sudėlioti ir prisegti programas"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "Sudėlioti nuorodas savo darbastalyje ir užduočių juostoje"
 
 msgid "Artwork & licenses"
 msgstr "Grafika ir licencijos"
@@ -72,11 +84,11 @@ msgstr "Grafika ir licencijos"
 msgid "Artwork and licenses"
 msgstr "Grafika ir licencijos"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "Grafikos autorinės nuorodos ir licencijos UFlinux svetainei."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "Grafikos autorinės nuorodos ir licencijos UFLinux svetainei."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "Grįžti į puslapį"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
@@ -96,19 +108,61 @@ msgstr ""
 "versijos reikalauja suderinamosios firmware. Peržiūrėkite išleidimo "
 "dokumentaciją ir patikrinkite kontrolinį skaičių prieš naudojimą."
 
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Paleiskite suderinamą ISO versiją, kad išbandytumėte darbalapį, prieš "
+"pasirinkdami diską. Instaliatoris leidžia nustatyti kalbą, klaviatūrą, "
+"paskyrą ir galimas programinės įrangos grupes prieš peržiūrėdami pakeitimus."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"Abi diegimo eigos naudoja „Nustatymų“ Tinklo valdymo elementus, įskaitant "
+"paslėptą „Wi-Fi“, rankinį adresavimą ir „WireGuard“. Asmeniniuose diegimuose "
+"išsaugomi prisijungimai, o savininkas sukonfigūruoja tinklą pirmojo "
+"paleidimo metu po „OEM“ diegimo."
+
 msgid "Browse all images"
 msgstr "Peržiūrėkite visus vaizdus"
+
+msgid "Browse and find files"
+msgstr "Peržiūrėkite ir raskite failus"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Peržiūrėkite iškrautas sąrašų peržiūras, kai šaltinis yra neaktyvus"
 
 msgid "Browse downloads"
 msgstr "Peržiūrėkite atsisiuntimus"
 
-msgid "Built in the open."
-msgstr "Sukurtas atviroje aplinkoje."
+msgid "Browse published packages"
+msgstr "Peržiūrėkite publikuotus paketus"
+
+msgid "Browse the web Store"
+msgstr "Peržiūrėkite internetinę parduotuvę"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"Peržiūrėkite naudodami Firefox ESR pagrindą, uBlock Origin ir konfigūruotas "
+"privatumo nustatymus iš paties įrenginio."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Peržiūrėkite naudodami skirtukus, skaidomus languus ar Miller kolonas. "
+"Atidarykite vietinius diskus ir prisijunkite prie tinklo dalijimosi vieneto "
+"iš Files."
+
+msgid "Built in the open."
+msgstr "Sukurtas atviroje aplinkoje."
 
 msgid "Built on shared work."
 msgstr "Sukurtas remiantis bendru darbu."
@@ -117,13 +171,73 @@ msgid "CPU architecture examples"
 msgstr "CPU architektūros pavyzdžiai"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "PADĖKOS"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Nukopijuokite ekraną, langą ar regioną iš darbalaukio ir užfiksuokite vaizdo "
+"įrašą naudodami aparatinę įrangą su palaikomu kodaviku."
+
+msgid "Change settings from the taskbar"
+msgstr "Keiskite nustatymus iš užduočių juostos"
 
 msgid "Check firmware requirements first"
 msgstr "Pirmiausia patikrinkite firmware reikalavimus"
 
+msgid "Check for updates in the live session"
+msgstr "Tikrinti atnaujinimus tiesiogioje sesijoje"
+
+msgid "Check recording requirements"
+msgstr "Patikrinkite įrašymo reikalavimus"
+
 msgid "Check the target architecture."
 msgstr "Patikrinkite taikinio architektūrą."
+
+msgid "Check versions and download sizes"
+msgstr "Patikrinkite versijas ir atsisiuntimo dydžius"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"Pasirinkite „Programos“ šoninėje juostoje, kad naršytumėte ir paleistumėte "
+"įdiegtas programas. Tempkite programą į darbastalį arba užduočių juostą, kad "
+"ji visada būtų pasiekiama."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr ""
+"Pasirinkite Programos šoninėje juostoje, kad naršytumėte įdiegtas programas."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Išskirtyje pasirinkite Ekraną, Langą ar Sritį. Jei reikia pirmiausia "
+"atidaryti meniu, nustatykite vėlavimą. Įrankis gali išsaugoti į aplanką ir "
+"kopijuoti ekrano nuotrauką į kopijavimo lentelę."
+
+msgid "Choose a display language on first boot."
+msgstr "Pasirinkite ekrano kalbą pirmajam paleidimui."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"Pasirinkite paieškos laukelį arba piktogramą, rodykite arba slėpkite "
+"„Apžvalgą“ ir pasirinkite, kurios veikiančios programos rodomos užduočių "
+"juostoje."
+
+msgid "Choose a source on the app page"
+msgstr "Iš programos puslapio pasirinkite šaltinį"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"Pasirinkite vaizdą kompiuteriui, virtualiai mašinai ar vienai iš išvardytų "
+"plokštelių."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
@@ -132,32 +246,102 @@ msgstr ""
 "Pasirinkite atsargiai. Patikrinkite atsisiuntimą. Vadovaukitės "
 "dokumentacija, skirta jūsų įrenginiui."
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "Pasirinkite aparatūrą, kurioje bus paleista UFlinux."
+msgid "Choose screenshot options"
+msgstr "Pasirinkite ekrano nuotraukos parinktis"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "Pasirinkite aparatūrą, kurioje bus paleista UFLinux."
 
 msgid "Choose the right image"
 msgstr "Pasirinkite tinkamą vaizdą"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"Pasirinkite, kurias užduočių juostos valdiklius rodyti ir kaip valdomi "
+"virtualūs darbalaukiai."
+
+msgid "Choose who can connect"
+msgstr "Pasirinkite, kas gali prisijungti"
+
+msgid "Choose your desktop controls"
+msgstr "Pasirinkite darbalaukio valdymo elementus"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"Nustatymuose pasirinkite ekrano kalbą, regioninius formatus ir klaviatūros "
+"išdėstymą. „Pradėti“ meniu rodo įtrauktų programų išverstas pavadinimus ir "
+"aprašymus, kai jie prieinami."
+
+msgid "Choose your hardware to see available images."
+msgstr "Pasirinkite savo aparatūrą, kad pamatytumėte prieinamus vaizdus."
+
 msgid "Choose your image"
 msgstr "Pasirinkite savo vaizdą"
+
+msgid "Compare device images"
+msgstr "Palyginkite įrenginių vaizdus"
+
+msgid "Configure the desktop"
+msgstr "Konfigūruoti darbalaukį"
+
+msgid "Connect drives and shares"
+msgstr "Prijunkite diskusius ir dalijimosi sritis"
+
+msgid "Connect during installation or first boot"
+msgstr "Prisijunkite diegimo arba pirmojo paleidimo metu"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Prijunkite prie SMB, NFS, SFTP, WebDAV ar FTP dalijimosi sričių ir vėl "
+"prijunkite iš Tinklo sąrašo. USB diskai atsiranda šoniniame meniu su "
+"iškraunimo ir išleidimo kontrolėmis."
+
+msgid "Connect to a session"
+msgstr "Prijunkite prie sesijos"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Prijunkite prie savo UFLinux įrenginio iš RDP kliento ar naršyklės. "
+"Kiekvienas prisijungęs vartotojas gauna privačią darbalaukio sesiją."
+
+msgid "Current language"
+msgstr "Dabartinė kalba"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "ATSISIUNDAU UFLINUX"
 
-# Matched against installed GNOME translation catalogs.
-msgid "Dark"
-msgstr "Tamsi"
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "Tamsiosios Ivy vaizdo fonas: tamsios lapai su vandens lašais"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"Darbalaukio nustatymai su užduočių juosta, failų paieška ir virtualių "
+"darbalaukių valdikliais"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"Atraskite UFLinux – minimalų Alpine Linux darbalaukį. Atsisiųskite vaizdus "
+"kompiuteriams, virtualiems mašinoms ir pasirinktoms plokštėms."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"Atraskite UFLinux programinę įrangą. Katalogo prieinamumas priklauso nuo "
+"jūsų šaltinių ir architektūros."
 
 msgid "Documentation"
 msgstr "Dokumentacija"
@@ -167,398 +351,36 @@ msgstr "Atsisiųsti"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"Atsisiųskite SHA256SUMS ISO atvejams arba .sha256 sidecar disko vaizdams iš "
+"to paties išleidimo. Peržiūrėkite įrašą, susijusį su jūsų atsisiuntimu, ir "
+"patikrinkite jo GitHub artefakto patvirtinimą."
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
-"Atsisiųskite UFlinux ISO ir disko vaizdus. Pasirinkite pagal architektūrą ir"
-" įrenginį, naudodami kontrolinio skaičiaus nuorodas ir vaizdų pasirinkimo "
+"Atsisiųskite UFLinux ISO ir disko vaizdus. Pasirinkite pagal architektūrą ir "
+"įrenginį, naudodami kontrolinio skaičiaus nuorodas ir vaizdų pasirinkimo "
 "žiniatinklio patarėją."
 
 msgid "Downloads"
 msgstr "Atsiuntimai"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"Tempkite programą iš „Pradėti“ meniu arba „Failų“, kad sukurtumėte "
+"darbastalio nuorodą, arba numeskite ją tarp užduočių juostos paleidiklių, "
+"kad prisegtumėte. Pasirinkite kelias darbastalio piktogramas, kad jas "
+"perkeltumėte kartu."
 
 msgid "Experimental"
 msgstr "Eksperimentinis"
-
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "Raskite mano vaizdą"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "Raskite tinkamą vaizdą arba tiesiogiai pereikite prie viso sąrašo."
-
-msgid "Find your image"
-msgstr "Raskite savo vaizdą"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "PRIEŠPAUDAI"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "Reikalingas bendrasis ISO · suderinamas firmware"
-
-msgid "Get started"
-msgstr "Pradėkite"
-
-msgid "Getting started"
-msgstr "Pradžia"
-
-msgid "Hard drives and SSDs"
-msgstr "Hard diskai ir SSD"
-
-msgid "How to check your architecture"
-msgstr "Kaip patikrinti savo architektūrą"
-
-msgid "How would you like to start?"
-msgstr "Kaip norėtumėte pradėti?"
-
-msgid "IMAGE SELECTOR"
-msgstr "VAIZDO PASIRINKIKLIS"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"ISO diegimas ir plokštės vaizdo pirmasis paleidimas atliekami skirtingais "
-"procedūrais. Perskaitykite dokumentaciją dėl dalijimų reikalavimų, "
-"prisijungimo duomenų, paskyros nustatymo ir atnaujinimų."
-
-msgid "Install and make it yours"
-msgstr "Diekite ir padarykite jį savu"
-
-msgid "Installed PC, board & VM images"
-msgstr "Diegti kompiuterio, plokštės ir VM vaizdai"
-
-msgid "Installed disk · F2FS"
-msgstr "Diegtas diskas · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "Diegtas diskas · XFS"
-
-msgid "Installed virtual disk"
-msgstr "Įdiegtas virtualus diskas"
-
-msgid "I’m not sure"
-msgstr "Negaliu pasakyti tikriai"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr ""
-"Lapas ir stiebas sujungti į vieną nuoseklų vektoriaus siluetą; originali "
-"apskrita ženklinė plokštelė išsaugota."
-
-msgid "Less noise.<br>More Linux."
-msgstr "Mažiau triukšmo.<br>Daugiau Linuxo."
-
-msgid "Live / installer ISOs"
-msgstr "Live / diegimo ISO failai"
-
-msgid "Live desktop / installer"
-msgstr "Live darbalaukis / diegimas"
-
-msgid "Made to feel at home."
-msgstr "Sukurtas taip, kad atrodytų kaip namuose."
-
-msgid "Main navigation"
-msgstr "Pagrindinis navigavimas"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "Atitikite svečio konfigūraciją, o ne naršyklę"
-
-msgid "Most modern PCs and laptops"
-msgstr "Dauguma šiuolaikinių kompiuterių ir nešiojamųjų kompiuterių"
-
-msgid "Not sure where to start?"
-msgstr "Nežinote, nuo ko pradėti?"
-
-msgid "Older releases"
-msgstr "Senesnės versijos"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"Linuxe <code>uname -m</code> rodo veikiančio kernelio architektūrą. Arm "
-"plokštėms patikrinkite paleidimo firmware, ir, kai prieinama, naudokite "
-"specifinį plokštės vaizdą."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"Linuxe paleiskite uname -m. Windowse atidarykite Nustatymai → Sistema → Apie"
-" → Sistemos tipas. ARM ir RISC-V plokštėms reikia suderinamosios firmware; "
-"tinkamas CPU nepakanka. Jei abejojate, prieš atsisiųsdami peržiūrėkite "
-"projekto aparatinės įrangos vadovą."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "Originalus šaltinis"
-
-msgid "Other hardware / I’m not sure"
-msgstr "Kita aparatinė įranga / Nežinau"
-
-msgid "Overview"
-msgstr "Apžvalga"
-
-msgid "PC or laptop"
-msgstr "PC arba nešiojamasis kompiuteris"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "Paruoškite medijas"
-
-msgid "Read documentation"
-msgstr "Skaitykite dokumentaciją"
-
-msgid "Read the setup guide"
-msgstr "Perskaitykite nustatymų vadovą"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "Rekomenduojama nuotrauka"
-
-msgid "Release information from GitHub"
-msgstr "Išleidimo informacija iš GitHub"
-
-msgid "Release notes"
-msgstr "Išleidimo žinios"
-
-msgid "Report an issue"
-msgstr "Praneškite apie problemą"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "Saugomos išleidimo informacijos"
-
-msgid "Select language"
-msgstr "Pasirinkite kalbą"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "Vienos plokštės kompiuteris"
-
-msgid "Skip to content"
-msgstr "Peržengti į turinį"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "Šaltinis ir autorinės nuorodos"
-
-msgid "Start again"
-msgstr "Pradėkite iš naujo"
-
-msgid "Store"
-msgstr "Parduotuvė"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr "Ačiū žmonėms, kurie stovi už projektą ir jo meno kūrinius."
-
-msgid "This image matches your selected device and architecture."
-msgstr "Šis vaizdas atitinka jūsų pasirinktą įrenginį ir architektūrą."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux prisidedėjai"
-
-msgid "USB drives and SD cards"
-msgstr "USB diskeliai ir SD kortelės"
-
-msgid "Unavailable in this release"
-msgstr "Neskeliamas šioje versijoje"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"Norėdami naudoti tinkamą kompiuterį arba įdiegimo VM, naudokite gyvą ISO "
-"failą. Norėdami naudoti išvardytą plokštę arba UEFI VM, naudokite specialią "
-"įdiegto disko vaizdą."
-
-msgid "Verification & installation guide"
-msgstr "Patikrinimo ir diegimo vadovas"
-
-msgid "Verify before writing"
-msgstr "Patikrinkite prieš rašydami"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"Patikrinkite savo UFlinux atsisiuntimą ir laikykitės įrenginio bei versijos "
-"instaliacijos instrukcijų."
-
-msgid "Virtual machine"
-msgstr "Virtualios mašina"
-
-msgid "Where will you run it?"
-msgstr "Kur ją paleisite?"
-
-msgid "Which board do you have?"
-msgstr "Kokią plokštę turite?"
-
-msgid "Which guest architecture?"
-msgstr "Kokia svečių architektūra?"
-
-msgid "Which processor does it use?"
-msgstr "Kuri procesorius ji naudoja?"
-
-msgid "YOUR MATCH"
-msgstr "JŪSŲ SPĖJIMAS"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "Jūsų aparatas. Jūsų Linux."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← Grįžti"
-
-msgid "Remote Desktop"
-msgstr "Nuotolinis darbalaukis"
-
-msgid "1 language"
-msgstr "1 kalba"
-
-msgid "Back to the page"
-msgstr "Grįžti į puslapį"
-
-msgid "Current language"
-msgstr "Dabartinė kalba"
-
-msgid "No languages found."
-msgstr "Kalbų nerasta."
-
-msgid "Search languages"
-msgstr "Ieškoti kalbų"
-
-msgid "{count} languages"
-msgstr "{count} kalbos"
-
-
-msgid "A desktop for everyday work"
-msgstr "Darbalapis kasdieniam darbui"
-
-msgid "All features"
-msgstr "Visi funkcijos"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC ir APK"
-
-msgid "Start menu and pinned apps on the taskbar."
-msgstr "Pradėkite meniu ir pritvirtintus programas darbalapyje."
-
-msgid "Start menu and taskbar"
-msgstr "Pradėkite meniu ir darbalapį"
-
-msgid "Start with fewer distractions"
-msgstr "Pradėkite su mažiau trukdžių"
-
-msgid "System Information guide"
-msgstr "Sistemos informacijos vadovas"
-
-msgid "System Information shows an overview of the current machine."
-msgstr "Sistemos informacija rodo dabartinės mašinos apžvalgą."
-
-msgid "Take a screenshot without leaving the desktop"
-msgstr "Nukopijuokite ekrano nuotrauką, nepalikdami darbalapio"
-
-msgid "The Connect to Server dialog with address and login fields"
-msgstr "Dialogas „Prijunkti prie serverio“ su adreso ir prisijungimo laukais"
-
-msgid "The Files context menu with actions for a selected folder"
-msgstr "Failų kontekstinis meniu su veiksmais pasirinktam aplankui"
-
-msgid "The Network menu shows connection controls and a shortcut to Settings."
-msgstr "Tinklo meniu rodomi ryšio kontrolės mygtukai ir nuoroda į Nustatymus."
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "Pila tilingo pasirinkiklis su pažymėta lango padėtimi"
-
-msgid "Read the Files guide"
-msgstr "Perskaitykite „Files“ vadovą"
-
-msgid "Read the Remote Desktop guide"
-msgstr "Perskaitykite „Remote Desktop“ vadovą"
-
-msgid "Read the Software centre guide"
-msgstr "Perskaitykite „Software centre“ vadovą"
-
-msgid "Read the browser guide"
-msgstr "Perskaitykite naršyklės vadovą"
-
-msgid "Read the desktop guide"
-msgstr "Perskaitykite darbalaukio vadovą"
-
-msgid "Read the installation guide"
-msgstr "Perskaitykite instaliacijos vadovą"
-
-msgid "Read the screen capture guide"
-msgstr "Perskaitykite ekrano užfiksavimo vadovą"
-
-msgid "Ready for browsing and email"
-msgstr "Pasiruošę naršyti ir siųsti el. laiškus"
-
-msgid "Record a walkthrough"
-msgstr "Užregistruokite peržiūrą"
-
-msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
-"you choose audio and quality."
-msgstr ""
-"Užregistruokite ekraną arba pasirinktą sritį, tada naudokite užduočių "
-"juostos laikmatį, kad sustabdytumėte arba sustabdytumėte įrašymą. Nustatymai"
-" rodo, ar yra galimas įrašymo serveris, ir leidžia pasirinkti garso įrašymą "
-"bei kokybę."
 
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr ""
@@ -597,144 +419,6 @@ msgstr ""
 msgid "Find and install an app"
 msgstr "Raskite ir įdiekite programą"
 
-msgid "Keep source and destination side by side"
-msgstr "Palikite šaltinį ir paskirties pusę šalia vienos"
-
-msgid "Keep two windows in view"
-msgstr "Palikite du langus matomus"
-
-msgid "Learn about browser extensions"
-msgstr "Sužinokite apie naršyklės papildymus"
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"Ieškokite iš anksto sukurtų vaizdų kompiuteriams, UEFI virtualioms mašinoms "
-"ir Raspberry Pi 3–5 versijose iš išleidimo atsisiuntimų. Dragon Q6A klasių "
-"ir SpacemiT K1 plokštės vaizdai yra eksperimentiniai. Peržiūrėkite įrenginio"
-" vadovą ir prieinamus išteklius jūsų versijai."
-
-msgid "Browse published packages"
-msgstr "Peržiūrėkite publikuotus paketus"
-
-msgid "Browse the web Store"
-msgstr "Peržiūrėkite internetinę parduotuvę"
-
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr ""
-"Peržiūrėkite naudodami Firefox ESR pagrindą, uBlock Origin ir konfigūruotas "
-"privatumo nustatymus iš paties įrenginio."
-
-msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
-msgstr ""
-"Peržiūrėkite naudodami skirtukus, skaidomus languus ar Miller kolonas. "
-"Atidarykite vietinius diskus ir prisijunkite prie tinklo dalijimosi vieneto "
-"iš Files."
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr ""
-"Nukopijuokite ekraną, langą ar regioną iš darbalaukio ir užfiksuokite vaizdo"
-" įrašą naudodami aparatinę įrangą su palaikomu kodaviku."
-
-msgid "Change settings from the taskbar"
-msgstr "Keiskite nustatymus iš užduočių juostos"
-
-msgid "Check recording requirements"
-msgstr "Patikrinkite įrašymo reikalavimus"
-
-msgid "Release downloads"
-msgstr "Atsisiuntimai iš išleidimo"
-
-msgid "Remote Desktop configuration in UFLinux Settings"
-msgstr "Nuotolinio darbalaukio konfigūracija UFLinux nustatymuose"
-
-msgid ""
-"Remote Desktop is off on a fresh install and can be enabled in Settings."
-msgstr ""
-"Nuotolinis darbalaukis yra išjungtas naujoje instaliacijoje ir gali būti "
-"įjungtas nustatymuose."
-
-msgid "Review the configuration"
-msgstr "Peržiūrėkite konfigūraciją"
-
-msgid "Screenshots and screen recording"
-msgstr "Ekrano nuotraukos ir ekrano įrašymas"
-
-msgid ""
-"Search from Start, pin the apps you use most, and hover over a taskbar "
-"button to preview its windows. The clock opens a calendar and notification "
-"centre."
-msgstr ""
-"Paieška iš Pradžios meniu, pritvirtinkite dažniausiai naudojamus programėles"
-" ir pasukite per užduočių juostos mygtuką, kad peržiūrėtumėte jų langus. "
-"Laikrodis atidaro kalendorių ir pranešimų centrą."
-
-msgid ""
-"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
-"and power settings to your machine."
-msgstr ""
-"Pažiūrėkite, kaip UFLinux remiasi į Alpine Linux, valdo programinę įrangą ir"
-" prisitaiko atminties bei energijos nustatymus prie jūsų mašinos."
-
-msgid "See supported devices"
-msgstr "Pažiūrėkite palaikomus įrenginius"
-
-msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr ""
-"Nustatymuose pasirinkite, kurie vartotojai ar grupės gali prisijungti. "
-"Nustatykite sesijos apribojimus, įjungkite ar išjunkite naršyklės klientą ir"
-" pasirinkite kodekus savo konfigūracijai."
-
-msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
-msgstr ""
-"Diegtos sistemos naudoja suspaustą swap pagal turimą RAM. Palaikomose "
-"mašinose pateikiami energijos profiliai tyresniam veikimui, subalansuotam "
-"naudojimui ar našumui."
-
-msgid "Check versions and download sizes"
-msgstr "Patikrinkite versijas ir atsisiuntimo dydžius"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"Išskirtyje pasirinkite Ekraną, Langą ar Sritį. Jei reikia pirmiausia "
-"atidaryti meniu, nustatykite vėlavimą. Įrankis gali išsaugoti į aplanką ir "
-"kopijuoti ekrano nuotrauką į kopijavimo lentelę."
-
-msgid "Choose a source on the app page"
-msgstr "Iš programos puslapio pasirinkite šaltinį"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr ""
-"Pasirinkite vaizdą kompiuteriui, virtualiai mašinai ar vienai iš išvardytų "
-"plokštelių."
-
-msgid "Choose screenshot options"
-msgstr "Pasirinkite ekrano nuotraukos parinktis"
-
-msgid "Choose who can connect"
-msgstr "Pasirinkite, kas gali prisijungti"
-
-msgid "Choose your hardware to see available images."
-msgstr "Pasirinkite savo aparatūrą, kad pamatytumėte prieinamus vaizdus."
-
 msgid "Find and preview open apps"
 msgstr "Raskite ir peržiūrėkite atidariusias programas"
 
@@ -756,8 +440,11 @@ msgid ""
 "Find apps, pick an APK or Flatpak source where available, and see what will "
 "change before you update."
 msgstr ""
-"Raskite programas, pasirinkite APK arba Flatpak šaltinį, kai yra prieinamas,"
-" ir pamatykite, kas pasikeis prieš atnaujinimą."
+"Raskite programas, pasirinkite APK arba Flatpak šaltinį, kai yra prieinamas, "
+"ir pamatykite, kas pasikeis prieš atnaujinimą."
+
+msgid "Find my image"
+msgstr "Raskite mano vaizdą"
 
 msgid ""
 "Find processor, graphics, and storage details in System Information. Use "
@@ -767,16 +454,277 @@ msgstr ""
 "Naudokite Mission Center, kad matytumėte, kurios programos naudoja CPU ar "
 "atmintį realiu laiku."
 
+msgid "Find the right image, or go straight to the complete list."
+msgstr "Raskite tinkamą vaizdą arba tiesiogiai pereikite prie viso sąrašo."
+
+msgid "Find your image"
+msgstr "Raskite savo vaizdą"
+
+msgid "GET STARTED"
+msgstr "PRIEŠPAUDAI"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "Reikalingas bendrasis ISO · suderinamas firmware"
+
+msgid "Get started"
+msgstr "Pradėkite"
+
+msgid "Get system packages and apps from one repository"
+msgstr "Gauti sistemos paketus ir programas iš vieno saugyklos"
+
 msgid "Get to know your computer"
 msgstr "Susipažinkite su savo kompiuteriu"
+
+msgid "Getting started"
+msgstr "Pradžia"
+
+msgid "How to check your architecture"
+msgstr "Kaip patikrinti savo architektūrą"
+
+msgid "How would you like to start?"
+msgstr "Kaip norėtumėte pradėti?"
+
+msgid "IMAGE SELECTOR"
+msgstr "VAIZDO PASIRINKIKLIS"
+
+msgid ""
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
+msgstr ""
+"ISO diegimas ir plokštės vaizdo pirmasis paleidimas atliekami skirtingais "
+"procedūrais. Perskaitykite dokumentaciją dėl dalijimų reikalavimų, "
+"prisijungimo duomenų, paskyros nustatymo ir atnaujinimų."
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"Nustatymuose pasirinkite, kurie vartotojai ar grupės gali prisijungti. "
+"Nustatykite sesijos apribojimus, įjungkite ar išjunkite naršyklės klientą ir "
+"pasirinkite kodekus savo konfigūracijai."
+
+msgid "Install and make it yours"
+msgstr "Diekite ir padarykite jį savu"
+
+msgid "Installed PC, board & VM images"
+msgstr "Diegti kompiuterio, plokštės ir VM vaizdai"
+
+msgid "Installed disk · XFS"
+msgstr "Diegtas diskas · XFS"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"Diegtos sistemos naudoja suspaustą swap pagal turimą RAM. Palaikomose "
+"mašinose pateikiami energijos profiliai tyresniam veikimui, subalansuotam "
+"naudojimui ar našumui."
+
+msgid "Installed virtual disk"
+msgstr "Įdiegtas virtualus diskas"
+
+msgid "I’m not sure"
+msgstr "Negaliu pasakyti tikriai"
+
+msgid "Keep source and destination side by side"
+msgstr "Palikite šaltinį ir paskirties pusę šalia vienos"
+
+msgid "Keep two windows in view"
+msgstr "Palikite du langus matomus"
+
+msgid ""
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
+msgstr ""
+"Lapas ir stiebas sujungti į vieną nuoseklų vektoriaus siluetą; originali "
+"apskrita ženklinė plokštelė išsaugota."
+
+msgid "Learn about browser extensions"
+msgstr "Sužinokite apie naršyklės papildymus"
+
+msgid "Less noise.<br>More Linux."
+msgstr "Mažiau triukšmo.<br>Daugiau Linuxo."
+
+msgid "Live / installer ISOs"
+msgstr "Live / diegimo ISO failai"
+
+msgid "Live desktop / installer"
+msgstr "Live darbalaukis / diegimas"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"Ieškokite iš anksto sukurtų vaizdų kompiuteriams, UEFI virtualioms mašinoms "
+"ir Raspberry Pi 3–5 versijose iš išleidimo atsisiuntimų. Dragon Q6A klasių "
+"ir SpacemiT K1 plokštės vaizdai yra eksperimentiniai. Peržiūrėkite įrenginio "
+"vadovą ir prieinamus išteklius jūsų versijai."
+
+msgid "Made to feel at home."
+msgstr "Sukurtas taip, kad atrodytų kaip namuose."
+
+msgid "Main navigation"
+msgstr "Pagrindinis navigavimas"
+
+msgid "Manage memory and power"
+msgstr "Valdykite atmintį ir energiją"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr ""
+"Valdykite dabartines ir prieinamas versijas kartu su atsisiuntimo dydžiais."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"Valdykite įdiegtą programinę įrangą ir prieinamus atnaujinimus. Peržiūrėkite "
+"versijas ir dydžius, atnaujinkite atskirai arba kartu, stebėkite progresą "
+"užduotyse."
+
+msgid "Manage updates"
+msgstr "Valdykite atnaujinimus"
+
+msgid "Match the guest configuration, not the browser"
+msgstr "Atitikite svečio konfigūraciją, o ne naršyklę"
+
+msgid "Match video formats to your hardware"
+msgstr "Atitikite vaizdo formatus su jūsų aparatu"
+
+msgid "Most modern PCs and laptops"
+msgstr "Dauguma šiuolaikinių kompiuterių ir nešiojamųjų kompiuterių"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
+msgstr ""
+"Perkelkite tarp vietinių aplankų, USB diskų ir tinklo dalijimosi vietų failų "
+"valdytojėje su skaidrintomis žiūromis, pavyzdžiais ir archyvavimo įrankiais."
+
+msgid "No languages found."
+msgstr "Kalbų nerasta."
+
+msgid "Not sure where to start?"
+msgstr "Nežinote, nuo ko pradėti?"
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"Ta pačia programėle siūlomos pasiūlos gali būti rodomos kartu vienoje "
+"puslapio pusėje. Peržiūrėkite repozitoriją arba nuotolinį Flatpak, "
+"pasirinkite norimą pasiūlymą ir laikykite pageidaujamą šios programėlės "
+"šaltinį."
+
+msgid "Older releases"
+msgstr "Senesnės versijos"
+
+msgid ""
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
+msgstr ""
+"Linuxe <code>uname -m</code> rodo veikiančio kernelio architektūrą. Arm "
+"plokštėms patikrinkite paleidimo firmware, ir, kai prieinama, naudokite "
+"specifinį plokštės vaizdą."
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"Linuxe paleiskite uname -m. Windowse atidarykite Nustatymai → Sistema → Apie "
+"→ Sistemos tipas. ARM ir RISC-V plokštėms reikia suderinamosios firmware; "
+"tinkamas CPU nepakanka. Jei abejojate, prieš atsisiųsdami peržiūrėkite "
+"projekto aparatinės įrangos vadovą."
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"Panelėje atidarykite Tinklą, Bluetooth, Garsą arba Energiją. Išdėliokite "
+"monitorius ir reguliuokite jų mastelį Nustatymuose. Išvaizda valdo tamsius "
+"ir šviesius stilius bei leidžia pasirinkti foną."
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"Atidarykite „Programinė įranga“ ir pasirinkite „Atnaujinti“, kad rankiniu "
+"būdu patikrintumėte šaltinius, kol išbandote UFLinux. Automatiniai "
+"tikrinimai tęsiami įdiegtoje sistemoje, kai įgalinta Nustatymuose."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Atidarykite Sistemos informaciją, kad patikrintumėte procesorių, grafikos "
+"sistemą, saugyklą ir operacinę sistemą. Misijos centras rodo realiuoju laiku "
+"naudojamas išteklius ir veikiančias procesus."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr ""
+"Atidarykite aplanką kitame skirtuke, kitame panelėje ar terminale jų "
+"kontekstinėje meniu juostoje."
+
+msgid "Open a shared folder from Files"
+msgstr "Atidarykite bendrą aplanką iš Failų"
+
+msgid "Open installed apps from Files"
+msgstr "Atidaryti įdiegtas programas iš „Failų“"
+
+msgid "Organize files in one window"
+msgstr "Organizuokite failus vienoje langelyje"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"Organizuokite failus, įdiekite ir atnaujinkite programinę įrangą bei "
+"tyrinėkite UFLinux darbalaukio programas."
+
+msgid "Original source"
+msgstr "Originalus šaltinis"
+
+msgid "Other hardware / I’m not sure"
+msgstr "Kita aparatinė įranga / Nežinau"
+
+msgid "Overview"
+msgstr "Apžvalga"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"„Apžvalga“, rodanti „Failus“ ir „Nustatymus“ viename darbastalyje ir tuščią "
+"darbastalį šalia"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"„Apžvalga“ rodo atidarytus langus ir darbastalių miniatiūras. Tempkite langą "
+"ant miniatiūros, kad jį perkeltumėte."
+
+msgid "PC or laptop"
+msgstr "PC arba nešiojamasis kompiuteris"
 
 msgid "PCs, virtual machines, and boards"
 msgstr "Kompiuteriai, virtualios mašinos ir plokštės"
 
 msgid ""
 "Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
 msgstr ""
 "Su F3 poruokite dvi skirtnes, kad išsirinktumėte nuotraukas, perkeltumėte "
 "atsisiuntimus arba kopijuotumėte failus į diską viename lange. Naudokite "
@@ -789,13 +737,26 @@ msgstr "Pasirinkite iš anksto sukurtą vaizdą"
 msgid "Pila previews the window position before you drop it."
 msgstr "Pila parodyja lango padėtį prieš ją pridėdami."
 
+msgid "Prepare your media"
+msgstr "Paruoškite medijas"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Paspauskite Super+S arba spustelėkite „Paieška“, kad rastumėte programas ir "
+"failus tame pačiame indekse, kurį naudoja „Failai“. Filtruokite rezultatus į "
+"programas arba failus ir naudokite rodyklių klavišus, kad pamatytumėte "
+"detales prieš atidarydami rezultatą."
+
 msgid ""
 "Preview a selected file with Space, bookmark folders you visit often, and "
 "star individual files. Browse ZIP, TAR, and 7z archives as folders and "
 "extract them from Files."
 msgstr ""
-"Parodykite pasirinktą failą naudodami Space, įrašykite į užrašų knygą dažnai"
-" lankomus aplankeus ir pažymėkite atskirus failus žvaigždute. Peržiūrėkite "
+"Parodykite pasirinktą failą naudodami Space, įrašykite į užrašų knygą dažnai "
+"lankomus aplankeus ir pažymėkite atskirus failus žvaigždute. Peržiūrėkite "
 "ZIP, TAR ir 7z archyvus kaip aplankeus bei ištraukite juos iš Failų."
 
 msgid "Preview and organize files"
@@ -810,8 +771,131 @@ msgstr "Print Screen atidaro užfiksavimo viršelį."
 msgid "Read about memory compression"
 msgstr "Skaitykite apie atminties suspaudimą"
 
+msgid "Read about software updates"
+msgstr "Skaityti apie programinės įrangos atnaujinimus"
+
 msgid "Read about updates and packages"
 msgstr "Skaitykite apie atnaujinimus ir paketus"
+
+msgid "Read documentation"
+msgstr "Skaitykite dokumentaciją"
+
+msgid "Read the Files guide"
+msgstr "Perskaitykite „Files“ vadovą"
+
+msgid "Read the Remote Desktop guide"
+msgstr "Perskaitykite „Remote Desktop“ vadovą"
+
+msgid "Read the Software centre guide"
+msgstr "Perskaitykite „Software centre“ vadovą"
+
+msgid "Read the browser guide"
+msgstr "Perskaitykite naršyklės vadovą"
+
+msgid "Read the desktop guide"
+msgstr "Perskaitykite darbalaukio vadovą"
+
+msgid "Read the first-boot guide"
+msgstr "Skaityti pirmojo paleidimo vadovą"
+
+msgid "Read the installation guide"
+msgstr "Perskaitykite instaliacijos vadovą"
+
+msgid "Read the screen capture guide"
+msgstr "Perskaitykite ekrano užfiksavimo vadovą"
+
+msgid "Read the setup guide"
+msgstr "Perskaitykite nustatymų vadovą"
+
+msgid "Read the upgrade guide"
+msgstr "Skaityti atnaujinimo vadovą"
+
+msgid "Ready for browsing and email"
+msgstr "Pasiruošę naršyti ir siųsti el. laiškus"
+
+msgid "Recommended image"
+msgstr "Rekomenduojama nuotrauka"
+
+msgid "Record a walkthrough"
+msgstr "Užregistruokite peržiūrą"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr ""
+"Užregistruokite ekraną arba pasirinktą sritį, tada naudokite užduočių "
+"juostos laikmatį, kad sustabdytumėte arba sustabdytumėte įrašymą. Nustatymai "
+"rodo, ar yra galimas įrašymo serveris, ir leidžia pasirinkti garso įrašymą "
+"bei kokybę."
+
+msgid "Release downloads"
+msgstr "Atsisiuntimai iš išleidimo"
+
+msgid "Release information from GitHub"
+msgstr "Išleidimo informacija iš GitHub"
+
+msgid "Release notes"
+msgstr "Išleidimo žinios"
+
+msgid "Remote Desktop"
+msgstr "Nuotolinis darbalaukis"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "Nuotolinio darbalaukio konfigūracija UFLinux nustatymuose"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr ""
+"Nuotolinis darbalaukis yra išjungtas naujoje instaliacijoje ir gali būti "
+"įjungtas nustatymuose."
+
+msgid "Report an issue"
+msgstr "Praneškite apie problemą"
+
+msgid "Review the configuration"
+msgstr "Peržiūrėkite konfigūraciją"
+
+msgid "Saved release information"
+msgstr "Saugomos išleidimo informacijos"
+
+msgid "Screenshots and screen recording"
+msgstr "Ekrano nuotraukos ir ekrano įrašymas"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"Paieška iš Pradžios meniu, pritvirtinkite dažniausiai naudojamus programėles "
+"ir pasukite per užduočių juostos mygtuką, kad peržiūrėtumėte jų langus. "
+"Laikrodis atidaro kalendorių ir pranešimų centrą."
+
+msgid "Search from the taskbar"
+msgstr "Ieškoti iš užduočių juostos"
+
+msgid "Search languages"
+msgstr "Ieškoti kalbų"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"Paieškos sąraše atitinkančios programos rodomos virš failų, o pasirinktam "
+"rezultatui rodomi veiksmai."
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"Pažiūrėkite, kaip UFLinux remiasi į Alpine Linux, valdo programinę įrangą ir "
+"prisitaiko atminties bei energijos nustatymus prie jūsų mašinos."
+
+msgid "See more in the file list"
+msgstr "Matyti daugiau failų sąraše"
+
+msgid "See supported devices"
+msgstr "Pažiūrėkite palaikomus įrenginius"
 
 msgid ""
 "See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
@@ -829,13 +913,35 @@ msgstr "Peržiūrėkite, ką mašina daro"
 msgid "See where an app comes from"
 msgstr "Peržiūrėkite, iš kur atsiranda programa"
 
+msgid "Select a file and press Space to open the preview."
+msgstr ""
+"Pasirinkite failą ir paspauskite Tarpo klavišą, kad atidarytumėte peržiūrą."
+
+msgid "Select language"
+msgstr "Pasirinkite kalbą"
+
+msgid "Select several desktop icons to move them together."
+msgstr "Pasirinkite kelis darbastalio piktogramas, kad jas perkeltumėte kartu."
+
 msgid "Select the server type before entering the address."
 msgstr "Pasirinkite serverio tipą prieš įvedant adresą."
 
+msgid "Set up a preinstalled computer"
+msgstr "Nustatyti iš anksto įdiegtą kompiuterį"
+
+msgid "Set your language and region"
+msgstr "Nustatykite savo kalbą ir regioną"
+
+msgid "Single-board computer"
+msgstr "Vienos plokštės kompiuteris"
+
+msgid "Skip to content"
+msgstr "Peržengti į turinį"
+
 msgid ""
 "Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
 "Pritvirtinkite langą prie išdėstymo, judindami jį į ekrano viršų arba "
 "paspaudę Super+Z. Pasirinkite iš anksto sukonfigūruotą išdėstymą arba "
@@ -850,219 +956,70 @@ msgstr ""
 "šaltinio. Jei repozitoriumas negali atnaujinti, vis tiek galite peržiūrėti "
 "jo saugomus sąrašus ir matyti atnaujinimo būseną."
 
+msgid "Source and attribution"
+msgstr "Šaltinis ir autorinės nuorodos"
+
 msgid "Start a private session"
 msgstr "Pradėkite privačią sesiją"
 
-msgid "Compare device images"
-msgstr "Palyginkite įrenginių vaizdus"
+msgid "Start again"
+msgstr "Pradėkite iš naujo"
 
-msgid "Connect drives and shares"
-msgstr "Prijunkite diskusius ir dalijimosi sritis"
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Pradėkite meniu ir pritvirtintus programas darbalapyje."
 
-msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"Prijunkite prie SMB, NFS, SFTP, WebDAV ar FTP dalijimosi sričių ir vėl "
-"prijunkite iš Tinklo sąrašo. USB diskai atsiranda šoniniame meniu su "
-"iškraunimo ir išleidimo kontrolėmis."
+msgid "Start menu and taskbar"
+msgstr "Pradėkite meniu ir darbalapį"
 
-msgid "Connect to a session"
-msgstr "Prijunkite prie sesijos"
+msgid "Start with fewer distractions"
+msgstr "Pradėkite su mažiau trukdžių"
+
+msgid "Store"
+msgstr "Parduotuvė"
 
 msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
 msgstr ""
-"Prijunkite prie savo UFLinux įrenginio iš RDP kliento ar naršyklės. "
-"Kiekvienas prisijungęs vartotojas gauna privačią darbalaukio sesiją."
+"Perjunkite iš vieno darbastalio į dinamiškus darbastalius per „Nustatymai“ → "
+"„Darbastalis“. Atidarykite „Apžvalgą“ su „Super+Tab“ ir tempkite langus tarp "
+"darbastalių. „Pila“ dinamiškame režime visada palaiko vieną tuščią "
+"darbastalį."
+
+msgid "System Information guide"
+msgstr "Sistemos informacijos vadovas"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "Sistemos informacija rodo dabartinės mašinos apžvalgą."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "Nukopijuokite ekrano nuotrauką, nepalikdami darbalapio"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "Užduočių juostos paieška, rodanti atitinkančias programas ir failą"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr "Ačiū žmonėms, kurie stovi už projektą ir jo meno kūrinius."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "„Programų“ puslapys „UFLinux Failai“, rodantis įdiegtas programas"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "Dialogas „Prijunkti prie serverio“ su adreso ir prisijungimo laukais"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "Failų kontekstinis meniu su veiksmais pasirinktam aplankui"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr "Tinklo meniu rodomi ryšio kontrolės mygtukai ir nuoroda į Nustatymus."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "Pila tilingo pasirinkiklis su pažymėta lango padėtimi"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
-msgstr ""
-"Atraskite UFlinux – minimalų Alpine Linux darbalaukį. Atsisiųskite vaizdus "
-"kompiuteriams, virtualiems mašinoms ir pasirinktoms plokštėms."
-
-msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
-msgstr ""
-"Atraskite UFLinux programinę įrangą. Katalogo prieinamumas priklauso nuo "
-"jūsų šaltinių ir architektūros."
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
-msgstr ""
-"Atsisiųskite SHA256SUMS ISO atvejams arba .sha256 sidecar disko vaizdams iš "
-"to paties išleidimo. Peržiūrėkite įrašą, susijusį su jūsų atsisiuntimu, ir "
-"patikrinkite jo GitHub artefakto patvirtinimą."
-
-msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
-msgstr ""
-"Panelėje atidarykite Tinklą, Bluetooth, Garsą arba Energiją. Išdėliokite "
-"monitorius ir reguliuokite jų mastelį Nustatymuose. Išvaizda valdo tamsius "
-"ir šviesius stilius bei leidžia pasirinkti foną."
-
-msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
-msgstr ""
-"Atidarykite Sistemos informaciją, kad patikrintumėte procesorių, grafikos "
-"sistemą, saugyklą ir operacinę sistemą. Misijos centras rodo realiuoju laiku"
-" naudojamas išteklius ir veikiančias procesus."
-
-msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
-msgstr ""
-"Atidarykite aplanką kitame skirtuke, kitame panelėje ar terminale jų "
-"kontekstinėje meniu juostoje."
-
-msgid "Open a shared folder from Files"
-msgstr "Atidarykite bendrą aplanką iš Failų"
-
-msgid "Organize files in one window"
-msgstr "Organizuokite failus vienoje langelyje"
-
-msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
-msgstr ""
-"Organizuokite failus, įdiekite ir atnaujinkite programinę įrangą bei "
-"tyrinėkite UFLinux darbalaukio programas."
-
-msgid "Apps and software"
-msgstr "Programos ir programinė įranga"
-
-msgid "Architecture and boot coverage"
-msgstr "Architektūra ir paleidimo aprėptis"
-
-msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
-msgstr ""
-"Paleiskite suderinamą ISO versiją, kad išbandytumėte darbalapį, prieš "
-"pasirinkdami diską. Instaliatoris leidžia nustatyti kalbą, klaviatūrą, "
-"paskyrą ir galimas programinės įrangos grupes prieš peržiūrėdami pakeitimus."
-
-msgid "Browse and find files"
-msgstr "Peržiūrėkite ir raskite failus"
-
-msgid "Browse cached listings when a source is offline"
-msgstr "Peržiūrėkite iškrautas sąrašų peržiūras, kai šaltinis yra neaktyvus"
-
-msgid "Manage memory and power"
-msgstr "Valdykite atmintį ir energiją"
-
-msgid "Manage shows current and available versions alongside download sizes."
-msgstr ""
-"Valdykite dabartines ir prieinamas versijas kartu su atsisiuntimo dydžiais."
-
-msgid ""
-"Manage shows installed software and available updates. Review versions and "
-"sizes, update individually or together, and follow progress in Tasks."
-msgstr ""
-"Valdykite įdiegtą programinę įrangą ir prieinamus atnaujinimus. Peržiūrėkite"
-" versijas ir dydžius, atnaujinkite atskirai arba kartu, stebėkite progresą "
-"užduotyse."
-
-msgid "Manage updates"
-msgstr "Valdykite atnaujinimus"
-
-msgid "Match video formats to your hardware"
-msgstr "Atitikite vaizdo formatus su jūsų aparatu"
-
-msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
-msgstr ""
-"Perkelkite tarp vietinių aplankų, USB diskų ir tinklo dalijimosi vietų failų"
-" valdytojėje su skaidrintomis žiūromis, pavyzdžiais ir archyvavimo "
-"įrankiais."
-
-msgid ""
-"Offers for the same app can appear together on one page. See the repository "
-"or Flatpak remote, select the offer you want, and keep a preferred source "
-"for that app."
-msgstr ""
-"Ta pačia programėle siūlomos pasiūlos gali būti rodomos kartu vienoje "
-"puslapio pusėje. Peržiūrėkite repozitoriją arba nuotolinį Flatpak, "
-"pasirinkite norimą pasiūlymą ir laikykite pageidaujamą šios programėlės "
-"šaltinį."
-
-msgid "Window tiling and displays"
-msgstr "Langų išdėstymas ir ekranai"
-
-msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
-msgstr ""
-"Įtrauktas uBlock Origin. HTTPS-tik režimas pirmiausia bando saugią ryšį ir "
-"prašo jūsų prieš atidarydami tinklalapį, kuris palaiko tik HTTP."
-
-msgid "The system underneath"
-msgstr "Sistemos pagrindas"
-
-msgid ""
-"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
-"derivatives retain the same license."
-msgstr ""
-"Vaizdo fonas taip pat matomas UFLinux darbalaukio ekrano nuotraukose. Vaizdo"
-" fonų variantai išlaiko tą pačią licenciją."
-
-msgid "This release has no image for your selection."
-msgstr "Šioje versijoje nėra jūsų pasirinkto vaizdo."
-
-msgid "Try UFLinux"
-msgstr "Išbandykite UFLinux"
-
-msgid ""
-"Try a live desktop, install on a PC, or start with a prebuilt image for a "
-"virtual machine or a listed board."
-msgstr ""
-"Išbandykite gyvą darbalaukį, įdiekite jį į kompiuterį arba pradėkite "
-"naudodami iš anksto sukonfigūruotą vaizdą virtualios mašinos arba išvardytos"
-" plokštės reikmėms."
-
-msgid "Try the live desktop on a PC"
-msgstr "Išbandykite gyvą darbalaukį kompiuteryje"
-
-msgid "UFLinux Files"
-msgstr "UFLinux Failai"
-
-msgid "UFLinux Files with the Home folder, sidebar, and view controls"
-msgstr ""
-"UFLinux Failai su „Home“ aplanku, šoniniu meniu ir žiūros valdymo elementais"
-
-msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
-msgstr ""
-"UFLinux Ekrano nuotraukos viršelis su ekrano, langų ir srities valdymo "
-"elementais"
-
-msgid "UFLinux Software"
-msgstr "UFLinux Programinė įranga"
-
-msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
-msgstr ""
-"UFLinux Programinė įranga sukonfigūruotus APK repozitorijus ir Flatpak "
-"nuotolinius įrenginius sujungia į vieną katalogą. Pasirinkite prieinamą "
-"šaltinį programos puslapyje ir patikrinkite atnaujinimus „Valdyti“ meniu."
-
-msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
 "device."
 msgstr ""
 "Atstumo darbalaukio paslauga kiekvienam vartotojui paleidžia atskirą Pila "
@@ -1071,6 +1028,9 @@ msgstr ""
 
 msgid "The Start menu and taskbar on the UFLinux desktop"
 msgstr "Pradžios meniu ir užduočių juosta UFLinux darbalauke"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "UFLinux Diegimo sveikinimo ekranas su ekrano kalbos pasirinkikliu"
 
 msgid "The UFLinux Web Browser in its default dark appearance"
 msgstr "UFLinux internetinė naršyklė savo numatytame tamsiame išvaizdo režime"
@@ -1091,30 +1051,97 @@ msgstr "UFLinux užduočių juosta su atidaryta tinklo meniu"
 
 msgid ""
 "The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
-"Kodekų filtras apriboja vaizdo formatus, reklamuojamus svetainėms, remiantis"
-" turimu aparatinės įrangos dekodavimu. Tinkamos svetainės gali pasirinkti "
+"Kodekų filtras apriboja vaizdo formatus, reklamuojamus svetainėms, remiantis "
+"turimu aparatinės įrangos dekodavimu. Tinkamos svetainės gali pasirinkti "
 "formatą, kurį mašina gali dekoduoti aparatinės įrangos būdu."
 
 msgid ""
 "The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
 msgstr ""
 "Dabartinė kūrimo matrica tikrina x86_64 ISO failus BIOS ir UEFI bei naudoja "
 "architektūrai specifinius paleidimo ir diegimo testus kitiems ISO failams. "
 "Įrenginių vaizdai turi atskirą patikrinimo aprėptį."
 
 msgid ""
-"The graphical installer guides you through setup from the live session."
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"Numatytasis horizontalus išdėstymas paslepia šoninės juostos mygtuką. Jį "
+"galima įjungti per about:config su browser.uflinux.showSidebarButton "
+"nuostata."
+
+msgid "The graphical installer guides you through setup from the live session."
 msgstr "Grafinis įdiegimo įrankis jus veda per nustatymus iš gyvos sesijos."
+
+msgid "The system underneath"
+msgstr "Sistemos pagrindas"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr ""
+"Vaizdo fonas taip pat matomas UFLinux darbalaukio ekrano nuotraukose. Vaizdo "
+"fonų variantai išlaiko tą pačią licenciją."
+
+msgid "This image matches your selected device and architecture."
+msgstr "Šis vaizdas atitinka jūsų pasirinktą įrenginį ir architektūrą."
+
+msgid "This release has no image for your selection."
+msgstr "Šioje versijoje nėra jūsų pasirinkto vaizdo."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "Trys pasirinkti piktogramos UFLinux darbastalyje"
+
+msgid "Try UFLinux"
+msgstr "Išbandykite UFLinux"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr ""
+"Išbandykite gyvą darbalaukį, įdiekite jį į kompiuterį arba pradėkite "
+"naudodami iš anksto sukonfigūruotą vaizdą virtualios mašinos arba išvardytos "
+"plokštės reikmėms."
+
+msgid "Try the live desktop on a PC"
+msgstr "Išbandykite gyvą darbalaukį kompiuteryje"
+
+msgid "UFLinux Files"
+msgstr "UFLinux Failai"
+
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr ""
+"UFLinux Failai, rodantys nuotrauką peržiūros skiltyje šalia jos aplanko"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr ""
+"UFLinux Failai su „Home“ aplanku, šoniniu meniu ir žiūros valdymo elementais"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux Ekrano nuotraukos viršelis su ekrano, langų ir srities valdymo "
+"elementais"
+
+msgid "UFLinux Software"
+msgstr "UFLinux Programinė įranga"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
+msgstr ""
+"UFLinux Programinė įranga sukonfigūruotus APK repozitorijus ir Flatpak "
+"nuotolinius įrenginius sujungia į vieną katalogą. Pasirinkite prieinamą "
+"šaltinį programos puslapyje ir patikrinkite atnaujinimus „Valdyti“ meniu."
 
 msgid "UFLinux Software showing the Discover page and application categories"
 msgstr ""
-"UFLinux Programinė įranga, rodanti „Discover“ puslapį ir programų "
-"kategorijas"
+"UFLinux Programinė įranga, rodanti „Discover“ puslapį ir programų kategorijas"
 
 msgid "UFLinux Software showing two example application updates"
 msgstr ""
@@ -1136,25 +1163,37 @@ msgstr ""
 "tekstą, PDF failus ir vaizdus."
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux naudoja Alpine Linux, OpenRC paslaugas ir APK kaip pagrindinę "
 "sistemą. Projektas publikuoja paženklintus sistemos ir programų paketus, o "
 "grafinius atnaujinimus galima gauti per UFLinux Programinę įrangą."
 
-msgid "Use quick settings"
-msgstr "Naudokite greitas nustatymus"
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"UFLinux Diegimas atsidaro įrenginių vaizduose ir kompiuteriuose, paruoštuose "
+"OEM diegimui. Savininkas pasirenka savo kalbą, išbando klaviatūrą ir sukuria "
+"paskyrą. Diegimas gali būti baigtas neprisijungus."
+
+msgid "UFLinux contributors"
+msgstr "UFLinux prisidedėjai"
 
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"UFlinux skelbia programas, sistemos paketus, GPU tvarkykles ir branduolius "
+"UFLinux skelbia programas, sistemos paketus, GPU tvarkykles ir branduolius "
 "viename pasirašytame APKv3 saugykloje. Prieš perkeldami esamą diegimą į ją, "
 "peržiūrėkite atnaujinimo vadovą."
+
+msgid "Unavailable in this release"
+msgstr "Neskeliamas šioje versijoje"
 
 msgid "Use Start and taskbar Search"
 msgstr "Naudokite „Pradėti“ ir užduočių juostos paiešką"
@@ -1167,229 +1206,78 @@ msgid ""
 msgstr ""
 "Naudokite rodinį ir rūšiavimą, kad nepriklausomai pakeistumėte piktogramų "
 "dydį tinklelyje, sąraše ir stulpeliuose. Vietiniai failai gali rodyti vaizdo "
-"įrašo kadrus, PDF pirmuosius puslapius arba įterptą albumo dailę. Paspauskite"
-" Tarpo klavišą peržiūrai arba dešiniu pelės mygtuku spustelėkite vietinį "
-"elementą, kad sukurtumėte darbalaukio nuorodą."
+"įrašo kadrus, PDF pirmuosius puslapius arba įterptą albumo dailę. "
+"Paspauskite Tarpo klavišą peržiūrai arba dešiniu pelės mygtuku spustelėkite "
+"vietinį elementą, kad sukurtumėte darbalaukio nuorodą."
+
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"Norėdami naudoti tinkamą kompiuterį arba įdiegimo VM, naudokite gyvą ISO "
+"failą. Norėdami naudoti išvardytą plokštę arba UEFI VM, naudokite specialią "
+"įdiegto disko vaizdą."
+
+msgid "Use quick settings"
+msgstr "Naudokite greitas nustatymus"
 
 msgid "Use the desktop in your language"
 msgstr "Naudokite darbalaukį savo kalba"
 
+msgid "Verification & installation guide"
+msgstr "Patikrinimo ir diegimo vadovas"
+
+msgid "Verify before writing"
+msgstr "Patikrinkite prieš rašydami"
+
+msgid ""
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr ""
+"Patikrinkite savo UFLinux atsisiuntimą ir laikykitės įrenginio bei versijos "
+"instaliacijos instrukcijų."
+
+msgid "Virtual machine"
+msgstr "Virtualios mašina"
+
+msgid "Where will you run it?"
+msgstr "Kur ją paleisite?"
+
+msgid "Which board do you have?"
+msgstr "Kokią plokštę turite?"
+
+msgid "Which guest architecture?"
+msgstr "Kokia svečių architektūra?"
+
+msgid "Which processor does it use?"
+msgstr "Kuri procesorius ji naudoja?"
+
+msgid "Window tiling and displays"
+msgstr "Langų išdėstymas ir ekranai"
+
 msgid "Work across virtual desktops"
 msgstr "Dirbkite su virtualiais darbalaukiais"
 
-msgid "Check for updates in the live session"
-msgstr "Tikrinti atnaujinimus tiesiogioje sesijoje"
-
-msgid "Choose a display language on first boot."
-msgstr "Pasirinkite ekrano kalbą pirmajam paleidimui."
-
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"Pasirinkite, kurias užduočių juostos valdiklius rodyti ir kaip valdomi "
-"virtualūs darbalaukiai."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"Nustatymuose pasirinkite ekrano kalbą, regioninius formatus ir klaviatūros "
-"išdėstymą. „Pradėti“ meniu rodo įtrauktų programų išverstas pavadinimus ir "
-"aprašymus, kai jie prieinami."
-
-msgid "Configure the desktop"
-msgstr "Konfigūruoti darbalaukį"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"Darbalaukio nustatymai su užduočių juosta, failų paieška ir virtualių "
-"darbalaukių valdikliais"
-
-msgid "Get system packages and apps from one repository"
-msgstr "Gauti sistemos paketus ir programas iš vieno saugyklos"
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Atidarykite „Apžvalgą“ su Super+Tab ir vilkite langus tarp darbalaukių. "
-"„Pila“ visada palaiko tuščią darbalaukį pasirengusį. Nustatymuose → "
-"Darbalaukis galite pasirinkti vieną darbalaukį, pakeisti užduočių juostos "
-"valdiklius arba reguliuoti judesio efektus."
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"Atidarykite „Programinė įranga“ ir pasirinkite „Atnaujinti“, kad rankiniu "
-"būdu patikrintumėte šaltinius, kol išbandote UFLinux. Automatiniai tikrinimai"
-" tęsiami įdiegtoje sistemoje, kai įgalinta Nustatymuose."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Paspauskite Super+S arba spustelėkite „Paieška“, kad rastumėte programas ir "
-"failus tame pačiame indekse, kurį naudoja „Failai“. Filtruokite rezultatus į "
-"programas arba failus ir naudokite rodyklių klavišus, kad pamatytumėte "
-"detales prieš atidarydami rezultatą."
-
-msgid "Read about software updates"
-msgstr "Skaityti apie programinės įrangos atnaujinimus"
-
-msgid "Read the first-boot guide"
-msgstr "Skaityti pirmojo paleidimo vadovą"
-
-msgid "Read the upgrade guide"
-msgstr "Skaityti atnaujinimo vadovą"
-
-msgid "Search from the taskbar"
-msgstr "Ieškoti iš užduočių juostos"
-
-msgid "See more in the file list"
-msgstr "Matyti daugiau failų sąraše"
-
-msgid "Select a file and press Space to open the preview."
-msgstr ""
-"Pasirinkite failą ir paspauskite Tarpo klavišą, kad atidarytumėte peržiūrą."
-
-msgid "Set up a preinstalled computer"
-msgstr "Nustatyti iš anksto įdiegtą kompiuterį"
-
-msgid "Set your language and region"
-msgstr "Nustatykite savo kalbą ir regioną"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "UFLinux Diegimo sveikinimo ekranas su ekrano kalbos pasirinkikliu"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"UFLinux Failai, rodantys nuotrauką peržiūros skiltyje šalia jos aplanko"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"UFLinux Diegimas atsidaro įrenginių vaizduose ir kompiuteriuose, paruoštuose "
-"OEM diegimui. Savininkas pasirenka savo kalbą, išbando klaviatūrą ir sukuria "
-"paskyrą. Diegimas gali būti baigtas neprisijungus."
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"Pasirinkite paieškos laukelį arba piktogramą, rodykite arba slėpkite "
-"„Apžvalgą“ ir pasirinkite, kurios veikiančios programos rodomos užduočių "
-"juostoje."
-
-msgid "Choose your desktop controls"
-msgstr "Pasirinkite darbalaukio valdymo elementus"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"„Apžvalga“, rodanti „Failus“ ir „Nustatymus“ viename darbastalyje ir tuščią "
-"darbastalį šalia"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"„Apžvalga“ rodo atidarytus langus ir darbastalių miniatiūras. Tempkite langą "
-"ant miniatiūros, kad jį perkeltumėte."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"Paieškos sąraše atitinkančios programos rodomos virš failų, o pasirinktam "
-"rezultatui rodomi veiksmai."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr "Užduočių juostos paieška, rodanti atitinkančias programas ir failą"
-
-msgid "Adjust the browser toolbar"
-msgstr "Derinti naršyklės įrankių juostą"
-
-msgid "Arrange and pin apps"
-msgstr "Sudėlioti ir prisegti programas"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "Sudėlioti nuorodas savo darbastalyje ir užduočių juostoje"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"Abi diegimo eigos naudoja „Nustatymų“ Tinklo valdymo elementus, įskaitant "
-"paslėptą „Wi-Fi“, rankinį adresavimą ir „WireGuard“. Asmeniniuose diegimuose "
-"išsaugomi prisijungimai, o savininkas sukonfigūruoja tinklą pirmojo paleidimo"
-" metu po „OEM“ diegimo."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"Pasirinkite „Programos“ šoninėje juostoje, kad naršytumėte ir paleistumėte "
-"įdiegtas programas. Tempkite programą į darbastalį arba užduočių juostą, kad "
-"ji visada būtų pasiekiama."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr ""
-"Pasirinkite Programos šoninėje juostoje, kad naršytumėte įdiegtas programas."
-
-msgid "Connect during installation or first boot"
-msgstr "Prisijunkite diegimo arba pirmojo paleidimo metu"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"Tempkite programą iš „Pradėti“ meniu arba „Failų“, kad sukurtumėte "
-"darbastalio nuorodą, arba numeskite ją tarp užduočių juostos paleidiklių, kad"
-" prisegtumėte. Pasirinkite kelias darbastalio piktogramas, kad jas "
-"perkeltumėte kartu."
-
-msgid "Open installed apps from Files"
-msgstr "Atidaryti įdiegtas programas iš „Failų“"
-
-msgid "Select several desktop icons to move them together."
-msgstr "Pasirinkite kelis darbastalio piktogramas, kad jas perkeltumėte kartu."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"Perjunkite iš vieno darbastalio į dinamiškus darbastalius per „Nustatymai“ → "
-"„Darbastalis“. Atidarykite „Apžvalgą“ su „Super+Tab“ ir tempkite langus tarp "
-"darbastalių. „Pila“ dinamiškame režime visada palaiko vieną tuščią "
-"darbastalį."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr "„Programų“ puslapys „UFLinux Failai“, rodantis įdiegtas programas"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"Numatytasis horizontalus išdėstymas paslepia šoninės juostos mygtuką. Jį "
-"galima įjungti per about:config su browser.uflinux.showSidebarButton "
-"nuostata."
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "Trys pasirinkti piktogramos UFLinux darbastalyje"
-
 msgid "XFS on thin LVM"
 msgstr "XFS ant plono LVM"
+
+msgid "YOUR MATCH"
+msgstr "JŪSŲ SPĖJIMAS"
+
+msgid "Your hardware. Your Linux."
+msgstr "Jūsų aparatas. Jūsų Linux."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"Įtrauktas uBlock Origin. HTTPS-tik režimas pirmiausia bando saugią ryšį ir "
+"prašo jūsų prieš atidarydami tinklalapį, kuris palaiko tik HTTP."
+
+msgid "{count} languages"
+msgstr "{count} kalbos"
+
+msgid "← Back"
+msgstr "← Grįžti"
+
+# Matched against installed GNOME translation catalogs.

@@ -9,7 +9,11 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? "
+"1 : 2);\n"
+
+msgid "1 language"
+msgstr "1 lingua"
 
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64 bit Arm (ARM64), come Cortex-A53, A55, A72 e A76."
@@ -18,20 +22,14 @@ msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
-"PC Intel e AMD a 64 bit, come Intel Core 2 Duo, Core i3/i5/i7/i9, AMD Athlon"
-" 64 e Ryzen."
+"PC Intel e AMD a 64 bit, come Intel Core 2 Duo, Core i3/i5/i7/i9, AMD Athlon "
+"64 e Ryzen."
 
 msgid "A LITTLE GUIDANCE"
 msgstr "UNA BREVE GUIDA"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "Un desktop per il lavoro quotidiano"
 
 msgid "A good first boot."
 msgstr "Un buon primo avvio."
@@ -40,8 +38,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "Un desktop Alpine Linux minimale"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "Un desktop Alpine Linux minimale. Familiarità in superficie. Semplicità "
 "rinfrescante sotto."
@@ -49,22 +47,36 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Un sistema piccolo. Spazio per le tue idee."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "Regola la barra degli strumenti del browser"
+
+msgid "All features"
+msgstr "Tutte le funzionalità"
 
 msgid "All images"
 msgstr "Tutte le immagini"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC e APK"
+
 msgid "Another board / I’m not sure"
 msgstr "Un'altra scheda / Non sono sicuro"
 
-msgid "Appearance"
-msgstr "Aspetto"
+msgid "Apps and software"
+msgstr "App e software"
+
+msgid "Architecture and boot coverage"
+msgstr "Copertura di architettura e avvio"
 
 msgid "Architecture help"
 msgstr "Guida all'architettura"
+
+msgid "Arrange and pin apps"
+msgstr "Organizza e fissa le app"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr ""
+"Organizza le scorciatoie sulla scrivania e sulla barra delle applicazioni"
 
 msgid "Artwork & licenses"
 msgstr "Grafica e licenze"
@@ -72,11 +84,11 @@ msgstr "Grafica e licenze"
 msgid "Artwork and licenses"
 msgstr "Grafica e licenze"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "Attribuzione della grafica e licenze per il sito web UFlinux."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "Attribuzione della grafica e licenze per il sito web UFLinux."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "Torna alla pagina"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
@@ -97,422 +109,38 @@ msgstr ""
 "dispositivo. Gli ISO generici richiedono firmware compatibili. Rivedi la "
 "documentazione di rilascio e verifica il checksum prima dell'uso."
 
-msgid "Browse all images"
-msgstr "Sfoglia tutte le immagini"
-
-msgid "Browse downloads"
-msgstr "Sfoglia i download"
-
-msgid "Built in the open."
-msgstr "Sviluppato in modo aperto."
-
-msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
-msgstr ""
-
-msgid "Built on shared work."
-msgstr "Costruito su un lavoro condiviso."
-
-msgid "CPU architecture examples"
-msgstr "Esempi di architettura CPU"
-
-msgid "CREDITS"
-msgstr "CREDITI"
-
-msgid "Check firmware requirements first"
-msgstr "Verifica prima i requisiti del firmware"
-
-msgid "Check the target architecture."
-msgstr "Verifica l'architettura di destinazione."
-
-msgid ""
-"Choose carefully. Verify your download. Follow the documentation for your "
-"device."
-msgstr ""
-"Scegli con attenzione. Verifica il download. Segui la documentazione per il "
-"tuo dispositivo."
-
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "Scegli l'hardware su cui eseguirai UFlinux."
-
-msgid "Choose the right image"
-msgstr "Scegli l'immagine corretta"
-
-msgid "Choose your image"
-msgstr "Scegli la tua immagine"
-
-msgid "DOWNLOAD UFLINUX"
-msgstr "SCARICA UFLINUX"
-
-msgid "Dark"
-msgstr ""
-
-msgid "Dark Ivy wallpaper: dark leaves with water droplets"
-msgstr "Sfondo Dark Ivy: foglie scure con gocce d'acqua"
-
-msgid "Different hardware.<br>Same quiet confidence."
-msgstr ""
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
-msgstr ""
-
-msgid "Documentation"
-msgstr "Documentazione"
-
-msgid "Download"
-msgstr "Scarica"
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
-msgstr ""
-
-msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
-"with checksum links and an image selection wizard."
-msgstr ""
-"Scarica le immagini ISO e disco di UFlinux. Scegli in base all'architettura "
-"e al dispositivo, con link di checksum e un assistente per la selezione "
-"dell'immagine."
-
-msgid "Downloads"
-msgstr "Download"
-
-msgid "Everything in its place."
-msgstr ""
-
-msgid "Experimental"
-msgstr "Sperimentale"
-
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "Trova la mia immagine"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "Trova l'immagine giusta o vai direttamente all'elenco completo."
-
-msgid "Find your image"
-msgstr "Trova la tua immagine"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "INIZIA"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "ISO generico · firmware compatibile richiesto"
-
-msgid "Get started"
-msgstr "Inizia"
-
-msgid "Getting started"
-msgstr "Primi passi"
-
-msgid "Hard drives and SSDs"
-msgstr "Dischi rigidi e SSD"
-
-msgid "How to check your architecture"
-msgstr "Come verificare l'architettura"
-
-msgid "How would you like to start?"
-msgstr "Come desideri iniziare?"
-
-msgid "IMAGE SELECTOR"
-msgstr "SELEZIONATORE IMMAGINI"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"L'installazione ISO e il primo avvio delle immagini per schede seguono "
-"procedure diverse. Consulta la documentazione per i requisiti di partizione,"
-" i dettagli di accesso, la configurazione dell'account e gli aggiornamenti."
-
-msgid "Install and make it yours"
-msgstr "Installa e personalizzala"
-
-msgid "Installed PC, board & VM images"
-msgstr "Immagini per PC, schede e VM installate"
-
-msgid "Installed disk · F2FS"
-msgstr "Disco installato · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "Disco installato · XFS"
-
-msgid "Installed virtual disk"
-msgstr "Disco virtuale installato"
-
-msgid "I’m not sure"
-msgstr "Non sono sicuro"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr ""
-"Foglia e stelo fusi in un'unica sagoma vettoriale continua; il badge "
-"circolare originale è stato mantenuto."
-
-msgid "Less noise.<br>More Linux."
-msgstr "Meno rumore.<br>Più Linux."
-
-msgid "Live / installer ISOs"
-msgstr "ISO live / di installazione"
-
-msgid "Live desktop / installer"
-msgstr "Desktop live / di installazione"
-
-msgid "Made to feel at home."
-msgstr "Creato per farti sentire a casa."
-
-msgid "Main navigation"
-msgstr "Navigazione principale"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "Corrispondi alla configurazione dell'ospite, non al browser"
-
-msgid "Most modern PCs and laptops"
-msgstr "La maggior parte dei PC e dei laptop moderni"
-
-msgid "Not sure where to start?"
-msgstr "Non sai da dove iniziare?"
-
-msgid "Older releases"
-msgstr "Versioni precedenti"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"Su Linux, <code>uname -m</code> riporta l'architettura del kernel in "
-"esecuzione. Per le schede Arm, controlla il firmware di avvio e usa "
-"un'immagine specifica per la scheda quando disponibile."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"Su Linux, esegui uname -m. Su Windows, apri Impostazioni → Sistema → "
-"Informazioni → Tipo di sistema. Le schede ARM e RISC-V richiedono un "
-"firmware compatibile; una CPU corrispondente non è sufficiente. In caso di "
-"dubbi, consulta la guida hardware del progetto prima di scaricare."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "Origine originale"
-
-msgid "Other hardware / I’m not sure"
-msgstr "Altro hardware / Non sono sicuro"
-
-msgid "Overview"
-msgstr "Panoramica"
-
-msgid "PC or laptop"
-msgstr "PC o laptop"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "Prepara i tuoi supporti"
-
-msgid "Read documentation"
-msgstr "Leggi la documentazione"
-
-msgid "Read the setup guide"
-msgstr "Leggi la guida di configurazione"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "Immagine consigliata"
-
-msgid "Release information from GitHub"
-msgstr "Informazioni sulla release da GitHub"
-
-msgid "Release notes"
-msgstr "Note di rilascio"
-
-msgid "Report an issue"
-msgstr "Segnala un problema"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "Informazioni sulla release salvate"
-
-msgid "Select language"
-msgstr "Seleziona lingua"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "Computer a scheda singola"
-
-msgid "Skip to content"
-msgstr "Vai al contenuto"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "Origine e attribuzione"
-
-msgid "Start again"
-msgstr "Ricomincia"
-
-msgid "Store"
-msgstr "Negozio"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr "Grazie alle persone dietro il progetto e i suoi lavori artistici."
-
-msgid "This image matches your selected device and architecture."
-msgstr ""
-"Questa immagine corrisponde al dispositivo e all'architettura selezionati."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux contributori"
-
-msgid "USB drives and SD cards"
-msgstr "Unità USB e schede SD"
-
-msgid "Unavailable in this release"
-msgstr "Non disponibile in questa release"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"Usa un'ISO live per un computer compatibile o una VM di installazione. Usa "
-"l'immagine del disco installato dedicata per una scheda elencata o una VM "
-"UEFI."
-
-msgid "Verification & installation guide"
-msgstr "Guida alla verifica e all'installazione"
-
-msgid "Verify before writing"
-msgstr "Verifica prima della scrittura"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"Verifica il download di UFlinux e segui le istruzioni di installazione per "
-"il tuo dispositivo e la tua release."
-
-msgid "Virtual machine"
-msgstr "Macchina virtuale"
-
-msgid "Where will you run it?"
-msgstr "Dove lo eseguirai?"
-
-msgid "Which board do you have?"
-msgstr "Quale scheda possiedi?"
-
-msgid "Which guest architecture?"
-msgstr "Quale architettura guest?"
-
-msgid "Which processor does it use?"
-msgstr "Quale processore utilizza?"
-
-msgid "YOUR MATCH"
-msgstr "LA TUA CORRESPONDENZA"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "Il tuo hardware. Il tuo Linux."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← Indietro"
-
-msgid "Remote Desktop"
-msgstr "Desktop remoto"
-
-msgid "Back to the page"
-msgstr "Torna alla pagina"
-
-msgid "Current language"
-msgstr "Lingua attuale"
-
-msgid "No languages found."
-msgstr "Nessuna lingua trovata."
-
-msgid "Search languages"
-msgstr "Cerca lingue"
-
-msgid "1 language"
-msgstr "1 lingua"
-
-msgid "{count} languages"
-msgstr "{count} lingue"
-
-msgid "A desktop for everyday work"
-msgstr "Un desktop per il lavoro quotidiano"
-
-msgid "All features"
-msgstr "Tutte le funzionalità"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC e APK"
-
-msgid "Apps and software"
-msgstr "App e software"
-
-msgid "Architecture and boot coverage"
-msgstr "Copertura di architettura e avvio"
-
 msgid ""
 "Boot a compatible ISO to try the desktop before choosing a disk. The "
 "installer lets you set the language, keyboard, account, and optional "
 "software groups before reviewing the changes."
 msgstr ""
-"Avvia un ISO compatibile per provare il desktop prima di scegliere un disco."
-" L'installatore ti consente di impostare lingua, tastiera, account e gruppi "
+"Avvia un ISO compatibile per provare il desktop prima di scegliere un disco. "
+"L'installatore ti consente di impostare lingua, tastiera, account e gruppi "
 "di software opzionali prima di rivedere le modifiche."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"Entrambi i flussi di configurazione utilizzano i controlli di Rete da "
+"Impostazioni, inclusa la Wi-Fi nascosta, l'indirizzamento manuale e "
+"WireGuard. Le installazioni personali mantengono le connessioni salvate, "
+"mentre il proprietario configura la rete al primo avvio dopo l'installazione "
+"OEM."
+
+msgid "Browse all images"
+msgstr "Sfoglia tutte le immagini"
 
 msgid "Browse and find files"
 msgstr "Sfoglia e trova file"
 
 msgid "Browse cached listings when a source is offline"
 msgstr "Sfoglia gli elenchi in cache quando una sorgente è offline"
+
+msgid "Browse downloads"
+msgstr "Sfoglia i download"
 
 msgid "Browse published packages"
 msgstr "Sfoglia i pacchetti pubblicati"
@@ -534,21 +162,54 @@ msgstr ""
 "Sfoglia con schede, riquadri divisi o colonne Miller. Apri unità locali e "
 "connettiti a una condivisione di rete da File."
 
+msgid "Built in the open."
+msgstr "Sviluppato in modo aperto."
+
+msgid "Built on shared work."
+msgstr "Costruito su un lavoro condiviso."
+
+msgid "CPU architecture examples"
+msgstr "Esempi di architettura CPU"
+
+msgid "CREDITS"
+msgstr "CREDITI"
+
 msgid ""
 "Capture a screen, window, or region from the desktop and record video on "
 "hardware with a supported encoder."
 msgstr ""
-"Cattura uno schermo, una finestra o una regione dal desktop e registra video"
-" su hardware con un encoder supportato."
+"Cattura uno schermo, una finestra o una regione dal desktop e registra video "
+"su hardware con un encoder supportato."
 
 msgid "Change settings from the taskbar"
 msgstr "Modifica le impostazioni dalla barra delle applicazioni"
 
+msgid "Check firmware requirements first"
+msgstr "Verifica prima i requisiti del firmware"
+
+msgid "Check for updates in the live session"
+msgstr "Verifica gli aggiornamenti nella sessione live"
+
 msgid "Check recording requirements"
 msgstr "Verifica i requisiti di registrazione"
 
+msgid "Check the target architecture."
+msgstr "Verifica l'architettura di destinazione."
+
 msgid "Check versions and download sizes"
 msgstr "Verifica versioni e dimensioni di download"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"Seleziona Applicazioni nella barra laterale per sfogliare e avviare le app "
+"installate. Trascina un'app sulla scrivania o sulla barra delle applicazioni "
+"per tenerla a portata di mano."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr ""
+"Scegli Applicazioni nella barra laterale per sfogliare le app installate."
 
 msgid ""
 "Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
@@ -559,6 +220,17 @@ msgstr ""
 "prima aprire un menu. Lo strumento può salvare in una cartella e copiare lo "
 "screenshot negli appunti."
 
+msgid "Choose a display language on first boot."
+msgstr "Scegli la lingua di visualizzazione al primo avvio."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"Scegli un campo o un’icona di ricerca, mostra o nascondi la panoramica e "
+"seleziona le applicazioni in esecuzione da visualizzare nella barra delle "
+"applicazioni."
+
 msgid "Choose a source on the app page"
 msgstr "Scegli una sorgente nella pagina dell'app"
 
@@ -568,20 +240,61 @@ msgstr ""
 "Scegli un'immagine per un PC, una macchina virtuale o una delle schede "
 "elencate."
 
+msgid ""
+"Choose carefully. Verify your download. Follow the documentation for your "
+"device."
+msgstr ""
+"Scegli con attenzione. Verifica il download. Segui la documentazione per il "
+"tuo dispositivo."
+
 msgid "Choose screenshot options"
 msgstr "Scegli le opzioni dello screenshot"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "Scegli l'hardware su cui eseguirai UFLinux."
+
+msgid "Choose the right image"
+msgstr "Scegli l'immagine corretta"
+
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"Scegli quali controlli della barra delle applicazioni visualizzare e come "
+"gestire le scrivanie virtuali."
 
 msgid "Choose who can connect"
 msgstr "Scegli chi può connettersi"
 
+msgid "Choose your desktop controls"
+msgstr "Scegli i controlli della scrivania"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"Scegli la lingua di visualizzazione, i formati regionali e la disposizione "
+"della tastiera nelle Impostazioni. Avvia mostra i nomi e le descrizioni "
+"tradotti delle app incluse quando disponibili."
+
 msgid "Choose your hardware to see available images."
 msgstr "Scegli il tuo hardware per vedere le immagini disponibili."
+
+msgid "Choose your image"
+msgstr "Scegli la tua immagine"
 
 msgid "Compare device images"
 msgstr "Confronta le immagini dei dispositivi"
 
+msgid "Configure the desktop"
+msgstr "Configura la scrivania"
+
 msgid "Connect drives and shares"
 msgstr "Connetti unità e condivisioni"
+
+msgid "Connect during installation or first boot"
+msgstr "Connettiti durante l'installazione o al primo avvio"
 
 msgid ""
 "Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
@@ -602,11 +315,26 @@ msgstr ""
 "Connettiti alla tua macchina UFLinux da un client RDP o da un browser. Ogni "
 "utente con accesso effettuato ottiene una sessione desktop privata."
 
+msgid "Current language"
+msgstr "Lingua attuale"
+
+msgid "DOWNLOAD UFLINUX"
+msgstr "SCARICA UFLINUX"
+
+msgid "Dark Ivy wallpaper: dark leaves with water droplets"
+msgstr "Sfondo Dark Ivy: foglie scure con gocce d'acqua"
+
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"Desktop settings with taskbar, file search, and virtual desktop controls"
+msgstr ""
+"Impostazioni della scrivania con controlli per la barra delle applicazioni, "
+"la ricerca file e le scrivanie virtuali"
+
+msgid ""
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
 "virtual machines and selected boards."
 msgstr ""
-"Scopri UFlinux, un desktop Alpine Linux minimale. Scarica immagini per PC, "
+"Scopri UFLinux, un desktop Alpine Linux minimale. Scarica immagini per PC, "
 "macchine virtuali e schede selezionate."
 
 msgid ""
@@ -615,6 +343,12 @@ msgid ""
 msgstr ""
 "Scopri nel Software di UFLinux. La disponibilità del catalogo dipende dalle "
 "tue sorgenti e dall'architettura."
+
+msgid "Documentation"
+msgstr "Documentazione"
+
+msgid "Download"
+msgstr "Scarica"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
@@ -625,17 +359,39 @@ msgstr ""
 "disco, dalla stessa release. Controlla la voce per il tuo download e "
 "verifica l'attestazione dell'artefatto GitHub."
 
+msgid ""
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
+"with checksum links and an image selection wizard."
+msgstr ""
+"Scarica le immagini ISO e disco di UFLinux. Scegli in base all'architettura "
+"e al dispositivo, con link di checksum e un assistente per la selezione "
+"dell'immagine."
+
+msgid "Downloads"
+msgstr "Download"
+
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
+msgstr ""
+"Trascina un'app da Avvia o File per creare una scorciatoia sulla scrivania, "
+"oppure rilasciala tra i lanciatori della barra delle applicazioni per "
+"fissarla. Seleziona diverse icone sulla scrivania per spostarle insieme."
+
+msgid "Experimental"
+msgstr "Sperimentale"
+
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr ""
-"Immagine sperimentale. Pianifica l'uso di una console seriale su SpacemiT "
-"K1."
+"Immagine sperimentale. Pianifica l'uso di una console seriale su SpacemiT K1."
 
 msgid ""
 "Experimental image. The current Dragon Q6A boot chain still needs physical "
 "validation."
 msgstr ""
-"Immagine sperimentale. La catena di avvio Dragon Q6A attuale richiede ancora"
-" una convalida fisica."
+"Immagine sperimentale. La catena di avvio Dragon Q6A attuale richiede ancora "
+"una convalida fisica."
 
 msgid "Explore UFLinux Files"
 msgstr "Esplora i file di UFLinux"
@@ -685,24 +441,75 @@ msgstr ""
 "Trova app, scegli una sorgente APK o Flatpak se disponibile e visualizza le "
 "modifiche prima di aggiornare."
 
+msgid "Find my image"
+msgstr "Trova la mia immagine"
+
 msgid ""
 "Find processor, graphics, and storage details in System Information. Use "
 "Mission Center to see which apps are using CPU or memory in real time."
 msgstr ""
 "Trova i dettagli di processore, grafica e archiviazione in Informazioni di "
-"sistema. Usa Mission Center per vedere quali app stanno usando CPU o memoria"
-" in tempo reale."
+"sistema. Usa Mission Center per vedere quali app stanno usando CPU o memoria "
+"in tempo reale."
+
+msgid "Find the right image, or go straight to the complete list."
+msgstr "Trova l'immagine giusta o vai direttamente all'elenco completo."
+
+msgid "Find your image"
+msgstr "Trova la tua immagine"
+
+msgid "GET STARTED"
+msgstr "INIZIA"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "ISO generico · firmware compatibile richiesto"
+
+msgid "Get started"
+msgstr "Inizia"
+
+msgid "Get system packages and apps from one repository"
+msgstr "Ottieni pacchetti di sistema e app da un unico repository"
 
 msgid "Get to know your computer"
 msgstr "Conosci il tuo computer"
+
+msgid "Getting started"
+msgstr "Primi passi"
+
+msgid "How to check your architecture"
+msgstr "Come verificare l'architettura"
+
+msgid "How would you like to start?"
+msgstr "Come desideri iniziare?"
+
+msgid "IMAGE SELECTOR"
+msgstr "SELEZIONATORE IMMAGINI"
+
+msgid ""
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
+msgstr ""
+"L'installazione ISO e il primo avvio delle immagini per schede seguono "
+"procedure diverse. Consulta la documentazione per i requisiti di partizione, "
+"i dettagli di accesso, la configurazione dell'account e gli aggiornamenti."
 
 msgid ""
 "In Settings, choose which users or groups can sign in. Set session limits, "
 "switch the browser client on or off, and choose codecs for your setup."
 msgstr ""
-"Nelle Impostazioni, scegli quali utenti o gruppi possono accedere. Imposta i"
-" limiti di sessione, attiva o disattiva il client del browser e scegli i "
+"Nelle Impostazioni, scegli quali utenti o gruppi possono accedere. Imposta i "
+"limiti di sessione, attiva o disattiva il client del browser e scegli i "
 "codec per la tua configurazione."
+
+msgid "Install and make it yours"
+msgstr "Installa e personalizzala"
+
+msgid "Installed PC, board & VM images"
+msgstr "Immagini per PC, schede e VM installate"
+
+msgid "Installed disk · XFS"
+msgstr "Disco installato · XFS"
 
 msgid ""
 "Installed systems use compressed swap based on available RAM. Supported "
@@ -713,33 +520,61 @@ msgstr ""
 "disponibile. Le macchine supportate offrono profili di alimentazione per un "
 "funzionamento più silenzioso, un uso bilanciato o prestazioni."
 
+msgid "Installed virtual disk"
+msgstr "Disco virtuale installato"
+
+msgid "I’m not sure"
+msgstr "Non sono sicuro"
+
 msgid "Keep source and destination side by side"
 msgstr "Mantieni origine e destinazione affiancate"
 
 msgid "Keep two windows in view"
 msgstr "Mantieni due finestre in vista"
 
+msgid ""
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
+msgstr ""
+"Foglia e stelo fusi in un'unica sagoma vettoriale continua; il badge "
+"circolare originale è stato mantenuto."
+
 msgid "Learn about browser extensions"
 msgstr "Scopri le estensioni del browser"
 
+msgid "Less noise.<br>More Linux."
+msgstr "Meno rumore.<br>Più Linux."
+
+msgid "Live / installer ISOs"
+msgstr "ISO live / di installazione"
+
+msgid "Live desktop / installer"
+msgstr "Desktop live / di installazione"
+
 msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
 "are experimental. Check the device guide and available assets for your "
 "release."
 msgstr ""
-"Cerca le immagini precompilate per PC, UEFI macchine virtuali e Raspberry Pi"
-" 3–5 nei download della release. Le immagini per le schede Dragon Q6A-class "
-"e SpacemiT K1 sono sperimentali. Consulta la guida del dispositivo e le "
+"Cerca le immagini precompilate per PC, UEFI macchine virtuali e Raspberry Pi "
+"3–5 nei download della release. Le immagini per le schede Dragon Q6A-class e "
+"SpacemiT K1 sono sperimentali. Consulta la guida del dispositivo e le "
 "risorse disponibili per la tua release."
+
+msgid "Made to feel at home."
+msgstr "Creato per farti sentire a casa."
+
+msgid "Main navigation"
+msgstr "Navigazione principale"
 
 msgid "Manage memory and power"
 msgstr "Gestisci memoria e alimentazione"
 
 msgid "Manage shows current and available versions alongside download sizes."
 msgstr ""
-"Gestisci mostra le versioni attuali e disponibili insieme alle dimensioni di"
-" download."
+"Gestisci mostra le versioni attuali e disponibili insieme alle dimensioni di "
+"download."
 
 msgid ""
 "Manage shows installed software and available updates. Review versions and "
@@ -752,15 +587,27 @@ msgstr ""
 msgid "Manage updates"
 msgstr "Gestisci aggiornamenti"
 
+msgid "Match the guest configuration, not the browser"
+msgstr "Corrispondi alla configurazione dell'ospite, non al browser"
+
 msgid "Match video formats to your hardware"
 msgstr "Adatta i formati video al tuo hardware"
 
+msgid "Most modern PCs and laptops"
+msgstr "La maggior parte dei PC e dei laptop moderni"
+
 msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
 msgstr ""
-"Spostati tra cartelle locali, unità USB e condivisioni di rete in un gestore"
-" file con viste divise, anteprime e strumenti per archivi."
+"Spostati tra cartelle locali, unità USB e condivisioni di rete in un gestore "
+"file con viste divise, anteprime e strumenti per archivi."
+
+msgid "No languages found."
+msgstr "Nessuna lingua trovata."
+
+msgid "Not sure where to start?"
+msgstr "Non sai da dove iniziare?"
 
 msgid ""
 "Offers for the same app can appear together on one page. See the repository "
@@ -768,8 +615,30 @@ msgid ""
 "for that app."
 msgstr ""
 "Le offerte per la stessa app possono apparire insieme in una pagina. "
-"Consulta il repository o il Flatpak remoto, seleziona l'offerta desiderata e"
-" mantieni una fonte preferita per quell'app."
+"Consulta il repository o il Flatpak remoto, seleziona l'offerta desiderata e "
+"mantieni una fonte preferita per quell'app."
+
+msgid "Older releases"
+msgstr "Versioni precedenti"
+
+msgid ""
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
+msgstr ""
+"Su Linux, <code>uname -m</code> riporta l'architettura del kernel in "
+"esecuzione. Per le schede Arm, controlla il firmware di avvio e usa "
+"un'immagine specifica per la scheda quando disponibile."
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"Su Linux, esegui uname -m. Su Windows, apri Impostazioni → Sistema → "
+"Informazioni → Tipo di sistema. Le schede ARM e RISC-V richiedono un "
+"firmware compatibile; una CPU corrispondente non è sufficiente. In caso di "
+"dubbi, consulta la guida hardware del progetto prima di scaricare."
 
 msgid ""
 "Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
@@ -781,6 +650,15 @@ msgstr ""
 "chiaro e ti consente di scegliere uno sfondo."
 
 msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"Apri Software e scegli Aggiorna per verificare le fonti manualmente mentre "
+"provi UFLinux. I controlli automatici riprendono su un sistema installato "
+"quando abilitati nelle Preferenze."
+
+msgid ""
 "Open System Information to inspect the processor, graphics, storage, and "
 "operating system. Mission Center shows live resource use and running "
 "processes."
@@ -790,8 +668,8 @@ msgstr ""
 "risorse in tempo reale e i processi in esecuzione."
 
 msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
 msgstr ""
 "Apri una cartella in un'altra scheda, nell'altro riquadro o in un terminale "
 "dal suo menu contestuale."
@@ -799,23 +677,52 @@ msgstr ""
 msgid "Open a shared folder from Files"
 msgstr "Apri una cartella condivisa da File"
 
+msgid "Open installed apps from Files"
+msgstr "Apri le app installate da File"
+
 msgid "Organize files in one window"
 msgstr "Organizza i file in una finestra"
 
 msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
 msgstr ""
 "Organizza file, installa e aggiorna software ed esplora le app desktop "
 "UFLinux."
+
+msgid "Original source"
+msgstr "Origine originale"
+
+msgid "Other hardware / I’m not sure"
+msgstr "Altro hardware / Non sono sicuro"
+
+msgid "Overview"
+msgstr "Panoramica"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"Panoramica che mostra File e Impostazioni su una scrivania e una scrivania "
+"vuota accanto"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"La panoramica mostra le finestre aperte e le anteprime delle scrivanie. "
+"Trascina una finestra su un'anteprima per spostarla."
+
+msgid "PC or laptop"
+msgstr "PC o laptop"
 
 msgid "PCs, virtual machines, and boards"
 msgstr "PC, macchine virtuali e schede"
 
 msgid ""
 "Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
 msgstr ""
 "Associa due schede con F3 per ordinare foto, spostare download o copiare "
 "file su un'unità in un'unica finestra. Usa le colonne Miller per seguire la "
@@ -827,14 +734,27 @@ msgstr "Scegli un'immagine precompilata"
 msgid "Pila previews the window position before you drop it."
 msgstr "Pila anteprima la posizione della finestra prima di rilasciarla."
 
+msgid "Prepare your media"
+msgstr "Prepara i tuoi supporti"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Premi Super+S o fai clic su Cerca per trovare applicazioni e file nello "
+"stesso indice utilizzato da File. Filtra i risultati per applicazioni o file "
+"e usa i tasti freccia per visualizzare i dettagli prima di aprire un "
+"risultato."
+
 msgid ""
 "Preview a selected file with Space, bookmark folders you visit often, and "
 "star individual files. Browse ZIP, TAR, and 7z archives as folders and "
 "extract them from Files."
 msgstr ""
 "Anteprima di un file selezionato con Spazio, segna con un segnalibro le "
-"cartelle che visiti spesso e metti in evidenza singoli file. Sfoglia archivi"
-" ZIP, TAR e 7z come cartelle ed estraili da File."
+"cartelle che visiti spesso e metti in evidenza singoli file. Sfoglia archivi "
+"ZIP, TAR e 7z come cartelle ed estraili da File."
 
 msgid "Preview and organize files"
 msgstr "Anteprima e organizzazione dei file"
@@ -848,8 +768,14 @@ msgstr "Stampa Schermo apre l'overlay di cattura."
 msgid "Read about memory compression"
 msgstr "Leggi sulla compressione della memoria"
 
+msgid "Read about software updates"
+msgstr "Leggi gli aggiornamenti del software"
+
 msgid "Read about updates and packages"
 msgstr "Leggi sugli aggiornamenti e sui pacchetti"
+
+msgid "Read documentation"
+msgstr "Leggi la documentazione"
 
 msgid "Read the Files guide"
 msgstr "Leggi la guida di File"
@@ -866,21 +792,33 @@ msgstr "Leggi la guida del browser"
 msgid "Read the desktop guide"
 msgstr "Leggi la guida del desktop"
 
+msgid "Read the first-boot guide"
+msgstr "Leggi la guida al primo avvio"
+
 msgid "Read the installation guide"
 msgstr "Leggi la guida all'installazione"
 
 msgid "Read the screen capture guide"
 msgstr "Leggi la guida alla cattura dello schermo"
 
+msgid "Read the setup guide"
+msgstr "Leggi la guida di configurazione"
+
+msgid "Read the upgrade guide"
+msgstr "Leggi la guida all'aggiornamento"
+
 msgid "Ready for browsing and email"
 msgstr "Pronto per la navigazione e la posta elettronica"
+
+msgid "Recommended image"
+msgstr "Immagine consigliata"
 
 msgid "Record a walkthrough"
 msgstr "Registra una dimostrazione"
 
 msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
 "you choose audio and quality."
 msgstr ""
 "Registra il display o un'area selezionata, quindi usa il timer nella barra "
@@ -891,6 +829,15 @@ msgstr ""
 msgid "Release downloads"
 msgstr "Rilascia i download"
 
+msgid "Release information from GitHub"
+msgstr "Informazioni sulla release da GitHub"
+
+msgid "Release notes"
+msgstr "Note di rilascio"
+
+msgid "Remote Desktop"
+msgstr "Desktop remoto"
+
 msgid "Remote Desktop configuration in UFLinux Settings"
 msgstr "Configurazione del desktop remoto in UFLinux Impostazioni"
 
@@ -900,8 +847,14 @@ msgstr ""
 "Il desktop remoto è disattivato in una nuova installazione e può essere "
 "abilitato nelle impostazioni."
 
+msgid "Report an issue"
+msgstr "Segnala un problema"
+
 msgid "Review the configuration"
 msgstr "Rivedi la configurazione"
+
+msgid "Saved release information"
+msgstr "Informazioni sulla release salvate"
 
 msgid "Screenshots and screen recording"
 msgstr "Screenshot e registrazione dello schermo"
@@ -915,12 +868,28 @@ msgstr ""
 "della barra delle applicazioni per anteprima delle sue finestre. L'orologio "
 "apre un calendario e un centro notifiche."
 
+msgid "Search from the taskbar"
+msgstr "Cerca dalla barra delle applicazioni"
+
+msgid "Search languages"
+msgstr "Cerca lingue"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"La ricerca elenca le app corrispondenti sopra i file e mostra le azioni per "
+"il risultato selezionato."
+
 msgid ""
 "See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
 "and power settings to your machine."
 msgstr ""
 "Scopri come UFLinux si basa su Alpine Linux, gestisce il software e adatta "
 "le impostazioni di memoria e alimentazione al tuo computer."
+
+msgid "See more in the file list"
+msgstr "Vedi di più nell'elenco dei file"
 
 msgid "See supported devices"
 msgstr "Vedi i dispositivi supportati"
@@ -941,13 +910,34 @@ msgstr "Vedi cosa sta facendo il computer"
 msgid "See where an app comes from"
 msgstr "Vedi da dove proviene un'app"
 
+msgid "Select a file and press Space to open the preview."
+msgstr "Seleziona un file e premi Spazio per aprire l'anteprima."
+
+msgid "Select language"
+msgstr "Seleziona lingua"
+
+msgid "Select several desktop icons to move them together."
+msgstr "Seleziona più icone della scrivania per spostarle insieme."
+
 msgid "Select the server type before entering the address."
 msgstr "Seleziona il tipo di server prima di immettere l'indirizzo."
 
+msgid "Set up a preinstalled computer"
+msgstr "Configura un computer preinstallato"
+
+msgid "Set your language and region"
+msgstr "Imposta la tua lingua e regione"
+
+msgid "Single-board computer"
+msgstr "Computer a scheda singola"
+
+msgid "Skip to content"
+msgstr "Vai al contenuto"
+
 msgid ""
 "Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
 "Blocca una finestra in un layout trascinandola nella parte superiore dello "
 "schermo o premendo Super+Z. Scegli un preset o progetta il tuo layout, "
@@ -959,11 +949,17 @@ msgid ""
 "the refresh status."
 msgstr ""
 "Il software conserva l'ultimo catalogo scaricato da ogni origine. Se un "
-"repository non può essere aggiornato, puoi comunque sfogliare le sue elenchi"
-" in cache e vedere lo stato dell'aggiornamento."
+"repository non può essere aggiornato, puoi comunque sfogliare le sue elenchi "
+"in cache e vedere lo stato dell'aggiornamento."
+
+msgid "Source and attribution"
+msgstr "Origine e attribuzione"
 
 msgid "Start a private session"
 msgstr "Avvia una sessione privata"
+
+msgid "Start again"
+msgstr "Ricomincia"
 
 msgid "Start menu and pinned apps on the taskbar."
 msgstr "Menu Avvio e app fissate nella barra delle applicazioni."
@@ -973,6 +969,18 @@ msgstr "Menu Avvio e barra delle applicazioni"
 
 msgid "Start with fewer distractions"
 msgstr "Avvia con meno distrazioni"
+
+msgid "Store"
+msgstr "Negozio"
+
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
+msgstr ""
+"Passa da una singola scrivania a scrivanie dinamiche in Impostazioni → "
+"Scrivania. Apri la Panoramica con Super+Tab e trascina le finestre tra le "
+"scrivanie. Pila mantiene una scrivania vuota pronta in modalità dinamica."
 
 msgid "System Information guide"
 msgstr "Guida alle informazioni di sistema"
@@ -984,14 +992,24 @@ msgstr ""
 msgid "Take a screenshot without leaving the desktop"
 msgstr "Fai uno screenshot senza lasciare il desktop"
 
+msgid "Taskbar Search showing matching apps and a file"
+msgstr ""
+"Ricerca nella barra delle applicazioni che mostra app corrispondenti e un "
+"file"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr "Grazie alle persone dietro il progetto e i suoi lavori artistici."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "La pagina Applicazioni in File di UFLinux che mostra le app installate"
+
 msgid "The Connect to Server dialog with address and login fields"
 msgstr ""
 "La finestra di dialogo Connessione al server con i campi per indirizzo e "
 "accesso"
 
 msgid "The Files context menu with actions for a selected folder"
-msgstr ""
-"Il menu contestuale di File con le azioni per una cartella selezionata"
+msgstr "Il menu contestuale di File con le azioni per una cartella selezionata"
 
 msgid "The Network menu shows connection controls and a shortcut to Settings."
 msgstr ""
@@ -1002,16 +1020,21 @@ msgid "The Pila tiling chooser with a highlighted window position"
 msgstr "Il selettore di tiling Pila con una posizione di finestra evidenziata"
 
 msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
 "device."
 msgstr ""
-"Il servizio Desktop remoto avvia una sessione Pila separata per ogni utente."
-" Usa un client RDP nativo o il client browser opzionale per aprirlo da un "
+"Il servizio Desktop remoto avvia una sessione Pila separata per ogni utente. "
+"Usa un client RDP nativo o il client browser opzionale per aprirlo da un "
 "altro dispositivo."
 
 msgid "The Start menu and taskbar on the UFLinux desktop"
 msgstr "Il menu Avvio e la barra delle applicazioni del desktop UFLinux"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr ""
+"La schermata di benvenuto di UFLinux Setup con il selettore della lingua di "
+"visualizzazione"
 
 msgid "The UFLinux Web Browser in its default dark appearance"
 msgstr "Il browser web UFLinux con il suo aspetto scuro predefinito"
@@ -1032,8 +1055,8 @@ msgstr "La barra delle applicazioni UFLinux con il menu di rete aperto"
 
 msgid ""
 "The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
 "Il filtro codec limita i formati video annunciati ai siti in base alla "
 "decodifica hardware disponibile. I siti supportati possono selezionare un "
@@ -1041,16 +1064,22 @@ msgstr ""
 
 msgid ""
 "The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
 msgstr ""
-"La matrice di build attuale verifica le ISO x86_64 in BIOS e UEFI e utilizza"
-" test di avvio e installazione specifici per l'architettura per le altre "
-"ISO. Le immagini dei dispositivi hanno una copertura di validazione "
-"separata."
+"La matrice di build attuale verifica le ISO x86_64 in BIOS e UEFI e utilizza "
+"test di avvio e installazione specifici per l'architettura per le altre ISO. "
+"Le immagini dei dispositivi hanno una copertura di validazione separata."
 
 msgid ""
-"The graphical installer guides you through setup from the live session."
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"Il layout orizzontale predefinito mantiene nascosto il pulsante della barra "
+"laterale. Attivalo da about:config con la preferenza "
+"browser.uflinux.showSidebarButton."
+
+msgid "The graphical installer guides you through setup from the live session."
 msgstr ""
 "L'installatore grafico ti guida attraverso la configurazione dalla sessione "
 "live."
@@ -1065,8 +1094,15 @@ msgstr ""
 "Lo sfondo appare anche negli screenshot del desktop UFLinux. Le derivazioni "
 "dello sfondo mantengono la stessa licenza."
 
+msgid "This image matches your selected device and architecture."
+msgstr ""
+"Questa immagine corrisponde al dispositivo e all'architettura selezionati."
+
 msgid "This release has no image for your selection."
 msgstr "Questa release non ha un'immagine per la tua selezione."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "Tre icone selezionate sulla scrivania di UFLinux"
 
 msgid "Try UFLinux"
 msgstr "Prova UFLinux"
@@ -1084,6 +1120,11 @@ msgstr "Prova il desktop live su un PC"
 msgid "UFLinux Files"
 msgstr "File UFLinux"
 
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr ""
+"UFLinux Files che mostra una foto nel pannello di anteprima accanto alla sua "
+"cartella"
+
 msgid "UFLinux Files with the Home folder, sidebar, and view controls"
 msgstr ""
 "UFLinux File con la cartella Home, la barra laterale e i controlli della "
@@ -1098,13 +1139,13 @@ msgid "UFLinux Software"
 msgstr "Software di UFLinux"
 
 msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
 msgstr ""
-"UFLinux Software riunisce i repository APK configurati e i remoti Flatpak in"
-" un unico catalogo. Seleziona una sorgente disponibile nella pagina di "
-"un'app e cerca aggiornamenti in Gestione."
+"UFLinux Software riunisce i repository APK configurati e i remoti Flatpak in "
+"un unico catalogo. Seleziona una sorgente disponibile nella pagina di un'app "
+"e cerca aggiornamenti in Gestione."
 
 msgid "UFLinux Software showing the Discover page and application categories"
 msgstr ""
@@ -1115,8 +1156,7 @@ msgstr ""
 "UFLinux Software che mostra due esempi di aggiornamenti delle applicazioni"
 
 msgid "UFLinux System Information showing the hardware overview"
-msgstr ""
-"UFLinux Informazioni di sistema che mostra la panoramica dell'hardware"
+msgstr "UFLinux Informazioni di sistema che mostra la panoramica dell'hardware"
 
 msgid "UFLinux Web Browser"
 msgstr "UFLinux Browser Web"
@@ -1127,106 +1167,44 @@ msgid ""
 "PDFs, and images."
 msgstr ""
 "UFLinux Browser Web abbina Firefox ESR a uBlock Origin e alla modalità solo "
-"HTTPS. Hylki gestisce la posta elettronica, mentre Editor di testo, Papers e"
-" Loupe coprono testo, PDF e immagini."
+"HTTPS. Hylki gestisce la posta elettronica, mentre Editor di testo, Papers e "
+"Loupe coprono testo, PDF e immagini."
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux utilizza Alpine Linux, i servizi OpenRC e APK per il sistema di "
 "base. Il progetto pubblica pacchetti di sistema e applicazioni firmati, con "
 "aggiornamenti grafici disponibili tramite UFLinux Software."
 
-msgid "Use quick settings"
-msgstr "Usa le impostazioni rapide"
-
-msgid "Window tiling and displays"
-msgstr "Riempimento delle finestre e display"
-
 msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
-msgstr ""
-"uBlock Origin è incluso. La modalità solo HTTPS tenta prima una connessione "
-"sicura e ti avvisa prima di aprire un sito che supporta solo HTTP."
-
-msgid "Check for updates in the live session"
-msgstr "Verifica gli aggiornamenti nella sessione live"
-
-msgid "Choose a display language on first boot."
-msgstr "Scegli la lingua di visualizzazione al primo avvio."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"Scegli la lingua di visualizzazione, i formati regionali e la disposizione "
-"della tastiera nelle Impostazioni. Avvia mostra i nomi e le descrizioni "
-"tradotti delle app incluse quando disponibili."
-
-msgid "Get system packages and apps from one repository"
-msgstr "Ottieni pacchetti di sistema e app da un unico repository"
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"Apri Software e scegli Aggiorna per verificare le fonti manualmente mentre "
-"provi UFlinux. I controlli automatici riprendono su un sistema installato "
-"quando abilitati nelle Preferenze."
-
-msgid "Read about software updates"
-msgstr "Leggi gli aggiornamenti del software"
-
-msgid "Read the first-boot guide"
-msgstr "Leggi la guida al primo avvio"
-
-msgid "Read the upgrade guide"
-msgstr "Leggi la guida all'aggiornamento"
-
-msgid "See more in the file list"
-msgstr "Vedi di più nell'elenco dei file"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "Seleziona un file e premi Spazio per aprire l'anteprima."
-
-msgid "Set up a preinstalled computer"
-msgstr "Configura un computer preinstallato"
-
-msgid "Set your language and region"
-msgstr "Imposta la tua lingua e regione"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr ""
-"La schermata di benvenuto di UFlinux Setup con il selettore della lingua di "
-"visualizzazione"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"UFlinux Files che mostra una foto nel pannello di anteprima accanto alla sua "
-"cartella"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
 msgstr ""
-"UFlinux Setup si avvia su immagini di dispositivo e computer preparati con "
+"UFLinux Setup si avvia su immagini di dispositivo e computer preparati con "
 "installazione OEM. Il proprietario sceglie la propria lingua, testa la "
 "tastiera e crea un account. Setup può terminare offline."
 
+msgid "UFLinux contributors"
+msgstr "UFLinux contributori"
+
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"UFlinux pubblica applicazioni, pacchetti di sistema, driver GPU e kernel in "
+"UFLinux pubblica applicazioni, pacchetti di sistema, driver GPU e kernel in "
 "un unico repository APKv3 firmato. Consulta la guida all'aggiornamento prima "
 "di spostare un'installazione esistente su di esso."
+
+msgid "Unavailable in this release"
+msgstr "Non disponibile in questa release"
+
+msgid "Use Start and taskbar Search"
+msgstr "Usa Avvia e la ricerca nella barra delle applicazioni"
 
 msgid ""
 "Use View and sort to resize icons independently in the grid, list, and "
@@ -1237,183 +1215,75 @@ msgstr ""
 "Usa Visualizza e ordina per ridimensionare le icone indipendentemente nella "
 "griglia, nell'elenco e nelle colonne. I file locali possono mostrare "
 "fotogrammi video, prime pagine PDF o copertine album incorporate. Premi "
-"Spazio per un'anteprima o fai clic destro su un elemento locale per creare un"
-" collegamento sul desktop."
+"Spazio per un'anteprima o fai clic destro su un elemento locale per creare "
+"un collegamento sul desktop."
+
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"Usa un'ISO live per un computer compatibile o una VM di installazione. Usa "
+"l'immagine del disco installato dedicata per una scheda elencata o una VM "
+"UEFI."
+
+msgid "Use quick settings"
+msgstr "Usa le impostazioni rapide"
 
 msgid "Use the desktop in your language"
 msgstr "Usa il desktop nella tua lingua"
 
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"Scegli quali controlli della barra delle applicazioni visualizzare e come "
-"gestire le scrivanie virtuali."
+msgid "Verification & installation guide"
+msgstr "Guida alla verifica e all'installazione"
 
-msgid "Configure the desktop"
-msgstr "Configura la scrivania"
+msgid "Verify before writing"
+msgstr "Verifica prima della scrittura"
 
 msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
 msgstr ""
-"Impostazioni della scrivania con controlli per la barra delle applicazioni, "
-"la ricerca file e le scrivanie virtuali"
+"Verifica il download di UFLinux e segui le istruzioni di installazione per "
+"il tuo dispositivo e la tua release."
 
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Premi Super+S o fai clic su Cerca per trovare applicazioni e file nello "
-"stesso indice utilizzato da File. Filtra i risultati per applicazioni o file "
-"e usa i tasti freccia per visualizzare i dettagli prima di aprire un "
-"risultato."
+msgid "Virtual machine"
+msgstr "Macchina virtuale"
 
-msgid "Search from the taskbar"
-msgstr "Cerca dalla barra delle applicazioni"
+msgid "Where will you run it?"
+msgstr "Dove lo eseguirai?"
 
-msgid "Use Start and taskbar Search"
-msgstr "Usa Avvia e la ricerca nella barra delle applicazioni"
+msgid "Which board do you have?"
+msgstr "Quale scheda possiedi?"
+
+msgid "Which guest architecture?"
+msgstr "Quale architettura guest?"
+
+msgid "Which processor does it use?"
+msgstr "Quale processore utilizza?"
+
+msgid "Window tiling and displays"
+msgstr "Riempimento delle finestre e display"
 
 msgid "Work across virtual desktops"
 msgstr "Lavora tra scrivanie virtuali"
 
-msgid ""
-"In Settings → Desktop, you can choose a single desktop, change the taskbar "
-"controls, or adjust motion effects."
-msgstr ""
-"In Impostazioni → Scrivania, puoi scegliere una singola scrivania, modificare"
-" i controlli della barra delle applicazioni o regolare gli effetti di "
-"movimento."
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready."
-msgstr ""
-"Apri la Panoramica con Super+Tab e trascina le finestre tra le scrivanie. "
-"Pila mantiene una scrivania vuota pronta."
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"Scegli un campo o un’icona di ricerca, mostra o nascondi la panoramica e "
-"seleziona le applicazioni in esecuzione da visualizzare nella barra delle "
-"applicazioni."
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Apri la Panoramica con Super+Tab e trascina le finestre tra le scrivanie. "
-"Pila mantiene una scrivania vuota pronta. In Impostazioni → Scrivania, puoi "
-"scegliere una singola scrivania, modificare i controlli della barra delle "
-"applicazioni o regolare gli effetti di movimento."
-
-msgid "Choose your desktop controls"
-msgstr "Scegli i controlli della scrivania"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"Panoramica che mostra File e Impostazioni su una scrivania e una scrivania "
-"vuota accanto"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"La panoramica mostra le finestre aperte e le anteprime delle scrivanie. "
-"Trascina una finestra su un'anteprima per spostarla."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"La ricerca elenca le app corrispondenti sopra i file e mostra le azioni per "
-"il risultato selezionato."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr ""
-"Ricerca nella barra delle applicazioni che mostra app corrispondenti e un "
-"file"
-
-msgid "Adjust the browser toolbar"
-msgstr "Regola la barra degli strumenti del browser"
-
-msgid "Arrange and pin apps"
-msgstr "Organizza e fissa le app"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr ""
-"Organizza le scorciatoie sulla scrivania e sulla barra delle applicazioni"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"Entrambi i flussi di configurazione utilizzano i controlli di Rete da "
-"Impostazioni, inclusa la Wi-Fi nascosta, l'indirizzamento manuale e "
-"WireGuard. Le installazioni personali mantengono le connessioni salvate, "
-"mentre il proprietario configura la rete al primo avvio dopo l'installazione "
-"OEM."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"Seleziona Applicazioni nella barra laterale per sfogliare e avviare le app "
-"installate. Trascina un'app sulla scrivania o sulla barra delle applicazioni "
-"per tenerla a portata di mano."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr ""
-"Scegli Applicazioni nella barra laterale per sfogliare le app installate."
-
-msgid "Connect during installation or first boot"
-msgstr "Connettiti durante l'installazione o al primo avvio"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"Trascina un'app da Avvia o File per creare una scorciatoia sulla scrivania, "
-"oppure rilasciala tra i lanciatori della barra delle applicazioni per "
-"fissarla. Seleziona diverse icone sulla scrivania per spostarle insieme."
-
-msgid "Open installed apps from Files"
-msgstr "Apri le app installate da File"
-
-msgid "Select several desktop icons to move them together."
-msgstr "Seleziona più icone della scrivania per spostarle insieme."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"Passa da una singola scrivania a scrivanie dinamiche in Impostazioni → "
-"Scrivania. Apri la Panoramica con Super+Tab e trascina le finestre tra le "
-"scrivanie. Pila mantiene una scrivania vuota pronta in modalità dinamica."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr "La pagina Applicazioni in File di UFlinux che mostra le app installate"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"Il layout orizzontale predefinito mantiene nascosto il pulsante della barra "
-"laterale. Attivalo da about:config con la preferenza "
-"browser.uflinux.showSidebarButton."
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "Tre icone selezionate sulla scrivania di UFlinux"
-
 msgid "XFS on thin LVM"
 msgstr "XFS su LVM sottile"
+
+msgid "YOUR MATCH"
+msgstr "LA TUA CORRESPONDENZA"
+
+msgid "Your hardware. Your Linux."
+msgstr "Il tuo hardware. Il tuo Linux."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin è incluso. La modalità solo HTTPS tenta prima una connessione "
+"sicura e ti avvisa prima di aprire un sito che supporta solo HTTP."
+
+msgid "{count} languages"
+msgstr "{count} lingue"
+
+msgid "← Back"
+msgstr "← Indietro"

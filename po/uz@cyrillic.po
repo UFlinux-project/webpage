@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "1 language"
+msgstr "1 тил"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64-битли Арм (АРМ64), масалан, Цортех-А53, А55, А72 ва А76."
 
@@ -18,20 +21,14 @@ msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
-"64-битли Intel ва AMD компютерлари, масалан, Intel Цоре 2 Дуо, Цоре "
-"и3/и5/и7/и9, AMD Атҳлон 64 ва Рйзен."
+"64-битли Intel ва AMD компютерлари, масалан, Intel Цоре 2 Дуо, Цоре и3/и5/и7/"
+"и9, AMD Атҳлон 64 ва Рйзен."
 
 msgid "A LITTLE GUIDANCE"
 msgstr "БИРОЗ ЙЎЛ-ЙЎРИҚ"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "Кундалик иш учун стол компютери"
 
 msgid "A good first boot."
 msgstr "Яхши биринчи ишга тушириш."
@@ -49,22 +46,35 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Кичик тизим. Ғояларингиз учун жой."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your way."
-" Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "Браузер панелини мослаштириш"
+
+msgid "All features"
+msgstr "Барча хусусиятлар"
 
 msgid "All images"
 msgstr "Барча расмлар"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, ОпенРЦ ва АПК"
+
 msgid "Another board / I’m not sure"
 msgstr "Яна бир плата / Ишончим комил эмас"
 
-msgid "Appearance"
-msgstr "Ташқи кўриниши"
+msgid "Apps and software"
+msgstr "Иловалар ва дастурий таъминот"
+
+msgid "Architecture and boot coverage"
+msgstr "Архитектура ва боот қамрови"
 
 msgid "Architecture help"
 msgstr "Архитектура бўйича ёрдам"
+
+msgid "Arrange and pin apps"
+msgstr "Иловаларни жойлаштириш ва маҳкамлаш"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "Иш столи ва вазифалар панелидаги теzkor тугмаларни жойлаштиринг"
 
 msgid "Artwork & licenses"
 msgstr "Тасвирлар ва литсензиялар"
@@ -72,18 +82,16 @@ msgstr "Тасвирлар ва литсензиялар"
 msgid "Artwork and licenses"
 msgstr "Тасвирлар ва литсензиялар"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr ""
-"UFlinux веб-сайти учун тасвирларнинг муаллифлик атрибутсияси ва "
-"литсензиялари."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "UFLinux веб-сайти учун тасвирларнинг муаллифлик атрибутсияси ва литсензиялари."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "Саҳифага қайтиш"
 
 msgid ""
-"Back up the target drive. Writing an image replaces its contents. Disk images"
-" must be decompressed from Zstandard first. Confirm the exact device and "
-"follow the release guide; Secure Boot signatures are not supplied."
+"Back up the target drive. Writing an image replaces its contents. Disk "
+"images must be decompressed from Zstandard first. Confirm the exact device "
+"and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
 "Мақсадли дискни захираланг. Образ ёзиш унинг таркибини алмаштиради. Диск "
 "образлари аввал Зстандард дан декомпрессия қилиниши керак. Аниқ қурилмани "
@@ -92,452 +100,12 @@ msgstr ""
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
-"compatible firmware. Review the release documentation and verify the checksum"
-" before use."
+"compatible firmware. Review the release documentation and verify the "
+"checksum before use."
 msgstr ""
 "Плата образлари қурилма учун махсус боот файлларини ўз ичига олади. Умумий "
 "ИСОлар мос фирмваре талаб қилади. Чиқарилиш ҳужжатларини кўриб чиқинг ва "
 "фойдаланишдан олдин чецксумни текширинг."
-
-msgid "Browse all images"
-msgstr "Барча образларни кўриб чиқинг"
-
-msgid "Browse downloads"
-msgstr "Юклаб олинган файлларни кўриб чиқиш"
-
-msgid "Built in the open."
-msgstr "Очиқ асосда қурилган."
-
-msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
-msgstr ""
-
-msgid "Built on shared work."
-msgstr "Умумий ишга асосланган."
-
-msgid "CPU architecture examples"
-msgstr "ЦПУ архитектураси мисоллари"
-
-msgid "CREDITS"
-msgstr "CREDITS"
-
-msgid "Check firmware requirements first"
-msgstr "Аввал прошивка талабларини текширинг"
-
-msgid "Check the target architecture."
-msgstr "Мақсадли архитектурани текширинг."
-
-msgid ""
-"Choose carefully. Verify your download. Follow the documentation for your "
-"device."
-msgstr ""
-"Эҳтиёткорлик билан танланг. Юклаб олишингизни текширинг. Қурилмангиз учун "
-"ҳужжатларга амал қилинг."
-
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "UFlinux устида ишга туширадиган аппарат муҳандислигингизни танланг."
-
-msgid "Choose the right image"
-msgstr "Тўғри тасвирни танланг"
-
-msgid "Choose your image"
-msgstr "Тасвирингизни танланг"
-
-msgid "DOWNLOAD UFLINUX"
-msgstr "УФЛИНУХНИ ЮКЛАБ ОЛИНГ"
-
-msgid "Dark"
-msgstr ""
-
-msgid "Dark Ivy wallpaper: dark leaves with water droplets"
-msgstr "Дарк Ивй фон расми: сув томчилари билан қорамтир барглар"
-
-msgid "Different hardware.<br>Same quiet confidence."
-msgstr ""
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
-msgstr ""
-
-msgid "Documentation"
-msgstr "Документация"
-
-msgid "Download"
-msgstr "Юклаш"
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
-msgstr ""
-
-msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, with"
-" checksum links and an image selection wizard."
-msgstr ""
-"UFlinux ИСО ва диск тасвирларини юклаб олинг. Архитектура ва қурилма бўйича "
-"танланг, чецксум ҳаволалари ҳамда тасвирни танлаш устози билан."
-
-msgid "Downloads"
-msgstr "Юкланганлар"
-
-msgid "Everything in its place."
-msgstr ""
-
-msgid "Experimental"
-msgstr "Экспериментал"
-
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "Ўз тасвиримни топинг"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "Тўғри тасвирни топинг ёки бевосита тўлиқ рўйхатга ўтинг."
-
-msgid "Find your image"
-msgstr "Ўз тасвирингизни топинг"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A "
-"consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "БОШЛАНГ"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "Умумий ИСО · мослашувчан прошивка талаб қилинади"
-
-msgid "Get started"
-msgstr "Бошланг"
-
-msgid "Getting started"
-msgstr "Бошлаш"
-
-msgid "Hard drives and SSDs"
-msgstr "Қаттиқ дисклар ва ССДлар"
-
-msgid "How to check your architecture"
-msgstr "Архитектурангизни қандай текшириш мумкин"
-
-msgid "How would you like to start?"
-msgstr "Қандай бошламоқчисиз?"
-
-msgid "IMAGE SELECTOR"
-msgstr "ТАСВИР СЕЛЕКТОРИ"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. Read"
-" the documentation for partition requirements, login details, account setup "
-"and updates."
-msgstr ""
-"ИСО ўрнатиш ва боард-имаге билан биринчи ишга тушириш турли тартибларга эга."
-" Партитсия талаблари, кириш маълумотлари, ҳисоб созлаши ва янгилашлар бўйича"
-" ҳужжатларни ўқинг."
-
-msgid "Install and make it yours"
-msgstr "Ўрнатинг ва ўзингизникига айлантиринг"
-
-msgid "Installed PC, board & VM images"
-msgstr "Ўрнатилган ПЦ, боард ва ВМ образлари"
-
-msgid "Installed disk · F2FS"
-msgstr "Ўрнатилган диск · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "Ўрнатилган диск · ХФС"
-
-msgid "Installed virtual disk"
-msgstr "Ўрнатилган виртуал диск"
-
-msgid "I’m not sure"
-msgstr "Ишончим комил эмас"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original circular"
-" badge retained."
-msgstr ""
-"Барг ва поя битта узлуксиз вектор силуэтга бирлаштирилди; асл думалоқ белги "
-"сақлаб қолинди."
-
-msgid "Less noise.<br>More Linux."
-msgstr "Камроқ шовқин.<br>Кўпроқ Linux."
-
-msgid "Live / installer ISOs"
-msgstr "Ливе / ўрнатувчи ИСОлар"
-
-msgid "Live desktop / installer"
-msgstr "Ливе иш столи / ўрнатувчи"
-
-msgid "Made to feel at home."
-msgstr "Ўзингизни уйдагидек ҳис қилишингиз учун."
-
-msgid "Main navigation"
-msgstr "Асосий навигатсия"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "Браузерни эмас, меҳмон конфигуратсиясини мослаштиринг"
-
-msgid "Most modern PCs and laptops"
-msgstr "Аксарият замонавий ПЦ ва ноутбуклар"
-
-msgid "Not sure where to start?"
-msgstr "Қаердан бошлашни билмасангиз?"
-
-msgid "Older releases"
-msgstr "Эски чиқарилишлар"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"Линухда <code>унаме -м</code> ишлаётган ядро архитектурасини кўрсатади. Арм "
-"платкалари учун бошлаш фирмвареини текширинг ва мавжуд бўлса, плата учун "
-"махсус образдан фойдаланинг."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"Линухда унаме -м ни ишга туширинг. Виндовсда Созламалар → Тизим → Маълумот →"
-" Тизим турини очинг. АРМ ва РИСЦ-В платалари мос фирмваре талаб қилади; мос "
-"ЦПУ етарли эмас. Агар ишончингиз комил бўлмаса, юклаб олишдан олдин "
-"лойиҳанинг аппарат қурилмалари бўйича қўлланмасини текширинг."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "Асл манба"
-
-msgid "Other hardware / I’m not sure"
-msgstr "Бошқа аппарат қурилмалари / Ишончим комил эмас"
-
-msgid "Overview"
-msgstr "Тепадан кўриниш"
-
-msgid "PC or laptop"
-msgstr "ПЦ ёки ноутбук"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "Медиа ресурсларингизни тайёрланг"
-
-msgid "Read documentation"
-msgstr "Ҳужжатларни ўқинг"
-
-msgid "Read the setup guide"
-msgstr "Созлаш бўйича қўлланма"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "Тавсия этилган тасвир"
-
-msgid "Release information from GitHub"
-msgstr "ГитҲубдан яйин маълумотларини олинг"
-
-msgid "Release notes"
-msgstr "Яйин қайдлари"
-
-msgid "Report an issue"
-msgstr "Муаммони хабар қилинг"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "Сақланган яйин маълумотлари"
-
-msgid "Select language"
-msgstr "Тилдни танланг"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "Бир plastinali kompyuter"
-
-msgid "Skip to content"
-msgstr "Мазмунга ўтинг"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "Манба ва атрибутсия"
-
-msgid "Start again"
-msgstr "Қайта бошла"
-
-msgid "Store"
-msgstr "Дўкон"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr "Лойиҳа ва унинг график дизайни ортидаги одамларга раҳмат."
-
-msgid "This image matches your selected device and architecture."
-msgstr "Ушбу тасвир сиз танлаган қурилма ва архитектурага мос келади."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux ҳисса қўшувчилар"
-
-msgid "USB drives and SD cards"
-msgstr "УСБ-дисклар ва СД-карталар"
-
-msgid "Unavailable in this release"
-msgstr "Ушбу чиқарилишда мавжуд эмас"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"Мос компютер ёки ўрнатувчи ВМ учун ливе ИСОдан фойдаланинг. Кўрсатилган "
-"плата ёки UEFI ВМ учун махсус ўрнатилган диск образидан фойдаланинг."
-
-msgid "Verification & installation guide"
-msgstr "Текшириш ва ўрнатиш бўйича қўлланма"
-
-msgid "Verify before writing"
-msgstr "Ёзишдан олдин текширинг"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"UFlinux юклаб олишингизни текширинг ва қурилмингиз ҳамда версиянгиз учун "
-"ўрнатиш кўрсатмаларига амал қилинг."
-
-msgid "Virtual machine"
-msgstr "Виртуал mashina"
-
-msgid "Where will you run it?"
-msgstr "Уни қаерда ишга туширасиз?"
-
-msgid "Which board do you have?"
-msgstr "Қайси плата сизда бор?"
-
-msgid "Which guest architecture?"
-msgstr "Қайси меҳмон архитектураси?"
-
-msgid "Which processor does it use?"
-msgstr "У қайси протсессордан фойдаланади?"
-
-msgid "YOUR MATCH"
-msgstr "СИЗНИНГ МУВОФИҚЛИГИНИЗ"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "Сизнинг аппарат тизимингиз. Сизнинг Линухингиз."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← Орқага"
-
-msgid "Remote Desktop"
-msgstr "Узоқдан иш юритадиган иш юритувчи"
-
-msgid "Explore UFLinux Web Browser"
-msgstr "UFLinux веб-браузерини кўриб чиқиш"
-
-msgid "UFLinux Web Browser"
-msgstr "UFLinux веб-браузери"
-
-
-msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
-msgstr ""
-"Bo‘lingan ko‘rinishlar, oldindan ko‘rish va arxivlash vositalari bo‘lgan "
-"fayl menedжерida lokal papkalar, USB-disklar va tarmoq resurslari o‘rtasida "
-"o‘ting."
-
-msgid ""
-"The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
-msgstr ""
-"Kodek filtrи mavjud apparat dekodlashiga asoslanib, saytlarga taklif "
-"etiladigan video formatlarini cheklaydi. Qo‘llab-quvvatlanadigan saytlar "
-"mashina apparat tomonidan dekodlashi mumkin bo‘lgan formatni tanlashi "
-"mumkin."
-
-msgid "UFLinux System Information showing the hardware overview"
-msgstr "UFLinux Aппаратній тақдимотний система маълумотлари"
-
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "Yoritilgan oyna holati bilan Pila plitkalaşтириш tanlovchisi"
-
-msgid ""
-"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
-"derivatives retain the same license."
-msgstr ""
-"Шпалерлар шuningdek UFLinux ish stolining skrinshotlarida ham ko‘rinadi. "
-"Шпалерларнинг hosilalari xuddi shu litsenziyani saqlab qoladi."
-
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"Оверлейда Ekran, Oyna yoki Maydonni tanlang. Avval menyuni ochishingiz kerak"
-" bo‘lsa, kechikishni belgilang. Asbob papkaga saqlashi va skrinshotni "
-"clipboardga nusxalashi mumkin."
-
-msgid "Read the screen capture guide"
-msgstr "Ekrandagi skrиншот bo‘yicha qo‘llanmani o‘qing"
-
-
-msgid "1 language"
-msgstr "1 тил"
-
-msgid "A desktop for everyday work"
-msgstr "Кундалик иш учун стол компютери"
-
-msgid "All features"
-msgstr "Барча хусусиятлар"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, ОпенРЦ ва АПК"
-
-msgid "Apps and software"
-msgstr "Иловалар ва дастурий таъминот"
-
-msgid "Architecture and boot coverage"
-msgstr "Архитектура ва боот қамрови"
-
-msgid "Back to the page"
-msgstr "Саҳифага қайтиш"
 
 msgid ""
 "Boot a compatible ISO to try the desktop before choosing a disk. The "
@@ -548,11 +116,28 @@ msgstr ""
 "қилинг. Инсталлер ўзгаришларни кўриб чиқишдан олдин тил, клавиатура, ҳисоб "
 "ва ихтиёрий дастурий таъминот гуруҳларини белгилаш имконини беради."
 
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"Иккала ўрнатиш жараёни ҳам Тармоқ назоратларидан фойдаланади, шунингдек, "
+"яширин Wi-Fi, қўлда адреслаш ва WireGuard. Шахсий ўрнатишлар сақланган "
+"уланишларни сақлайди, эга эса OEM ўрнатишдан кейин биринчи ишга туширишда "
+"тармоқни созлайди."
+
+msgid "Browse all images"
+msgstr "Барча образларни кўриб чиқинг"
+
 msgid "Browse and find files"
 msgstr "Файлларни кўриб чиқинг ва топинг"
 
 msgid "Browse cached listings when a source is offline"
 msgstr "Манба офлайн бўлганда кешланган рўйхатларни кўриб чиқинг"
+
+msgid "Browse downloads"
+msgstr "Юклаб олинган файлларни кўриб чиқиш"
 
 msgid "Browse published packages"
 msgstr "Нашр этилган пакетларни кўриб чиқиш"
@@ -574,6 +159,18 @@ msgstr ""
 "Таблар, бўлинган панеллар ёки Миллер устунлари билан кўриб чиқиш. Маҳаллий "
 "дисклар очинг ва Файллар орқали тармоқ умумий ресурсига уланинг."
 
+msgid "Built in the open."
+msgstr "Очиқ асосда қурилган."
+
+msgid "Built on shared work."
+msgstr "Умумий ишга асосланган."
+
+msgid "CPU architecture examples"
+msgstr "ЦПУ архитектураси мисоллари"
+
+msgid "CREDITS"
+msgstr "МУАЛЛИФЛАР"
+
 msgid ""
 "Capture a screen, window, or region from the desktop and record video on "
 "hardware with a supported encoder."
@@ -584,11 +181,51 @@ msgstr ""
 msgid "Change settings from the taskbar"
 msgstr "Созламаларни вазифалар панелидан ўзгартиринг"
 
+msgid "Check firmware requirements first"
+msgstr "Аввал прошивка талабларини текширинг"
+
+msgid "Check for updates in the live session"
+msgstr "Тирик сессияда янгилашларни текшириш"
+
 msgid "Check recording requirements"
 msgstr "Ёзиб олиш талабларини текширинг"
 
+msgid "Check the target architecture."
+msgstr "Мақсадли архитектурани текширинг."
+
 msgid "Check versions and download sizes"
 msgstr "Версияларни ва юклаб олиш ҳажмларини текширинг"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"Орнатилган иловаларни кўриб чиқиш ва ишга тушириш учун ён панелида "
+"Дастурларни танланг. Иловани иш столига ёки вазифалар панелига суртинг, уни "
+"қўл остида сақланг."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr ""
+"Ўрнатилган дастурларни кўриб чиқиш учун ён панелида Дастурларни танланг."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Оверлейда Ekran, Oyna yoki Maydonni tanlang. Avval menyuni ochishingiz kerak "
+"bo‘lsa, kechikishni belgilang. Asbob papkaga saqlashi va skrinshotni "
+"clipboardga nusxalashi mumkin."
+
+msgid "Choose a display language on first boot."
+msgstr "Биринчи ишга туширишда дисплей тилини танланг."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"Қидирув майдони ёки белгисини танланг, умумий кўринишни кўрсатинг ёки "
+"яширинг ва вазифалар панелида қайси ишлаётган иловалар чиқишини белгиланг."
 
 msgid "Choose a source on the app page"
 msgstr "Илова саҳифасида манбани танланг"
@@ -598,20 +235,61 @@ msgid ""
 msgstr ""
 "ПЦ, виртуал машина ёки рўйхатдаги платалардан бири учун тасвирни танланг."
 
+msgid ""
+"Choose carefully. Verify your download. Follow the documentation for your "
+"device."
+msgstr ""
+"Эҳтиёткорлик билан танланг. Юклаб олишингизни текширинг. Қурилмангиз учун "
+"ҳужжатларга амал қилинг."
+
 msgid "Choose screenshot options"
 msgstr "Скриншот опсияларини танланг"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "UFLinux устида ишга туширадиган аппарат муҳандислигингизни танланг."
+
+msgid "Choose the right image"
+msgstr "Тўғри тасвирни танланг"
+
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"Қайси вазифа панели элементларини кўрсатиш ва виртуал иш столларини қандай "
+"бошқариш кераклигини танланг."
 
 msgid "Choose who can connect"
 msgstr "Ким уланиши мумкинлигини танланг"
 
+msgid "Choose your desktop controls"
+msgstr "Иш столи бошқарув элементларини танланг"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"Мосламаларда дисплей тили, минтақавий форматлар ва клавиатура тарҳини "
+"танланг. Бошлаш дастурлар тўпламидаги дастурларнинг таржима қилинган номлари "
+"ва тавсифларини кўрсатади (агар мавжуд бўлса)."
+
 msgid "Choose your hardware to see available images."
 msgstr "мавжуд тасвирларни кўриш учун аппарат муҳандислигингизни танланг."
+
+msgid "Choose your image"
+msgstr "Тасвирингизни танланг"
 
 msgid "Compare device images"
 msgstr "Қурилма тасвирларини солиштиринг"
 
+msgid "Configure the desktop"
+msgstr "Иш столини созлаш"
+
 msgid "Connect drives and shares"
 msgstr "Дисклар ва умумий ресурсларни уланг"
+
+msgid "Connect during installation or first boot"
+msgstr "Ўрнатиш ёки биринчи ишга тушириш пайтида уланиш"
 
 msgid ""
 "Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
@@ -635,12 +313,22 @@ msgstr ""
 msgid "Current language"
 msgstr "Жорий тил"
 
+msgid "DOWNLOAD UFLINUX"
+msgstr "УФЛИНУХНИ ЮКЛАБ ОЛИНГ"
+
+msgid "Dark Ivy wallpaper: dark leaves with water droplets"
+msgstr "Дарк Ивй фон расми: сув томчилари билан қорамтир барглар"
+
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
-"Минимал Alpine Linux иш столи бўлган UFlinux ни кашф этинг. ПЦлар, виртуал "
-"машиналар ва танланган платалар учун тасвирларни юклаб олинг."
+"Вазифа панели, файл қидируви ва виртуал иш столлари бошқаруви билан иш столи "
+"мосламалари"
+
+msgid ""
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
+msgstr "Минимал Alpine Linux иш столи бўлган UFLinux ни кашф этинг. PCлар, виртуал машиналар ва танланган платалар учун тасвирларни юклаб олинг."
 
 msgid ""
 "Discover in UFLinux Software. Catalog availability depends on your sources "
@@ -648,6 +336,12 @@ msgid ""
 msgstr ""
 "UFLinux дастурий таъминотида кашф этинг. Каталог мавжудлиги сизнинг "
 "манбаларингиз ва архитектурангизга боғлиқ."
+
+msgid "Documentation"
+msgstr "Документация"
+
+msgid "Download"
+msgstr "Юклаш"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
@@ -657,6 +351,26 @@ msgstr ""
 "ИСОлар учун ША256СУМС ёки диск тасвирлари учун .ша256 сидецар ни бир хил "
 "чиқарилишдан юклаб олинг. Юклаб олишингиз учун ёзувни текширинг ва унинг "
 "GitHub артефакти тасдиқланишини текширинг."
+
+msgid ""
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
+"with checksum links and an image selection wizard."
+msgstr "UFLinux ISO ва диск тасвирларини юклаб олинг. Архитектура ва қурилма бўйича танланг, чецксум ҳаволалари ҳамда тасвирни танлаш устози билан."
+
+msgid "Downloads"
+msgstr "Юкланганлар"
+
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
+msgstr ""
+"Иш столидаги теzkor тугмани яратиш учун Бошлаш ёки Файллардан иловани "
+"суртинг, ёки уни вазифалар панелидаги иловалар орасига ташланг. Иш столидаги "
+"бир неча расмларни танлаб, бирга ҳаракатлантиринг."
+
+msgid "Experimental"
+msgstr "Экспериментал"
 
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr ""
@@ -675,6 +389,9 @@ msgstr "UFLinux Файлларни ўрганинг"
 
 msgid "Explore UFLinux Software"
 msgstr "UFLinux Дастурларни ўрганинг"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "UFLinux веб-браузерини кўриб чиқиш"
 
 msgid "Explore UFLinux features"
 msgstr "UFLinux функсияларни ўрганинг"
@@ -715,6 +432,9 @@ msgstr ""
 "Иловаларни топинг, мавжуд бўлса АПК ёки Flatpak манбасини танланг ва "
 "янгилашдан олдин нима ўзгаришини кўринг."
 
+msgid "Find my image"
+msgstr "Ўз тасвиримни топинг"
+
 msgid ""
 "Find processor, graphics, and storage details in System Information. Use "
 "Mission Center to see which apps are using CPU or memory in real time."
@@ -723,16 +443,64 @@ msgstr ""
 "Қайси иловалар ЦПУ ёки хотирадан реал вақт режимида фойдаланаётганини кўриш "
 "учун Миссион Центеръдан фойдаланинг."
 
+msgid "Find the right image, or go straight to the complete list."
+msgstr "Тўғри тасвирни топинг ёки бевосита тўлиқ рўйхатга ўтинг."
+
+msgid "Find your image"
+msgstr "Ўз тасвирингизни топинг"
+
+msgid "GET STARTED"
+msgstr "БОШЛАНГ"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "Умумий ИСО · мослашувчан прошивка талаб қилинади"
+
+msgid "Get started"
+msgstr "Бошланг"
+
+msgid "Get system packages and apps from one repository"
+msgstr "Тизим пакетлари ва дастурларни бир репозиторидан олиш"
+
 msgid "Get to know your computer"
 msgstr "Компютерингиз билан танишинг"
+
+msgid "Getting started"
+msgstr "Бошлаш"
+
+msgid "How to check your architecture"
+msgstr "Архитектурангизни қандай текшириш мумкин"
+
+msgid "How would you like to start?"
+msgstr "Қандай бошламоқчисиз?"
+
+msgid "IMAGE SELECTOR"
+msgstr "ТАСВИР СЕЛЕКТОРИ"
+
+msgid ""
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
+msgstr ""
+"ИСО ўрнатиш ва боард-имаге билан биринчи ишга тушириш турли тартибларга эга. "
+"Партитсия талаблари, кириш маълумотлари, ҳисоб созлаши ва янгилашлар бўйича "
+"ҳужжатларни ўқинг."
 
 msgid ""
 "In Settings, choose which users or groups can sign in. Set session limits, "
 "switch the browser client on or off, and choose codecs for your setup."
 msgstr ""
-"Созламаларда қайси фойдаланувчилар ёки гуруҳлар кириши мумкинлигини танланг."
-" Сеанс чекловларини белгиланг, браузер клиентини ёқинг ёки ўчиринг ва "
+"Созламаларда қайси фойдаланувчилар ёки гуруҳлар кириши мумкинлигини танланг. "
+"Сеанс чекловларини белгиланг, браузер клиентини ёқинг ёки ўчиринг ва "
 "ўрнатишингиз учун кодекларни танланг."
+
+msgid "Install and make it yours"
+msgstr "Ўрнатинг ва ўзингизникига айлантиринг"
+
+msgid "Installed PC, board & VM images"
+msgstr "Ўрнатилган ПЦ, боард ва ВМ образлари"
+
+msgid "Installed disk · XFS"
+msgstr "Ўрнатилган диск · ХФС"
 
 msgid ""
 "Installed systems use compressed swap based on available RAM. Supported "
@@ -743,25 +511,53 @@ msgstr ""
 "қувватланадиган машиналар жимроқ ишлаш, мувозанатли фойдаланиш ёки "
 "унумдорлик учун қувват профилларини таклиф қилади."
 
+msgid "Installed virtual disk"
+msgstr "Ўрнатилган виртуал диск"
+
+msgid "I’m not sure"
+msgstr "Ишончим комил эмас"
+
 msgid "Keep source and destination side by side"
 msgstr "Манба ва мақсад томонларини ёнма-ён сақланг"
 
 msgid "Keep two windows in view"
 msgstr "Икки ойнани кўринишда сақланг"
 
+msgid ""
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
+msgstr ""
+"Барг ва поя битта узлуксиз вектор силуэтга бирлаштирилди; асл думалоқ белги "
+"сақлаб қолинди."
+
 msgid "Learn about browser extensions"
 msgstr "Браузер кенгайтмалари ҳақида билиб олинг"
 
+msgid "Less noise.<br>More Linux."
+msgstr "Камроқ шовқин.<br>Кўпроқ Linux."
+
+msgid "Live / installer ISOs"
+msgstr "Ливе / ўрнатувчи ИСОлар"
+
+msgid "Live desktop / installer"
+msgstr "Ливе иш столи / ўрнатувчи"
+
 msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
 "are experimental. Check the device guide and available assets for your "
 "release."
 msgstr ""
 "Чиқарилиш юкламаларида ПЦлар, UEFI виртуал машиналар ва Распберрй Пи 3–5 "
-"учун олдиндан тайёрланган тасвирларни қидиринг. Драгон Қ6А синфи ва СпацемиТ"
-" К1 платалари учун тасвирлар эксперименталдир. Ўз чиқарилишингиз учун "
-"қурилма қўлланмаси ва мавжуд ресурсларни текширинг."
+"учун олдиндан тайёрланган тасвирларни қидиринг. Драгон Қ6А синфи ва СпацемиТ "
+"К1 платалари учун тасвирлар эксперименталдир. Ўз чиқарилишингиз учун қурилма "
+"қўлланмаси ва мавжуд ресурсларни текширинг."
+
+msgid "Made to feel at home."
+msgstr "Ўзингизни уйдагидек ҳис қилишингиз учун."
+
+msgid "Main navigation"
+msgstr "Асосий навигатсия"
 
 msgid "Manage memory and power"
 msgstr "Хотира ва қувватни бошқариш"
@@ -782,11 +578,28 @@ msgstr ""
 msgid "Manage updates"
 msgstr "Янгиланишларни бошқариш"
 
+msgid "Match the guest configuration, not the browser"
+msgstr "Браузерни эмас, меҳмон конфигуратсиясини мослаштиринг"
+
 msgid "Match video formats to your hardware"
 msgstr "Видео форматларини аппарат ускунангизга мослаштиринг"
 
+msgid "Most modern PCs and laptops"
+msgstr "Аксарият замонавий ПЦ ва ноутбуклар"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
+msgstr ""
+"Bo‘lingan ko‘rinishlar, oldindan ko‘rish va arxivlash vositalari bo‘lgan "
+"fayl menedжерida lokal papkalar, USB-disklar va tarmoq resurslari o‘rtasida "
+"o‘ting."
+
 msgid "No languages found."
 msgstr "Тиллар топилмади."
+
+msgid "Not sure where to start?"
+msgstr "Қаердан бошлашни билмасангиз?"
 
 msgid ""
 "Offers for the same app can appear together on one page. See the repository "
@@ -794,8 +607,30 @@ msgid ""
 "for that app."
 msgstr ""
 "Бир хил илова учун таклифлар бир саҳифада бирга пайдо бўлиши мумкин. "
-"Репозиторияни ёки Flatpak масофавий манбани кўринг, керакли таклифни танланг"
-" ва ўша илова учун афзал манбани сақлаб қолинг."
+"Репозиторияни ёки Flatpak масофавий манбани кўринг, керакли таклифни танланг "
+"ва ўша илова учун афзал манбани сақлаб қолинг."
+
+msgid "Older releases"
+msgstr "Эски чиқарилишлар"
+
+msgid ""
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
+msgstr ""
+"Линухда <code>унаме -м</code> ишлаётган ядро архитектурасини кўрсатади. Арм "
+"платкалари учун бошлаш фирмвареини текширинг ва мавжуд бўлса, плата учун "
+"махсус образдан фойдаланинг."
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"Линухда унаме -м ни ишга туширинг. Виндовсда Созламалар → Тизим → Маълумот → "
+"Тизим турини очинг. АРМ ва РИСЦ-В платалари мос фирмваре талаб қилади; мос "
+"ЦПУ етарли эмас. Агар ишончингиз комил бўлмаса, юклаб олишдан олдин "
+"лойиҳанинг аппарат қурилмалари бўйича қўлланмасини текширинг."
 
 msgid ""
 "Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
@@ -803,8 +638,14 @@ msgid ""
 "styles and lets you choose a background."
 msgstr ""
 "Панелдан Тармоқ, Bluetooth, Овоз ёки Қувватни очинг. Мониторларни "
-"жойлаштиринг ва Созламаларда уларнинг масштабини созланг. Кўриниш қоронғи ва"
-" ёрқин услубларни бошқаради ҳамда фонни танлаш имконини беради."
+"жойлаштиринг ва Созламаларда уларнинг масштабини созланг. Кўриниш қоронғи ва "
+"ёрқин услубларни бошқаради ҳамда фонни танлаш имконини беради."
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr "UFLinux'ни синаш чоғида манбаларни қўлда текшириш учун Software'ни очинг ва Refresh'ни танланг. Парволаръда ишга туширилганда ўрнатилган тизимда автоматик текширишлар давом эттирилади."
 
 msgid ""
 "Open System Information to inspect the processor, graphics, storage, and "
@@ -816,34 +657,63 @@ msgstr ""
 "фойдаланишни ҳамда ишлаётган жараёнларни кўрсатади."
 
 msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
 msgstr ""
 "Бошқа табда, бошқа панелда ёки контекст менюсидан терминалда папкани очинг."
 
 msgid "Open a shared folder from Files"
 msgstr "Файллар бўлимидан умумий фойдаланиладиган папкани очинг."
 
+msgid "Open installed apps from Files"
+msgstr "Файллардан орнатилган иловаларни очиш"
+
 msgid "Organize files in one window"
 msgstr "Файлларни бир ойнада тартибланг."
 
 msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
 msgstr ""
 "Файлларни тартибланг, дастурий таъминотни ўрнатинг ва янгиланг, шунингдек "
 "UFLinux иш столи иловаларини кўриб чиқинг."
+
+msgid "Original source"
+msgstr "Асл манба"
+
+msgid "Other hardware / I’m not sure"
+msgstr "Бошқа аппарат қурилмалари / Ишончим комил эмас"
+
+msgid "Overview"
+msgstr "Тепадан кўриниш"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"Бир иш столида Файллар ва Созламаларни, ёнида эса бўш иш столини "
+"кўрсатаётган умумий кўриниш"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"Умумий кўриниш очиқ ойналар ва иш столларининг кичик тасвирларини кўрсатади. "
+"Ойнани кўчириш учун уни кичик тасвир устига судранг."
+
+msgid "PC or laptop"
+msgstr "ПЦ ёки ноутбук"
 
 msgid "PCs, virtual machines, and boards"
 msgstr "ПЦлар, виртуал машиналар ва платалар"
 
 msgid ""
 "Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
 msgstr ""
-"Фотосуратларни тартибга солиш, юклаб олинган файлларни кўчириш ёки файлларни"
-" бир ойнада дискка нусхалаш учун иккита табни Ф3 билан жуфтланг. Папка "
+"Фотосуратларни тартибга солиш, юклаб олинган файлларни кўчириш ёки файлларни "
+"бир ойнада дискка нусхалаш учун иккита табни Ф3 билан жуфтланг. Папка "
 "иерархиясини унинг ота папкасидан кўз узингмасдан кузатиш учун Миллер "
 "устунларидан фойдаланинг."
 
@@ -852,6 +722,19 @@ msgstr "Олдиндан тайёрланган образни танланг"
 
 msgid "Pila previews the window position before you drop it."
 msgstr "Pila ойнани жойлаштиришдан олдин унинг ҳолатини олдиндан кўрсатади."
+
+msgid "Prepare your media"
+msgstr "Медиа ресурсларингизни тайёрланг"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Super+S босинг ёки Қидиришга босиб, Файллар томонидан ишлатиладиган бир хил "
+"индексда дастурлар ва файлларни топинг. Натижаларни дастурлар ёки файлларга "
+"филтрланг ва натижани очишдан олдин тавсифларни кўриш учун стрелка "
+"тугмаларидан фойдаланинг."
 
 msgid ""
 "Preview a selected file with Space, bookmark folders you visit often, and "
@@ -875,8 +758,14 @@ msgstr "Принт Сцреен суратга олиш устки қатлам�
 msgid "Read about memory compression"
 msgstr "Хотира сиқиш ҳақида ўқинг"
 
+msgid "Read about software updates"
+msgstr "Дастурий таъминот янгилашлари ҳақида ўқинг"
+
 msgid "Read about updates and packages"
 msgstr "Янгиланишлар ва пакетлар ҳақида ўқинг"
+
+msgid "Read documentation"
+msgstr "Ҳужжатларни ўқинг"
 
 msgid "Read the Files guide"
 msgstr "Файлларни ўқиш бўйича қўлланма"
@@ -893,27 +782,51 @@ msgstr "Браузер бўйича қўлланма"
 msgid "Read the desktop guide"
 msgstr "Иш столи бўйича қўлланма"
 
+msgid "Read the first-boot guide"
+msgstr "Биринчи ишга тушириш қўлланмасини ўқинг"
+
 msgid "Read the installation guide"
 msgstr "Ўрнатиш бўйича қўлланма"
 
+msgid "Read the screen capture guide"
+msgstr "Ekrandagi skrиншот bo‘yicha qo‘llanmani o‘qing"
+
+msgid "Read the setup guide"
+msgstr "Созлаш бўйича қўлланма"
+
+msgid "Read the upgrade guide"
+msgstr "Янгилаш қўлланмасини өқинг"
+
 msgid "Ready for browsing and email"
 msgstr "Браузерда сурфлеаш ва электрон почта учун тайёр"
+
+msgid "Recommended image"
+msgstr "Тавсия этилган тасвир"
 
 msgid "Record a walkthrough"
 msgstr "Босқичма-босқич кўрсатмани ёзиб олинг"
 
 msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
 "you choose audio and quality."
 msgstr ""
 "Экранни ёки танланган майдонни ёзиб олинг, сўнгра тўхтатиш ёки тўхтатиб "
 "туриш учун вазифалар панелидаги таймердан фойдаланинг. Созламалар ёзиб олиш "
-"бацкенди мавжудлигини кўрсатади ва сизга аудио ҳамда сифатни танлаш имконини"
-" беради."
+"бацкенди мавжудлигини кўрсатади ва сизга аудио ҳамда сифатни танлаш имконини "
+"беради."
 
 msgid "Release downloads"
 msgstr "Яйинларни юклаб олишни бошланг"
+
+msgid "Release information from GitHub"
+msgstr "ГитҲубдан яйин маълумотларини олинг"
+
+msgid "Release notes"
+msgstr "Яйин қайдлари"
+
+msgid "Remote Desktop"
+msgstr "Узоқдан иш юритадиган иш юритувчи"
 
 msgid "Remote Desktop configuration in UFLinux Settings"
 msgstr "UFLinux Созламаларда Узактан иш столи конфигуратсияси"
@@ -924,8 +837,14 @@ msgstr ""
 "Янги ўрнатишда Узактан иш столи ўчирилган бўлади ва уни Созламаларда ёқиш "
 "мумкин."
 
+msgid "Report an issue"
+msgstr "Муаммони хабар қилинг"
+
 msgid "Review the configuration"
 msgstr "Конфигуратсияни кўриб чиқинг"
+
+msgid "Saved release information"
+msgstr "Сақланган яйин маълумотлари"
 
 msgid "Screenshots and screen recording"
 msgstr "Экран суратлари ва экран ёзиб олиш"
@@ -935,13 +854,22 @@ msgid ""
 "button to preview its windows. The clock opens a calendar and notification "
 "centre."
 msgstr ""
-"Бошлаш менюсидан қидиринг, энг кўп ишлатадиган иловаларингизни маҳкамланг ва"
-" вазифалар панели тугмаси устига курсорни олиб борсангиз, унинг ойналарини "
-"олдиндан кўришингиз мумкин. Соат календар ва билдиришномалар марказини "
-"очади."
+"Бошлаш менюсидан қидиринг, энг кўп ишлатадиган иловаларингизни маҳкамланг ва "
+"вазифалар панели тугмаси устига курсорни олиб борсангиз, унинг ойналарини "
+"олдиндан кўришингиз мумкин. Соат календар ва билдиришномалар марказини очади."
+
+msgid "Search from the taskbar"
+msgstr "Вазифа панелидан қидириш"
 
 msgid "Search languages"
 msgstr "Тилларни қидириш"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"Қидирув мос иловаларни файллардан олдин чиқаради ва танланган натижага оид "
+"амалларни кўрсатади."
 
 msgid ""
 "See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
@@ -950,6 +878,9 @@ msgstr ""
 "UFLinux Alpine Linux асосида қандай қурилишини, дастурларни қандай "
 "бошқаришини ҳамда хотира ва қувват созламаларини компютерингизга қандай "
 "мослаштиришини кўринг."
+
+msgid "See more in the file list"
+msgstr "Файл рўйхатида кўпроқ кўринг"
 
 msgid "See supported devices"
 msgstr "Қўллаб-қувватланадиган қурилмаларни кўринг"
@@ -970,16 +901,38 @@ msgstr "Машина нима қилаётганини кўринг"
 msgid "See where an app comes from"
 msgstr "Илова қаердан келганини кўринг"
 
+msgid "Select a file and press Space to open the preview."
+msgstr "Файлни танланг ва олдиндан кўриш учун Space босинг."
+
+msgid "Select language"
+msgstr "Тилдни танланг"
+
+msgid "Select several desktop icons to move them together."
+msgstr ""
+"Уларни бирга ҳаракатлантириш учун бир неча иш столи расмларини танланг."
+
 msgid "Select the server type before entering the address."
 msgstr "Манзилни киритишдан олдин сервер турини танланг."
 
+msgid "Set up a preinstalled computer"
+msgstr "Аввалдан ўрнатилган компютерни созлаш"
+
+msgid "Set your language and region"
+msgstr "Тил ва минтақани танланг"
+
+msgid "Single-board computer"
+msgstr "Бир plastinali kompyuter"
+
+msgid "Skip to content"
+msgstr "Мазмунга ўтинг"
+
 msgid ""
 "Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
-"Ойнани дисплейнинг юқори қисмига суриб олиб ёки Супер+З тугмасини босиб, уни"
-" жойлашувга маҳкамланг. Олдиндан белгиланган вариантни танланг ёки ўз "
+"Ойнани дисплейнинг юқори қисмига суриб олиб ёки Супер+З тугмасини босиб, уни "
+"жойлашувга маҳкамланг. Олдиндан белгиланган вариантни танланг ёки ўз "
 "жойлашувингизни лойиҳаланг, сўнгра ойналар орасидаги бўшлиқларни созланг."
 
 msgid ""
@@ -991,8 +944,14 @@ msgstr ""
 "қолади. Агар репозиторияни янгилаш мумкин бўлмаса, барибир унинг кешланган "
 "рўйхатларини кўриб чиқишингиз ва янгилаш ҳолатини кўришингиз мумкин."
 
+msgid "Source and attribution"
+msgstr "Манба ва атрибутсия"
+
 msgid "Start a private session"
 msgstr "Хусусий сессияни бошланг"
+
+msgid "Start again"
+msgstr "Қайта бошла"
 
 msgid "Start menu and pinned apps on the taskbar."
 msgstr "Бошлаш менюси ва вазифалар панелидаги маҳкамланган иловалар."
@@ -1003,6 +962,18 @@ msgstr "Бошлаш менюси ва вазифалар панели"
 msgid "Start with fewer distractions"
 msgstr "Камроқ чалғитувчи омиллар билан бошла"
 
+msgid "Store"
+msgstr "Дўкон"
+
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
+msgstr ""
+"Мосламалар → Иш столида бир иш столидан динамик иш столларига ўтинг. "
+"Super+Tab билан Тепадан кўринишни очинг ва ойналарни иш столлари орасида "
+"суртинг. Pila динамик режимида бир бўш иш столи тайёр сақлайди."
+
 msgid "System Information guide"
 msgstr "Тизим маълумотлари бўйича қўлланма"
 
@@ -1011,6 +982,16 @@ msgstr "Тизим маълумотлари ҳозирги машина ҳақи
 
 msgid "Take a screenshot without leaving the desktop"
 msgstr "Иш столидан чиқмасдан экран сурати олинг"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "Мос иловалар ва битта файлни кўрсатаётган вазифалар панелидаги қидирув"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr "Лойиҳа ва унинг график дизайни ортидаги одамларга раҳмат."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr ""
+"Ўрнатилган дастурларни кўрсатадиган UFLinux Файллардаги Дастурлар саҳифаси"
 
 msgid "The Connect to Server dialog with address and login fields"
 msgstr "Манзил ва кириш майдончалари бўлган Серверга уланиш диалоги"
@@ -1022,9 +1003,12 @@ msgid "The Network menu shows connection controls and a shortcut to Settings."
 msgstr ""
 "Тармоқ менюси уланиш бошқарувларини ва Созламаларга тезкор йўлни кўрсатади."
 
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "Yoritilgan oyna holati bilan Pila plitkalaşтириш tanlovchisi"
+
 msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
 "device."
 msgstr ""
 "Ремоте Десктоп хизмати ҳар бир фойдаланувчи учун алоҳида Pila сессиясини "
@@ -1033,6 +1017,9 @@ msgstr ""
 
 msgid "The Start menu and taskbar on the UFLinux desktop"
 msgstr "UFLinux иш столидаги Бошлаш менюси ва вазифалар панели"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "Дисплей тили танлагичи билан UFLinux созлаш хуш келибсиз экрани"
 
 msgid "The UFLinux Web Browser in its default dark appearance"
 msgstr "UFLinux Веб-браузер ўзининг стандарт тўқ рангдаги кўринишида"
@@ -1052,23 +1039,51 @@ msgid "The UFLinux taskbar with the Network menu open"
 msgstr "Тармоқ менюси очиқ бўлган UFLinux вазифалар панели"
 
 msgid ""
-"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
-"Жорий буилд матритсаси BIOS ва UEFI даги x86_64 ИСО-ларни текширади ва бошқа"
-" ИСО-лар учун архитектурага хос ишга тушириш ва ўрнатиш тестларидан "
+"Kodek filtrи mavjud apparat dekodlashiga asoslanib, saytlarga taklif "
+"etiladigan video formatlarini cheklaydi. Qo‘llab-quvvatlanadigan saytlar "
+"mashina apparat tomonidan dekodlashi mumkin bo‘lgan formatni tanlashi mumkin."
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
+msgstr ""
+"Жорий буилд матритсаси BIOS ва UEFI даги x86_64 ИСО-ларни текширади ва бошқа "
+"ИСО-лар учун архитектурага хос ишга тушириш ва ўрнатиш тестларидан "
 "фойдаланади. Қурилма образлари алоҳида тасдиқлаш қамровига эга."
 
 msgid ""
-"The graphical installer guides you through setup from the live session."
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"Стандарт горизонтал тўсиқ ён панели тугмасини яширин ҳолатда сақлайди. Уни "
+"about:config орқали browser.uflinux.showSidebarButton параметри билан ёқинг."
+
+msgid "The graphical installer guides you through setup from the live session."
 msgstr "График ўрнатувчи сизни жонли сессиядан ўрнатиш жараёнида йўналтиради."
 
 msgid "The system underneath"
 msgstr "Пастдаги тизим"
 
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr ""
+"Шпалерлар шuningdek UFLinux ish stolining skrinshotlarida ham ko‘rinadi. "
+"Шпалерларнинг hosilalari xuddi shu litsenziyani saqlab qoladi."
+
+msgid "This image matches your selected device and architecture."
+msgstr "Ушбу тасвир сиз танлаган қурилма ва архитектурага мос келади."
+
 msgid "This release has no image for your selection."
 msgstr "Ушбу чиқарилишда сизнинг танловингиз учун ҳеч қандай тасвир йўқ."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "UFLinux иш столида уч танланган расм"
 
 msgid "Try UFLinux"
 msgstr "UFLinux ни синаб кўринг"
@@ -1086,24 +1101,27 @@ msgstr "Жонсли иш столини ПЦда синаб кўринг"
 msgid "UFLinux Files"
 msgstr "UFLinux Файллар"
 
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr ""
+"Папкаси ёнида расмни олдиндан кўриш панелида кўрсатаётган UFLinux Файллар"
+
 msgid "UFLinux Files with the Home folder, sidebar, and view controls"
 msgstr "UFLinux Ҳоме папкаси, ён панел ва кўриш бошқарувлари бўлган файллар"
 
 msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
-msgstr ""
-"UFLinux Экран, ойна ва майдон бошқарувлари билан экран суратини қоплаш"
+msgstr "UFLinux Экран, ойна ва майдон бошқарувлари билан экран суратини қоплаш"
 
 msgid "UFLinux Software"
 msgstr "UFLinux Дастурий таъминот"
 
 msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
 msgstr ""
-"UFLinux Дастурий таъминот созланган АПК репозиториялари ва Flatpak масофавий"
-" бошқарувларни битта каталогга бирлаштиради. Илова саҳифасида мавжуд манбани"
-" танланг ва Бошқариш остида янгиланишларни текширинг."
+"UFLinux Дастурий таъминот созланган АПК репозиториялари ва Flatpak масофавий "
+"бошқарувларни битта каталогга бирлаштиради. Илова саҳифасида мавжуд манбани "
+"танланг ва Бошқариш остида янгиланишларни текширинг."
 
 msgid "UFLinux Software showing the Discover page and application categories"
 msgstr ""
@@ -1111,6 +1129,12 @@ msgstr ""
 
 msgid "UFLinux Software showing two example application updates"
 msgstr "UFLinux иккита мисол илова янгиланишини кўрсатувчи дастурий таъминот"
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr "UFLinux Aппаратній тақдимотний система маълумотлари"
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux веб-браузери"
 
 msgid ""
 "UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
@@ -1122,143 +1146,31 @@ msgstr ""
 "эса матн, ПДФлар ва расмларни қамраб олади."
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux асосий тизим учун Alpine Linux, ОпенРЦ хизматлари ва АПКдан "
-"фойдаланади. Лойиҳа имзоланган тизим ва илова пакетларини нашр этади, график"
-" янгиланишлар эса UFLinux дастурий таъминоти орқали мавжуд."
-
-msgid "Use quick settings"
-msgstr "Тез созламалардан фойдаланинг"
-
-msgid "Window tiling and displays"
-msgstr "Деразаларни панелларлаш ва дисплейлар"
-
-msgid "{count} languages"
-msgstr "{count} тилла"
-
+"фойдаланади. Лойиҳа имзоланган тизим ва илова пакетларини нашр этади, график "
+"янгиланишлар эса UFLinux дастурий таъминоти орқали мавжуд."
 
 msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
-msgstr ""
-"уБлоцк Оригин киритилган. HTTPS-Онлй режим аввал хавфсиз уланишни синаб "
-"кўради ва фақат HTTP ни қўллаб-қувватловчи сайтни очишдан олдин сиздан "
-"рухсат сўрайди."
-
-msgid "Check for updates in the live session"
-msgstr "Тирик сессияда янгилашларни текшириш"
-
-msgid "Choose a display language on first boot."
-msgstr "Биринчи ишга туширишда дисплей тилини танланг."
-
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"Қайси вазифа панели элементларини кўрсатиш ва виртуал иш столларини қандай "
-"бошқариш кераклигини танланг."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"Мосламаларда дисплей тили, минтақавий форматлар ва клавиатура тарҳини "
-"танланг. Бошлаш дастурлар тўпламидаги дастурларнинг таржима қилинган номлари "
-"ва тавсифларини кўрсатади (агар мавжуд бўлса)."
-
-msgid "Configure the desktop"
-msgstr "Иш столини созлаш"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"Вазифа панели, файл қидируви ва виртуал иш столлари бошқаруви билан иш столи "
-"мосламалари"
-
-msgid "Get system packages and apps from one repository"
-msgstr "Тизим пакетлари ва дастурларни бир репозиторидан олиш"
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Super+Tab босиб Тепадан кўринишни очинг ва тирезаларни иш столлари орасида "
-"суринг. Pila бўш иш столи тайёр туришини таъминлайди. Мосламалар → Иш столида"
-" бир иш столи, вазифа панели элементларини ўзгартириш ёки ҳаракат "
-"эффектларини созлаш мумкин."
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"Дастурларни очинг ва UFlinuxни синаб кўраётганда манбаларни қўлда текшириш "
-"учун Янгилашни танланг. Агар Тартибларда ёқилган бўлса, ўрнатилган тизимда "
-"автоматик текширувлар давом этади."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Super+S босинг ёки Қидиришга босиб, Файллар томонидан ишлатиладиган бир хил "
-"индексда дастурлар ва файлларни топинг. Натижаларни дастурлар ёки файлларга "
-"филтрланг ва натижани очишдан олдин тавсифларни кўриш учун стрелка "
-"тугмаларидан фойдаланинг."
-
-msgid "Read about software updates"
-msgstr "Дастурий таъминот янгилашлари ҳақида ўқинг"
-
-msgid "Read the first-boot guide"
-msgstr "Биринчи ишга тушириш қўлланмасини ўқинг"
-
-msgid "Read the upgrade guide"
-msgstr "Янгилаш қўлланмасини өқинг"
-
-msgid "Search from the taskbar"
-msgstr "Вазифа панелидан қидириш"
-
-msgid "See more in the file list"
-msgstr "Файл рўйхатида кўпроқ кўринг"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "Файлни танланг ва олдиндан кўриш учун Space босинг."
-
-msgid "Set up a preinstalled computer"
-msgstr "Аввалдан ўрнатилган компютерни созлаш"
-
-msgid "Set your language and region"
-msgstr "Тил ва минтақани танланг"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "Дисплей тили танлагичи билан UFLinux созлаш хуш келибсиз экрани"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"Папкаси ёнида расмни олдиндан кўриш панелида кўрсатаётган UFLinux Файллар"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
-msgstr ""
-"UFlinux созлаши OEM ўрнатиш билан тайёрланган қурилма расмлари ва "
-"компютерларда очилади. Эгалари тилни танлайди, клавиатурани текширади ва "
-"ҳисоб қайд қилади. Созлаш офлайн ҳолатда ҳам тугалланиши мумкин."
+msgstr "UFLinux Setup қурилма тасвирлари ва OEM ўрнатиш билан тайёрланган компьютерларда очилади. Эгаси ўз тилини танлайди, клавиатурани синаб кўради ва ҳисоб яратади. Ўрнатиш оффлайн ҳолатда тугаши мумкин."
+
+msgid "UFLinux contributors"
+msgstr "UFLinux ҳисса қўшувчилар"
 
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
-msgstr ""
-"UFlinux дастурларни, тизим пакетларини, GPU драйверларини ва ядроларни битта "
-"имзоланган APKv3 репозиторийида чоп этади. Мавжуд ўрнатмани унга кўчиришдан "
-"олдин янгилаш қўлланмасини текширинг."
+msgstr "UFLinux дастурларни, тизим пакетларини, GPU драйверларини ва ядроларни битта имзоланган APKv3 омборида эълон қилади. Мавжуд ўрнатишни унга кўчиришдан олдин янгилаш қўлланмасини текширинг."
+
+msgid "Unavailable in this release"
+msgstr "Ушбу чиқарилишда мавжуд эмас"
 
 msgid "Use Start and taskbar Search"
 msgstr "Бошлаш ва вазифа панелидаги Қидирувдан фойдаланинг"
@@ -1275,119 +1187,70 @@ msgstr ""
 "мумкин. Кўриниб туриш учун Space тугмасини босинг ёки иш столидаги ярлиқ "
 "яратиш учун маҳаллий элементни ўнг тугма билан босинг."
 
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"Мос компютер ёки ўрнатувчи ВМ учун ливе ИСОдан фойдаланинг. Кўрсатилган "
+"плата ёки UEFI ВМ учун махсус ўрнатилган диск образидан фойдаланинг."
+
+msgid "Use quick settings"
+msgstr "Тез созламалардан фойдаланинг"
+
 msgid "Use the desktop in your language"
 msgstr "Иш столидан ўз тилингизда фойдаланинг"
+
+msgid "Verification & installation guide"
+msgstr "Текшириш ва ўрнатиш бўйича қўлланма"
+
+msgid "Verify before writing"
+msgstr "Ёзишдан олдин текширинг"
+
+msgid ""
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr "UFLinux юклаб олишингизни текширинг ва қурилмингиз ҳамда версиянгиз учун ўрнатиш кўрсатмаларига амал қилинг."
+
+msgid "Virtual machine"
+msgstr "Виртуал mashina"
+
+msgid "Where will you run it?"
+msgstr "Уни қаерда ишга туширасиз?"
+
+msgid "Which board do you have?"
+msgstr "Қайси плата сизда бор?"
+
+msgid "Which guest architecture?"
+msgstr "Қайси меҳмон архитектураси?"
+
+msgid "Which processor does it use?"
+msgstr "У қайси протсессордан фойдаланади?"
+
+msgid "Window tiling and displays"
+msgstr "Деразаларни панелларлаш ва дисплейлар"
 
 msgid "Work across virtual desktops"
 msgstr "Виртуал иш столларида ишланг"
 
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"Қидирув майдони ёки белгисини танланг, умумий кўринишни кўрсатинг ёки яширинг"
-" ва вазифалар панелида қайси ишлаётган иловалар чиқишини белгиланг."
-
-msgid "Choose your desktop controls"
-msgstr "Иш столи бошқарув элементларини танланг"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"Бир иш столида Файллар ва Созламаларни, ёнида эса бўш иш столини кўрсатаётган"
-" умумий кўриниш"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"Умумий кўриниш очиқ ойналар ва иш столларининг кичик тасвирларини кўрсатади. "
-"Ойнани кўчириш учун уни кичик тасвир устига судранг."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"Қидирув мос иловаларни файллардан олдин чиқаради ва танланган натижага оид "
-"амалларни кўрсатади."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr "Мос иловалар ва битта файлни кўрсатаётган вазифалар панелидаги қидирув"
-
-msgid "Adjust the browser toolbar"
-msgstr "Браузер панелини мослаштириш"
-
-msgid "Arrange and pin apps"
-msgstr "Иловаларни жойлаштириш ва маҳкамлаш"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "Иш столи ва вазифалар панелидаги теzkor тугмаларни жойлаштиринг"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"Иккала ўрнатиш жараёни ҳам Тармоқ назоратларидан фойдаланади, шунингдек, "
-"яширин Wi-Fi, қўлда адреслаш ва WireGuard. Шахсий ўрнатишлар сақланган "
-"уланишларни сақлайди, эга эса OEM ўрнатишдан кейин биринчи ишга туширишда "
-"тармоқни созлайди."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"Орнатилган иловаларни кўриб чиқиш ва ишга тушириш учун ён панелида "
-"Дастурларни танланг. Иловани иш столига ёки вазифалар панелига суртинг, уни "
-"қўл остида сақланг."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr ""
-"Ўрнатилган дастурларни кўриб чиқиш учун ён панелида Дастурларни танланг."
-
-msgid "Connect during installation or first boot"
-msgstr "Ўрнатиш ёки биринчи ишга тушириш пайтида уланиш"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"Иш столидаги теzkor тугмани яратиш учун Бошлаш ёки Файллардан иловани "
-"суртинг, ёки уни вазифалар панелидаги иловалар орасига ташланг. Иш столидаги "
-"бир неча расмларни танлаб, бирга ҳаракатлантиринг."
-
-msgid "Open installed apps from Files"
-msgstr "Файллардан орнатилган иловаларни очиш"
-
-msgid "Select several desktop icons to move them together."
-msgstr ""
-"Уларни бирга ҳаракатлантириш учун бир неча иш столи расмларини танланг."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"Мосламалар → Иш столида бир иш столидан динамик иш столларига ўтинг. "
-"Super+Tab билан Тепадан кўринишни очинг ва ойналарни иш столлари орасида "
-"суртинг. Pila динамик режимида бир бўш иш столи тайёр сақлайди."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr ""
-"Ўрнатилган дастурларни кўрсатадиган UFLinux Файллардаги Дастурлар саҳифаси"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"Стандарт горизонтал тўсиқ ён панели тугмасини яширин ҳолатда сақлайди. Уни "
-"about:config орқали browser.uflinux.showSidebarButton параметри билан ёқинг."
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "UFLinux иш столида уч танланган расм"
-
 msgid "XFS on thin LVM"
 msgstr "LVM инчоқ ҳажмларида XFS"
+
+msgid "YOUR MATCH"
+msgstr "СИЗНИНГ МУВОФИҚЛИГИНИЗ"
+
+msgid "Your hardware. Your Linux."
+msgstr "Сизнинг аппарат тизимингиз. Сизнинг Линухингиз."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"уБлоцк Оригин киритилган. HTTPS-Онлй режим аввал хавфсиз уланишни синаб "
+"кўради ва фақат HTTP ни қўллаб-қувватловчи сайтни очишдан олдин сиздан "
+"рухсат сўрайди."
+
+msgid "{count} languages"
+msgstr "{count} тилла"
+
+msgid "← Back"
+msgstr "← Орқага"

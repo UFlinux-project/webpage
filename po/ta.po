@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "1 language"
+msgstr "1 மொழி"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64-பிட் ஆர்ம் (ARM64), உதாரணமாக Cortex-A53, A55, A72 மற்றும் A76."
 
@@ -18,20 +21,14 @@ msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
-"64-பிட் இன்டெல் மற்றும் AMD PCகள், உதாரணமாக Intel Core 2 Duo, Core "
-"i3/i5/i7/i9, AMD Athlon 64 மற்றும் Ryzen."
+"64-பிட் இன்டெல் மற்றும் AMD PCகள், உதாரணமாக Intel Core 2 Duo, Core i3/i5/i7/i9, "
+"AMD Athlon 64 மற்றும் Ryzen."
 
 msgid "A LITTLE GUIDANCE"
 msgstr "சிறிது வழிகாட்டுதல்"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "அன்றாட வேலைக்கான டெஸ்க்டாப்"
 
 msgid "A good first boot."
 msgstr "நல்ல முதல் பூட்."
@@ -40,31 +37,44 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "குறைந்தபட்ச Alpine Linux டெஸ்க்டாப்"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
-"குறைந்தபட்ச Alpine Linux டெஸ்க்டாப். மேலோட்டத்தில் பரிச்சயமானது. உள்ளே "
-"புத்துணர்வூட்டும் அளவுக்கு எளிமையானது."
+"குறைந்தபட்ச Alpine Linux டெஸ்க்டாப். மேலோட்டத்தில் பரிச்சயமானது. உள்ளே புத்துணர்வூட்டும் "
+"அளவுக்கு எளிமையானது."
 
 msgid "A small system. Room for your ideas."
 msgstr "ஒரு சிறிய அமைப்பு. உங்கள் யோசனைகளுக்கான இடம்."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "பிரவுசர் கருவிப்பட்டியைச் சரிசெய்"
+
+msgid "All features"
+msgstr "அனைத்து அம்சங்களும்"
 
 msgid "All images"
 msgstr "அனைத்து படங்களும்"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC, மற்றும் APK"
+
 msgid "Another board / I’m not sure"
 msgstr "மற்றொரு போர்டு / எனக"
 
-msgid "Appearance"
-msgstr ""
+msgid "Apps and software"
+msgstr "பயன்பாடுகள் மற்றும் மென்பொருள்"
+
+msgid "Architecture and boot coverage"
+msgstr "கட்டமைப்பு மற்றும் பூட் உள்ளடக்கம்"
 
 msgid "Architecture help"
 msgstr "கட்டமைப்பு உதவி"
+
+msgid "Arrange and pin apps"
+msgstr "பயன்பாடுகளை அமைத்து ஊன்றவும்"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "உங்கள் மேல்மேசை மற்றும் பணிப்பட்டியில் குறுக்குவழிகளை அமைக்கவும்"
 
 msgid "Artwork & licenses"
 msgstr "கலைப்பணி & உரிமங்கள்"
@@ -72,45 +82,85 @@ msgstr "கலைப்பணி & உரிமங்கள்"
 msgid "Artwork and licenses"
 msgstr "கலைப்பணி மற்றும் உரிமங்கள்"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr ""
-"UFlinux இணையதளத்திற்கான கலைப்பணிகளின் பொறுப்புக் குறிப்பு மற்றும் உரிமங்கள்."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "UFLinux இணையதளத்திற்கான கலைப்பணிகளின் பொறுப்புக் குறிப்பு மற்றும் உரிமங்கள்."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "பக்கத்திற்குத் திரும்பு"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
 "images must be decompressed from Zstandard first. Confirm the exact device "
 "and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
-"இலக்கு டிரைவை பேக்அப் செய்யவும். ஒரு இமேஜை எழுதுவது அதன் உள்ளடக்கத்தை "
-"மாற்றும். டிஸ்க் இமேஜ்களை முதலில் Zstandard-இலிருந்து அழுத்தம் நீக்க "
-"வேண்டும். சரியான சாதனத்தை உறுதிப்படுத்தி, வெளியீட்டு வழிகாட்டியைப் "
-"பின்பற்றவும்; செக்யூர் பூட் கையொப்பங்கள் வழங்கப்படவில்லை."
+"இலக்கு டிரைவை பேக்அப் செய்யவும். ஒரு இமேஜை எழுதுவது அதன் உள்ளடக்கத்தை மாற்றும். டிஸ்க் "
+"இமேஜ்களை முதலில் Zstandard-இலிருந்து அழுத்தம் நீக்க வேண்டும். சரியான சாதனத்தை "
+"உறுதிப்படுத்தி, வெளியீட்டு வழிகாட்டியைப் பின்பற்றவும்; செக்யூர் பூட் கையொப்பங்கள் "
+"வழங்கப்படவில்லை."
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
 "compatible firmware. Review the release documentation and verify the "
 "checksum before use."
 msgstr ""
-"போர்டு இமேஜ்களில் சாதனத்திற்கே உரிய பூட் கோப்புகள் உள்ளன. பொது ISO-க்களுக்கு"
-" இணக்கமான ஃபிர்ம்வேர் தேவை. வெளியீட்டு ஆவணங்களை மதிப்பாய்வு செய்து, "
-"பயன்படுத்துவதற்கு முன் செக்சம்மை சரிபார்க்கவும்."
+"போர்டு இமேஜ்களில் சாதனத்திற்கே உரிய பூட் கோப்புகள் உள்ளன. பொது ISO-க்களுக்கு இணக்கமான "
+"ஃபிர்ம்வேர் தேவை. வெளியீட்டு ஆவணங்களை மதிப்பாய்வு செய்து, பயன்படுத்துவதற்கு முன் செக்சம்மை "
+"சரிபார்க்கவும்."
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"ஒரு வட்டியைத் தேர்ந்தெடுப்பதற்கு முன் டெஸ்க்டாப்பைச் சோதிக்க, இணக்கமான ISO-வை இயக்குங்கள். "
+"மாற்றங்களை மதிப்பாய்வு செய்வதற்கு முன், நிறுவுநர் மொழி, விசைப்பலகை, கணக்கு மற்றும் "
+"விருப்பத்தேர்வு மென்பொருள் குழுக்களை அமைக்க உங்களை அனுமதிக்கிறது."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"இரண்டு அமைப்பு ஓட்டங்களும் அமைவுகளிலிருந்து பிணையக் கட்டுப்பாடுகளைப் பயன்படுத்துகின்றன, "
+"மறைக்கப்பட்ட Wi-Fi, கைமுறை முகவரி மற்றும் WireGuard ஆகியவற்றை உள்ளடக்கியது. தனிப்பட்ட "
+"நிறுவல்கள் சேமிக்கப்பட்ட இணைப்புகளைத் தக்கவைக்கின்றன, அதேசமயம் உரிமையாளர் OEM "
+"நிறுவலுக்குப் பிறகு முதல் பூட்டில் பிணையத்தை அமைக்கிறார்."
 
 msgid "Browse all images"
 msgstr "அனைத்து படங்களையும் உலாவு"
 
+msgid "Browse and find files"
+msgstr "உள்ளடக்கங்களை உலாவி கோப்புகளைக் கண்டறியுங"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "மூலம் ஆஃப்லைனில் இருக்கும்போது கேஷ் செய்யப்பட்ட பட்டியல்களை உல"
+
 msgid "Browse downloads"
 msgstr "பதிவிறக்கங்களை உலாவு"
 
-msgid "Built in the open."
-msgstr "திறந்த முறையில் உருவாக்கப்பட்டது."
+msgid "Browse published packages"
+msgstr "வெளியிடப்பட்ட தொகுப்புகளை உலாவு"
+
+msgid "Browse the web Store"
+msgstr "வெப் ஸ்டோரை உலாவு"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"Firefox ESR அடித்தளம், uBlock Origin மற்றும் இயல்பாகவே அமைக்கப்பட்ட தனியுரிமை "
+"அமைப்புகளுடன் உலாவுங்கள்."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"தாவல்கள், பிரிக்கப்பட்ட பேனல்கள் அல்லது Miller நிலைகளுடன் உலாவுங்கள். உள்ளூர் இயக்ககங்களைத் "
+"திறந்து, Files-இலிருந்து நெட்வொர்க் பகிர்வுடன் இணையுங்கள்."
+
+msgid "Built in the open."
+msgstr "திறந்த முறையில் உருவாக்கப்பட்டது."
 
 msgid "Built on shared work."
 msgstr "பகிரப்பட்ட பணியின் அடிப்படையில் உருவாக்கப்பட்டது."
@@ -119,46 +169,173 @@ msgid "CPU architecture examples"
 msgstr "CPU கட்டமைப்பு எடுத்துக்காட்டுகள்"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "படைப்பாளர்கள்"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"டெஸ்க்டாப்பிலிருந்து திரை, சாளரம் அல்லது பகுதியைப் பிடித்து, ஆதரிக்கப்படும் என்கோடர் கொண்ட "
+"வன்பொருளில் வீடியோவைப் பதிவு செய்யுங்கள்."
+
+msgid "Change settings from the taskbar"
+msgstr "டாஸ்க்பாரிலிருந்து அமைப்புகளை மாற்றுங்கள்"
 
 msgid "Check firmware requirements first"
 msgstr "முதலில் ஃபர்ம்வேர் தேவைகளைச் சரி"
 
+msgid "Check for updates in the live session"
+msgstr "நேரடி அமர்வில் புதுப்பிப்புகளைச் சரிபார்க்கவும்"
+
+msgid "Check recording requirements"
+msgstr "பதிவு தேவைகளைச் சரிபார்"
+
 msgid "Check the target architecture."
 msgstr "இலக்கு கட்டமைப்பைச் சரிபார்."
+
+msgid "Check versions and download sizes"
+msgstr "பதிப்புகளையும் பதிவிறக்க அளவுகளையும் சரிபார்"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"நிறுவப்பட்ட பயன்பாடுகளை உலாவி மற்றும் தொடங்க பக்கப்பட்டியில் பயன்பாடுகளைத் "
+"தேர்ந்தெடுக்கவும். ஒரு பயன்பாட்டை மேல்மேசை அல்லது பணிப்பட்டிக்கு இழுக்கவும், அது "
+"எட்டக்கூடிய இடத்தில் இருக்கும்."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "நிறுவப்பட்ட பயன்பாடுகளை உலாவுவதற்கு பக்கப்பட்டியில் பயன்பாடுகளைத் தேர்ந்தெடுக்கவும்."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"ஓவர்லேயில் திரை, ஜன்னல் அல்லது பகுதி எனத் தேர்ந்தெடுக்கவும். முதலில் ஒரு மெனுவைத் திறக்க "
+"வேண்டுமெனில் தாமதத்தை அமைக்கவும். இந்தக் கருவி ஒரு கோப்புறையில் சேமிக்கவும், ஸ்கிரீன்ஷாட்டை "
+"கிளிப்போர்டுக்கு நகலெடுக்கவும் முடியும்."
+
+msgid "Choose a display language on first boot."
+msgstr "முதல் பூட் செய்யும்போது ஒரு காட்சி மொழியைத் தேர்ந்தெடுக்கவும்."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"தேடு பெட்டி அல்லது சின்னத்தை தேர்ந்தெடு, பொது பார்வையை காட்டு அல்லது மறை, மற்றும் எந்த "
+"செயல்படும் பயன்பாடுகள் பணிப்பட்டையில் தோன்றும் என்பதை தேர்ந்தெடுக்கவும்."
+
+msgid "Choose a source on the app page"
+msgstr "ஆப் பக்கத்தில் ஒரு மூலத்தைத் தேர்ந்தெடுக்கவும்"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"PC, மெய்நிகர் இயந்திரம் அல்லது பட்டியலிடப்பட்ட போர்டுகளில் ஒன்றுக்கு ஒரு படத்தைத் "
+"தேர்ந்தெடுக்கவும்."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
 "device."
 msgstr ""
-"கவனமாகத் தேர்ந்தெடுக்கவும். உங்கள் பதிவிறக்கத்தைச் சரிபார்க்கவும். உங்கள் "
-"சாதனத்திற்கான ஆவணங்களைப் பின்பற்றவும்."
+"கவனமாகத் தேர்ந்தெடுக்கவும். உங்கள் பதிவிறக்கத்தைச் சரிபார்க்கவும். உங்கள் சாதனத்திற்கான "
+"ஆவணங்களைப் பின்பற்றவும்."
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "UFlinux நீங்கள் இயக்கப்போகும் வன்பொருளைத் தேர்ந்தெடுக்கவும்."
+msgid "Choose screenshot options"
+msgstr "ஸ்கிரீன்ஷாட் விருப்பங்களைத் தேர்ந்தெடுக்கவும்"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "UFLinux நீங்கள் இயக்கப்போகும் வன்பொருளைத் தேர்ந்தெடுக்கவும்."
 
 msgid "Choose the right image"
 msgstr "சரியான படத்தைத் தேர்ந்தெடுக்கவும்"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"எந்த பணிப்பட்டி கட்டுப்பாடுகளைக் காண்பிக்க வேண்டும் மற்றும் மெய்நிகர் மேல்மேசைகள் எவ்வாறு "
+"நிர்வகிக்கப்படுகின்றன என்பதைத் தேர்ந்தெடுக்கவும்."
+
+msgid "Choose who can connect"
+msgstr "யார் இணையலாம் என்பதைத் தேர்ந்தெடுக்கவும்"
+
+msgid "Choose your desktop controls"
+msgstr "உங்கள் மேல்மேசை கட்டுப்பாட்டை தேர்ந்தெடு"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"அமைவுகளில் உங்கள் காட்சி மொழி, பகுதி வடிவமைப்புகள் மற்றும் கீபோர்டு அமைப்பைத் "
+"தேர்ந்தெடுங்கள். கிடைக்கும்போது, தொகுக்கப்பட்ட பயன்பாடுகளின் மொழிபெயர்க்கப்பட்ட பெயர்கள் "
+"மற்றும் விளக்கங்களை தொடங்கு காட்டுகிறது."
+
+msgid "Choose your hardware to see available images."
+msgstr "கிடைக்கும் படங"
+
 msgid "Choose your image"
 msgstr "உங்கள் படத்தைத் தேர்ந்தெடுக்கவும்"
+
+msgid "Compare device images"
+msgstr "சாதனப் படங்களை ஒப்பிடவும்"
+
+msgid "Configure the desktop"
+msgstr "மேல்மேசையை அமைக்கவும்"
+
+msgid "Connect drives and shares"
+msgstr "டிரைவ்கள் மற்றும் ஷேர்களை இணைக்கவும்"
+
+msgid "Connect during installation or first boot"
+msgstr "நிறுவலின் போது அல்லது முதல் பூட்டில் இணையுங்கள்"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"SMB, NFS, SFTP, WebDAV அல்லது FTP ஷேர்களுடன் இணைக்கவும், நெட்வொர்க் பார்வையிலிருந்து "
+"மீண்டும் இணைக்கவும். USB டிரைவ்கள், அன்மவுண்ட் மற்றும் எஜெக்ட் கட்டுப்பாடுகளுடன் சைட்ப"
+
+msgid "Connect to a session"
+msgstr "ஒரு அமர்வுடன் இணைக்கவும்"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"RDP கிளையண்ட் அல்லது உலாவியிலிருந்து உங்கள் UFLinux இயந்திரத்துடன் இணைக்கவும். உள்நுழைந்த "
+"ஒவ்வொரு பயனருக்கும் தனிப்பட்ட டெஸ்க்டாப் அமர்வு கிடைக்கும்."
+
+msgid "Current language"
+msgstr "தற்போதைய மொழி"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "UFLINUX-ஐ பதிவிறக்கவும்"
 
-msgid "Dark"
-msgstr ""
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "டார்க் ஐவி வால்பேப்பர்: நீர்த்துளிகளுடன் கூடிய இருண்ட இலைகள்"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"பணிப்பட்டி, கோப்புத் தேடல் மற்றும் மெய்நிகர் மேல்மேசை கட்டுப்பாடுகளுடன் மேல்மேசை அமைவுகள்"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"UFLinux-ஐ கண்டறியுங்கள், ஒரு குறைந்தபட்ச Alpine Linux டெஸ்க்டாப். PC-கள், மெய்நிகர் "
+"இயந்திரங்கள் மற்றும் தேர்ந்தெடுக்கப்பட்ட போர்டுகளுக்கான படங்களைப் பதிவிறக்கவும்."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"UFLinux மென்பொருளில் கண்டறியுங்கள். பட்டியலின் கிடைக்கும் தன்மை உங்கள் மூலங்கள் மற்றும் "
+"கட்டமைப்பைப் பொறுத்தது."
 
 msgid "Documentation"
 msgstr "ஆவணம்"
@@ -168,47 +345,107 @@ msgstr "பதிவிறக்கு"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"ISO-களுக்கான SHA256SUMS-ஐ, அல்லது டிஸ்க் படங்களுக்கான .sha256 சைட்காரை, அதே "
+"வெளியீட்டிலிருந்து பதிவிறக்கவும். உங்கள் பதிவிறக்கத்திற்கான பதிவைச் சரிபார்த்த"
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
-"UFlinux ISO மற்றும் டிஸ்க் படங்களைப் பதிவிறக்கவும். கட்டமைப்பு மற்றும் "
-"சாதனத்தின் அடிப்படையில் தேர்ந்தெடுக்கவும்; செக்சம் இணைப்புகள் மற்றும் படத் "
-"தேர்வு விசார்டுடன்."
+"UFLinux ISO மற்றும் டிஸ்க் படங்களைப் பதிவிறக்கவும். கட்டமைப்பு மற்றும் சாதனத்தின் "
+"அடிப்படையில் தேர்ந்தெடுக்கவும்; செக்சம் இணைப்புகள் மற்றும் படத் தேர்வு விசார்டுடன்."
 
 msgid "Downloads"
 msgstr "பதிவிறக்கங்கள்"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"மேல்மேசை குறுக்குவழியை உருவாக்க தொடங்கு அல்லது கோப்புகளிலிருந்து ஒரு பயன்பாட்டை "
+"இழுக்கவும், அல்லது பணிப்பட்டி தொடக்கவாக்குகளுக்கு இடையே அதை விட்டுவிடவும். பல மேல்மேசை "
+"ஐகான்களைத் தேர்ந்தெடுத்து அவற்றை ஒன்றாக நகர்த்தவும்."
 
 msgid "Experimental"
 msgstr "சோதனை"
 
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
+msgstr "சோதனைப் படம். SpacemiT K1-இல் சீரியல் கன்சோலைப் பயன்படுத்த திட்டமிடுகிறோம்."
+
 msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
 msgstr ""
+"சோதனைப் படம். தற்போதைய Dragon Q6A பூட் செயினுக்கு இன்னும் இயற்பியல் சரிபார்ப்பு தேவை."
+
+msgid "Explore UFLinux Files"
+msgstr "UFLinux கோப்புகளை ஆராயுங்கள்"
+
+msgid "Explore UFLinux Software"
+msgstr "UFLinux மென்பொருளை ஆராயுங்கள்"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "UFLinux வலை உலாவியை ஆராயுங்கள்"
+
+msgid "Explore UFLinux features"
+msgstr "UFLinux அம்சங்களை ஆராயுங்கள்"
+
+msgid "Explore features"
+msgstr "அம்சங்களை ஆராயுங்கள்"
+
+msgid "Features"
+msgstr "அம்சங்கள்"
+
+msgid "Files puts folders, drives, and search within reach."
+msgstr "ஃபைல்ஸ் கோப்புறைகள், டிரைவ்கள் மற்றும் தேடலை அணுகக்கூடியதாக்குகிறது."
+
+msgid "Find and install an app"
+msgstr "ஒரு செயலியைக் கண்டறிந்து நிறுவு"
+
+msgid "Find and preview open apps"
+msgstr "திறந்திருக்கும் பயன்பாடுகளைக் கண்டறிந்து முன்னோட்டம் பாருங்கள்"
+
+msgid ""
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
+msgstr ""
+"டாஸ்க்பாரிலிருந்து பயன்பாடுகளையும் ஃபைல்களையும் கண்டறியுங்கள், சாளரங்களை அருகருகே "
+"அமைக்கவும், உங்கள் வேலையை விட்டு வெளியேறாமலேயே Wi-Fi அல்லது ஒலிக்குச் செல்லவும்."
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr ""
+"பிலா Wayland டெஸ்க்டாப்பில் உள்ள பரிச்சயமான டாஸ்க்பாரிலிருந்து பயன்பாடுகளைக் "
+"கண்டறியுங்கள், சாளரங்களை நிர்வகியுங்கள், மற்றும் அன்றாட அமைப்புகளை மாற்றுங்கள்."
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr ""
+"செயலிகளைக் கண்டறியவும், கிடைந்தால் APK அல்லது Flatpak மூலத்தைத் தேர்ந்தெடுக்கவும், "
+"புதுப்பிப்பதற்கு முன் என்ன மாறும் என்பதைப் பார்க்கவும்."
 
 msgid "Find my image"
 msgstr "என் படத்தைக் க"
 
-msgid "Find the right image, or go straight to the complete list."
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
 msgstr ""
-"சரியான படத்தைக் கண்டறியுங்கள், அல்லது நேரடியாக முழுப் பட்டியலுக்குச் "
-"செல்லுங்கள்."
+"சிஸ்டம் தகவலில் ப்ராசசர், கிராஃபிக்ஸ் மற்றும் சேமிப்பு விவரங்களைக் கண்டறியவும். எந்த "
+"செயலிகள் CPU அல்லது நினைவகத்தை நிகழ்நேரத்தில் பயன்படுத்துகின்றன என்பதைப் பார்க்க Mission "
+"Center-ஐப் பயன்படுத்தவும்."
+
+msgid "Find the right image, or go straight to the complete list."
+msgstr "சரியான படத்தைக் கண்டறியுங்கள், அல்லது நேரடியாக முழுப் பட்டியலுக்குச் செல்லுங்கள்."
 
 msgid "Find your image"
 msgstr "உங்கள் படத்தைக் கண்டறியுங்கள்"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
 
 msgid "GET STARTED"
 msgstr "தொடங்குங்கள்"
@@ -219,11 +456,14 @@ msgstr "ஜெனெரிக் ISO · இணக்கமான ஃபர்ம
 msgid "Get started"
 msgstr "தொடங்கு"
 
+msgid "Get system packages and apps from one repository"
+msgstr "ஒரே சேகரிப்பிலிருந்து அமைப்பு தொகுப்புகள் மற்றும் பயன்பாடுகளைப் பெறுங்கள்"
+
+msgid "Get to know your computer"
+msgstr "உங்கள் கணினியை அறிந்துகொள்ளுங்கள்"
+
 msgid "Getting started"
 msgstr "தொடங்குவது"
-
-msgid "Hard drives and SSDs"
-msgstr "ஹார்ட் டிரைவ்கள் மற்றும் SSDகள்"
 
 msgid "How to check your architecture"
 msgstr "உங்கள் ஆர்கிடெக்சரை எவ்வாறு சரிபார்ப்பது"
@@ -239,9 +479,17 @@ msgid ""
 "Read the documentation for partition requirements, login details, account "
 "setup and updates."
 msgstr ""
-"ISO நிறுவல் மற்றும் போர்ட்-இமேஜ் முதல் பூட் ஆகியவை வெவ்வேறு நடைமுறைகளைப் "
-"பின்பற்றுகின்றன. பார்டிஷன் தேவைகள், உள்நுழைவு விவரங்கள், கணக்கு அமைப்பு "
-"மற்றும் புதுப்பிப்புகளுக்கான ஆவணங்களைப் படியுங்கள்."
+"ISO நிறுவல் மற்றும் போர்ட்-இமேஜ் முதல் பூட் ஆகியவை வெவ்வேறு நடைமுறைகளைப் பின்பற்றுகின்றன. "
+"பார்டிஷன் தேவைகள், உள்நுழைவு விவரங்கள், கணக்கு அமைப்பு மற்றும் புதுப்பிப்புகளுக்கான "
+"ஆவணங்களைப் படியுங்கள்."
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"அமைப்புகளில், எந்தப் பயனர்கள் அல்லது குழுக்கள் உள்நுழையலாம் என்பதைத் தேர்ந்தெடுக்கவும். அமர்வு "
+"வரம்புகளை அமைக்கவும், உலாவி கிளையண்டை இயக்கவோ அணைக்கவோ செய்யவும், உங்கள் அமைப்பிற்கான "
+"கோடெக்குகளைத் தேர்ந்தெடுக்கவும்."
 
 msgid "Install and make it yours"
 msgstr "நிறுவி, உங்களுடையதாக்கிக் கொள்ளுங்கள்"
@@ -249,11 +497,17 @@ msgstr "நிறுவி, உங்களுடையதாக்கிக் 
 msgid "Installed PC, board & VM images"
 msgstr "நிறுவப்பட்ட PC, போர்டு & VM இமேஜ்கள்"
 
-msgid "Installed disk · F2FS"
-msgstr "நிறுவப்பட்ட டிஸ்க் · F2FS"
-
 msgid "Installed disk · XFS"
 msgstr "நிறுவப்பட்ட டிஸ்க் · XFS"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"நிறுவப்பட்ட அமைப்புகள் கிடைக்கும் RAM-ஐ அடிப்படையாகக் கொண்ட சுருக்கப்பட்ட swap-ஐப் "
+"பயன்படுத்துகின்றன. ஆதரிக்கப்படும் இயந்திரங்கள் அமைதியான இயக்கம், சமநிலையான பயன்பாடு "
+"அல்லது செயல்திறனுக்கான சக்தி வடிவங்களை வழங்குகின்றன."
 
 msgid "Installed virtual disk"
 msgstr "நிறுவப்பட்ட மெய்நிகர் டிஸ்க்"
@@ -261,12 +515,21 @@ msgstr "நிறுவப்பட்ட மெய்நிகர் டிஸ�
 msgid "I’m not sure"
 msgstr "எனக்கு உறுதியாகத் தெரியவில்லை"
 
+msgid "Keep source and destination side by side"
+msgstr "மூலம் மற்றும் இலக்கை அருகருகே வை"
+
+msgid "Keep two windows in view"
+msgstr "இரண்டு சாளரங்களையும் பார்வையில் வை"
+
 msgid ""
 "Leaf and stem merged into one continuous vector silhouette; original "
 "circular badge retained."
 msgstr ""
-"இலை மற்றும் தண்டு ஒரே தொடர்ச்சியான வெக்டர் உருவத்தில் இணைக்கப்பட்டுள்ளன; "
-"அசல் வட்ட பேட்ஜ் பாதுகாக்கப்பட்டுள்ளது."
+"இலை மற்றும் தண்டு ஒரே தொடர்ச்சியான வெக்டர் உருவத்தில் இணைக்கப்பட்டுள்ளன; அசல் வட்ட பேட்ஜ் "
+"பாதுகாக்கப்பட்டுள்ளது."
+
+msgid "Learn about browser extensions"
+msgstr "உலாவி நீட்டிப்புகளைப் பற்றி அறிக"
 
 msgid "Less noise.<br>More Linux."
 msgstr "குறைவான சத்தம்.<br>அதிக லினக்ஸ்"
@@ -277,20 +540,72 @@ msgstr "Live / installer ISOகள்"
 msgid "Live desktop / installer"
 msgstr "Live டெஸ்க்டாப் / installer"
 
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"release downloads-இல் PCகள், UEFI விர்ச்சுவல் மெஷின்கள், மற்றும் Raspberry Pi 3–5 "
+"ஆகியவற்றுக்கான முன்கட்டமைக்கப்பட்ட இமேஜ்களைத் தேடுங்கள். Dragon Q6A-வகுப்பு மற்றும் "
+"SpacemiT K1 போர்டு இமேஜ்கள் சோதனைத் தன்மையுடையவை. உங்க"
+
 msgid "Made to feel at home."
 msgstr "வீட்டில் இருப்பது போன்ற உணர்வை ஏற்படுத்தும்."
 
 msgid "Main navigation"
 msgstr "முக்கிய வழிசெலுத்தல்"
 
+msgid "Manage memory and power"
+msgstr "நினைவகம் மற்றும் சக்தியை நிர்வகிக்கவும்"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr ""
+"பதிவிறக்க அளவுகளுடன் சேர்த்து, நிகழ்ச்சிகளின் தற்போதைய மற்றும் கிடைக்கும் பதிப்புகளை "
+"நிர்வகிக்கவும்."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"நிகழ்ச்சிகளின் நிறுவப்பட்ட மென்பொருள் மற்றும் கிடைக்கும் புதுப்பிப்புகளை நிர்வகிக்கவும். "
+"பதிப்புகள் மற்றும் அளவுகளை ஆய்வு செய்யவும், தனித்தனியாக அல்லது ஒன்றாகப் புதுப்பிக்கவும், "
+"பணிகளில் முன்னேற்றத்தைப் பின்தொடரவும்."
+
+msgid "Manage updates"
+msgstr "புதுப்பிப்புகளை நிர்வகிக்கவும்"
+
 msgid "Match the guest configuration, not the browser"
 msgstr "உலாவியை அல்ல, விருந்தினர் அமைப்பைப் பொருத்தவும்"
+
+msgid "Match video formats to your hardware"
+msgstr "உங்கள் வன்பொருளுக்கு ஏற்ப வீடியோ வடிவங்களைப் பொருத்தவும்"
 
 msgid "Most modern PCs and laptops"
 msgstr "பெரும்பாலான நவீன PC-க"
 
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
+msgstr ""
+"பிரிக்கப்பட்ட பார்வைகள், முன்னோட்டங்கள் மற்றும் காப்பகக் கருவிகளுடன் கூடிய ஒரு கோப்பு "
+"மேலாளரில் உள்ளூர் கோப்புறைகள், USB இயக்கிகள் மற்றும் நெட்வொர்க் பகிர்வுகளுக்கு இடையே "
+"நகரவும்."
+
+msgid "No languages found."
+msgstr "மொழிகள் எதுவும் கிடைக்கவில்லை."
+
 msgid "Not sure where to start?"
 msgstr "எங்கிருந்து தொடங்குவது என்று தெரியவில்லையா?"
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"அதே செயலிக்கான சலுகைகள் ஒரே பக்கத்தில் ஒன்றாகத் தோன்றலாம். ரிப்பாசிடரியை அல்லது Flatpak "
+"ரிமோட்டைப் பார்க்கவும், நீங்கள் விரும்பும் சலுகையைத் தேர்ந்தெடுக்கவும், அந்தச் செயலிக்கான "
+"விருப்பமான மூலத்தைப் பதிவு செய்து வைக்கவும்."
 
 msgid "Older releases"
 msgstr "பழைய வெளியீடுகள்"
@@ -300,25 +615,69 @@ msgid ""
 "kernel. For Arm boards, check the boot firmware and use a board-specific "
 "image when available."
 msgstr ""
-"லினக்ஸில், <code>uname -m</code> இயங்கும் கெர்னலின் கட்டமைப்பைத் "
-"தெரிவிக்கிறது. Arm போர்டுகளுக்கு, பூட் ஃபர்ம்வேரைச் சரிபார்த்து, "
-"கிடைக்கும்போது போர்டு-சிறப்பு இமேஜைப் பயன்படுத்தவும்."
+"லினக்ஸில், <code>uname -m</code> இயங்கும் கெர்னலின் கட்டமைப்பைத் தெரிவிக்கிறது. Arm "
+"போர்டுகளுக்கு, பூட் ஃபர்ம்வேரைச் சரிபார்த்து, கிடைக்கும்போது போர்டு-சிறப்பு இமேஜைப் "
+"பயன்படுத்தவும்."
 
 msgid ""
 "On Linux, run uname -m. On Windows, open Settings → System → About → System "
 "type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
 "enough. If uncertain, check the project hardware guide before downloading."
 msgstr ""
-"லினக்ஸில், uname -m ஐ இயக்கவும். விண்டோஸில், அமைப்புகள் → அமைப்பு → பற்றி → "
-"அமைப்பு வகை என்பதைத் திறக்கவும். ARM மற்றும் RISC-V போர்டுகளுக்கு இணக்கமான "
-"ஃபர்ம்வேர் தேவை; பொருந்தும் CPU மட்டும் போதாது. உறுதியில்லையெனில், "
-"பதிவிறக்குவதற்கு முன் திட்ட வன்பொருள் வழிகாட்டியைச் சரிபார்க்கவும்."
+"லினக்ஸில், uname -m ஐ இயக்கவும். விண்டோஸில், அமைப்புகள் → அமைப்பு → பற்றி → அமைப்பு வகை "
+"என்பதைத் திறக்கவும். ARM மற்றும் RISC-V போர்டுகளுக்கு இணக்கமான ஃபர்ம்வேர் தேவை; பொருந்தும் "
+"CPU மட்டும் போதாது. உறுதியில்லையெனில், பதிவிறக்குவதற்கு முன் திட்ட வன்பொருள் "
+"வழிகாட்டியைச் சரிபார்க்கவும்."
 
 msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
 msgstr ""
+"பேனலிலிருந்து நெட்வொர்க், Bluetooth, ஒலி அல்லது மின்சாரத்தைத் திறக்கவும். மானிட்டர்களை "
+"அமைத்து, அமைப்புகளில் அவற்றின் அளவைச் சரிசெய்யவும். தோற்றம் இருண்ட மற்றும் ஒளிரும் "
+"பாணிகளைக் கட"
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"மென்பொருளைத் திறந்து மூலங்களை கைமுறையாகச் சரிபார்க்க புதுப்பிப்பைத் தேர்ந்தெடுக்கவும், "
+"நீங்கள் UFLinux ஐ முயற்சிக்கும்போது. விருப்பங்களில் இயக்கப்பட்டால், நிறுவப்பட்ட அமைப்பில் "
+"தானியங்கு சரிபார்ப்புகள் மீண்டும் தொடங்கும்."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"செயலி இயந்திரம், கிராபிக்ஸ், சேமிப்பு மற்றும் இயங்குதளத்தை ஆய்வு செய்ய அமைப்புத் தகவல்களைத் "
+"திறக்கவும். மிஷன் சென்டர் நிகழ்நேர வளப் பயன்பாட்டையும் இயங்கும் செயல்முறைகளையும் "
+"காட்டுகிறது."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr ""
+"மற்றொரு டேப்பில், மற்றொரு பேனில், அல்லது அதன் சூழல் மெனுவிலிருந்து ஒரு டெர்மினலைத் "
+"திறக்கவும்."
+
+msgid "Open a shared folder from Files"
+msgstr "ஃபைல்ஸ்-இலிருந்து பகிரப்பட்ட ஒரு ஃபோல்டரைத் திறக்கவும்"
+
+msgid "Open installed apps from Files"
+msgstr "கோப்புகளிலிருந்து நிறுவப்பட்ட பயன்பாடுகளைத் திறக்கவும்"
+
+msgid "Organize files in one window"
+msgstr "ஒரே ஜன்னலில் ஃபைல்களை ஒழுங்கம"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"கோப்புகளை ஒழுங்கமைக்கவும், மென்பொருளை நிறுவவும் புதுப்பிக்கவும், மேலும் UFLinux "
+"டெஸ்க்டாப் பயன்பாடுகளை ஆராயவும்."
 
 msgid "Original source"
 msgstr "அசல் மூலம்"
@@ -329,219 +688,68 @@ msgstr "பிற வன்பொருள் / எனக்கு உறுத�
 msgid "Overview"
 msgstr "மேலோட்டம்"
 
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"ஒரு மேசை மற்றும் அதன் அருகே வெற்று மேசையிலுள்ள கோப்புகள் மற்றும் அமைப்புகளைக் காட்டும் "
+"ஒரு பொது பார்வைName"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"பொது பார்வை திறந்த சாளரங்கள் மற்றும் மேசை thumbnails களை காட்டுகிறது. ஒரு சாளரத்தை "
+"ஒரு thumbnail மீது இழுத்து அதை நகர்த்தவும்."
+
 msgid "PC or laptop"
 msgstr "PC அல்லது மடிக்கணினி"
 
+msgid "PCs, virtual machines, and boards"
+msgstr "PCs, மெய்நிகர் இயந்திரங்கள், மற்றும் போர்டுகள்"
+
 msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
 msgstr ""
+"ஒரே சாளரத்தில் புகைப்படங்களை வரிசைப்படுத்த, பதிவிறக்கங்களை நகர்த்த, அல்லது கோப்புகளை ஒரு "
+"டிரைவுக்கு நகலெடுக்க, F3 மூலம் இரண்டு தாவல்களை இணைக்கவும். ஒரு கோப்புறையின் பெற்றோரைப் "
+"பார்வையிலிருந்து இழக்காமல் அதன் கோப்புறை அமைப்பைப் பின்பற்ற, மில்லர் நிலைகளைப் "
+"பயன்படுத்தவும்."
+
+msgid "Pick a prebuilt image"
+msgstr "முன்கூட்டியே உருவாக்கப"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "பிலா, நீங்கள் அதை இறக்குவதற்கு முன் ஜன்னலின் நிலையை முன்னோட்டமாகக் காட்டுகிறது."
 
 msgid "Prepare your media"
 msgstr "உங்கள் ஊடகத்தைத் தயார் செய்யுங்கள்"
 
-msgid "Read documentation"
-msgstr "ஆவணங்களைப் படிக்கவும்"
-
-msgid "Read the setup guide"
-msgstr "அமைப்பு வழிகாட்டியைப் படிக்கவும்"
-
-msgid "Ready for the everyday"
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
 msgstr ""
-
-msgid "Recommended image"
-msgstr "பரிந்துரைக்கப்பட்ட படம்"
-
-msgid "Release information from GitHub"
-msgstr "GitHub-இலிருந்து தகவல்களை வெளியிடு"
-
-msgid "Release notes"
-msgstr "வெளியீட்டுக் குறிப்புகள்"
-
-msgid "Report an issue"
-msgstr "ஒரு பிரச்சினையைப் புகாரளிக்க"
+"பயன்பாடுகள் மற்றும் கோப்புகளை அதே குறியீட்டில் தேட Super+S அழுத்தவும் அல்லது தேடலைக் "
+"கிளிக் செய்யவும். முடிவுகளை பயன்பாடுகள் அல்லது கோப்புகளுக்கு வடிகட்டுங்கள், மற்றும் ஒரு "
+"முடிவைத் திறப்பதற்கு முன் விவரங்களைப் பார்க்க அம்பு விசைகளைப் பயன்படுத்தவும்."
 
 msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
 msgstr ""
+"ஸ்பேஸ் மூலம் தேர்ந்தெடுக்கப்பட்ட கோப்பை முன்னோட்டம் பார்க்கவும், அடிக்கடி அணுகும் கோப்புறைகளை "
+"புக்மார்க் செய்யவும், தனிப்பட்ட கோப்புகளுக்கு நட்சத்திரம் சேர்க்கவும். ZIP, TAR மற்றும் 7z "
+"காப்பகங்களை கோப்புறைகளாக உலாவி, அவற்றை Files-இலிருந்த"
 
-msgid "Saved release information"
-msgstr "சேமிக்கப்பட்ட வெளியீட்டுத் தகவல்"
+msgid "Preview and organize files"
+msgstr "கோப்புகளை முன்னோட்டம் பார்த்து ஒழுங்கமை"
 
-msgid "Select language"
-msgstr "மொழியைத் தேர்ந்தெடு"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "ஒற்றை-போர்டு கணி"
-
-msgid "Skip to content"
-msgstr "உள்ளடக்கத்திற்குச் செல்"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "மூலம் மற்றும் குறிப்பு"
-
-msgid "Start again"
-msgstr "மீண்டும் தொடங்கு"
-
-msgid "Store"
-msgstr "சேமி"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr "திட்டத்திற்கும் அதன் கலைப்பணிக்கும் பின்னணியில் உள்ளவர்களுக்கு நன்றி."
-
-msgid "This image matches your selected device and architecture."
-msgstr ""
-"இந்தப் படம் உங்கள் தேர்ந்தெடுத்த சாதனம் மற்றும் கட்டமைப்புக்குப் "
-"பொருந்துகிறது."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux பங்களிப்பாளர்கள்"
-
-msgid "USB drives and SD cards"
-msgstr "யூஎஸ்பி டிரைவ்கள் மற்றும் எஸ்டி கார்டுகள்"
-
-msgid "Unavailable in this release"
-msgstr "இந்த வெளியீட்டில் கிடைக்காது"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"இணக்கமான கணினி அல்லது நிறுவுநர் VM-க்கு உயிருள்ள ISO-ஐப் பயன்படுத்தவும். "
-"பட்டியலிடப்பட்ட போர்டு அல்லது UEFI VM-க்கு ஒதுக்கப்பட்ட நிறுவப்பட்ட டிஸ்க் "
-"இமேஜைப் பயன்படுத்தவும்."
-
-msgid "Verification & installation guide"
-msgstr "சரிபார்ப்பு & நிறுவல் வழிகாட்டி"
-
-msgid "Verify before writing"
-msgstr "எழுதுவதற்கு முன் சரிபார்க்கவும்"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"உங்கள் UFlinux பதிவிறக்கத்தைச் சரிபார்த்து, உங்கள் சாதனம் மற்றும் "
-"வெளியீட்டிற்கான நிறுவல் அறிவுறுத்தல்களைப் பின்பற்றவும்."
-
-msgid "Virtual machine"
-msgstr "மெய்நிகர் இயந்திரம்"
-
-msgid "Where will you run it?"
-msgstr "அதை எ"
-
-msgid "Which board do you have?"
-msgstr "உங்களிடம் எந்த போர்டு உள்ளது?"
-
-msgid "Which guest architecture?"
-msgstr "எந்த விருந்தினர் கட்டமைப்பு?"
-
-msgid "Which processor does it use?"
-msgstr "அது எந்த செயலிகளைப் பயன்படுத்துகிறது?"
-
-msgid "YOUR MATCH"
-msgstr "உங்கள் போட்டி"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "உங்கள் ஹார்ட்வேர். உங்கள் லினக்ஸ்."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← பின்னோக்கி"
-
-msgid "1 language"
-msgstr "1 மொழி"
-
-msgid "Back to the page"
-msgstr "பக்கத்திற்குத் திரும்பு"
-
-msgid "Current language"
-msgstr "தற்போதைய மொழி"
-
-msgid "No languages found."
-msgstr "மொழிகள் எதுவும் கிடைக்கவில்லை."
-
-msgid "Search languages"
-msgstr "மொழிகளைத் தேடு"
-
-msgid "{count} languages"
-msgstr "{count} மொழிகள்"
-
-
-msgid "Browse and find files"
-msgstr "உள்ளடக்கங்களை உலாவி கோப்புகளைக் கண்டறியுங"
-
-msgid "Explore UFLinux Files"
-msgstr "UFLinux கோப்புகளை ஆராயுங்கள்"
-
-msgid "Explore UFLinux Software"
-msgstr "UFLinux மென்பொருளை ஆராயுங்கள்"
-
-msgid "Explore UFLinux features"
-msgstr "UFLinux அம்சங்களை ஆராயுங்கள்"
-
-msgid "Find and install an app"
-msgstr "ஒரு செயலியைக் கண்டறிந்து நிறுவு"
-
-msgid "Remote Desktop"
-msgstr "ரிமோட் டெஸ்க்டாப்"
-
-msgid "Remote Desktop configuration in UFLinux Settings"
-msgstr "UFLinux அமைப்புகளில் ரிமோட் டெஸ்க்டாப் அமைப்பு"
-
-msgid "Start menu and taskbar"
-msgstr "ஸ்டார்ட் மெனு மற்றும் டாஸ்க்பார்"
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "ஹைலைட் செய்யப்பட்ட ஜன்னல் நிலையுடன் கூடிய பிலா டைலிங் தேர்வாளர்"
-
-msgid "The Start menu and taskbar on the UFLinux desktop"
-msgstr "UFLinux டெஸ்க்டாப்பில் உள்ள தொடக்க மெனு மற்றும் டாஸ்க்பார்"
-
-msgid "The UFLinux graphical installer welcome screen"
-msgstr "UFLinux கிராஃபிக்கல் நிறுவுநரின் வரவேற்புத் திரை"
-
-msgid "The UFLinux taskbar with the Network menu open"
-msgstr "நெட்வொர்க் மெனு திறந்திருக்கும் UFLinux டாஸ்க்பார்"
-
-msgid "UFLinux Files"
-msgstr "UFLinux கோப்புக"
-
-msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
-msgstr ""
-"UFLinux திரை, ஜன்னல் மற்றும் பகுதி கட்டுப்பாடுகளுடன் கூடிய திரைப் பிடிப்பு "
-"ஓவர்லே"
-
-msgid "UFLinux Software showing the Discover page and application categories"
-msgstr ""
-"UFLinux டிஸ்கவர் பக்கத்தையும் பயன்பாட்டு வகைகளையும் காட்டும் மென்பொருள்"
-
-msgid "UFLinux Software showing two example application updates"
-msgstr "UFLinux இரண்டு எடுத்துக்காட"
-
-msgid "UFLinux System Information showing the hardware overview"
-msgstr "UFLinux வன்பொருள் மேலோட்டத்தைக் காட்டும் அமைப்புத்"
-
-msgid "UFLinux Web Browser"
-msgstr "UFLinux வலை உலாவி"
+msgid "Preview files and work inside archives"
+msgstr "கோப்புகளை முன்னோட்டம் பார்த்து, காப்பகங்களுக்குள் வேலை செய்யுங்கள்"
 
 msgid "Print Screen opens the capture overlay."
 msgstr "பிரிண்ட் ஸ்க்ரீன் பிடிப்பு ஓவர்லேயைத் திறக்கிறது."
@@ -549,8 +757,14 @@ msgstr "பிரிண்ட் ஸ்க்ரீன் பிடிப்ப�
 msgid "Read about memory compression"
 msgstr "நினைவக சுருக்கம் பற்றி படிக்கவும்"
 
+msgid "Read about software updates"
+msgstr "மென்பொருள் புதுப்பிப்புகள் பற்றி படியுங்கள்"
+
 msgid "Read about updates and packages"
 msgstr "புதுப்பிப்புகள் மற்றும் தொகுப்புகள் பற்றி படிக்கவும்"
+
+msgid "Read documentation"
+msgstr "ஆவணங்களைப் படிக்கவும்"
 
 msgid "Read the Files guide"
 msgstr "கோப்புகள் வழிகாட்டியைப் படிக்கவும்"
@@ -567,257 +781,102 @@ msgstr "உலாவி வழிகாட்டியைப் படிக்�
 msgid "Read the desktop guide"
 msgstr "டெஸ்க்டா"
 
-msgid "A desktop for everyday work"
-msgstr "அன்றாட வேலைக்கான டெஸ்க்டாப்"
+msgid "Read the first-boot guide"
+msgstr "முதல் பூட் வழிகாட்டியைப் படியுங்கள்"
 
-msgid "All features"
-msgstr "அனைத்து அம்சங்களும்"
+msgid "Read the installation guide"
+msgstr "நிறுவல் வழிகாட்டியைப் படிக்கவும்"
 
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC, மற்றும் APK"
+msgid "Read the screen capture guide"
+msgstr "திரைப் பிடிப்பு வழிகாட்டியைப் படிக்கவும்"
 
-msgid "Choose a source on the app page"
-msgstr "ஆப் பக்கத்தில் ஒரு மூலத்தைத் தேர்ந்தெடுக்கவும்"
+msgid "Read the setup guide"
+msgstr "அமைப்பு வழிகாட்டியைப் படிக்கவும்"
 
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr ""
-"PC, மெய்நிகர் இயந்திரம் அல்லது பட்டியலிடப்பட்ட போர்டுகளில் ஒன்றுக்கு ஒரு "
-"படத்தைத் தேர்ந்தெடுக்கவும்."
-
-msgid "Choose screenshot options"
-msgstr "ஸ்கிரீன்ஷாட் விருப்பங்களைத் தேர்ந்தெடுக்கவும்"
-
-msgid "Choose who can connect"
-msgstr "யார் இணையலாம் என்பதைத் தேர்ந்தெடுக்கவும்"
-
-msgid "Choose your hardware to see available images."
-msgstr "கிடைக்கும் படங"
-
-msgid "Get to know your computer"
-msgstr "உங்கள் கணினியை அறிந்துகொள்ளுங்கள்"
-
-msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr ""
-"அமைப்புகளில், எந்தப் பயனர்கள் அல்லது குழுக்கள் உள்நுழையலாம் என்பதைத் "
-"தேர்ந்தெடுக்கவும். அமர்வு வரம்புகளை அமைக்கவும், உலாவி கிளையண்டை இயக்கவோ "
-"அணைக்கவோ செய்யவும், உங்கள் அமைப்பிற்கான கோடெக்குகளைத் தேர்ந்தெடுக்கவும்."
-
-msgid "Explore features"
-msgstr "அம்சங்களை ஆராயுங்கள்"
-
-msgid "Features"
-msgstr "அம்சங்கள்"
-
-msgid "Files puts folders, drives, and search within reach."
-msgstr "ஃபைல்ஸ் கோப்புறைகள், டிரைவ்கள் மற்றும் தேடலை அணுகக்கூடியதாக்குகிறது."
-
-msgid "Find and preview open apps"
-msgstr "திறந்திருக்கும் பயன்பாடுகளைக் கண்டறிந்து முன்னோட்டம் பாருங்கள்"
-
-msgid ""
-"Find apps and files from the taskbar, arrange windows side by side, and get "
-"to Wi-Fi or sound without leaving your work."
-msgstr ""
-"டாஸ்க்பாரிலிருந்து பயன்பாடுகளையும் ஃபைல்களையும் கண்டறியுங்கள், சாளரங்களை "
-"அருகருகே அமைக்கவும், உங்கள் வேலையை விட்டு வெளியேறாமலேயே Wi-Fi அல்லது "
-"ஒலிக்குச் செல்லவும்."
-
-msgid ""
-"Find apps, manage windows, and change everyday settings from a familiar "
-"taskbar on the Pila Wayland desktop."
-msgstr ""
-"பிலா Wayland டெஸ்க்டாப்பில் உள்ள பரிச்சயமான டாஸ்க்பாரிலிருந்து பயன்பாடுகளைக்"
-" கண்டறியுங்கள், சாளரங்களை நிர்வகியுங்கள், மற்றும் அன்றாட அமைப்புகளை "
-"மாற்றுங்கள்."
-
-msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
-msgstr ""
-"கோப்புகளை ஒழுங்கமைக்கவும், மென்பொருளை நிறுவவும் புதுப்பிக்கவும், மேலும் "
-"UFLinux டெஸ்க்டாப் பயன்பாடுகளை ஆராயவும்."
-
-msgid "PCs, virtual machines, and boards"
-msgstr "PCs, மெய்நிகர் இயந்திரங்கள், மற்றும் போர்டுகள்"
-
-msgid ""
-"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
-msgstr ""
-"ஒரே சாளரத்தில் புகைப்படங்களை வரிசைப்படுத்த, பதிவிறக்கங்களை நகர்த்த, அல்லது "
-"கோப்புகளை ஒரு டிரைவுக்கு நகலெடுக்க, F3 மூலம் இரண்டு தாவல்களை இணைக்கவும். ஒரு"
-" கோப்புறையின் பெற்றோரைப் பார்வையிலிருந்து இழக்காமல் அதன் கோப்புறை அமைப்பைப் "
-"பின்பற்ற, மில்லர் நிலைகளைப் பயன்படுத்தவும்."
-
-msgid "Pick a prebuilt image"
-msgstr "முன்கூட்டியே உருவாக்கப"
-
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr ""
-"Firefox ESR அடித்தளம், uBlock Origin மற்றும் இயல்பாகவே அமைக்கப்பட்ட "
-"தனியுரிமை அமைப்புகளுடன் உலாவுங்கள்."
-
-msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
-msgstr ""
-"தாவல்கள், பிரிக்கப்பட்ட பேனல்கள் அல்லது Miller நிலைகளுடன் உலாவுங்கள். "
-"உள்ளூர் இயக்ககங்களைத் திறந்து, Files-இலிருந்து நெட்வொர்க் பகிர்வுடன் "
-"இணையுங்கள்."
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr ""
-"டெஸ்க்டாப்பிலிருந்து திரை, சாளரம் அல்லது பகுதியைப் பிடித்து, ஆதரிக்கப்படும் "
-"என்கோடர் கொண்ட வன்பொருளில் வீடியோவைப் பதிவு செய்யுங்கள்."
-
-msgid "Change settings from the taskbar"
-msgstr "டாஸ்க்பாரிலிருந்து அமைப்புகளை மாற்றுங்கள்"
-
-msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
-msgstr ""
-"நிறுவப்பட்ட அமைப்புகள் கிடைக்கும் RAM-ஐ அடிப்படையாகக் கொண்ட சுருக்கப்பட்ட "
-"swap-ஐப் பயன்படுத்துகின்றன. ஆதரிக்கப்படும் இயந்திரங்கள் அமைதியான இயக்கம், "
-"சமநிலையான பயன்பாடு அல்லது செயல்திறனுக்கான சக்தி வடிவங்களை வழங்குகின்றன."
-
-msgid "Keep source and destination side by side"
-msgstr "மூலம் மற்றும் இலக்கை அருகருகே வை"
-
-msgid "Keep two windows in view"
-msgstr "இரண்டு சாளரங்களையும் பார்வையில் வை"
-
-msgid "Learn about browser extensions"
-msgstr "உலாவி நீட்டிப்புகளைப் பற்றி அறிக"
-
-msgid "Manage memory and power"
-msgstr "நினைவகம் மற்றும் சக்தியை நிர்வகிக்கவும்"
-
-msgid "Manage shows current and available versions alongside download sizes."
-msgstr ""
-"பதிவிறக்க அளவுகளுடன் சேர்த்து, நிகழ்ச்சிகளின் தற்போதைய மற்றும் கிடைக்கும் "
-"பதிப்புகளை நிர்வகிக்கவும்."
-
-msgid ""
-"Manage shows installed software and available updates. Review versions and "
-"sizes, update individually or together, and follow progress in Tasks."
-msgstr ""
-"நிகழ்ச்சிகளின் நிறுவப்பட்ட மென்பொருள் மற்றும் கிடைக்கும் புதுப்பிப்புகளை "
-"நிர்வகிக்கவும். பதிப்புகள் மற்றும் அளவுகளை ஆய்வு செய்யவும், தனித்தனியாக "
-"அல்லது ஒன்றாகப் புதுப்பிக்கவும், பணிகளில் முன்னேற்றத்தைப் பின்தொடரவும்."
-
-msgid "Manage updates"
-msgstr "புதுப்பிப்புகளை நிர்வகிக்கவும்"
-
-msgid "Match video formats to your hardware"
-msgstr "உங்கள் வன்பொருளுக்கு ஏற்ப வீடியோ வடிவங்களைப் பொருத்தவும்"
-
-msgid "Architecture and boot coverage"
-msgstr "கட்டமைப்பு மற்றும் பூட் உள்ளடக்கம்"
-
-msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
-msgstr ""
-"ஒரு வட்டியைத் தேர்ந்தெடுப்பதற்கு முன் டெஸ்க்டாப்பைச் சோதிக்க, இணக்கமான "
-"ISO-வை இயக்குங்கள். மாற்றங்களை மதிப்பாய்வு செய்வதற்கு முன், நிறுவுநர் மொழி, "
-"விசைப்பலகை, கணக்கு மற்றும் விருப்பத்தேர்வு மென்பொருள் குழுக்களை அமைக்க "
-"உங்களை அனுமதிக்கிறது."
-
-msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
-msgstr ""
-"பேனலிலிருந்து நெட்வொர்க், Bluetooth, ஒலி அல்லது மின்சாரத்தைத் திறக்கவும். "
-"மானிட்டர்களை அமைத்து, அமைப்புகளில் அவற்றின் அளவைச் சரிசெய்யவும். தோற்றம் "
-"இருண்ட மற்றும் ஒளிரும் பாணிகளைக் கட"
-
-msgid "Connect to a session"
-msgstr "ஒரு அமர்வுடன் இணைக்கவும்"
-
-msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
-msgstr ""
-"RDP கிளையண்ட் அல்லது உலாவியிலிருந்து உங்கள் UFLinux இயந்திரத்துடன் "
-"இணைக்கவும். உள்நுழைந்த ஒவ்வொரு பயனருக்கும் தனிப்பட்ட டெஸ்க்டாப் அமர்வு "
-"கிடைக்கும்."
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
-msgstr ""
-"UFlinux-ஐ கண்டறியுங்கள், ஒரு குறைந்தபட்ச Alpine Linux டெஸ்க்டாப். PC-கள், "
-"மெய்நிகர் இயந்திரங்கள் மற்றும் தேர்ந்தெடுக்கப்பட்ட போர்டுகளுக்கான படங்களைப் "
-"பதிவிறக்கவும்."
-
-msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
-msgstr ""
-"UFLinux மென்பொருளில் கண்டறியுங்கள். பட்டியலின் கிடைக்கும் தன்மை உங்கள் "
-"மூலங்கள் மற்றும் கட்டமைப்பைப் பொறுத்தது."
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
-msgstr ""
-"ISO-களுக்கான SHA256SUMS-ஐ, அல்லது டிஸ்க் படங்களுக்கான .sha256 சைட்காரை, அதே "
-"வெளியீட்டிலிருந்து பதிவிறக்கவும். உங்கள் பதிவிறக்கத்திற்கான பதிவைச் "
-"சரிபார்த்த"
-
-msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
-msgstr ""
-"uBlock Origin சேர்க்கப்பட்டுள்ளது. HTTPS-Only Mode முதலில் பாதுகாப்பான "
-"இணைப்பை முயற்சித்து, HTTP-ஐ மட்டுமே ஆதரிக்கும் ஒரு தள"
+msgid "Read the upgrade guide"
+msgstr "புதுப்பிப்பு வழிகாட்டியைப் படிக்கவும்"
 
 msgid "Ready for browsing and email"
 msgstr "உலாவுதல் மற்றும் மின்னஞ்சலுக்குத் தயார்"
+
+msgid "Recommended image"
+msgstr "பரிந்துரைக்கப்பட்ட படம்"
 
 msgid "Record a walkthrough"
 msgstr "வழிகாட்டல் பதிவைப் பதிவு செய்யுங்கள்"
 
 msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
 "you choose audio and quality."
 msgstr ""
-"திரையை அல்லது தேர்ந்தெடுக்கப்பட்ட பகுதியைப் பதிவு செய்து, பின்னர் டாஸ்க்பார்"
-" டைமரைப் பயன்படுத்தி நிறுத்தவோ இடைநிறுத்தவோ செய்யுங்கள். பதிவு பின்புலம் "
-"கிடைக்கிறதா என்பதை அமைப்புகள் காட்டுகிறது; ஒலி மற்றும் தரத்தைத் "
-"தேர்ந்தெடுக்கவும் இது உங்களை அனுமதிக்கிறது."
+"திரையை அல்லது தேர்ந்தெடுக்கப்பட்ட பகுதியைப் பதிவு செய்து, பின்னர் டாஸ்க்பார் டைமரைப் "
+"பயன்படுத்தி நிறுத்தவோ இடைநிறுத்தவோ செய்யுங்கள். பதிவு பின்புலம் கிடைக்கிறதா என்பதை "
+"அமைப்புகள் காட்டுகிறது; ஒலி மற்றும் தரத்தைத் தேர்ந்தெடுக்கவும் இது உங்களை அனுமதிக்கிறது."
 
 msgid "Release downloads"
 msgstr "பதிவிறக்கங்களை வெளியிடு"
+
+msgid "Release information from GitHub"
+msgstr "GitHub-இலிருந்து தகவல்களை வெளியிடு"
+
+msgid "Release notes"
+msgstr "வெளியீட்டுக் குறிப்புகள்"
+
+msgid "Remote Desktop"
+msgstr "ரிமோட் டெஸ்க்டாப்"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "UFLinux அமைப்புகளில் ரிமோட் டெஸ்க்டாப் அமைப்பு"
 
 msgid ""
 "Remote Desktop is off on a fresh install and can be enabled in Settings."
 msgstr "புதிய நிறுவலில் ரிமோட் டெஸ்க்டாப் அணைக்கப்பட்டிருக்கும்; அம"
 
-msgid "Use quick settings"
-msgstr "விரைவு அமைப்புகளைப் பயன்படுத்தவும்"
+msgid "Report an issue"
+msgstr "ஒரு பிரச்சினையைப் புகாரளிக்க"
+
+msgid "Review the configuration"
+msgstr "கட்டமைப்பை மதிப்பாய்வு செய்யவும்"
+
+msgid "Saved release information"
+msgstr "சேமிக்கப்பட்ட வெளியீட்டுத் தகவல்"
+
+msgid "Screenshots and screen recording"
+msgstr "திரைப்படங்கள் மற்றும் திரைப் பதிவு"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"தொடக்கத்திலிருந்து தேடுங்கள், நீங்கள் அதிகம் பயன்படுத்தும் செயலிகளை பின் செய்யுங்கள், மேலும் "
+"ஒரு டாஸ்க்பார் பொத்தானின் மீது கையை நகர்த்தி அதன் சாளரங்களை முன்னோட்டம் பாருங்கள். கடிகாரம் "
+"ஒரு நாட்காட்டி மற்றும் அறிவிப்பு மையத்தைத் திறக்கிறது."
+
+msgid "Search from the taskbar"
+msgstr "பணிப்பட்டியிலிருந்து தேடுங்கள்"
+
+msgid "Search languages"
+msgstr "மொழிகளைத் தேடு"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"மேலே உள்ள கோப்புகளுக்கு பொருத்தமான பயன்பாடுகளை தேடு மற்றும் தேர்ந்தெடுக்கப்பட்ட "
+"முடிவுக்கான செயல்களை காட்டு"
 
 msgid ""
 "See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
 "and power settings to your machine."
 msgstr ""
-"UFLinux ஆல்பைன் லினக்ஸின் அடிப்படையில் எவ்வாறு உருவாகிறது, மென்பொருளை "
-"எவ்வாறு நிர்வகிக்கிறது, மேலும் உங்கள் இயந்திரத்திற்கு ஏற்ப நினைவகம் மற்றும் "
-"மின்சார அமைப்புகளை எவ்வாறு தகவமைக்கிறது என்பதைப் பாருங்கள்."
+"UFLinux ஆல்பைன் லினக்ஸின் அடிப்படையில் எவ்வாறு உருவாகிறது, மென்பொருளை எவ்வாறு "
+"நிர்வகிக்கிறது, மேலும் உங்கள் இயந்திரத்திற்கு ஏற்ப நினைவகம் மற்றும் மின்சார அமைப்புகளை "
+"எவ்வாறு தகவமைக்கிறது என்பதைப் பாருங்கள்."
+
+msgid "See more in the file list"
+msgstr "கோப்பு பட்டியலில் மேலும் பார்க்கவும்"
 
 msgid "See supported devices"
 msgstr "ஆதரிக்கப்படும் சாதனங்களைப் பாருங்கள்"
@@ -826,8 +885,8 @@ msgid ""
 "See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
 "options, and Alpine Linux foundation."
 msgstr ""
-"UFLinux டெஸ்க்டாப், பயன்பாடுகள், திரைப் பிடிப்பு, ரிமோட் டெஸ்க்டாப், "
-"வன்பொருள் விருப்பங்கள் மற்றும் ஆல்பைன் லினக்ஸ் அடித்தளத்தைப் பாருங்கள்."
+"UFLinux டெஸ்க்டாப், பயன்பாடுகள், திரைப் பிடிப்பு, ரிமோட் டெஸ்க்டாப், வன்பொருள் விருப்பங்கள் "
+"மற்றும் ஆல்பைன் லினக்ஸ் அடித்தளத்தைப் பாருங்கள்."
 
 msgid "See the desktop"
 msgstr "டெஸ்க்டாப்பைப் பாருங்கள்"
@@ -838,17 +897,78 @@ msgstr "இயந்திரம் என்ன செய்கிறது எ
 msgid "See where an app comes from"
 msgstr "ஒரு பயன்பாடு எங்கிருந்து வருகிறது என்பதைப் பாருங்கள்"
 
+msgid "Select a file and press Space to open the preview."
+msgstr "ஒரு கோப்பைத் தேர்ந்தெடுத்து முன்னோட்டத்தைத் திறக்க இடைவெளி அழுத்தவும்."
+
+msgid "Select language"
+msgstr "மொழியைத் தேர்ந்தெடு"
+
+msgid "Select several desktop icons to move them together."
+msgstr "அவற்றை ஒன்றாக நகர்த்த பல மேல்மேசை ஐகான்களைத் தேர்ந்தெடுக்கவும்."
+
 msgid "Select the server type before entering the address."
 msgstr "முகவரியை உள்ளிடுவதற்கு முன் சர்வர் வகையைத் தேர்ந்தெடுக்கவும்."
+
+msgid "Set up a preinstalled computer"
+msgstr "முன்னரே நிறுவப்பட்ட கணினியை அமைக்கவும்"
+
+msgid "Set your language and region"
+msgstr "உங்கள் மொழி மற்றும் பகுதியை அமைக்கவும்"
+
+msgid "Single-board computer"
+msgstr "ஒற்றை-போர்டு கணி"
+
+msgid "Skip to content"
+msgstr "உள்ளடக்கத்திற்குச் செல்"
+
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
+msgstr ""
+"ஒரு ஜன்னலைத் திரையின் மேல் பகுதிக்கு இழுத்து அல்லது Super+Z ஐ அழுத்தி, ஒரு "
+"வடிவமைப்பில் ஜன்னலை நிலைநிறுத்துங்கள். ஒரு முன்கூட்டியே அமைக்கப்பட்ட வடிவத்தைத் "
+"தேர்ந்தெடுக்கவும் அல்லது உங்கள் சொந்த வடிவத்தை வடிவமைக்கவும், பின்னர் ஜன்னல்களுக்கிடையிலான "
+"இடைவெளிகளைச் சரிசெய்யவும்."
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"மென்பொருள் ஒவ்வொரு மூலத்திலிருந்தும் பதிவிறக்கிய கடைசி பட்டியலைப் பாதுகாத்து வைக்கிறது. "
+"ஒரு ரிபாஸிடரி புதுப்பிக்க முடியாவிட்டாலும், அதன் கேஷ் செய்யப்பட்ட பட்டியல்களை நீங்கள் "
+"இன்னும் உலாவலாம், மேலும் புதுப்பிப்பு நிலையையும் காணலாம்."
+
+msgid "Source and attribution"
+msgstr "மூலம் மற்றும் குறிப்பு"
 
 msgid "Start a private session"
 msgstr "தனிப்பட்ட அமர்வைத் தொடங்கு"
 
+msgid "Start again"
+msgstr "மீண்டும் தொடங்கு"
+
 msgid "Start menu and pinned apps on the taskbar."
 msgstr "தொடக்க மெனு மற்றும் டாஸ்க்பாரில் உள்ள பின் செய்யப்பட்ட பயன்பாடுகள்."
 
+msgid "Start menu and taskbar"
+msgstr "ஸ்டார்ட் மெனு மற்றும் டாஸ்க்பார்"
+
 msgid "Start with fewer distractions"
 msgstr "குறைவான இடையூறுகளுடன் தொடங்கு"
+
+msgid "Store"
+msgstr "சேமி"
+
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
+msgstr ""
+"அமைவுகள் → மேல்மேசையில் ஒற்றை மேல்மேசையிலிருந்து இயக்கநிலை மேல்மேசைகளுக்கு மாறுங்கள். "
+"Super+Tab கொண்டு மேலோட்டத்தைத் திறந்து, மேல்மேசைகள் இடையே சாளரங்களை இழுக்கவும். "
+"இயக்கநிலை பயன்முறையில் Pila ஒரு காலியான மேல்மேசையைத் தயாராக வைத்திருக்கிறது."
 
 msgid "System Information guide"
 msgstr "அமைப்புத் தகவல் வழிகாட்டி"
@@ -859,12 +979,43 @@ msgstr "அமைப்புத் தகவல் தற்போதைய இ
 msgid "Take a screenshot without leaving the desktop"
 msgstr "டெஸ்க்டாப்பை விட்டு வெளியேறாமல் ஸ்கிரீன்ஷாட் எடு"
 
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "பொருத்தமான பயன்பாடுகள் மற்றும் கோப்புகளைக் காட்டும் பணிப்பட்டி தேடல்Name"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr "திட்டத்திற்கும் அதன் கலைப்பணிக்கும் பின்னணியில் உள்ளவர்களுக்கு நன்றி."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "நிறுவப்பட்ட பயன்பாடுகளைக் காட்டும் UFLinux கோப்புகளில் பயன்பாடுகள் பக்கம்"
+
 msgid "The Connect to Server dialog with address and login fields"
-msgstr ""
-"முகவரி மற்றும் உள்நுழைவு புலங்களுடன் கூடிய சர்வருடன் இணை உரையாடல் சாளரம்"
+msgstr "முகவரி மற்றும் உள்நுழைவு புலங்களுடன் கூடிய சர்வருடன் இணை உரையாடல் சாளரம்"
 
 msgid "The Files context menu with actions for a selected folder"
 msgstr "தேர்ந்தெடுக்கப்பட்ட கோப்புறைக்கான செயல்களுடன் கூடிய கோப்புகள் சூ"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr ""
+"நெட்வொர்க் மெனு இணைப்புக் கட்டுப்பாடுகளையும், அமைப்புகளுக்கான சுருக்கப்பாதையையும் "
+"காட்டுகிறது."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "ஹைலைட் செய்யப்பட்ட ஜன்னல் நிலையுடன் கூடிய பிலா டைலிங் தேர்வாளர்"
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"ரிமோட் டெஸ்க்டாப் சேவை ஒவ்வொரு பயனருக்கும் தனி Pila அமர்வைத் தொடங்குகிறது. மற்றொரு "
+"சாதனத்திலிருந்து அதைத் திறக்க உள்ளூர் RDP கிளையண்ட் அல்லது விருப்பத்தேர்வு உலாவி "
+"கிளையண்டைப் பயன்படுத்தவும்."
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "UFLinux டெஸ்க்டாப்பில் உள்ள தொடக்க மெனு மற்றும் டாஸ்க்பார்"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "காட்சி மொழி தேர்வுகளுடன் UFLinux அமைப்பு வரவேற்பு திரை"
 
 msgid "The UFLinux Web Browser in its default dark appearance"
 msgstr "UFLinux வலை உலாவி அதன் இயல்புநிலை இருண்ட தோற்றத்தில்"
@@ -877,172 +1028,39 @@ msgstr ""
 msgid "The UFLinux desktop"
 msgstr "UFLinux டெஸ்க்டாப்"
 
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "UFLinux கிராஃபிக்கல் நிறுவுநரின் வரவேற்புத் திரை"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "நெட்வொர்க் மெனு திறந்திருக்கும் UFLinux டாஸ்க்பார்"
+
 msgid ""
 "The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
-"கோடெக் வடிகட்டி, கிடைக்கும் ஹார்ட்வேர் டிகோடிங்கை அடிப்படையாகக் கொண்டு, "
-"தளங்களுக்கு விளம்பரப்படுத்தப்படும் வீடியோ வடிவங்களை வரம்பிடுகிறது. "
-"ஆதரிக்கப்படும் தளங்கள், இயந்திரம் ஹார்ட்வேரில் டிகோட் செய்யக்கூடிய ஒரு "
-"வடிவத்தைத் தேர்ந்தெடுக்கலாம்."
+"கோடெக் வடிகட்டி, கிடைக்கும் ஹார்ட்வேர் டிகோடிங்கை அடிப்படையாகக் கொண்டு, தளங்களுக்கு "
+"விளம்பரப்படுத்தப்படும் வீடியோ வடிவங்களை வரம்பிடுகிறது. ஆதரிக்கப்படும் தளங்கள், இயந்திரம் "
+"ஹார்ட்வேரில் டிகோட் செய்யக்கூடிய ஒரு வடிவத்தைத் தேர்ந்தெடுக்கலாம்."
 
 msgid ""
 "The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
 msgstr ""
-"தற்போதைய பில்ட் அணிவரிசை BIOS மற்றும் UEFI-இல் உள்ள x86_64 ISOக்களைச் "
-"சரிபார்த்து, மற்ற ISOக்களுக்கு கட்டமைப்பு-சார்ந்த பூட் மற்றும் நிறுவல் "
-"சோதனைகளைப் பயன்படுத்துகிறது. சாதன படங்களுக்கு தனி சரிபார்ப்பு உள்ளடக்கம் "
-"உள்ளது."
+"தற்போதைய பில்ட் அணிவரிசை BIOS மற்றும் UEFI-இல் உள்ள x86_64 ISOக்களைச் சரிபார்த்து, மற்ற "
+"ISOக்களுக்கு கட்டமைப்பு-சார்ந்த பூட் மற்றும் நிறுவல் சோதனைகளைப் பயன்படுத்துகிறது. சாதன "
+"படங்களுக்கு தனி சரிபார்ப்பு உள்ளடக்கம் உள்ளது."
 
 msgid ""
-"The graphical installer guides you through setup from the live session."
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"இயல்பான கிடைமட்ட அமைப்பு பக்கப்பட்டி பொத்தானை மறைக்கிறது. about:config இல் "
+"browser.uflinux.showSidebarButton விருப்பத்தைப் பயன்படுத்தி அதை இயக்குங்கள்."
+
+msgid "The graphical installer guides you through setup from the live session."
 msgstr "கிரா"
-
-msgid ""
-"Try a live desktop, install on a PC, or start with a prebuilt image for a "
-"virtual machine or a listed board."
-msgstr ""
-"நேரலை டெஸ்க்டாப்பை முயற்சிக்கவும், PC-யில் நிறுவவும், அல்லது மெய்நிகர் "
-"இயந்திரம் அல்லது பட்டியலிடப்பட்ட போர்டுக்கான முன்கட்டமைக்கப்பட்ட இமேஜுடன் "
-"தொடங்கவும்."
-
-msgid "Try the live desktop on a PC"
-msgstr "PC-யில் நேரலை டெஸ்க்டாப்பை முயற்சிக்கவும்"
-
-msgid "UFLinux Files with the Home folder, sidebar, and view controls"
-msgstr ""
-"UFLinux Home ஃபோல்டர், சைட்பார் மற்றும் பார்வைக் கட்டுப்பாடுகளுடன் கூடிய "
-"கோப்புகள்"
-
-msgid "UFLinux Software"
-msgstr "UFLinux மென்பொருள்"
-
-msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
-msgstr ""
-"UFLinux மென்பொருள் கட்டமைக்கப்பட்ட APK ரிப்பாஸிடரிகளையும் Flatpak "
-"ரிமோட்களையும் ஒரே கேட்லாக்கில் கொண்டு வருகிறது. ஒரு ஆப் பக்கத்தில் "
-"கிடைக்கும் மூலத்தைத் தேர்ந்தெடுத்து, Manage-இன் கீழ் புதுப்பிப்புகளைச் "
-"சரிபார்க்கவும்."
-
-msgid ""
-"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
-"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
-"PDFs, and images."
-msgstr ""
-"UFLinux வலை உலாவி Firefox ESR-ஐ uBlock Origin மற்றும் HTTPS-Only Mode-உடன் "
-"இணைக்கிறது. Hylki மின்னஞ்சலைக் கையாள்கிறது; Text Editor, Papers மற்றும் "
-"Loupe ஆகியவ"
-
-
-msgid "Explore UFLinux Web Browser"
-msgstr "UFLinux வலை உலாவியை ஆராயுங்கள்"
-
-msgid "Apps and software"
-msgstr "பயன்பாடுகள் மற்றும் மென்பொருள்"
-
-msgid "Browse cached listings when a source is offline"
-msgstr "மூலம் ஆஃப்லைனில் இருக்கும்போது கேஷ் செய்யப்பட்ட பட்டியல்களை உல"
-
-msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
-msgstr ""
-"மற்றொரு டேப்பில், மற்றொரு பேனில், அல்லது அதன் சூழல் மெனுவிலிருந்து ஒரு "
-"டெர்மினலைத் திறக்கவும்."
-
-msgid "Open a shared folder from Files"
-msgstr "ஃபைல்ஸ்-இலிருந்து பகிரப்பட்ட ஒரு ஃபோல்டரைத் திறக்கவும்"
-
-msgid "Organize files in one window"
-msgstr "ஒரே ஜன்னலில் ஃபைல்களை ஒழுங்கம"
-
-msgid "Review the configuration"
-msgstr "கட்டமைப்பை மதிப்பாய்வு செய்யவும்"
-
-msgid "Screenshots and screen recording"
-msgstr "திரைப்படங்கள் மற்றும் திரைப் பதிவு"
-
-msgid ""
-"Search from Start, pin the apps you use most, and hover over a taskbar "
-"button to preview its windows. The clock opens a calendar and notification "
-"centre."
-msgstr ""
-"தொடக்கத்திலிருந்து தேடுங்கள், நீங்கள் அதிகம் பயன்படுத்தும் செயலிகளை பின் "
-"செய்யுங்கள், மேலும் ஒரு டாஸ்க்பார் பொத்தானின் மீது கையை நகர்த்தி அதன் "
-"சாளரங்களை முன்னோட்டம் பாருங்கள். கடிகாரம் ஒரு நாட்காட்டி மற்றும் அறிவிப்பு "
-"மையத்தைத் திறக்கிறது."
-
-msgid "Browse the web Store"
-msgstr "வெப் ஸ்டோரை உலாவு"
-
-msgid "Check recording requirements"
-msgstr "பதிவு தேவைகளைச் சரிபார்"
-
-msgid "Check versions and download sizes"
-msgstr "பதிப்புகளையும் பதிவிறக்க அளவுகளையும் சரிபார்"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"ஓவர்லேயில் திரை, ஜன்னல் அல்லது பகுதி எனத் தேர்ந்தெடுக்கவும். முதலில் ஒரு "
-"மெனுவைத் திறக்க வேண்டுமெனில் தாமதத்தை அமைக்கவும். இந்தக் கருவி ஒரு "
-"கோப்புறையில் சேமிக்கவும், ஸ்கிரீன்ஷாட்டை கிளிப்போர்டுக்கு நகலெடுக்கவும் "
-"முடியும்."
-
-msgid ""
-"Preview a selected file with Space, bookmark folders you visit often, and "
-"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
-"extract them from Files."
-msgstr ""
-"ஸ்பேஸ் மூலம் தேர்ந்தெடுக்கப்பட்ட கோப்பை முன்னோட்டம் பார்க்கவும், அடிக்கடி "
-"அணுகும் கோப்புறைகளை புக்மார்க் செய்யவும், தனிப்பட்ட கோப்புகளுக்கு "
-"நட்சத்திரம் சேர்க்கவும். ZIP, TAR மற்றும் 7z காப்பகங்களை கோப்புறைகளாக உலாவி,"
-" அவற்றை Files-இலிருந்த"
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"release downloads-இல் PCகள், UEFI விர்ச்சுவல் மெஷின்கள், மற்றும் Raspberry "
-"Pi 3–5 ஆகியவற்றுக்கான முன்கட்டமைக்கப்பட்ட இமேஜ்களைத் தேடுங்கள். Dragon "
-"Q6A-வகுப்பு மற்றும் SpacemiT K1 போர்டு இமேஜ்கள் சோதனைத் தன்மையுடையவை. உங்க"
-
-msgid "Window tiling and displays"
-msgstr "விண்டோ டைலிங் மற்றும் டிஸ்ப்ள"
-
-msgid "Compare device images"
-msgstr "சாதனப் படங்களை ஒப்பிடவும்"
-
-msgid "Connect drives and shares"
-msgstr "டிரைவ்கள் மற்றும் ஷேர்களை இணைக்கவும்"
-
-msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"SMB, NFS, SFTP, WebDAV அல்லது FTP ஷேர்களுடன் இணைக்கவும், நெட்வொர்க் "
-"பார்வையிலிருந்து மீண்டும் இணைக்கவும். USB டிரைவ்கள், அன்மவுண்ட் மற்றும் "
-"எஜெக்ட் கட்டுப்பாடுகளுடன் சைட்ப"
-
-msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
-"device."
-msgstr ""
-"ரிமோட் டெஸ்க்டாப் சேவை ஒவ்வொரு பயனருக்கும் தனி Pila அமர்வைத் தொடங்குகிறது. "
-"மற்றொரு சாதனத்திலிருந்து அதைத் திறக்க உள்ளூர் RDP கிளையண்ட் அல்லது "
-"விருப்பத்தேர்வு உலாவி கிளையண்டைப் பயன்படுத்தவும்."
 
 msgid "The system underneath"
 msgstr "அடிப்படை அமைப்பு"
@@ -1051,132 +1069,109 @@ msgid ""
 "The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
 "derivatives retain the same license."
 msgstr ""
-"வால்பேப்பரும் UFLinux டெஸ்க்டாப்பின் ஸ்கிரீன்ஷாட்களில் தோன்றுகிறது. "
-"வால்பேப்பர் வழித்தோன்றல்கள் அதே உரிமத்தைத் தக்கவைத்துக்கொள்கின்றன."
+"வால்பேப்பரும் UFLinux டெஸ்க்டாப்பின் ஸ்கிரீன்ஷாட்களில் தோன்றுகிறது. வால்பேப்பர் வழித்தோன்றல்கள் "
+"அதே உரிமத்தைத் தக்கவைத்துக்கொள்கின்றன."
 
-msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
-msgstr ""
-"சோதனைப் படம். SpacemiT K1-இல் சீரியல் கன்சோலைப் பயன்படுத்த திட்டமிடுகிறோம்."
+msgid "This image matches your selected device and architecture."
+msgstr "இந்தப் படம் உங்கள் தேர்ந்தெடுத்த சாதனம் மற்றும் கட்டமைப்புக்குப் பொருந்துகிறது."
 
-msgid ""
-"Experimental image. The current Dragon Q6A boot chain still needs physical "
-"validation."
-msgstr ""
-"சோதனைப் படம். தற்போதைய Dragon Q6A பூட் செயினுக்கு இன்னும் இயற்பியல் "
-"சரிபார்ப்பு தேவை."
+msgid "This release has no image for your selection."
+msgstr "இந்த வெளியீட்டில் உங்கள் தேர்வுக்கு எந்தப் படமும் இல்லை."
 
-msgid ""
-"Find apps, pick an APK or Flatpak source where available, and see what will "
-"change before you update."
-msgstr ""
-"செயலிகளைக் கண்டறியவும், கிடைந்தால் APK அல்லது Flatpak மூலத்தைத் "
-"தேர்ந்தெடுக்கவும், புதுப்பிப்பதற்கு முன் என்ன மாறும் என்பதைப் பார்க்கவும்."
-
-msgid ""
-"Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
-msgstr ""
-"ஒரு ஜன்னலைத் திரையின் மேல் பகுதிக்கு இழுத்து அல்லது Super+Z ஐ அழுத்தி, ஒரு "
-"வடிவமைப்பில் ஜன்னலை நிலைநிறுத்துங்கள். ஒரு முன்கூட்டியே அமைக்கப்பட்ட "
-"வடிவத்தைத் தேர்ந்தெடுக்கவும் அல்லது உங்கள் சொந்த வடிவத்தை வடிவமைக்கவும், "
-"பின்னர் ஜன்னல்களுக்கிடையிலான இடைவெளிகளைச் சரிசெய்யவும்."
-
-msgid ""
-"Software keeps the last catalog it downloaded from each source. If a "
-"repository cannot refresh, you can still browse its cached listings and see "
-"the refresh status."
-msgstr ""
-"மென்பொருள் ஒவ்வொரு மூலத்திலிருந்தும் பதிவிறக்கிய கடைசி பட்டியலைப் பாதுகாத்து"
-" வைக்கிறது. ஒரு ரிபாஸிடரி புதுப்பிக்க முடியாவிட்டாலும், அதன் கேஷ் "
-"செய்யப்பட்ட பட்டியல்களை நீங்கள் இன்னும் உலாவலாம், மேலும் புதுப்பிப்பு "
-"நிலையையும் காணலாம்."
-
-msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
-msgstr ""
-"பிரிக்கப்பட்ட பார்வைகள், முன்னோட்டங்கள் மற்றும் காப்பகக் கருவிகளுடன் கூடிய "
-"ஒரு கோப்பு மேலாளரில் உள்ளூர் கோப்புறைகள், USB இயக்கிகள் மற்றும் நெட்வொர்க் "
-"பகிர்வுகளுக்கு இடையே நகரவும்."
-
-msgid ""
-"Offers for the same app can appear together on one page. See the repository "
-"or Flatpak remote, select the offer you want, and keep a preferred source "
-"for that app."
-msgstr ""
-"அதே செயலிக்கான சலுகைகள் ஒரே பக்கத்தில் ஒன்றாகத் தோன்றலாம். ரிப்பாசிடரியை "
-"அல்லது Flatpak ரிமோட்டைப் பார்க்கவும், நீங்கள் விரும்பும் சலுகையைத் "
-"தேர்ந்தெடுக்கவும், அந்தச் செயலிக்கான விருப்பமான மூலத்தைப் பதிவு செய்து "
-"வைக்கவும்."
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "UFLinux மேல்மேசையில் மூன்று தேர்ந்தெடுக்கப்பட்ட ஐகான்கள்"
 
 msgid "Try UFLinux"
 msgstr "UFLinux-ஐ முயற்சிக்கவும்"
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr ""
+"நேரலை டெஸ்க்டாப்பை முயற்சிக்கவும், PC-யில் நிறுவவும், அல்லது மெய்நிகர் இயந்திரம் அல்லது "
+"பட்டியலிடப்பட்ட போர்டுக்கான முன்கட்டமைக்கப்பட்ட இமேஜுடன் தொடங்கவும்."
+
+msgid "Try the live desktop on a PC"
+msgstr "PC-யில் நேரலை டெஸ்க்டாப்பை முயற்சிக்கவும்"
+
+msgid "UFLinux Files"
+msgstr "UFLinux கோப்புக"
+
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr ""
+"அதன் கோப்பகத்தின் அருகில் ஒரு புகைப்படத்தை முன்னோட்டப் பகுதியில் காட்டும் UFLinux கோப்புகள்"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr "UFLinux Home ஃபோல்டர், சைட்பார் மற்றும் பார்வைக் கட்டுப்பாடுகளுடன் கூடிய கோப்புகள்"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux திரை, ஜன்னல் மற்றும் பகுதி கட்டுப்பாடுகளுடன் கூடிய திரைப் பிடிப்பு ஓவர்லே"
+
+msgid "UFLinux Software"
+msgstr "UFLinux மென்பொருள்"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
+msgstr ""
+"UFLinux மென்பொருள் கட்டமைக்கப்பட்ட APK ரிப்பாஸிடரிகளையும் Flatpak ரிமோட்களையும் ஒரே "
+"கேட்லாக்கில் கொண்டு வருகிறது. ஒரு ஆப் பக்கத்தில் கிடைக்கும் மூலத்தைத் தேர்ந்தெடுத்து, "
+"Manage-இன் கீழ் புதுப்பிப்புகளைச் சரிபார்க்கவும்."
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr "UFLinux டிஸ்கவர் பக்கத்தையும் பயன்பாட்டு வகைகளையும் காட்டும் மென்பொருள்"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr "UFLinux இரண்டு எடுத்துக்காட"
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr "UFLinux வன்பொருள் மேலோட்டத்தைக் காட்டும் அமைப்புத்"
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux வலை உலாவி"
+
+msgid ""
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux வலை உலாவி Firefox ESR-ஐ uBlock Origin மற்றும் HTTPS-Only Mode-உடன் "
+"இணைக்கிறது. Hylki மின்னஞ்சலைக் கையாள்கிறது; Text Editor, Papers மற்றும் Loupe ஆகியவ"
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux, அடிப்படை அமைப்புக்காக Alpine Linux, OpenRC சேவைகள் மற்றும் APK-ஐ "
-"பயன்படுத்துகிறது. இந்தத் திட்டம் கையொப்பமிடப்பட்ட அமைப்பு மற்றும் "
-"பயன்பாட்டுத் தொகுப்புகளை வெளியிடுகிறது; UFLinux Software வழியாக கிராபிக்கல் "
-"புதுப்பிப்புகள் கிடைக்கி"
-
-
-msgid "Browse published packages"
-msgstr "வெளியிடப்பட்ட தொகுப்புகளை உலாவு"
-
-msgid "Preview and organize files"
-msgstr "கோப்புகளை முன்னோட்டம் பார்த்து ஒழுங்கமை"
-
-msgid "Read the installation guide"
-msgstr "நிறுவல் வழிகாட்டியைப் படிக்கவும்"
-
-msgid "Read the screen capture guide"
-msgstr "திரைப் பிடிப்பு வழிகாட்டியைப் படிக்கவும்"
-
-msgid "Preview files and work inside archives"
-msgstr "கோப்புகளை முன்னோட்டம் பார்த்து, காப்பகங்களுக்குள் வேலை செய்யுங்கள்"
-
-msgid "Pila previews the window position before you drop it."
-msgstr ""
-"பிலா, நீங்கள் அதை இறக்குவதற்கு முன் ஜன்னலின் நிலையை முன்னோட்டமாகக் "
-"காட்டுகிறது."
-
-msgid "This release has no image for your selection."
-msgstr "இந்த வெளியீட்டில் உங்கள் தேர்வுக்கு எந்தப் படமும் இல்லை."
-
-msgid "The Network menu shows connection controls and a shortcut to Settings."
-msgstr ""
-"நெட்வொர்க் மெனு இணைப்புக் கட்டுப்பாடுகளையும், அமைப்புகளுக்கான "
-"சுருக்கப்பாதையையும் காட்டுகிறது."
+"பயன்படுத்துகிறது. இந்தத் திட்டம் கையொப்பமிடப்பட்ட அமைப்பு மற்றும் பயன்பாட்டுத் தொகுப்புகளை "
+"வெளியிடுகிறது; UFLinux Software வழியாக கிராபிக்கல் புதுப்பிப்புகள் கிடைக்கி"
 
 msgid ""
-"Find processor, graphics, and storage details in System Information. Use "
-"Mission Center to see which apps are using CPU or memory in real time."
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
 msgstr ""
-"சிஸ்டம் தகவலில் ப்ராசசர், கிராஃபிக்ஸ் மற்றும் சேமிப்பு விவரங்களைக் "
-"கண்டறியவும். எந்த செயலிகள் CPU அல்லது நினைவகத்தை நிகழ்நேரத்தில் "
-"பயன்படுத்துகின்றன என்பதைப் பார்க்க Mission Center-ஐப் பயன்படுத்தவும்."
+"OEM நிறுவலுடன் தயாரிக்கப்பட்ட சாதனப் படங்கள் மற்றும் கணினிகளில் UFLinux அமைப்பு "
+"திறக்கிறது. உரிமையாளர் தங்கள் மொழியைத் தேர்ந்தெடுக்கிறார், கீபோர்டைச் சோதிக்கிறார் மற்றும் "
+"ஒரு கணக்கை உருவாக்குகிறார். அமைப்பு ஆஃப்லைனில் முடிக்கலாம்."
+
+msgid "UFLinux contributors"
+msgstr "UFLinux பங்களிப்பாளர்கள்"
 
 msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
-msgstr ""
-"செயலி இயந்திரம், கிராபிக்ஸ், சேமிப்பு மற்றும் இயங்குதளத்தை ஆய்வு செய்ய "
-"அமைப்புத் தகவல்களைத் திறக்கவும். மிஷன் சென்டர் நிகழ்நேர வளப் பயன்பாட்டையும் "
-"இயங்கும் செயல்முறைகளையும் காட்டுகிறது."
-
-msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"UFlinux பயன்பாடுகள், அமைப்பு பொருட்கள், GPU ஓட்டுநர்கள் மற்றும் கெர்னல்களை "
-"ஒரே கையொப்பமிடப்பட்ட APKv3 சேமிப்பகத்தில் வெளியிடுகிறது. இதை நோக்கி ஒரு "
-"நிலுவை நிறுவலை மாற்றுவதற்கு முன் மேம்படுத்தல் வழிகாட்டியைச் சரிபார்க்கவும்."
+"UFLinux பயன்பாடுகள், அமைப்பு பொருட்கள், GPU ஓட்டுநர்கள் மற்றும் கெர்னல்களை ஒரே "
+"கையொப்பமிடப்பட்ட APKv3 சேமிப்பகத்தில் வெளியிடுகிறது. இதை நோக்கி ஒரு நிலுவை நிறுவலை "
+"மாற்றுவதற்கு முன் மேம்படுத்தல் வழிகாட்டியைச் சரிபார்க்கவும்."
+
+msgid "Unavailable in this release"
+msgstr "இந்த வெளியீட்டில் கிடைக்காது"
 
 msgid "Use Start and taskbar Search"
 msgstr "தொடங்கு மற்றும் பணிப்பட்டி தேடலைப் பயன்படுத்து"
@@ -1187,237 +1182,76 @@ msgid ""
 "album art. Press Space for a preview or right-click a local item to create a "
 "desktop shortcut."
 msgstr ""
-"கட்டம், பட்டியல் மற்றும் நிரல்களில் சின்னங்களைத் தனித்தனியாக அளவை மாற்ற View "
-"மற்றும் sort பயன்படுத்து. உள்ளூர் கோப்புகள் வீடியோ ஃப்ரேம்கள், PDF முதல் "
-"பக்கங்கள் அல்லது பதிவேற்றப்பட்ட ஆல்பம் கலைப்புகளைக் காட்டலாம். "
-"முன்னோட்டத்திற்கு Space அழுத்தவும் அல்லது டெஸ்க்டாப் குறுக்குவழியை உருவாக்க "
-"உள்ளூர் உருப்படியை வலது கிளிக் செய்யவும்."
+"கட்டம், பட்டியல் மற்றும் நிரல்களில் சின்னங்களைத் தனித்தனியாக அளவை மாற்ற View மற்றும் sort "
+"பயன்படுத்து. உள்ளூர் கோப்புகள் வீடியோ ஃப்ரேம்கள், PDF முதல் பக்கங்கள் அல்லது பதிவேற்றப்பட்ட "
+"ஆல்பம் கலைப்புகளைக் காட்டலாம். முன்னோட்டத்திற்கு Space அழுத்தவும் அல்லது டெஸ்க்டாப் "
+"குறுக்குவழியை உருவாக்க உள்ளூர் உருப்படியை வலது கிளிக் செய்யவும்."
+
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"இணக்கமான கணினி அல்லது நிறுவுநர் VM-க்கு உயிருள்ள ISO-ஐப் பயன்படுத்தவும். பட்டியலிடப்பட்ட "
+"போர்டு அல்லது UEFI VM-க்கு ஒதுக்கப்பட்ட நிறுவப்பட்ட டிஸ்க் இமேஜைப் பயன்படுத்தவும்."
+
+msgid "Use quick settings"
+msgstr "விரைவு அமைப்புகளைப் பயன்படுத்தவும்"
 
 msgid "Use the desktop in your language"
 msgstr "உங்கள் மொழியில் டெஸ்க்டாப்பைப் பயன்படுத்து"
 
+msgid "Verification & installation guide"
+msgstr "சரிபார்ப்பு & நிறுவல் வழிகாட்டி"
+
+msgid "Verify before writing"
+msgstr "எழுதுவதற்கு முன் சரிபார்க்கவும்"
+
+msgid ""
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr ""
+"உங்கள் UFLinux பதிவிறக்கத்தைச் சரிபார்த்து, உங்கள் சாதனம் மற்றும் வெளியீட்டிற்கான நிறுவல் "
+"அறிவுறுத்தல்களைப் பின்பற்றவும்."
+
+msgid "Virtual machine"
+msgstr "மெய்நிகர் இயந்திரம்"
+
+msgid "Where will you run it?"
+msgstr "அதை எ"
+
+msgid "Which board do you have?"
+msgstr "உங்களிடம் எந்த போர்டு உள்ளது?"
+
+msgid "Which guest architecture?"
+msgstr "எந்த விருந்தினர் கட்டமைப்பு?"
+
+msgid "Which processor does it use?"
+msgstr "அது எந்த செயலிகளைப் பயன்படுத்துகிறது?"
+
+msgid "Window tiling and displays"
+msgstr "விண்டோ டைலிங் மற்றும் டிஸ்ப்ள"
+
 msgid "Work across virtual desktops"
 msgstr "வெர்ச்சுவல் டெஸ்க்டாப்ஸ் வழியாக வேலை செய்"
 
-msgid "Check for updates in the live session"
-msgstr "நேரடி அமர்வில் புதுப்பிப்புகளைச் சரிபார்க்கவும்"
-
-msgid "Choose a display language on first boot."
-msgstr "முதல் பூட் செய்யும்போது ஒரு காட்சி மொழியைத் தேர்ந்தெடுக்கவும்."
-
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"எந்த பணிப்பட்டி கட்டுப்பாடுகளைக் காண்பிக்க வேண்டும் மற்றும் மெய்நிகர் "
-"மேல்மேசைகள் எவ்வாறு நிர்வகிக்கப்படுகின்றன என்பதைத் தேர்ந்தெடுக்கவும்."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"அமைவுகளில் உங்கள் காட்சி மொழி, பகுதி வடிவமைப்புகள் மற்றும் கீபோர்டு அமைப்பைத்"
-" தேர்ந்தெடுங்கள். கிடைக்கும்போது, தொகுக்கப்பட்ட பயன்பாடுகளின் "
-"மொழிபெயர்க்கப்பட்ட பெயர்கள் மற்றும் விளக்கங்களை தொடங்கு காட்டுகிறது."
-
-msgid "Configure the desktop"
-msgstr "மேல்மேசையை அமைக்கவும்"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"பணிப்பட்டி, கோப்புத் தேடல் மற்றும் மெய்நிகர் மேல்மேசை கட்டுப்பாடுகளுடன் "
-"மேல்மேசை அமைவுகள்"
-
-msgid "Get system packages and apps from one repository"
-msgstr ""
-"ஒரே சேகரிப்பிலிருந்து அமைப்பு தொகுப்புகள் மற்றும் பயன்பாடுகளைப் பெறுங்கள்"
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Super+Tab கொண்டு மேலோட்டத்தைத் திறந்து, மேல்மேசைகளுக்கு இடையே சாளரங்களை "
-"இழுக்கவும். Pila ஒரு காலியான மேல்மேசையைத் தயாராக வைத்திருக்கிறது. அமைவுகள் → "
-"மேல்மேசையில், நீங்கள் ஒற்றை மேல்மேசையை தேர்ந்தெடுக்கலாம், பணிப்பட்டி "
-"கட்டுப்பாடுகளை மாற்றலாம் அல்லது இயக்க விளைவுகளைச் சரிசெய்யலாம்."
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"மென்பொருளைத் திறந்து மூலங்களை கைமுறையாகச் சரிபார்க்க புதுப்பிப்பைத் "
-"தேர்ந்தெடுக்கவும், நீங்கள் UFlinux ஐ முயற்சிக்கும்போது. விருப்பங்களில் "
-"இயக்கப்பட்டால், நிறுவப்பட்ட அமைப்பில் தானியங்கு சரிபார்ப்புகள் மீண்டும் "
-"தொடங்கும்."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"பயன்பாடுகள் மற்றும் கோப்புகளை அதே குறியீட்டில் தேட Super+S அழுத்தவும் அல்லது "
-"தேடலைக் கிளிக் செய்யவும். முடிவுகளை பயன்பாடுகள் அல்லது கோப்புகளுக்கு "
-"வடிகட்டுங்கள், மற்றும் ஒரு முடிவைத் திறப்பதற்கு முன் விவரங்களைப் பார்க்க "
-"அம்பு விசைகளைப் பயன்படுத்தவும்."
-
-msgid "Read about software updates"
-msgstr "மென்பொருள் புதுப்பிப்புகள் பற்றி படியுங்கள்"
-
-msgid "Read the first-boot guide"
-msgstr "முதல் பூட் வழிகாட்டியைப் படியுங்கள்"
-
-msgid "Read the upgrade guide"
-msgstr "புதுப்பிப்பு வழிகாட்டியைப் படிக்கவும்"
-
-msgid "Search from the taskbar"
-msgstr "பணிப்பட்டியிலிருந்து தேடுங்கள்"
-
-msgid "See more in the file list"
-msgstr "கோப்பு பட்டியலில் மேலும் பார்க்கவும்"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "ஒரு கோப்பைத் தேர்ந்தெடுத்து முன்னோட்டத்தைத் திறக்க இடைவெளி அழுத்தவும்."
-
-msgid "Set up a preinstalled computer"
-msgstr "முன்னரே நிறுவப்பட்ட கணினியை அமைக்கவும்"
-
-msgid "Set your language and region"
-msgstr "உங்கள் மொழி மற்றும் பகுதியை அமைக்கவும்"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "காட்சி மொழி தேர்வுகளுடன் UFLinux அமைப்பு வரவேற்பு திரை"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"அதன் கோப்பகத்தின் அருகில் ஒரு புகைப்படத்தை முன்னோட்டப் பகுதியில் காட்டும் "
-"UFLinux கோப்புகள்"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"OEM நிறுவலுடன் தயாரிக்கப்பட்ட சாதனப் படங்கள் மற்றும் கணினிகளில் UFlinux "
-"அமைப்பு திறக்கிறது. உரிமையாளர் தங்கள் மொழியைத் தேர்ந்தெடுக்கிறார், கீபோர்டைச்"
-" சோதிக்கிறார் மற்றும் ஒரு கணக்கை உருவாக்குகிறார். அமைப்பு ஆஃப்லைனில் "
-"முடிக்கலாம்."
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"தேடு பெட்டி அல்லது சின்னத்தை தேர்ந்தெடு, பொது பார்வையை காட்டு அல்லது மறை, "
-"மற்றும் எந்த செயல்படும் பயன்பாடுகள் பணிப்பட்டையில் தோன்றும் என்பதை "
-"தேர்ந்தெடுக்கவும்."
-
-msgid "Choose your desktop controls"
-msgstr "உங்கள் மேல்மேசை கட்டுப்பாட்டை தேர்ந்தெடு"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"ஒரு மேசை மற்றும் அதன் அருகே வெற்று மேசையிலுள்ள கோப்புகள் மற்றும் அமைப்புகளைக்"
-" காட்டும் ஒரு பொது பார்வைName"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"பொது பார்வை திறந்த சாளரங்கள் மற்றும் மேசை thumbnails களை காட்டுகிறது. ஒரு "
-"சாளரத்தை ஒரு thumbnail மீது இழுத்து அதை நகர்த்தவும்."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"மேலே உள்ள கோப்புகளுக்கு பொருத்தமான பயன்பாடுகளை தேடு மற்றும் "
-"தேர்ந்தெடுக்கப்பட்ட முடிவுக்கான செயல்களை காட்டு"
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr ""
-"பொருத்தமான பயன்பாடுகள் மற்றும் கோப்புகளைக் காட்டும் பணிப்பட்டி தேடல்Name"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"இயல்பான கிடைமட்ட அமைப்பு பக்கப்பட்டி பொத்தானை மறைக்கிறது. about:config இல் "
-"browser.uflinux.showSidebarButton விருப்பத்தைப் பயன்படுத்தி அதை இயக்குங்கள்."
-
-msgid "Adjust the browser toolbar"
-msgstr "பிரவுசர் கருவிப்பட்டியைச் சரிசெய்"
-
-msgid "Arrange and pin apps"
-msgstr "பயன்பாடுகளை அமைத்து ஊன்றவும்"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "உங்கள் மேல்மேசை மற்றும் பணிப்பட்டியில் குறுக்குவழிகளை அமைக்கவும்"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"இரண்டு அமைப்பு ஓட்டங்களும் அமைவுகளிலிருந்து பிணையக் கட்டுப்பாடுகளைப் "
-"பயன்படுத்துகின்றன, மறைக்கப்பட்ட Wi-Fi, கைமுறை முகவரி மற்றும் WireGuard "
-"ஆகியவற்றை உள்ளடக்கியது. தனிப்பட்ட நிறுவல்கள் சேமிக்கப்பட்ட இணைப்புகளைத் "
-"தக்கவைக்கின்றன, அதேசமயம் உரிமையாளர் OEM நிறுவலுக்குப் பிறகு முதல் பூட்டில் "
-"பிணையத்தை அமைக்கிறார்."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"நிறுவப்பட்ட பயன்பாடுகளை உலாவி மற்றும் தொடங்க பக்கப்பட்டியில் பயன்பாடுகளைத் "
-"தேர்ந்தெடுக்கவும். ஒரு பயன்பாட்டை மேல்மேசை அல்லது பணிப்பட்டிக்கு இழுக்கவும், "
-"அது எட்டக்கூடிய இடத்தில் இருக்கும்."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr ""
-"நிறுவப்பட்ட பயன்பாடுகளை உலாவுவதற்கு பக்கப்பட்டியில் பயன்பாடுகளைத் "
-"தேர்ந்தெடுக்கவும்."
-
-msgid "Connect during installation or first boot"
-msgstr "நிறுவலின் போது அல்லது முதல் பூட்டில் இணையுங்கள்"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"மேல்மேசை குறுக்குவழியை உருவாக்க தொடங்கு அல்லது கோப்புகளிலிருந்து ஒரு "
-"பயன்பாட்டை இழுக்கவும், அல்லது பணிப்பட்டி தொடக்கவாக்குகளுக்கு இடையே அதை "
-"விட்டுவிடவும். பல மேல்மேசை ஐகான்களைத் தேர்ந்தெடுத்து அவற்றை ஒன்றாக "
-"நகர்த்தவும்."
-
-msgid "Open installed apps from Files"
-msgstr "கோப்புகளிலிருந்து நிறுவப்பட்ட பயன்பாடுகளைத் திறக்கவும்"
-
-msgid "Select several desktop icons to move them together."
-msgstr "அவற்றை ஒன்றாக நகர்த்த பல மேல்மேசை ஐகான்களைத் தேர்ந்தெடுக்கவும்."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"அமைவுகள் → மேல்மேசையில் ஒற்றை மேல்மேசையிலிருந்து இயக்கநிலை மேல்மேசைகளுக்கு "
-"மாறுங்கள். Super+Tab கொண்டு மேலோட்டத்தைத் திறந்து, மேல்மேசைகள் இடையே "
-"சாளரங்களை இழுக்கவும். இயக்கநிலை பயன்முறையில் Pila ஒரு காலியான மேல்மேசையைத் "
-"தயாராக வைத்திருக்கிறது."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr ""
-"நிறுவப்பட்ட பயன்பாடுகளைக் காட்டும் UFLinux கோப்புகளில் பயன்பாடுகள் பக்கம்"
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "UFLinux மேல்மேசையில் மூன்று தேர்ந்தெடுக்கப்பட்ட ஐகான்கள்"
-
 msgid "XFS on thin LVM"
 msgstr "மெல்லிய LVM இல் XFS"
+
+msgid "YOUR MATCH"
+msgstr "உங்கள் போட்டி"
+
+msgid "Your hardware. Your Linux."
+msgstr "உங்கள் ஹார்ட்வேர். உங்கள் லினக்ஸ்."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin சேர்க்கப்பட்டுள்ளது. HTTPS-Only Mode முதலில் பாதுகாப்பான இணைப்பை "
+"முயற்சித்து, HTTP-ஐ மட்டுமே ஆதரிக்கும் ஒரு தள"
+
+msgid "{count} languages"
+msgstr "{count} மொழிகள்"
+
+msgid "← Back"
+msgstr "← பின்னோக்கி"

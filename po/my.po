@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "1 language"
+msgstr "ဘာသာစကား 1 ခု"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64-bit Arm (ARM64)၊ Cortex-A53၊ A55၊ A72 နှင့် A76 ကဲ့သို့။"
 
@@ -18,20 +21,14 @@ msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
-"64-bit Intel နှင့် AMD PCs၊ Intel Core 2 Duo၊ Core i3/i5/i7/i9၊ AMD Athlon "
-"64 နှင့် Ryzen ကဲ့သို့။"
+"64-bit Intel နှင့် AMD PCs၊ Intel Core 2 Duo၊ Core i3/i5/i7/i9၊ AMD Athlon 64 "
+"နှင့် Ryzen ကဲ့သို့။"
 
 msgid "A LITTLE GUIDANCE"
 msgstr "လမ်းညွှန်ချက်အနည်းငယ်"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "နေ့စဉ်အလုပ်အတွက် desktop"
 
 msgid "A good first boot."
 msgstr "ကောင်းမွန်သော ပထမဆုံး boot"
@@ -40,31 +37,44 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "အနည်းဆုံး Alpine Linux desktop"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
-"အနည်းဆုံး Alpine Linux desktop။ အပေါ်ယံတွင် ရင်းနှီးကျွမ်းဝင်သည်။ "
-"အတွင်းပိုင်းတွင် လန်းဆန်းစွာ ရိုးရှင်းသည်။"
+"အနည်းဆုံး Alpine Linux desktop။ အပေါ်ယံတွင် ရင်းနှီးကျွမ်းဝင်သည်။ အတွင်းပိုင်းတွင် လန်းဆန်းစွာ "
+"ရိုးရှင်းသည်။"
 
 msgid "A small system. Room for your ideas."
 msgstr "စနစ်ငယ်လေး။ သင့်အကြံဉာဏ်များအတွက် နေရာ။"
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "ဘရောက်ဇာ တိုဘားကို ချိန်ညှိပါ"
+
+msgid "All features"
+msgstr "အင်္ဂါရပ်အားလုံး"
 
 msgid "All images"
 msgstr "ပုံအားလုံ"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux၊ OpenRC နှင့် APK"
+
 msgid "Another board / I’m not sure"
 msgstr "အခြားဘုတ် / ကျွန်တော် မသေချာဘူး"
 
-msgid "Appearance"
-msgstr "အသွင်အပြင်"
+msgid "Apps and software"
+msgstr "အက်ပ်များနှင့် ဆော့ဖ်ဝဲ"
+
+msgid "Architecture and boot coverage"
+msgstr "ဗိသုကာပညာနှင့် ဘူးတ်ဖုံးလွှမ်းမှု"
 
 msgid "Architecture help"
 msgstr "ဗိသုကာပညာ အကူအညီ"
+
+msgid "Arrange and pin apps"
+msgstr "အက်ပ်များကို စီစဉ်ပြီး တွဲချပါ"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "ဒက်စ်တော့နှင့် တာ့စ်ဘားပေါ်ရှိ တိုက်ရိုက်လင့်များကို စီစဉပါ"
 
 msgid "Artwork & licenses"
 msgstr "အာ့တ်ဝပ် & လိုင်စင်များ"
@@ -72,45 +82,83 @@ msgstr "အာ့တ်ဝပ် & လိုင်စင်များ"
 msgid "Artwork and licenses"
 msgstr "အာ့တ်ဝပ်နှင့် လိုင်စ"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr ""
-"UFlinux ဝဘ်ဆိုက်အတွက် အနုပညာလက်ရာ မူပိုင်ခွင့်သတ်မှတ်ချက်နှင့် လိုင်စင်များ။"
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "UFLinux ဝဘ်ဆိုက်အတွက် အနုပညာလက်ရာ မူပိုင်ခွင့်သတ်မှတ်ချက်နှင့် လိုင်စင်များ။"
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "စာမျက်နှာသို့ ပြန်သွားရန်"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
 "images must be decompressed from Zstandard first. Confirm the exact device "
 "and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
-"ပစ်မှတ်ဒရိုက်ကို အရန်ကူးပါ။ ပုံရိပ်တစ်ခု ရေးသွင်းခြင်းသည် "
-"၎င်း၏အကြောင်းအရာများကို အစားထိုးပါသည်။ ဒစ်စ်ပုံရိပ်များကို Zstandard မှ "
-"ဦးစွာ ဖော်ချရပါမည်။ တိကျသော စက်ပစ္စည်းကို အတည်ပြုပြီး ထုတ်ဝေမှုလမ်းညွှန်ကို "
-"လိုက်နာပါ။ Secure Boot လက်မှတ်များကို မပေးအပ်ပါ။"
+"ပစ်မှတ်ဒရိုက်ကို အရန်ကူးပါ။ ပုံရိပ်တစ်ခု ရေးသွင်းခြင်းသည် ၎င်း၏အကြောင်းအရာများကို အစားထိုးပါသည်။ "
+"ဒစ်စ်ပုံရိပ်များကို Zstandard မှ ဦးစွာ ဖော်ချရပါမည်။ တိကျသော စက်ပစ္စည်းကို အတည်ပြုပြီး "
+"ထုတ်ဝေမှုလမ်းညွှန်ကို လိုက်နာပါ။ Secure Boot လက်မှတ်များကို မပေးအပ်ပါ။"
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
 "compatible firmware. Review the release documentation and verify the "
 "checksum before use."
 msgstr ""
-"ဘုတ်ပုံများတွင် စက်အလိုက် ဘူး့ဖိုင်များ ပါဝင်သည်။ ယေဘုယျ ISO များအတွက် "
-"ကိုက်ညီသော firmware လိုအပ်သည်။ အသုံးမပြုမီ ထုတ်ဝေမှုဆိုင်ရာ "
-"စာရွက်စာတမ်းများကို ပြန်လည်စစ်ဆေးပြီး checksum ကို အတည်ပြုပါ။"
+"ဘုတ်ပုံများတွင် စက်အလိုက် ဘူး့ဖိုင်များ ပါဝင်သည်။ ယေဘုယျ ISO များအတွက် ကိုက်ညီသော firmware လိုအပ်သည်။ "
+"အသုံးမပြုမီ ထုတ်ဝေမှုဆိုင်ရာ စာရွက်စာတမ်းများကို ပြန်လည်စစ်ဆေးပြီး checksum ကို အတည်ပြုပါ။"
+
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"ဒစ်ခ်တစ်ခု မရွေးချယ်မီ ဒက်စ်တော့ကို စမ်းသုံးကြည့်ရန် ကိုက်ညီသော ISO ကို ဘွတ်ဖွင့်ပါ။ ထည့်သွင်းသူသည် "
+"ပြောင်းလဲမှုများကို ပြန်လည်စစ်ဆေးခြင်းမပြုမီ ဘာသာစကား၊ ကီးဘုတ်၊ အကောင့်နှင့် ရွေးချယ်နိုင်သော "
+"ဆော့ဖ်ဝဲအုပ်စုများကို သတ်မှတ်ခွင့်ပြုပါသည်။"
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"တပ်ဆင်မှုနှင့် ပထမဆုံး စတင်သတ်မှတ်မှု နှစ်ခုစလုံးတွင် ဆက်တင်များရှိ ကွန်ရက်ထိန်းချုပ်မှုများကို သုံးနိုင်သည်။ "
+"ထိုထိန်းချုပ်မှုများတွင် ဖျောက်ထားသော Wi-Fi၊ လိပ်စာကို ကိုယ်တိုင်သတ်မှတ်ခြင်းနှင့် WireGuard ပါဝင်သည်။ "
+"ကိုယ်ပိုင်တပ်ဆင်မှုတွင် သိမ်းထားသော ချိတ်ဆက်မှုများ ဆက်ရှိနေသည်။ OEM တပ်ဆင်မှုတွင် ပထမဆုံး စက်စတင်ချိန်၌ ပိုင်ရှင်က "
+"ကွန်ရက်ကို သတ်မှတ်သည်။"
 
 msgid "Browse all images"
 msgstr "ပုံအားလုံးကို ကြည့်ရှုရန်"
 
+msgid "Browse and find files"
+msgstr "ဖိုင်များကို ရှာဖွေကြည့်ရှုပါ"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "ရင်းမြစ်သည် အော့ဖ်လိုင်းဖြစ်နေချိန်တွင် ကက်ရှ်လုပ်ထားသော စာရင်းများကို ကြည့်ရှုပါ"
+
 msgid "Browse downloads"
 msgstr "ဒေါင်းလုဒ်များကို ကြည"
 
-msgid "Built in the open."
-msgstr "open အတွင်း တည်ဆောက်ထားသည်။"
+msgid "Browse published packages"
+msgstr "ထုတ်ဝေပြီးသော package များကို ကြည့်ရှုပါ"
+
+msgid "Browse the web Store"
+msgstr "ဝဘ်ဆိုဒ် စတိုးကို ကြည့်ရှုပါ"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"Firefox ESR foundation၊ uBlock Origin နှင့် privacy settings တို့ကို default အတိုင်း "
+"configure လုပ်ထားပြီး ဘရောက်ဇ်လုပ်ပါ။"
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"tabs၊ split panes သို့မဟုတ် Miller columns ဖြင့် ဘရောက်ဇ်လုပ်ပါ။ local drives များကို "
+"ဖွင့်ပြီး Files မှ network share တစ်ခုသို့ ချိတ်ဆက်ပါ။"
+
+msgid "Built in the open."
+msgstr "open အတွင်း တည်ဆောက်ထားသည်။"
 
 msgid "Built on shared work."
 msgstr "shared work ပေါ်တွင် တည်ဆောက်ထားသည်။"
@@ -119,47 +167,167 @@ msgid "CPU architecture examples"
 msgstr "CPU architecture ဥပမာများ"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "ဖန်တီးသူများ"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"desktop မှ screen၊ window သို့မဟုတ် region ကို capture လုပ်ပြီး၊ supported encoder "
+"ပါသော hardware ပေါ်တွင် video ရိုက်ကူးပါ။"
+
+msgid "Change settings from the taskbar"
+msgstr "taskbar မှ settings များကို ပြောင်းလဲပါ။"
 
 msgid "Check firmware requirements first"
 msgstr "firmware requirements ကို ဦးစွာ စစ်ဆေးပါ။"
 
+msgid "Check for updates in the live session"
+msgstr "သက်တမ်းတိုးမှုအတွက် ဆန်းသစ်မှုရှိမရှိ စစ်ဆေးပါ"
+
+msgid "Check recording requirements"
+msgstr "recording requirements ကို စစ်ဆေးပါ။"
+
 msgid "Check the target architecture."
 msgstr "target architecture ကို စစ်ဆေးပါ။"
+
+msgid "Check versions and download sizes"
+msgstr "versions နှင့် download sizes ကို စစ်ဆေးပါ။"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"တပ်ဆင်ပြီးသော အက်ပ်များကို ရှာဖွေပြီး ဖွင့်ရန် ဘေးဘားတွင် အက်ပ်များကို ရွေးချယ်ပါ။ အက်ပ်တစ်ခုကို ဒက်စ်တော့ "
+"သို့မဟုတ် တာ့စ်ဘားသို့ ဆွဲသွားပြီး အမြဲတမ်း ရရှိနိုင်အောင် ထားပါ။"
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "တပ်ဆင်ထားသော အက်ပ်များကို ကြည့်ရန် ဘေးဘောင်ရှိ «အက်ပ်များ» ကို ရွေးပါ။"
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"အပေါ်ထပ်မျက်နှာပြင်တွင် မျက်နှာပြင်၊ ဝင်းဒိုး သို့မဟုတ် ဧရိယာကို ရွေးပါ။ ဦးစွာ မီနူးဖွင့်ရန် လိုအပ်ပါက "
+"နှောင့်နှေးချိန်ကို သတ်မှတ်ပါ။ ဤကိရိယာသည် ဖိုလ်ဒါတစ်ခုထဲသို့ သိမ်းနိုင်ပြီး မျက်နှာပြင်ဓာတ်ပုံကို ကလစ်ပ်ဘုတ်ထဲသို့ "
+"ကူးယူနိုင်ပါသည်။"
+
+msgid "Choose a display language on first boot."
+msgstr "ပထမဆုံး စတင်ချိန်တွင် ဖော်ပြရန် ဘာသာစကားကို ရွေးပါ။"
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"ရှာဖွေရေးအကွက် သို့မဟုတ် သင်္ကေတကို ရွေးပါ။ ခြုံငုံမြင်ကွင်းကို ပြရန် သို့မဟုတ် ဖျောက်ရန် ရွေးပြီး လည်ပတ်နေသော "
+"အက်ပ်များထဲမှ လုပ်ဆောင်ချက်ဘားတွင် ပြမည့် အက်ပ်များကို ရွေးပါ။"
+
+msgid "Choose a source on the app page"
+msgstr "အက်ပ်စာမျက်နှာတွင် ရင်းမြစ်တစ်ခုကို ရွေးချယ်ပါ"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr "PC၊ virtual machine သို့မဟုတ် စာရင်းပါ board များထဲမှ တစ်ခုအတွက် ပုံတစ်ပုံကို ရွေးချယ်ပါ။"
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
 "device."
-msgstr ""
-"သတိထား၍ ရွေးချယ်ပါ။ သင့် download ကို စစ်ဆေးပါ။ သင့်စက်အတွက် "
-"စာရွက်စာတမ်းများကို လိုက်နာပါ။"
+msgstr "သတိထား၍ ရွေးချယ်ပါ။ သင့် download ကို စစ်ဆေးပါ။ သင့်စက်အတွက် စာရွက်စာတမ်းများကို လိုက်နာပါ။"
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "UFlinux ကို လည်ပတ်မည့် hardware ကို ရွေးချယ်ပါ။"
+msgid "Choose screenshot options"
+msgstr "screenshot ရွေးချယ်စရာများကို ရွေးချယ်ပါ"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "UFLinux ကို လည်ပတ်မည့် hardware ကို ရွေးချယ်ပါ။"
 
 msgid "Choose the right image"
 msgstr "မှန်ကန်သော ပုံကို ရွေးချယ်ပါ"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr "လုပ်ဆောင်ချက်ဘောင် ထိန်းချုပ်မှု များကို ဖော်ပြရန်နှင့် အသွင်တူ desktop များကို စီမံရန် ရွေးချယ်ပါ"
+
+msgid "Choose who can connect"
+msgstr "မည်သူများ ချိတ်ဆက်နိုင်မည်က"
+
+msgid "Choose your desktop controls"
+msgstr "ဒက်စ်တော့ ထိန်းချုပ်မှုများကို ရွေးပါ"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"ဆက်တင်များတွင် ဖော်ပြမည့် ဘာသာစကား၊ ဒေသဆိုင်ရာ ဖော်ပြပုံများနှင့် ကီးဘုတ်အပြင်အဆင်ကို ရွေးပါ။ "
+"ဘာသာပြန်ဆိုချက်ရှိပါက စတင်မီနူးတွင် ပါဝင်ပြီးသား အက်ပ်များ၏ အမည်နှင့် ဖော်ပြချက်များကို ရွေးထားသော "
+"ဘာသာစကားဖြင့် ပြသသည်။"
+
+msgid "Choose your hardware to see available images."
+msgstr "ရရှိနိုင်သော ပုံများကို ကြည့်ရန် သင့်ဟာ့ဒ်ဝဲကို ရွေးချယ်ပါ။"
+
 msgid "Choose your image"
 msgstr "သင့်ပုံကို ရွေးချယ်ပါ"
+
+msgid "Compare device images"
+msgstr "စက်ပစ္စည်းပုံများကို နှိုင်းယှဉ်ပါ"
+
+msgid "Configure the desktop"
+msgstr "ဒက်စ်တော့ကို စီစဉ်သတ်မှတ်ပါ"
+
+msgid "Connect drives and shares"
+msgstr "ဒရိုက်များနှင့် မျှဝေမှုများကို ချိတ်ဆက်ပါ"
+
+msgid "Connect during installation or first boot"
+msgstr "တပ်ဆင်နေစဉ် သို့မဟုတ် ပထမဆုံး စတင်မှုတွင် ဆက်သွယ်ပါ"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"SMB၊ NFS၊ SFTP၊ WebDAV သို့မဟုတ် FTP share များနှင့် ချိတ်ဆက်ပြီး Network view မှ "
+"ပြန်လည်ချိတ်ဆက်ပါ။ USB drive များသည် unmount နှင့် eject ထိန်းချုပ်ခလုတ်များပါရှိသော sidebar "
+"တွင် ပေါ်လာပါသည်။"
+
+msgid "Connect to a session"
+msgstr "ဆက်စပ်မှုတစ်ခုသို့ ချိတ်ဆက်ပါ"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"RDP client သို့မဟုတ် browser မှ သင့် UFLinux စက်သို့ ချိတ်ဆက်ပါ။ လော့ဂ်အင်ဝင်ထားသော "
+"အသုံးပြုသူတစ်ဦးစီသည် ကိုယ်ပိုင် desktop session တစ်ခု ရရှိပါသည်။"
+
+msgid "Current language"
+msgstr "လက်ရှိ ဘာသာစကား"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "UFLINUX ကို ဒေါင်းလုဒ်လုပ်ပါ"
 
-# Matched against installed GNOME translation catalogs.
-msgid "Dark"
-msgstr "အနက်"
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "Dark Ivy နောက်ခံပုံ - ရေစက်များပါသော အရိပ်ရင့်သည့် အရွက်များ"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"လုပ်ဆောင်ချက်ဘား၊ ဖိုင်ရှာဖွေမှုနှင့် ပုံတူဒက်စ်တော့များအတွက် ထိန်းချုပ်မှုများပါသော ဒက်စ်တော့ဆက်တင်များ"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"Alpine Linux desktop ဖြစ်သော UFLinux ကို ရှာဖွေလေ့လာပါ။ PC၊ virtual machine နှင့် "
+"ရွေးချယ်ထားသော board များအတွက် ပုံများကို ဒေါင်းလုဒ်လုပ်ပါ။"
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"UFLinux Software တွင် ရှာဖွေလေ့လာပါ။ Catalog ရရှိနိုင်မှုသည် သင့် source များနှင့် "
+"architecture အပေါ် မူတည်ပါသည်။"
 
 msgid "Documentation"
 msgstr "စာရွက်စာတမ်းများ"
@@ -169,46 +337,104 @@ msgstr "ဒေါင်းလုဒ်"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"ISO များအတွက် SHA256SUMS သို့မဟုတ် disk image များအတွက် .sha256 sidecar ကို "
+"ထုတ်ဝေမှုတစ်ခုတည်းမှ ဒေါင်းလုဒ်လုပ်ပါ။ သင်ဒေါင်းလုဒ်လုပ်ထားသည့်အရာအတွက် အချက်အလက်ကို စစ်ဆေးပြီး ၎င်း၏ "
+"GitHub artifact attestation ကို အတည်ပြုပါ။"
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
-"UFlinux ISO နှင့် disk ပုံရိပ်များကို ဒေါင်းလုဒ်လုပ်ပါ။ ဗိသုကာပုံစံနှင့် "
-"စက်ပစ္စည်းအလိုက် ရွေးချယ်ပါ၊ checksum လင့်ခ်များနှင့် ပုံရိပ်ရွေးချယ်မှု "
-"ဝီဇာ ပါဝင်သည်။"
+"UFLinux ISO နှင့် disk ပုံရိပ်များကို ဒေါင်းလုဒ်လုပ်ပါ။ ဗိသုကာပုံစံနှင့် စက်ပစ္စည်းအလိုက် ရွေးချယ်ပါ၊ "
+"checksum လင့်ခ်များနှင့် ပုံရိပ်ရွေးချယ်မှု ဝီဇာ ပါဝင်သည်။"
 
 msgid "Downloads"
 msgstr "ဒေါင်းလုဒ်များ"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"ဒက်စတော့ဖြတ်လမ်းတစ်ခု ဖန်တီးရန် စတင်မီနူး သို့မဟုတ် ဖိုင်များမှ အက်ပ်ကို ဆွဲယူပါ။ ပင်တွဲရန် လုပ်ဆောင်စရာတန်းရှိ "
+"အက်ပ်ဖွင့်ကိရိယာများကြားတွင် ချထားပါ။ ဒက်စတော့အိုင်ကွန် အများအပြားကို ရွေးချယ်ပြီး အတူရွှေ့နိုင်သည်။"
 
 msgid "Experimental"
 msgstr "စမ်းသပ်ဆိုင်ရာ"
 
+msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
+msgstr "စမ်းသပ်ရုပ်ပုံ။ SpacemiT K1 တွင် serial console ကို အသုံးပြုရန် စီစဉ်ထားသည်။"
+
 msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
+"Experimental image. The current Dragon Q6A boot chain still needs physical "
+"validation."
+msgstr "စမ်းသပ်ရုပ်ပုံ။ လက်ရှိ Dragon Q6A boot chain သည် ရုပ်ပိုင်းဆိုင်ရာ အတည်ပြုမှု လိုအပ်နေဆဲဖြစ်သည်။"
+
+msgid "Explore UFLinux Files"
+msgstr "UFLinux Files ကို စူးစမ်းလေ့လာပါ"
+
+msgid "Explore UFLinux Software"
+msgstr "UFLinux Software ကို စူးစမ်းလေ့လာပါ"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "UFLinux Web Browser ကို စူးစမ်းလေ့လာပါ"
+
+msgid "Explore UFLinux features"
+msgstr "UFLinux features ကို စူးစမ်းလေ့လာပါ"
+
+msgid "Explore features"
+msgstr "လုပ်ဆောင်ချက်များကို စူးစမ်းကြည့်ပါ"
+
+msgid "Features"
+msgstr "လုပ်ဆောင်ချက်များ"
+
+msgid "Files puts folders, drives, and search within reach."
+msgstr "Files သည် ဖိုလ်ဒါများ၊ ဒရိုက်ဗ်များနှင့် ရှာဖွေမှုကို လက်လှမ်းမီအောင် ထားပေးသည်။"
+
+msgid "Find and install an app"
+msgstr "အက်ပ်တစ်ခုကို ရှာပြီး ထည့်သွင်းပါ"
+
+msgid "Find and preview open apps"
+msgstr "ဖွင့်ထားသော အက်ပ်များကို ရှာပြီး ကြိုတင်ကြည့်ရှုပါ"
+
+msgid ""
+"Find apps and files from the taskbar, arrange windows side by side, and get "
+"to Wi-Fi or sound without leaving your work."
 msgstr ""
+"တာ့စ်ဘာမှ အက်ပ်များနှင့် ဖိုင်များကို ရှာပါ၊ ဝင်းဒိုးများကို ဘေးချင်းယှဉ် စီစဉ်ပါ၊ ပြီးနောက် သင့်အလုပ်မှ "
+"မထွက်ဘဲ Wi-Fi သို့မဟုတ် အသံသို့ သွားပါ။"
+
+msgid ""
+"Find apps, manage windows, and change everyday settings from a familiar "
+"taskbar on the Pila Wayland desktop."
+msgstr ""
+"Pila Wayland ဒက်စ်ခ်တော့ပေါ်ရှိ ရင်းနှီးကျွမ်းဝင်သော တာ့စ်ဘာမှတစ်ဆင့် အက်ပ်များရှာဖွေခြင်း၊ "
+"ဝင်းဒိုးများ စီမံခန့်ခွဲခြင်းနှင့် နေ့စဉ်ဆက်တင်များကို ပြောင်းလဲခြင်းတို့ကို ပြုလုပ်နိုင်သည်။"
+
+msgid ""
+"Find apps, pick an APK or Flatpak source where available, and see what will "
+"change before you update."
+msgstr "အက်ပ်များကို ရှာပါ၊ ရနိုင်ပါက APK သို့မဟုတ် Flatpak ရင်းမြစ်တစ်ခုကို ရွေးပါ၊ ပြီးနော"
 
 msgid "Find my image"
 msgstr "ကျွန်ုပ်၏ ပုံကို ရှာပါ"
 
-msgid "Find the right image, or go straight to the complete list."
+msgid ""
+"Find processor, graphics, and storage details in System Information. Use "
+"Mission Center to see which apps are using CPU or memory in real time."
 msgstr ""
-"မှန်ကန်သောပုံကို ရှာပါ၊ သို့မဟုတ် စာရင်းအပြည့်အစုံသို့ တိုက်ရိုက်သွားပါ။"
+"စနစ်အချက်အလက်တွင် ပရိုဆက်ဆာ၊ ဂရပ်ဖစ်နှင့် သိုလှောင်မှုဆိုင်ရာ အသေးစိတ်အချက်အလက်များကို ရှာပါ။ "
+"မည်သည့်အက်ပ်များက CPU သို့မဟုတ် မန်မိုရီကို အချိန်နှင့်တစ်ပြေးညီ အသုံးပြုနေသည်ကို ကြည့်ရန် Mission Center ကို "
+"အသုံးပြုပါ။"
+
+msgid "Find the right image, or go straight to the complete list."
+msgstr "မှန်ကန်သောပုံကို ရှာပါ၊ သို့မဟုတ် စာရင်းအပြည့်အစုံသို့ တိုက်ရိုက်သွားပါ။"
 
 msgid "Find your image"
 msgstr "သင့်ပုံကို ရှာပါ"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
 
 msgid "GET STARTED"
 msgstr "စတင်ပါ"
@@ -219,11 +445,14 @@ msgstr "ယေဘုယျ ISO · ကိုက်ညီသော firmware လိ
 msgid "Get started"
 msgstr "စတင်ရန်"
 
+msgid "Get system packages and apps from one repository"
+msgstr "စနစ်ပက်ကေ့ချ်များနှင့် အက်ပလီကေးရှင်းများကို တစ်ခုတည်းသော သိုလှောင်မှုမှရယူပါ"
+
+msgid "Get to know your computer"
+msgstr "သင့်ကွန်ပျူတာကို သိရှိလေ့လာပါ"
+
 msgid "Getting started"
 msgstr "စတင်ခြင်း"
-
-msgid "Hard drives and SSDs"
-msgstr "Hard drives နှင့် SSDs"
 
 msgid "How to check your architecture"
 msgstr "သင့် architecture ကို မည်သို့စစ်ဆေးမည်နည်း"
@@ -239,9 +468,17 @@ msgid ""
 "Read the documentation for partition requirements, login details, account "
 "setup and updates."
 msgstr ""
-"ISO ထည့်သွင်းခြင်းနှင့် board-image ဖြင့် ပထမဆုံး boot လုပ်ခြင်းတို့သည် "
-"မတူညီသော လုပ်ငန်းစဉ်များကို လိုက်နာရသည်။ partition လိုအပ်ချက်များ၊ login "
-"အသေးစိတ်အချက်အလက်များ၊ account စီစဉ်ခြင်းနှင့် update များအတွက် စာရွက်စာတမ်း"
+"ISO ထည့်သွင်းခြင်းနှင့် board-image ဖြင့် ပထမဆုံး boot လုပ်ခြင်းတို့သည် မတူညီသော လုပ်ငန်းစဉ်များကို "
+"လိုက်နာရသည်။ partition လိုအပ်ချက်များ၊ login အသေးစိတ်အချက်အလက်များ၊ account စီစဉ်ခြင်းနှင့် "
+"update များအတွက် စာရွက်စာတမ်း"
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"ဆက်တင်များတွင် မည်သည့်အသုံးပြုသူများ သို့မဟုတ် အဖွဲ့များက လော့ဂ်အင်ဝင်နိုင်မည်ကို ရွေးချယ်ပါ။ "
+"ဆက်ရှင်ကန့်သတ်ချက်များကို သတ်မှတ်ပါ၊ ဘရောက်ဇာကလိုင်းယင့်ကို ဖွင့်ခြင်း သို့မဟုတ် ပိတ်ခြင်း ပြုလုပ်ပါ၊ ထို့အပြင် "
+"သင့်ဆက်တင်အတွက် ကုဒ်များကို ရွေးချယ်ပါ။"
 
 msgid "Install and make it yours"
 msgstr "ထည့်သွင်းပြီး သင့်အတွက် ပိုင်ဆိုင်လိုက်ပါ"
@@ -249,11 +486,17 @@ msgstr "ထည့်သွင်းပြီး သင့်အတွက် ပ�
 msgid "Installed PC, board & VM images"
 msgstr "ထည့်သွင်းပြီးသော PC၊ ဘုတ်နှင့် VM ပုံရိပ်များ"
 
-msgid "Installed disk · F2FS"
-msgstr "ထည့်သွင်းထားသော disk · F2FS"
-
 msgid "Installed disk · XFS"
 msgstr "ထည့်သွင်းထားသော disk · XFS"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"ထည့်သွင်းထားသော system များသည် ရရှိနိုင်သော RAM အပေါ် အခြေခံ၍ compressed swap ကို အသုံးပြုသည်။ "
+"ပံ့ပိုးထားသော စက်များသည် ပိုမိုတိတ်ဆိတ်စွာ လည်ပတ်ရန်၊ ဟန်ချက်ညီစွာ အသုံးပြုရန် သို့မဟုတ် စွမ်းဆောင်ရည်အတွက် power "
+"profile များကို ပေးထားသည်။"
 
 msgid "Installed virtual disk"
 msgstr "ထည့်သွင်းထားသော virtual disk"
@@ -261,12 +504,21 @@ msgstr "ထည့်သွင်းထားသော virtual disk"
 msgid "I’m not sure"
 msgstr "ကျွန်တော် မသေချာဘူး"
 
+msgid "Keep source and destination side by side"
+msgstr "source နှင့် destination ကို ဘေးချင်းကပ်"
+
+msgid "Keep two windows in view"
+msgstr "Windows နှစ်ခုကို မြင်ကွင်းထဲတွင် ထားပါ"
+
 msgid ""
 "Leaf and stem merged into one continuous vector silhouette; original "
 "circular badge retained."
 msgstr ""
-"အရွက်နှင့် ပင်စည်တို့သည် ဆက်တိုက်ဖြစ်သော ဗက်တာ ပုံရိပ်တစ်ခုအဖြစ် "
-"ပေါင်းစည်းသွားပြီး၊ မူလ စက်ဝိုင်းပုံ တံဆိပ်ကို ထိန်းသိမ်းထားသည်။"
+"အရွက်နှင့် ပင်စည်တို့သည် ဆက်တိုက်ဖြစ်သော ဗက်တာ ပုံရိပ်တစ်ခုအဖြစ် ပေါင်းစည်းသွားပြီး၊ မူလ စက်ဝိုင်းပုံ တံဆိပ်ကို "
+"ထိန်းသိမ်းထားသည်။"
+
+msgid "Learn about browser extensions"
+msgstr "ဘရောက်ဇာ တိုးချဲ့ပစ္စည်းများအကြောင်း လေ့လာပါ"
 
 msgid "Less noise.<br>More Linux."
 msgstr "ဆူညံသံ နည်းပါးခြင်း။<br>Linux ပိုများခြင်း။"
@@ -277,20 +529,69 @@ msgstr "ISO တိုက်ရိုက် / ထည့်သွင်းသူ"
 msgid "Live desktop / installer"
 msgstr "တိုက်ရိုက် ဒက်စ်တော့ / ထည့်သွင်းသူ"
 
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"release downloads ထဲတွင် PC များ၊ UEFI virtual machines များနှင့် Raspberry Pi 3–5 "
+"အတွက် prebuilt images များကို ရှာပါ။ Dragon Q6A-class နှင့် SpacemiT K1 board images "
+"များသည် စမ်းသပ်ဆဲဖြစ်သည်။ သင့် release အတွက် device guide နှင့် ရရှိနိုင်သော assets များကို "
+"စစ်ဆေးပါ။"
+
 msgid "Made to feel at home."
 msgstr "အိမ်မှာရှိသလို သက်တောင့်သက်သာ ခံစားရစေရန် ပြုလုပ်ထားသည်။"
 
 msgid "Main navigation"
 msgstr "ပင်မ လမ်းညွှန်"
 
+msgid "Manage memory and power"
+msgstr "memory နှင့် power ကို စီမံခန့်ခွဲပါ"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr "download sizes များနှင့်အတူ current နှင့် available versions များကို စီမံခန့်ခွဲပါ။"
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"installed software နှင့် available updates များကို စီမံခန့်ခွဲပါ။ versions နှင့် sizes "
+"များကို ပြန်လည်စစ်ဆေးပါ၊ တစ်ခုချင်းစီ သို့မဟုတ် အတူတကွ update လုပ်ပါ၊ Tasks ထဲတွင် တိုးတက်မှုကို ခြေရာခံပ"
+
+msgid "Manage updates"
+msgstr "အပ်ဒိတ်များကို စီမံခန့်ခွဲခြင်း"
+
 msgid "Match the guest configuration, not the browser"
 msgstr "browser ကို မဟုတ်ဘဲ guest configuration န"
+
+msgid "Match video formats to your hardware"
+msgstr "ဗီဒီယိုဖော်မတ်များကို သင့်ဟာ့ဒ်ဝဲနှင့် ကိုက်ညီအောင် ပြုလုပ်ပါ"
 
 msgid "Most modern PCs and laptops"
 msgstr "ခေတ်မီ PC နှင့် လက်တော့ပ်အများစု"
 
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
+msgstr ""
+"ဖိုင်မန်နေဂျာတွင် ခွဲထားသောမြင်ကွင်းများ၊ ကြိုကြည့်မှုများနှင့် အာကိုက်ဗ်ကိရိယာများဖြင့် ဒေသတွင်းဖိုလ်ဒါများ၊ "
+"USB"
+
+msgid "No languages found."
+msgstr "ဘာသာစကား မတွေ့ပါ။"
+
 msgid "Not sure where to start?"
 msgstr "ဘယ်ကနေ စရမလဲ မသေချာဘူးလား။"
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"တူညီသော app အတွက် offer များသည် စာမျက်နှာတစ်ခုတည်းပေါ်တွင် အတူတကွ ပေါ်လာနိုင်သည်။ repository "
+"သို့မဟုတ် Flatpak remote ကို ကြည့်ပါ၊ သင်လိုချင်သော offer ကို ရွေးချယ်ပါ၊ ထို app အတွက် ဦးစားပေး "
+"source တစ်ခုကို သိမ်းဆည်းထားပါ။"
 
 msgid "Older releases"
 msgstr "ပိုဟောင်းသော release များ"
@@ -300,24 +601,67 @@ msgid ""
 "kernel. For Arm boards, check the boot firmware and use a board-specific "
 "image when available."
 msgstr ""
-"Linux တွင် <code>uname -m</code> သည် လည်ပတ်နေသော kernel ၏ architecture ကို "
-"ဖော်ပြသည်။ Arm board များအတွက် boot firmware ကို စစ်ဆေးပါ၊ ရနိုင်ပါက board-"
-"specific image ကို အသုံးပြုပါ။"
+"Linux တွင် <code>uname -m</code> သည် လည်ပတ်နေသော kernel ၏ architecture ကို ဖော်ပြသည်။ "
+"Arm board များအတွက် boot firmware ကို စစ်ဆေးပါ၊ ရနိုင်ပါက board-specific image ကို "
+"အသုံးပြုပါ။"
 
 msgid ""
 "On Linux, run uname -m. On Windows, open Settings → System → About → System "
 "type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
 "enough. If uncertain, check the project hardware guide before downloading."
 msgstr ""
-"Linux တွင် uname -m ကို ရှင်းပါ။ Windows တွင် Settings → System → About → "
-"System type ကို ဖွင့်ပါ။ ARM နှင့် RISC-V board များသည် ကိုက်ညီသော firmware "
-"လိုအပ်သည်၊ CPU ကိုက်ညီရုံဖြင့် မလုံလောက်ပါ။ မသေချာပါက ဒေါင်းလုဒ်မဆ"
+"Linux တွင် uname -m ကို ရှင်းပါ။ Windows တွင် Settings → System → About → System "
+"type ကို ဖွင့်ပါ။ ARM နှင့် RISC-V board များသည် ကိုက်ညီသော firmware လိုအပ်သည်၊ CPU ကိုက်ညီရုံဖြင့် "
+"မလုံလောက်ပါ။ မသေချာပါက ဒေါင်းလုဒ်မဆ"
 
 msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
 msgstr ""
+"ပန်နယ်မှ Open Network၊ Bluetooth၊ အသံ သို့မဟုတ် Power ကို ဖွင့်ပါ။ မော်နီတာများကို "
+"နေရာချထားပြီး Settings တွင် ၎င်းတို့၏ စကေးကို ချိန်ညှိပါ။ Appearance သည် အမှောင်နှင့် "
+"အလင်းစတိုင်များကို ထိန်းချုပ်ပြီး နောက်ခံကို ရွေးချယ်နိုင်စေပါသည်။"
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"UFLinux ကိုစမ်းသပ်နေစဉ် Open Software ကိုနှင့်လက်ဖြင့်အရင်းအမြစ်များကိုစစ်ဆေးရန် Refresh "
+"ကိုရွေးချယ်ပါ. အလိုအလျောက်စစ်ဆေးမှုများကို ရွေးချယ်မှုများတွင် ခွင့်ပြုပါက တပ်ဆင်ထားသောစနစ်တွင် "
+"ဆက်လက်လုပ်ဆောင်ပါ"
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"ပရိုဆက်ဆာ၊ ဂရပ်ဖစ်၊ သိုလှောင်မှုနှင့် လည်ပတ်မှုစနစ်တို့ကို စစ်ဆေးရန် System Information ကို ဖွင့်ပါ။ "
+"Mission Center သည် အရင်းအမြစ်အသုံးပြုမှုနှင့် လည်ပတ်နေသော လုပ်ငန်းစဉ်များကို တိုက်ရိုက်"
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr ""
+"အခြား tab တစ်ခု၊ အခြား pane တစ်ခု သို့မဟုတ် ၎င်း၏ context menu မှ terminal တစ်ခုတွင် folder "
+"တစ်ခုကို ဖွင့်ပါ။"
+
+msgid "Open a shared folder from Files"
+msgstr "Files မှ shared folder တစ်ခုကို ဖွင့်ပါ။"
+
+msgid "Open installed apps from Files"
+msgstr "ဖိုင်များမှ တပ်ဆင်ပြီးသော အက်ပ်များကို ဖွင့်ပါ"
+
+msgid "Organize files in one window"
+msgstr "ဖိုင်များကို window တစ်ခုတည်းအတွင်း စီစဉ်ပါ။"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"ဖိုင်များကို စီစဉ်ခြင်း၊ software များကို install လုပ်ခြင်းနှင့် update လုပ်ခြင်း၊ ထို့အပြင် "
+"UFLinux desktop apps များကို စူးစမ်းကြည့်ရှုခြင်းတို့ကို ပြုလုပ်ပါ။"
 
 msgid "Original source"
 msgstr "မူရင်း source"
@@ -328,28 +672,131 @@ msgstr "အခြား hardware / ကျွန်တော် မသေချ�
 msgid "Overview"
 msgstr "ခြုံငုံသုံးသပ်ချက်"
 
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"ဖိုင်များနှင့် သတ်မှတ်ချက်များကို desktop တစ်ခုနှင့် ၎င်း၏ဘေးတွင်ရှိသော desktop အလွတ်တွင်ပြသသည့် အကျဉ်းချုပ်"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"အကျဉ်းချုပ်တွင် ဖွင့်ထားသော ဝင်းဒိုးများနှင့် ဒစ်ဂျစ်တယ် ဓာတ်ပုံသေးငယ်များကို ပြသည်။ ရွှေ့ရန်အတွက် ဝင်းဒိုကို "
+"ဓာတ် ပုံသေးငယ်ပေါ်သို့ ဆွဲချပါ။"
+
 msgid "PC or laptop"
 msgstr "PC သို့မဟုတ် laptop"
 
+msgid "PCs, virtual machines, and boards"
+msgstr "PCs၊ virtual machines နှင့် boards"
+
 msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
+"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
 msgstr ""
+"ဓာတ်ပုံများ စီစဉ်ရန်၊ ဒေါင်းလုဒ်များ ရွှေ့ရန် သို့မဟုတ် ဖိုင်များကို ဒရိုက်တစ်ခုသို့ ပြတင်းပေါက်တစ်ခုတည်းအတွင်း "
+"ကူးရန် တဘ်နှစ်ခုကို F3 ဖြင့် တွဲပါ။ ဖိုလ်ဒါ၏ မိဘအဆင့်ကို မျက်ခြေမပြတ်ဘဲ ၎င်း၏ အဆင့်အတန်းဖွဲ့စည်းပုံကို လိုက်ကြည့်ရန် "
+"မီလာကော်လံများကို အသုံးပြုပါ။"
+
+msgid "Pick a prebuilt image"
+msgstr "ကြိုတည်ဆောက်ပြီးသား ပုံရိပ်တစ်ခုကို ရွေးချယ်ပါ"
+
+msgid "Pila previews the window position before you drop it."
+msgstr "ပီလာသည် ဝင်းဒိုးကို ချမထားမီ ၎င်း၏တည်နေရာကို ကြိုတင်ကြည့်ရှုပြသသည်။"
 
 msgid "Prepare your media"
 msgstr "သင့်မီဒီယာကို ပြင်ဆင်ပါ"
 
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"ဖိုင်များအက်ပ် အသုံးပြုသည့် အညွှန်းတွင် အက်ပ်နှင့် ဖိုင်များကို ရှာရန် Super+S နှိပ်ပါ သို့မဟုတ် ရှာရန်ကို နှိပ်ပါ။ "
+"ရလဒ်များကို အက်ပ် သို့မဟုတ် ဖိုင်အလိုက် စစ်ထုတ်နိုင်ပြီး ရလဒ်ကို မဖွင့်မီ မြားခလုတ်များဖြင့် အသေးစိတ်ကြည့်နိုင်သည်။"
+
+msgid ""
+"Preview a selected file with Space, bookmark folders you visit often, and "
+"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
+"extract them from Files."
+msgstr ""
+"Space နှိပ်၍ ရွေးချယ်ထားသော ဖိုင်ကို ကြိုတင်ကြည့်ရှုပါ၊ မကြာခဏ ဝင်ရောက်ကြည့်ရှုသော ဖိုလ်ဒါများကို "
+"ဘွတ်မာ့ခ်လုပ်ပါ၊ တစ်ခုချင်းဖိုင်များကို ကြယ်သင်္ကေတပြုပါ။ ZIP၊ TAR နှင့် 7z အာခိုက်ဗ်များကို "
+"ဖိုလ်ဒါများအဖြစ် ရှာဖွေကြည့်ရှုပြီး Files မှ ၎င်းတို့ကို ထုတ်ယူပါ။"
+
+msgid "Preview and organize files"
+msgstr "ဖိုင်များကို ကြိုတင်ကြည့်ရှုပြီး စီစဉ်ပါ"
+
+msgid "Preview files and work inside archives"
+msgstr "ဖိုင်များကို ကြ"
+
+msgid "Print Screen opens the capture overlay."
+msgstr "Print Screen သည် ဖမ်းယူမှု အပေါ်ထပ်မျက်နှာပြင်ကို ဖွင့်ပေးသည်။"
+
+msgid "Read about memory compression"
+msgstr "မန်မိုရီ ကွန်ပရက်ရှင်းအကြောင်း ဖတ်ပါ"
+
+msgid "Read about software updates"
+msgstr "ဆော့ဖ်ဝဲလ်အသစ်များအကြောင်းဖတ်ပါ"
+
+msgid "Read about updates and packages"
+msgstr "အပ်ဒိတ်များနှင့် ပက်ကေ့ချ်များအကြောင်း ဖတ်ပါ"
+
 msgid "Read documentation"
 msgstr "စာရွက်စာ"
+
+msgid "Read the Files guide"
+msgstr "ဖိုင်များ ဖတ်ရန် လမ်းညွှန်"
+
+msgid "Read the Remote Desktop guide"
+msgstr "Remote Desktop လမ်းညွှန်ကို ဖတ်ပါ"
+
+msgid "Read the Software centre guide"
+msgstr "Software centre လမ်းညွှန်ကို ဖတ်ပါ"
+
+msgid "Read the browser guide"
+msgstr "browser လမ်းညွှန်ကို ဖတ်ပါ"
+
+msgid "Read the desktop guide"
+msgstr "desktop လမ်းညွှန်ကို ဖတ်ပါ"
+
+msgid "Read the first-boot guide"
+msgstr "ပထမဦးဆုံး စတင်ရန်လမ်းညွှန်ကိုဖတ်ပါ"
+
+msgid "Read the installation guide"
+msgstr "တပ်ဆင်မှုလမ်းညွှန်ကို ဖတ်ပါ"
+
+msgid "Read the screen capture guide"
+msgstr "မျက်နှာပြင်ဓာတ်ပုံဖမ်းယူမှုလမ်းညွှန်ကို ဖတ်ပါ"
 
 msgid "Read the setup guide"
 msgstr "စီစဉ်သတ်မှတ်မှုလမ်းညွှန်ကို ဖတ်ပါ"
 
-msgid "Ready for the everyday"
-msgstr ""
+msgid "Read the upgrade guide"
+msgstr "အဆင့်မြှင့်တင်ရန်လမ်းညွှန်ကိုဖတ်ပါ"
+
+msgid "Ready for browsing and email"
+msgstr "ဘရောက်ဇင်းနှင့် အီးမေးလ်အတွက် အသင့်ဖြစ်ပါပြီ"
 
 msgid "Recommended image"
 msgstr "အကြံပြုထားသော ပုံ"
+
+msgid "Record a walkthrough"
+msgstr "လမ်းညွှန်ဖြတ်သန်းမှုကို မှတ်တမ်းတင်ပါ"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr ""
+"မျက်နှာပြင် သို့မဟုတ် ရွေးချယ်ထားသော ဧရိယာကို မှတ်တမ်းတင်ပြီးနောက်၊ ရပ်တန့်ရန် သို့မဟုတ် ခေတ္တရပ်ရန် တာ့စ်ဘာ "
+"အချိန်တိုင်းကိရိယာကို အသုံးပြုပါ။ ဆက်တင်များတွင် မှတ်တမ်းတင်ခြင်း ဘက်အန်းဒ် ရရှိနိုင်/မရရှိနိုင်ကို ပြသပြီး အသံနှင့် "
+"အရည်အသွေးကို ရွေးချယ်နိုင်စေပါသည်။"
+
+msgid "Release downloads"
+msgstr "downloads များကို ထုတ်ဝေပါ"
 
 msgid "Release information from GitHub"
 msgstr "GitHub မှ အချက်"
@@ -357,22 +804,96 @@ msgstr "GitHub မှ အချက်"
 msgid "Release notes"
 msgstr "ထုတ်ဝေမှုမှတ်စုများ"
 
+msgid "Remote Desktop"
+msgstr "အဝေးထိန်း Desktop"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "UFLinux Settings ရှိ Remote Desktop configuration"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr "အသစ်ထည့်သွင်းခြင်းတွင် Remote Desktop ကို ပိတ်ထားပြီး Settings တွင် ဖွင့်နိုင်သည်။"
+
 msgid "Report an issue"
 msgstr "ပြဿနာတစ်ခုကို အစီရင်ခံပါ"
 
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
+msgid "Review the configuration"
+msgstr "ပြင်ဆင်သတ်မှတ်ချက်များကို ပြန်လည်စစ်ဆေးပါ"
 
 msgid "Saved release information"
 msgstr "သိမ်းဆည်းထားသော ထုတ်ဝေမှုအချက်အလက်"
 
+msgid "Screenshots and screen recording"
+msgstr "စခရင်ဓာတ်ပုံများနှင့် စခရင်မှတ်တမ်းတင်ခြင်း"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"Start မှ ရှာဖွေပါ၊ သင်အများဆုံးအသုံးပြုသော အက်ပ်များကို ပင်န်လုပ်ပါ၊ တာ့စ်ဘာခလုတ်တစ်ခုအပေါ် "
+"မောက်စ်ဖြင့်ညွှန်ပြပြီး ၎င်း၏ဝင်းဒိုးများကို ကြိုတင်ကြည့်ရှုပါ။ နာရီသည် ပြက္ခဒိန်နှင့် အသိပေးချက်စင်တာကို "
+"ဖွင့်ပါသည်။"
+
+msgid "Search from the taskbar"
+msgstr "လုပ်ဆောင်ချက်ဘားတန်းမှ ရှာဖွေ"
+
+msgid "Search languages"
+msgstr "ဘာသာစကား ရှာဖွေရန်"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"ရှာဖွေမှုစာရင်းများအပေါ်ဖိုင်များနှင့်လိုက်ဖက်သော apps "
+"ကိုပြသနှင့်ရွေးချယ်ထားသောရလဒ်များအတွက်လုပ်ဆောင်ချက်များကိုပြသ."
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"UFLinux သည် Alpine Linux အပေါ် မည်သို့ တည်ဆောက်ထားပုံ၊ ဆော့ဖ်ဝဲလ်များကို မည်သို့ စီမံခန့်ခွဲပုံ၊ နှင့် "
+"သင့်စက်အတွက် မန်မိုရီနှင့် ပါဝါဆက်တင်များကို မည်သို့ လိုက်လျောညှိယူပုံကို ကြည့်ပါ။"
+
+msgid "See more in the file list"
+msgstr "ဖိုင်စာရင်းတွင်ပိုမိုကြည့်ရှုပါ"
+
+msgid "See supported devices"
+msgstr "ပံ့ပိုးထားသေ"
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"UFLinux ဒက်စ်တော့၊ အက်ပ်များ၊ မျက်နှာပြင်ဓာတ်ပုံရိုက်ယူခြင်း၊ အဝေးထိန်းဒက်စ်တော့၊ "
+"ဟာ့ဒ်ဝဲရွေးချယ်စရာများ နှင့် Alpine Linux အခြေခံတို့ကို ကြည့်ပါ။"
+
+msgid "See the desktop"
+msgstr "ဒက်စ်တော့ကို ကြည့်ပါ"
+
+msgid "See what the machine is doing"
+msgstr "စက်က ဘာလုပ်နေသလဲဆိုတာ ကြည့်ပါ"
+
+msgid "See where an app comes from"
+msgstr "အက်ပ်တစ်ခု ဘယ်ကလာသလဲဆိုတာ ကြည့်ပါ"
+
+msgid "Select a file and press Space to open the preview."
+msgstr "ဖိုင်ကို ရွေးပြီး နမူနာကို ဖွင့်ဖို့ Space ကို နှိပ်ပါ။"
+
 msgid "Select language"
 msgstr "ဘာသာစကား ရွေးချယ်ပါ"
 
-msgid "Simple by design."
-msgstr ""
+msgid "Select several desktop icons to move them together."
+msgstr "တစ်ပြိုင်နက် ရွှေ့ရန် ဒက်စ်တော့ အိုင်ကွန်များကို ရွေးချယ်ပါ။"
+
+msgid "Select the server type before entering the address."
+msgstr "လိပ်စာမထည"
+
+msgid "Set up a preinstalled computer"
+msgstr "စက်ထဲသို့ ထည့်သွင်းထားသော ကွန်ပျူတာတစ်ခုကို တည်ဆောက်ပါ"
+
+msgid "Set your language and region"
+msgstr "ဘာသာစကားနှင့်ဒေသကိုသတ်မှတ်ပါ"
 
 msgid "Single-board computer"
 msgstr "ဘုတ်တစ်ခုတည်းပါ ကွန်ပျူတာ"
@@ -380,43 +901,279 @@ msgstr "ဘုတ်တစ်ခုတည်းပါ ကွန်ပျူတ�
 msgid "Skip to content"
 msgstr "အကြောင်းအရာသို့ ကျော်သွားရန်"
 
-msgid "Small at the core"
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
+"ဝင်းဒိုးတစ်ခုကို ဒစ်စပလေး၏ထိပ်သို့ ဆွဲယူခြင်း သို့မဟုတ် Super+Z ကို နှိပ်ခြင်းဖြင့် လောင်းချ်တစ်ခုသို့ ချိတ်ဆက်ပါ။ "
+"ကြိုတင်သတ်မှတ်ထားသော လောင်းချ်ကို ရွေးချယ်ပါ သို့မဟုတ် သင့်ကိုယ်ပိုင် လောင်းချ်ကို ဒီဇိုင်းဆွဲပါ၊ ထို့နောက် "
+"ဝင်းဒိုးများအကြား ကွာဟချက်များကို ချိန်ညှိပါ။"
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"ဆော့ဖ်ဝဲသည် ရင်းမြစ်တစ်ခုစီမှ ၎င်းဒေါင်းလုဒ်လုပ်ထားသည့် နောက်ဆုံးကတ်တလောက်ကို သိမ်းထားသည်။ ရီပိုဇိုတိုးတစ်ခုသည် "
+"ပြန်လည်အသစ်ဖြစ်အောင် မလုပ်နိုင်ပါက၊ ၎င်း၏ ကက်ရှ်လုပ်ထားသော စာရင်းများကို ဆက်လက်ကြည့်ရှုနိုင်ပြီး "
+"ပြန်လည်အသစ်ဖြစ်အောင်လုပ်ခြင်း အခြေအနေကိုလည်း ကြည့်ရှုနိုင်သည်။"
 
 msgid "Source and attribution"
 msgstr "ရင်းမြစ်နှင့် ခွင့်ပြုချက်"
 
+msgid "Start a private session"
+msgstr "သီးသန့်ဆက်စပ်မှုတစ်ခု စတင်ပါ"
+
 msgid "Start again"
 msgstr "ပြန်လည်စတင်ပါ"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "စတင်မီနူးနှင့် တာ့စ"
+
+msgid "Start menu and taskbar"
+msgstr "စတင်မီနူးနှင့် တာ့စ်ဘာ"
+
+msgid "Start with fewer distractions"
+msgstr "အာရုံနှောင့်ယှက်မှု နည်းသည့်အရာများဖြင့် စတင်ပါ"
 
 msgid "Store"
 msgstr "သိမ်းဆည်းပါ"
 
-msgid "THE DESKTOP, RECONSIDERED"
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
 msgstr ""
+"သတ်မှတ်ချက်များ → ဒက်စ်တော့ တွင် ဒက်စ်တော့တစ်ခုတည်းမှ ဒိုင်းနမစ် ဒက်စ်တော့များသို့ ပြောင်းပါ။ Super+Tab "
+"ဖြင့် ခြုံငုံမြင်ကွင်းကို ဖွင့်ပြီး ဒက်စ်တော့ကြားတွင် ဝင်းဒိုးများကို ဆွဲရွှေ့ပါ။ ဒိုင်းနမစ် မုဒ်တွင် Pila သည် "
+"ဒက်စ်တော့လွတ်တစ်ခုကို အဆင်သင့် ထားရှိသည်။"
+
+msgid "System Information guide"
+msgstr "စနစ်အချက်အလက် လမ်းညွှန်"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "စနစ်အချက်အလက်သည် လက်ရှိစက်၏ ခြုံငုံသုံးသပ်ချက်ကို ပြသသည်။"
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "ဒက်စ်တော့မှ မထွက်ဘဲ စခရင်ဓာတ်ပုံ ရိုက်ယူပါ"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr "ကိုက်ညီသည့် အက်ပ်များနှင့် ဖိုင်တစ်ဖိုင်ကို ပြသနေသော လုပ်ဆောင်ချက်ဘား ရှာဖွေမှု"
 
 msgid "Thank you to the people behind the project and its artwork."
 msgstr "ပရောဂျက်နှင့"
 
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "တပ်ဆင်ထားသော အက်ပ်များကို ပြသသည့် UFLinux ဖိုင်၏ «အက်ပ်များ» စာမျက်နှာ"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "လိပ်စာနှင့် လော့ဂ်အင်အကွက်များပါသော ဆာဗာနှင့်ချိတ်ဆက်ရန် ဒိုင်ယာလော့ဂ်"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "ရွေးချယ်ထားသော ဖိုလ်ဒါအတွက် လုပ်ဆောင်ချက်များပါသည့် ဖိုင်များ နောက်ခံမီနူး"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr "ကွန်ရက်မီနူးတွင် ချိတ်ဆက်မှု ထိန်းချုပ်ခလုတ်များနှင့် ဆက်တင်များသို့ အတိုကောက်လမ်းကြောင်းကို ပြသထားသည်။"
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "အလင်းထိုးပြထားသော window position ပါသည့် Pila tiling chooser"
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"အဝေးထိန်းဒက်စ်တော့ ဝန်ဆောင်မှုသည် အသုံးပြုသူတစ်ဦးစီအတွက် သီးခြား Pila ဆက်ရှင်ကို စတင်သည်။ ၎င်းကို "
+"အခြားစက်ပစ္စည်းတစ်ခုမှ ဖွင့်ရန် မူရင်း RDP client သို့မဟုတ် ရွေးချယ်နိုင်သော browser client ကို "
+"အသုံးပြုပါ။"
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "UFLinux desktop ပေါ်ရှိ Start menu နှင့် taskbar"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "ဘာသာစကားရွေးချယ်မှုနှင့်အတူ UFLinux တည်ဆောက်မှုကြိုဆိုခြင်းမျက်နှာပြင်"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "၎င်း၏ မူလ အမှောင်ပုံစံရှိသော UFLinux ဝဘ်ဘရောက်ဇာ"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr "UFLinux ဝဘ်ဘရောက"
+
+msgid "The UFLinux desktop"
+msgstr "UFLinux ဒက်စ်တော့"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "UFLinux ဂရပ်ဖစ် ထည့်သွင်းသူ ကြိုဆိုမျက်နှာပြင်"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "Network menu ဖွင့်ထားသော UFLinux taskbar"
+
+msgid ""
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
+msgstr ""
+"codec filter သည် ရရှိနိုင်သော hardware decoding အပေါ် အခြေခံ၍ ဆိုက်များသို့ ကြော်ငြာထားသည့် "
+"video format များကို ကန့်သတ်သည်။ ပံ့ပိုးထားသော ဆိုက်များသည် စက်က hardware ဖြင့် decode "
+"လုပ်နိုင်သော format တစ်ခုကို ရွေးချယ်နိုင်သည်။"
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
+msgstr ""
+"လက်ရှိ build matrix သည် BIOS နှင့် UEFI ရှိ x86_64 ISOs များကို စစ်ဆေးပြီး အခြား ISOs "
+"များအတွက် architecture-specific boot နှင့် installation စမ်းသပ်မှုများကို အသုံးပြုသည်။ "
+"device images များတွင် သီးခြား validation coverage ရှိသည်။"
+
+msgid ""
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"မူလ အလျားလိုက်အစီအစဉ်တွင် ဘေးဘောင်ခလုတ်ကို ဖျောက်ထားသည်။ ၎င်းကို ပြရန် about:config တွင် "
+"browser.uflinux.showSidebarButton သတ်မှတ်ချက်ကို ဖွင့်ပါ။"
+
+msgid "The graphical installer guides you through setup from the live session."
+msgstr "ဂရပ်ဖစ် ထည့်သွင်းသူသည် လိုက်ဗ် ဆက်ရှင်မှ စတင်၍ စက်တပ်ဆင်မှုကို သင့်အား လမ်းညွှန်ပေးသည်။"
+
+msgid "The system underneath"
+msgstr "အောက်ခံစနစ်"
+
+msgid ""
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
+msgstr ""
+"ဝေါလ်ပေတာသည် UFLinux ဒက်စ်တော့၏ စခရင်ရိုက်ပုံများတွင်လည်း ပေါ်လာသည်။ ဝေါလ်ပေတာ ဆင်းသက်လာသော "
+"ဗားရှင်းများသည် တူညီသော လိုင်စင်ကို ဆက်လက်ထိန်းသိမ်းထားသည်။"
+
 msgid "This image matches your selected device and architecture."
 msgstr "ဤပုံသည် သင်ရွေးချယ်ထားသော စက်နှင့် အာကီတက်ချာနှင့် ကိုက်ညီသည်။"
 
-msgid "UFlinux contributors"
-msgstr "UFlinux ပံ့ပိုးကူ"
+msgid "This release has no image for your selection."
+msgstr "ဤထုတ်ဝေမှုတွင် သင့်ရွေးချယ်မှုအတွက် ပုံမရှိပါ။"
 
-msgid "USB drives and SD cards"
-msgstr "USB drive များနှင့် SD card များ"
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "UFLinux ဒက်စ်တော့ရှိ ရွေးချယ်ထားသော အိုင်ကွန် သုံးခု"
+
+msgid "Try UFLinux"
+msgstr "UFLinux ကို စမ်းကြည့်ပါ"
+
+msgid ""
+"Try a live desktop, install on a PC, or start with a prebuilt image for a "
+"virtual machine or a listed board."
+msgstr ""
+"တိုက်ရိုက်ဒက်စ်တော့ကို စမ်းကြည့်ပါ၊ PC ပေါ်တွင် ထည့်သွင်းပါ၊ သို့မဟုတ် ဗာ့ချူရယ်မက်ရှင်း သို့မဟုတ် စာရင်းပါဘုတ်အတွက် "
+"ကြိုတည်ဆောက်ထားသော ရုပ်ပုံဖြင့် စတင်ပါ။"
+
+msgid "Try the live desktop on a PC"
+msgstr "PC ပေါ်တွင် တိုက်ရိုက် ဒက်စတော့ကို စမ်းကြည့်ပါ"
+
+msgid "UFLinux Files"
+msgstr "UFLinux ဖိုင်များ"
+
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr "UFLinux ဖိုင်တွဲဘေးရှိ နမူနာပြခန်းတွင် ဓာတ်ပုံတစ်ခုကို ပြသနေသော ဖိုင်များ"
+
+msgid "UFLinux Files with the Home folder, sidebar, and view controls"
+msgstr "UFLinux Home ဖိုလ်ဒါ၊ ဘေးဘား နှင့် ကြည့်ရှုမှု ထိန်းချုပ်ခလုတ်များ ပါဝင်သော ဖိုင်များ"
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux screen၊ window နှင့် area controls များပါဝင်သော Screen Capture overlay"
+
+msgid "UFLinux Software"
+msgstr "UFLinux ဆော့ဖ်ဝဲ"
+
+msgid ""
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
+msgstr ""
+"UFLinux Software သည် ပြင်ဆင်ထားသော APK repository များနှင့် Flatpak remote များကို "
+"ကတ်တလောက်တစ်ခုတည်းအဖြစ် စုစည်းပေးသည်။ app စာမျက်နှာတွင် ရရှိနိုင်သော source တစ်ခုကို ရွေးချယ်ပြီး "
+"Manage အောက်တွင် အပ်ဒိတ်များအတွက် စစ်ဆေးပါ။"
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr "UFLinux Discover စာမျက်နှာနှင့် အပလီကေးရှင်း အမျိုးအစားများကို ပြသသော ဆော့ဖ်ဝဲ"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr "UFLinux ဥပမာ အပလီကေးရှင်း အပ်ဒိတ် နှစ်ခုကို ပြသထားသော ဆော့ဖ်ဝဲ"
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr "UFLinux ဟာ့ဒ်ဝဲ ခြုံငုံသုံးသပ်ချက်ကို ပြသ"
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux ဝဘ်ဘရောက်ဇာ"
+
+msgid ""
+"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
+"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
+"PDFs, and images."
+msgstr ""
+"UFLinux ဝဘ်ဘရောက်ဇာသည် Firefox ESR ကို uBlock Origin နှင့် HTTPS-Only Mode တို့နှင့် "
+"တွဲစပ်ထားသည်။ Hylki သည် အီးမေးလ်ကို ကိုင်တွယ်ပြီး၊ Text Editor၊ Papers နှင့် Loupe တို့သည် စာသား၊ "
+"PDF များနှင့် ပုံများကို ကိုင်တွယ်သည်။"
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux သည် အခြေခံစနစ်အတွက် Alpine Linux၊ OpenRC ဝန်ဆောင်မှုများနှင့် APK ကို အသုံးပြုသည်။ "
+"ပရောဂျက်သည် လက်မှတ်ရေးထိုးထားသော စနစ်နှင့် အပလီကေးရှင်း ပက်ကေ့ချ်များကို ထုတ်ဝေပြီး၊ ဂရပ်ဖစ် "
+"အပ်ဒိတ်များကို UFLinux ဆော့ဖ်ဝဲမှတစ်ဆင့် ရယူနိုင်သည်။"
+
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"UFLinux Setup ကို device ကိုပုံရိပ်များနှင့် OEM "
+"တပ်ဆင်ခြင်းနှင့်အတူပြင်ဆင်ထားသောကွန်ပျူတာများပေါ်တွင်ဖွင့်လှစ်သည်။ ပိုင်ရှင်က ဘာသာစကားကို ရွေး၊ ကီးဘုတ်ကို "
+"စမ်းသပ်၊ အကောင့်တစ်ခု ဖန်တီးသည်။ တပ်ဆင်မှုသည် အင်တာနက်မပါဘဲ ပြီးဆုံးနိုင်သည်။"
+
+msgid "UFLinux contributors"
+msgstr "UFLinux ပံ့ပိုးကူ"
+
+msgid ""
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
+"one signed APKv3 repository. Check the upgrade guide before moving an "
+"existing installation to it."
+msgstr ""
+"UFLinux သည် အက်ပ်များ၊ စနစ်ပက်ကေ့ချ်များ၊ GPU ဒရိုင်ဘာများနှင့် ကာနယ်များကို "
+"ဒစ်ဂျစ်တယ်လက်မှတ်ထိုးထားသော APKv3 သိုလှောင်ရုံတစ်ခုတည်းတွင် ထုတ်ဝေသည်။ လက်ရှိတပ်ဆင်ထားသော စနစ်ကို ထိုသိုလှောင်ရုံသို့ "
+"မပြောင်းရွှေ့မီ အဆင့်မြှင့်တင်မှု လမ်းညွှန်ကို ဖတ်ပါ။"
 
 msgid "Unavailable in this release"
 msgstr "ဤ release တွင်"
+
+msgid "Use Start and taskbar Search"
+msgstr "စတင်မီနူးနှင့် လုပ်ဆောင်ချက်ဘား ရှာဖွေမှုကို အသုံးပြုပါ"
+
+msgid ""
+"Use View and sort to resize icons independently in the grid, list, and "
+"columns. Local files can show video frames, PDF first pages, or embedded "
+"album art. Press Space for a preview or right-click a local item to create a "
+"desktop shortcut."
+msgstr ""
+"အသုံးပြု View နှင့်ဂရစ်, စာရင်းနှင့်ကော်လံများတွင်သီးခြား icon "
+"များကိုအရွယ်အစားပြန်ချိန်ညှိရန်အဆင့်သတ်မှတ်ပါ။ အတွင်းပိုင်းဖိုင်များဗီဒီယို frame များပြသနိုင်သည်, PDF "
+"ပထမဦးဆုံးစာမျက်နှာများ, သို့မဟုတ် embedded အယ်လ်ဘမ်အနုပညာ. ရှေ့ဆက်သွားရန်အတွက် Space ကိုနှိပ်ပါ၊ "
+"ဒါမှမဟုတ် desktop shortcut တစ်ခုဖန်တီးရန် အတွင်းပိုင်း အရာတစ်ခုကို ညာကလစ်နှိပ်ပါ။"
 
 msgid ""
 "Use a live ISO for a compatible computer or an installer VM. Use the "
 "dedicated installed disk image for a listed board or a UEFI VM."
 msgstr ""
-"ကိုက်ညီသော ကွန်ပျူတာ သို့မဟုတ် installer VM အတွက် live ISO ကို အသုံးပြုပါ။ "
-"စာရင်းပါ board သို့မဟုတ် UEFI VM အတွက် သီးသန့်ထားရှိသော installed disk image"
-" ကို အသုံးပြုပါ။"
+"ကိုက်ညီသော ကွန်ပျူတာ သို့မဟုတ် installer VM အတွက် live ISO ကို အသုံးပြုပါ။ စာရင်းပါ board သို့မဟုတ် "
+"UEFI VM အတွက် သီးသန့်ထားရှိသော installed disk image ကို အသုံးပြုပါ။"
+
+msgid "Use quick settings"
+msgstr "အမြန်ဆက်တင်များကို အသုံးပြုပါ"
+
+msgid "Use the desktop in your language"
+msgstr "ဒက်စ်တော့ကို သင့်ဘာသာစကားဖြင့် အသုံးပြုပါ"
 
 msgid "Verification & installation guide"
 msgstr "စစ်ဆေးခြင်းနှင့် ထည့်သွင်းခြင်း လမ်းညွှန်"
@@ -425,11 +1182,10 @@ msgid "Verify before writing"
 msgstr "ရေးသားခြင်းမပြုမီ စစ်ဆေးပါ"
 
 msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
+"Verify your UFLinux download and follow the installation instructions for "
 "your device and release."
 msgstr ""
-"သင့် UFlinux ဒေါင်းလုဒ်ကို စစ်ဆေးပြီး သင့်စက်နှင့် ဗားရှင်းအတွက် "
-"ထည့်သွင်းခြင်း ညွှန်ကြားချက်များကို လို"
+"သင့် UFLinux ဒေါင်းလုဒ်ကို စစ်ဆေးပြီး သင့်စက်နှင့် ဗားရှင်းအတွက် ထည့်သွင်းခြင်း ညွှန်ကြားချက်များကို လို"
 
 msgid "Virtual machine"
 msgstr "ဗာ့ချူရယ်မရှင်း"
@@ -446,981 +1202,32 @@ msgstr "ဘယ်ဧည့်သုံးအာကီတက်ချာလဲ။
 msgid "Which processor does it use?"
 msgstr "၎င်းက ဘယ်ပရိုဆက်ဆာကို အသုံးပြုလဲ။"
 
-msgid "YOUR MATCH"
-msgstr "သင့်ပွဲ"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "သင့်ဟာ့ဒ်ဝဲ။ သင့်လင်းနပ်စ"
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← နောက်သို့"
-
-msgid "Remote Desktop"
-msgstr "အဝေးထိန်း Desktop"
-
-msgid "1 language"
-msgstr "ဘာသာစကား 1 ခု"
-
-msgid "Back to the page"
-msgstr "စာမျက်နှာသို့ ပြန်သွားရန်"
-
-msgid "Current language"
-msgstr "လက်ရှိ ဘာသာစကား"
-
-msgid "No languages found."
-msgstr "ဘာသာစကား မတွေ့ပါ။"
-
-msgid "Search languages"
-msgstr "ဘာသာစကား ရှာဖွေရန်"
-
-msgid "{count} languages"
-msgstr "ဘာသာစကား {count} ခု"
-
-
-msgid "Browse and find files"
-msgstr "ဖိုင်များကို ရှာဖွေကြည့်ရှုပါ"
-
-msgid "Explore UFLinux Files"
-msgstr "UFLinux Files ကို စူးစမ်းလေ့လာပါ"
-
-msgid "Explore UFLinux Software"
-msgstr "UFLinux Software ကို စူးစမ်းလေ့လာပါ"
-
-msgid "Explore UFLinux Web Browser"
-msgstr "UFLinux Web Browser ကို စူးစမ်းလေ့လာပါ"
-
-msgid "Explore UFLinux features"
-msgstr "UFLinux features ကို စူးစမ်းလေ့လာပါ"
-
-msgid "Find and install an app"
-msgstr "အက်ပ်တစ်ခုကို ရှာပြီး ထည့်သွင်းပါ"
-
-msgid "Remote Desktop configuration in UFLinux Settings"
-msgstr "UFLinux Settings ရှိ Remote Desktop configuration"
-
-msgid "Start menu and taskbar"
-msgstr "စတင်မီနူးနှင့် တာ့စ်ဘာ"
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "အလင်းထိုးပြထားသော window position ပါသည့် Pila tiling chooser"
-
-msgid "The Start menu and taskbar on the UFLinux desktop"
-msgstr "UFLinux desktop ပေါ်ရှိ Start menu နှင့် taskbar"
-
-msgid "The UFLinux taskbar with the Network menu open"
-msgstr "Network menu ဖွင့်ထားသော UFLinux taskbar"
-
-msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
-msgstr ""
-"UFLinux screen၊ window နှင့် area controls များပါဝင်သော Screen Capture "
-"overlay"
-
-msgid "UFLinux Software showing the Discover page and application categories"
-msgstr ""
-"UFLinux Discover စာမျက်နှာနှင့် အပလီကေးရှင်း အမျိုးအစားများကို ပြသသော "
-"ဆော့ဖ်ဝဲ"
-
-msgid "UFLinux System Information showing the hardware overview"
-msgstr "UFLinux ဟာ့ဒ်ဝဲ ခြုံငုံသုံးသပ်ချက်ကို ပြသ"
-
-msgid "UFLinux Web Browser"
-msgstr "UFLinux ဝဘ်ဘရောက်ဇာ"
-
-msgid "A desktop for everyday work"
-msgstr "နေ့စဉ်အလုပ်အတွက် desktop"
-
-msgid "All features"
-msgstr "အင်္ဂါရပ်အားလုံး"
-
-msgid ""
-"Preview a selected file with Space, bookmark folders you visit often, and "
-"star individual files. Browse ZIP, TAR, and 7z archives as folders and "
-"extract them from Files."
-msgstr ""
-"Space နှိပ်၍ ရွေးချယ်ထားသော ဖိုင်ကို ကြိုတင်ကြည့်ရှုပါ၊ မကြာခဏ "
-"ဝင်ရောက်ကြည့်ရှုသော ဖိုလ်ဒါများကို ဘွတ်မာ့ခ်လုပ်ပါ၊ တစ်ခုချင်းဖိုင်များကို "
-"ကြယ်သင်္ကေတပြုပါ။ ZIP၊ TAR နှင့် 7z အာခိုက်ဗ်များကို ဖိုလ်ဒါများအဖြစ် "
-"ရှာဖွေကြည့်ရှုပြီး Files မှ ၎င်းတို့ကို ထုတ်ယူပါ။"
-
-msgid "Preview and organize files"
-msgstr "ဖိုင်များကို ကြိုတင်ကြည့်ရှုပြီး စီစဉ်ပါ"
-
-msgid "Preview files and work inside archives"
-msgstr "ဖိုင်များကို ကြ"
-
-msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
-msgstr ""
-"ထည့်သွင်းထားသော system များသည် ရရှိနိုင်သော RAM အပေါ် အခြေခံ၍ compressed "
-"swap ကို အသုံးပြုသည်။ ပံ့ပိုးထားသော စက်များသည် ပိုမိုတိတ်ဆိတ်စွာ လည်ပတ်ရန်၊ "
-"ဟန်ချက်ညီစွာ အသုံးပြုရန် သို့မဟုတ် စွမ်းဆောင်ရည်အတွက် power profile များကို "
-"ပေးထားသည်။"
-
-msgid "Keep source and destination side by side"
-msgstr "source နှင့် destination ကို ဘေးချင်းကပ်"
-
-msgid "Get to know your computer"
-msgstr "သင့်ကွန်ပျူတာကို သိရှိလေ့လာပါ"
-
-msgid "Choose a source on the app page"
-msgstr "အက်ပ်စာမျက်နှာတွင် ရင်းမြစ်တစ်ခုကို ရွေးချယ်ပါ"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr ""
-"PC၊ virtual machine သို့မဟုတ် စာရင်းပါ board များထဲမှ တစ်ခုအတွက် "
-"ပုံတစ်ပုံကို ရွေးချယ်ပါ။"
-
-msgid "Choose screenshot options"
-msgstr "screenshot ရွေးချယ်စရာများကို ရွေးချယ်ပါ"
-
-msgid "Choose who can connect"
-msgstr "မည်သူများ ချိတ်ဆက်နိုင်မည်က"
-
-msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
-msgstr ""
-"အခြား tab တစ်ခု၊ အခြား pane တစ်ခု သို့မဟုတ် ၎င်း၏ context menu မှ terminal "
-"တစ်ခုတွင် folder တစ်ခုကို ဖွင့်ပါ။"
-
-msgid "Open a shared folder from Files"
-msgstr "Files မှ shared folder တစ်ခုကို ဖွင့်ပါ။"
-
-msgid "Organize files in one window"
-msgstr "ဖိုင်များကို window တစ်ခုတည်းအတွင်း စီစဉ်ပါ။"
-
-msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
-msgstr ""
-"ဖိုင်များကို စီစဉ်ခြင်း၊ software များကို install လုပ်ခြင်းနှင့် update "
-"လုပ်ခြင်း၊ ထို့အပြင် UFLinux desktop apps များကို "
-"စူးစမ်းကြည့်ရှုခြင်းတို့ကို ပြုလုပ်ပါ။"
-
-msgid "PCs, virtual machines, and boards"
-msgstr "PCs၊ virtual machines နှင့် boards"
-
-msgid ""
-"Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
-msgstr ""
-"ဓာတ်ပုံများ စီစဉ်ရန်၊ ဒေါင်းလုဒ်များ ရွှေ့ရန် သို့မဟုတ် ဖိုင်များကို "
-"ဒရိုက်တစ်ခုသို့ ပြတင်းပေါက်တစ်ခုတည်းအတွင်း ကူးရန် တဘ်နှစ်ခုကို F3 ဖြင့် "
-"တွဲပါ။ ဖိုလ်ဒါ၏ မိဘအဆင့်ကို မျက်ခြေမပြတ်ဘဲ ၎င်း၏ အဆင့်အတန်းဖွဲ့စည်းပုံကို "
-"လိုက်ကြည့်ရန် မီလာကော်လံများကို အသုံးပြုပါ။"
-
-msgid "Explore features"
-msgstr "လုပ်ဆောင်ချက်များကို စူးစမ်းကြည့်ပါ"
-
-msgid "Features"
-msgstr "လုပ်ဆောင်ချက်များ"
-
-msgid "Files puts folders, drives, and search within reach."
-msgstr ""
-"Files သည် ဖိုလ်ဒါများ၊ ဒရိုက်ဗ်များနှင့် ရှာဖွေမှုကို လက်လှမ်းမီအောင် "
-"ထားပေးသည်။"
-
-msgid "Find and preview open apps"
-msgstr "ဖွင့်ထားသော အက်ပ်များကို ရှာပြီး ကြိုတင်ကြည့်ရှုပါ"
-
-msgid ""
-"Find apps and files from the taskbar, arrange windows side by side, and get "
-"to Wi-Fi or sound without leaving your work."
-msgstr ""
-"တာ့စ်ဘာမှ အက်ပ်များနှင့် ဖိုင်များကို ရှာပါ၊ ဝင်းဒိုးများကို ဘေးချင်းယှဉ် "
-"စီစဉ်ပါ၊ ပြီးနောက် သင့်အလုပ်မှ မထွက်ဘဲ Wi-Fi သို့မဟုတ် အသံသို့ သွားပါ။"
-
-msgid ""
-"Find apps, manage windows, and change everyday settings from a familiar "
-"taskbar on the Pila Wayland desktop."
-msgstr ""
-"Pila Wayland ဒက်စ်ခ်တော့ပေါ်ရှိ ရင်းနှီးကျွမ်းဝင်သော တာ့စ်ဘာမှတစ်ဆင့် "
-"အက်ပ်များရှာဖွေခြင်း၊ ဝင်းဒိုးများ စီမံခန့်ခွဲခြင်းနှင့် နေ့စဉ်ဆက်တင်များကို"
-" ပြောင်းလဲခြင်းတို့ကို ပြုလုပ်နိုင်သည်။"
-
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr ""
-"Firefox ESR foundation၊ uBlock Origin နှင့် privacy settings တို့ကို default"
-" အတိုင်း configure လုပ်ထားပြီး ဘရောက်ဇ်လုပ်ပါ။"
-
-msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
-msgstr ""
-"tabs၊ split panes သို့မဟုတ် Miller columns ဖြင့် ဘရောက်ဇ်လုပ်ပါ။ local "
-"drives များကို ဖွင့်ပြီး Files မှ network share တစ်ခုသို့ ချိတ်ဆက်ပါ။"
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr ""
-"desktop မှ screen၊ window သို့မဟုတ် region ကို capture လုပ်ပြီး၊ supported "
-"encoder ပါသော hardware ပေါ်တွင် video ရိုက်ကူးပါ။"
-
-msgid "Change settings from the taskbar"
-msgstr "taskbar မှ settings များကို ပြောင်းလဲပါ။"
-
-msgid "Check recording requirements"
-msgstr "recording requirements ကို စစ်ဆေးပါ။"
-
-msgid "Check versions and download sizes"
-msgstr "versions နှင့် download sizes ကို စစ်ဆေးပါ။"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"အပေါ်ထပ်မျက်နှာပြင်တွင် မျက်နှာပြင်၊ ဝင်းဒိုး သို့မဟုတ် ဧရိယာကို ရွေးပါ။ "
-"ဦးစွာ မီနူးဖွင့်ရန် လိုအပ်ပါက နှောင့်နှေးချိန်ကို သတ်မှတ်ပါ။ ဤကိရိယာသည် "
-"ဖိုလ်ဒါတစ်ခုထဲသို့ သိမ်းနိုင်ပြီး မျက်နှာပြင်ဓာတ်ပုံကို ကလစ်ပ်ဘုတ်ထဲသို့ "
-"ကူးယူနိုင်ပါသည်။"
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"release downloads ထဲတွင် PC များ၊ UEFI virtual machines များနှင့် Raspberry "
-"Pi 3–5 အတွက် prebuilt images များကို ရှာပါ။ Dragon Q6A-class နှင့် SpacemiT "
-"K1 board images များသည် စမ်းသပ်ဆဲဖြစ်သည်။ သင့် release အတွက် device guide "
-"နှင့် ရရှိနိုင်သော assets များကို စစ်ဆေးပါ။"
-
-msgid "Manage memory and power"
-msgstr "memory နှင့် power ကို စီမံခန့်ခွဲပါ"
-
-msgid "Manage shows current and available versions alongside download sizes."
-msgstr ""
-"download sizes များနှင့်အတူ current နှင့် available versions များကို "
-"စီမံခန့်ခွဲပါ။"
-
-msgid ""
-"Manage shows installed software and available updates. Review versions and "
-"sizes, update individually or together, and follow progress in Tasks."
-msgstr ""
-"installed software နှင့် available updates များကို စီမံခန့်ခွဲပါ။ versions "
-"နှင့် sizes များကို ပြန်လည်စစ်ဆေးပါ၊ တစ်ခုချင်းစီ သို့မဟုတ် အတူတကွ update "
-"လုပ်ပါ၊ Tasks ထဲတွင် တိုးတက်မှုကို ခြေရာခံပ"
-
-msgid "Architecture and boot coverage"
-msgstr "ဗိသုကာပညာနှင့် ဘူးတ်ဖုံးလွှမ်းမှု"
-
-msgid ""
-"Offers for the same app can appear together on one page. See the repository "
-"or Flatpak remote, select the offer you want, and keep a preferred source "
-"for that app."
-msgstr ""
-"တူညီသော app အတွက် offer များသည် စာမျက်နှာတစ်ခုတည်းပေါ်တွင် အတူတကွ "
-"ပေါ်လာနိုင်သည်။ repository သို့မဟုတ် Flatpak remote ကို ကြည့်ပါ၊ "
-"သင်လိုချင်သော offer ကို ရွေးချယ်ပါ၊ ထို app အတွက် ဦးစားပေး source တစ်ခုကို "
-"သိမ်းဆည်းထားပါ။"
-
-msgid "Connect to a session"
-msgstr "ဆက်စပ်မှုတစ်ခုသို့ ချိတ်ဆက်ပါ"
-
-msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
-msgstr ""
-"RDP client သို့မဟုတ် browser မှ သင့် UFLinux စက်သို့ ချိတ်ဆက်ပါ။ "
-"လော့ဂ်အင်ဝင်ထားသော အသုံးပြုသူတစ်ဦးစီသည် ကိုယ်ပိုင် desktop session တစ်ခု "
-"ရရှိပါသည်။"
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
-msgstr ""
-"Alpine Linux desktop ဖြစ်သော UFlinux ကို ရှာဖွေလေ့လာပါ။ PC၊ virtual machine "
-"နှင့် ရွေးချယ်ထားသော board များအတွက် ပုံများကို ဒေါင်းလုဒ်လုပ်ပါ။"
-
-msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
-msgstr ""
-"UFLinux Software တွင် ရှာဖွေလေ့လာပါ။ Catalog ရရှိနိုင်မှုသည် သင့် source "
-"များနှင့် architecture အပေါ် မူတည်ပါသည်။"
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
-msgstr ""
-"ISO များအတွက် SHA256SUMS သို့မဟုတ် disk image များအတွက် .sha256 sidecar ကို "
-"ထုတ်ဝေမှုတစ်ခုတည်းမှ ဒေါင်းလုဒ်လုပ်ပါ။ သင်ဒေါင်းလုဒ်လုပ်ထားသည့်အရာအတွက် "
-"အချက်အလက်ကို စစ်ဆေးပြီး ၎င်း၏ GitHub artifact attestation ကို အတည်ပြုပါ။"
-
-msgid "Read the installation guide"
-msgstr "တပ်ဆင်မှုလမ်းညွှန်ကို ဖတ်ပါ"
-
-msgid "Read the screen capture guide"
-msgstr "မျက်နှာပြင်ဓာတ်ပုံဖမ်းယူမှုလမ်းညွှန်ကို ဖတ်ပါ"
-
-msgid "Ready for browsing and email"
-msgstr "ဘရောက်ဇင်းနှင့် အီးမေးလ်အတွက် အသင့်ဖြစ်ပါပြီ"
-
-msgid "Record a walkthrough"
-msgstr "လမ်းညွှန်ဖြတ်သန်းမှုကို မှတ်တမ်းတင်ပါ"
-
-msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
-"you choose audio and quality."
-msgstr ""
-"မျက်နှာပြင် သို့မဟုတ် ရွေးချယ်ထားသော ဧရိယာကို မှတ်တမ်းတင်ပြီးနောက်၊ "
-"ရပ်တန့်ရန် သို့မဟုတ် ခေတ္တရပ်ရန် တာ့စ်ဘာ အချိန်တိုင်းကိရိယာကို အသုံးပြုပါ။ "
-"ဆက်တင်များတွင် မှတ်တမ်းတင်ခြင်း ဘက်အန်းဒ် ရရှိနိုင်/မရရှိနိုင်ကို ပြသပြီး "
-"အသံနှင့် အရည်အသွေးကို ရွေးချယ်နိုင်စေပါသည်။"
-
 msgid "Window tiling and displays"
 msgstr "ဝင်းဒိုးတိုင်းလင်းနှင့် မော်နီတာများ"
 
-msgid "Screenshots and screen recording"
-msgstr "စခရင်ဓာတ်ပုံများနှင့် စခရင်မှတ်တမ်းတင်ခြင်း"
+msgid "Work across virtual desktops"
+msgstr "ပုံတူဒက်စ်တော့များအကြား ပြောင်းလဲအသုံးပြုပါ"
 
-msgid ""
-"Search from Start, pin the apps you use most, and hover over a taskbar "
-"button to preview its windows. The clock opens a calendar and notification "
-"centre."
-msgstr ""
-"Start မှ ရှာဖွေပါ၊ သင်အများဆုံးအသုံးပြုသော အက်ပ်များကို ပင်န်လုပ်ပါ၊ "
-"တာ့စ်ဘာခလုတ်တစ်ခုအပေါ် မောက်စ်ဖြင့်ညွှန်ပြပြီး ၎င်း၏ဝင်းဒိုးများကို "
-"ကြိုတင်ကြည့်ရှုပါ။ နာရီသည် ပြက္ခဒိန်နှင့် အသိပေးချက်စင်တာကို ဖွင့်ပါသည်။"
+msgid "XFS on thin LVM"
+msgstr "thin LVM ပေါ်ရှိ XFS"
 
-msgid ""
-"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
-"and power settings to your machine."
-msgstr ""
-"UFLinux သည် Alpine Linux အပေါ် မည်သို့ တည်ဆောက်ထားပုံ၊ ဆော့ဖ်ဝဲလ်များကို "
-"မည်သို့ စီမံခန့်ခွဲပုံ၊ နှင့် သင့်စက်အတွက် မန်မိုရီနှင့် ပါဝါဆက်တင်များကို "
-"မည်သို့ လိုက်လျောညှိယူပုံကို ကြည့်ပါ။"
+msgid "YOUR MATCH"
+msgstr "သင့်ပွဲ"
 
-msgid ""
-"Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
-msgstr ""
-"ဝင်းဒိုးတစ်ခုကို ဒစ်စပလေး၏ထိပ်သို့ ဆွဲယူခြင်း သို့မဟုတ် Super+Z ကို "
-"နှိပ်ခြင်းဖြင့် လောင်းချ်တစ်ခုသို့ ချိတ်ဆက်ပါ။ ကြိုတင်သတ်မှတ်ထားသော "
-"လောင်းချ်ကို ရွေးချယ်ပါ သို့မဟုတ် သင့်ကိုယ်ပိုင် လောင်းချ်ကို ဒီဇိုင်းဆွဲပါ၊"
-" ထို့နောက် ဝင်းဒိုးများအကြား ကွာဟချက်များကို ချိန်ညှိပါ။"
-
-msgid ""
-"Software keeps the last catalog it downloaded from each source. If a "
-"repository cannot refresh, you can still browse its cached listings and see "
-"the refresh status."
-msgstr ""
-"ဆော့ဖ်ဝဲသည် ရင်းမြစ်တစ်ခုစီမှ ၎င်းဒေါင်းလုဒ်လုပ်ထားသည့် "
-"နောက်ဆုံးကတ်တလောက်ကို သိမ်းထားသည်။ ရီပိုဇိုတိုးတစ်ခုသည် ပြန်လည်အသစ်ဖြစ်အောင်"
-" မလုပ်နိုင်ပါက၊ ၎င်း၏ ကက်ရှ်လုပ်ထားသော စာရင်းများကို ဆက်လက်ကြည့်ရှုနိုင်ပြီး"
-" ပြန်လည်အသစ်ဖြစ်အောင်လုပ်ခြင်း အခြေအနေကိုလည်း ကြည့်ရှုနိုင်သည်။"
-
-msgid ""
-"The graphical installer guides you through setup from the live session."
-msgstr ""
-"ဂရပ်ဖစ် ထည့်သွင်းသူသည် လိုက်ဗ် ဆက်ရှင်မှ စတင်၍ စက်တပ်ဆင်မှုကို သင့်အား "
-"လမ်းညွှန်ပေးသည်။"
-
-msgid "The system underneath"
-msgstr "အောက်ခံစနစ်"
-
-msgid ""
-"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
-"derivatives retain the same license."
-msgstr ""
-"ဝေါလ်ပေတာသည် UFLinux ဒက်စ်တော့၏ စခရင်ရိုက်ပုံများတွင်လည်း ပေါ်လာသည်။ "
-"ဝေါလ်ပေတာ ဆင်းသက်လာသော ဗားရှင်းများသည် တူညီသော လိုင်စင်ကို "
-"ဆက်လက်ထိန်းသိမ်းထားသည်။"
-
-msgid "This release has no image for your selection."
-msgstr "ဤထုတ်ဝေမှုတွင် သင့်ရွေးချယ်မှုအတွက် ပုံမရှိပါ။"
-
-msgid "Try UFLinux"
-msgstr "UFLinux ကို စမ်းကြည့်ပါ"
-
-msgid ""
-"Try a live desktop, install on a PC, or start with a prebuilt image for a "
-"virtual machine or a listed board."
-msgstr ""
-"တိုက်ရိုက်ဒက်စ်တော့ကို စမ်းကြည့်ပါ၊ PC ပေါ်တွင် ထည့်သွင်းပါ၊ သို့မဟုတ် "
-"ဗာ့ချူရယ်မက်ရှင်း သို့မဟုတ် စာရင်းပါဘုတ်အတွက် ကြိုတည်ဆောက်ထားသော "
-"ရုပ်ပုံဖြင့် စတင်ပါ။"
-
-msgid "The Files context menu with actions for a selected folder"
-msgstr ""
-"ရွေးချယ်ထားသော ဖိုလ်ဒါအတွက် လုပ်ဆောင်ချက်များပါသည့် ဖိုင်များ နောက်ခံမီနူး"
-
-msgid "The Network menu shows connection controls and a shortcut to Settings."
-msgstr ""
-"ကွန်ရက်မီနူးတွင် ချိတ်ဆက်မှု ထိန်းချုပ်ခလုတ်များနှင့် ဆက်တင်များသို့ "
-"အတိုကောက်လမ်းကြောင်းကို ပြသထားသည်။"
-
-msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
-"device."
-msgstr ""
-"အဝေးထိန်းဒက်စ်တော့ ဝန်ဆောင်မှုသည် အသုံးပြုသူတစ်ဦးစီအတွက် သီးခြား Pila "
-"ဆက်ရှင်ကို စတင်သည်။ ၎င်းကို အခြားစက်ပစ္စည်းတစ်ခုမှ ဖွင့်ရန် မူရင်း RDP "
-"client သို့မဟုတ် ရွေးချယ်နိုင်သော browser client ကို အသုံးပြုပါ။"
-
-msgid "The UFLinux Web Browser in its default dark appearance"
-msgstr "၎င်း၏ မူလ အမှောင်ပုံစံရှိသော UFLinux ဝဘ်ဘရောက်ဇာ"
-
-msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
-msgstr "UFLinux ဝဘ်ဘရောက"
-
-msgid "UFLinux Software showing two example application updates"
-msgstr "UFLinux ဥပမာ အပလီကေးရှင်း အပ်ဒိတ် နှစ်ခုကို ပြသထားသော ဆော့ဖ်ဝဲ"
-
-msgid ""
-"UFLinux Web Browser pairs Firefox ESR with uBlock Origin and HTTPS-Only "
-"Mode. Hylki handles email, while Text Editor, Papers, and Loupe cover text, "
-"PDFs, and images."
-msgstr ""
-"UFLinux ဝဘ်ဘရောက်ဇာသည် Firefox ESR ကို uBlock Origin နှင့် HTTPS-Only Mode "
-"တို့နှင့် တွဲစပ်ထားသည်။ Hylki သည် အီးမေးလ်ကို ကိုင်တွယ်ပြီး၊ Text Editor၊ "
-"Papers နှင့် Loupe တို့သည် စာသား၊ PDF များနှင့် ပုံများကို ကိုင်တွယ်သည်။"
-
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux သည် အခြေခံစနစ်အတွက် Alpine Linux၊ OpenRC ဝန်ဆောင်မှုများနှင့် APK "
-"ကို အသုံးပြုသည်။ ပရောဂျက်သည် လက်မှတ်ရေးထိုးထားသော စနစ်နှင့် အပလီကေးရှင်း "
-"ပက်ကေ့ချ်များကို ထုတ်ဝေပြီး၊ ဂရပ်ဖစ် အပ်ဒိတ်များကို UFLinux "
-"ဆော့ဖ်ဝဲမှတစ်ဆင့် ရယူနိုင်သည်။"
-
-
-msgid "The UFLinux graphical installer welcome screen"
-msgstr "UFLinux ဂရပ်ဖစ် ထည့်သွင်းသူ ကြိုဆိုမျက်နှာပြင်"
-
-msgid "UFLinux Files"
-msgstr "UFLinux ဖိုင်များ"
-
-msgid "UFLinux Software"
-msgstr "UFLinux ဆော့ဖ်ဝဲ"
-
-msgid "Read the Software centre guide"
-msgstr "Software centre လမ်းညွှန်ကို ဖတ်ပါ"
-
-msgid "Read the browser guide"
-msgstr "browser လမ်းညွှန်ကို ဖတ်ပါ"
-
-msgid "Read the desktop guide"
-msgstr "desktop လမ်းညွှန်ကို ဖတ်ပါ"
-
-msgid "Release downloads"
-msgstr "downloads များကို ထုတ်ဝေပါ"
-
-msgid "Read about memory compression"
-msgstr "မန်မိုရီ ကွန်ပရက်ရှင်းအကြောင်း ဖတ်ပါ"
-
-msgid "Read about updates and packages"
-msgstr "အပ်ဒိတ်များနှင့် ပက်ကေ့ချ်များအကြောင်း ဖတ်ပါ"
-
-msgid "Manage updates"
-msgstr "အပ်ဒိတ်များကို စီမံခန့်ခွဲခြင်း"
-
-msgid "Browse cached listings when a source is offline"
-msgstr ""
-"ရင်းမြစ်သည် အော့ဖ်လိုင်းဖြစ်နေချိန်တွင် ကက်ရှ်လုပ်ထားသော စာရင်းများကို "
-"ကြည့်ရှုပါ"
-
-msgid "Keep two windows in view"
-msgstr "Windows နှစ်ခုကို မြင်ကွင်းထဲတွင် ထားပါ"
-
-msgid ""
-"Remote Desktop is off on a fresh install and can be enabled in Settings."
-msgstr ""
-"အသစ်ထည့်သွင်းခြင်းတွင် Remote Desktop ကို ပိတ်ထားပြီး Settings တွင် "
-"ဖွင့်နိုင်သည်။"
-
-msgid "Review the configuration"
-msgstr "ပြင်ဆင်သတ်မှတ်ချက်များကို ပြန်လည်စစ်ဆေးပါ"
-
-msgid "See supported devices"
-msgstr "ပံ့ပိုးထားသေ"
-
-msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr ""
-"ဆက်တင်များတွင် မည်သည့်အသုံးပြုသူများ သို့မဟုတ် အဖွဲ့များက "
-"လော့ဂ်အင်ဝင်နိုင်မည်ကို ရွေးချယ်ပါ။ ဆက်ရှင်ကန့်သတ်ချက်များကို သတ်မှတ်ပါ၊ "
-"ဘရောက်ဇာကလိုင်းယင့်ကို ဖွင့်ခြင်း သို့မဟုတ် ပိတ်ခြင်း ပြုလုပ်ပါ၊ ထို့အပြင် "
-"သင့်ဆက်တင်အတွက် ကုဒ်များကို ရွေးချယ်ပါ။"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux၊ OpenRC နှင့် APK"
-
-msgid "Apps and software"
-msgstr "အက်ပ်များနှင့် ဆော့ဖ်ဝဲ"
-
-msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
-msgstr ""
-"ဒစ်ခ်တစ်ခု မရွေးချယ်မီ ဒက်စ်တော့ကို စမ်းသုံးကြည့်ရန် ကိုက်ညီသော ISO ကို "
-"ဘွတ်ဖွင့်ပါ။ ထည့်သွင်းသူသည် ပြောင်းလဲမှုများကို ပြန်လည်စစ်ဆေးခြင်းမပြုမီ "
-"ဘာသာစကား၊ ကီးဘုတ်၊ အကောင့်နှင့် ရွေးချယ်နိုင်သော ဆော့ဖ်ဝဲအုပ်စုများကို "
-"သတ်မှတ်ခွင့်ပြုပါသည်။"
-
-msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
-msgstr ""
-"ပရိုဆက်ဆာ၊ ဂရပ်ဖစ်၊ သိုလှောင်မှုနှင့် လည်ပတ်မှုစနစ်တို့ကို စစ်ဆေးရန် System "
-"Information ကို ဖွင့်ပါ။ Mission Center သည် အရင်းအမြစ်အသုံးပြုမှုနှင့် "
-"လည်ပတ်နေသော လုပ်ငန်းစဉ်များကို တိုက်ရိုက်"
-
-msgid "Compare device images"
-msgstr "စက်ပစ္စည်းပုံများကို နှိုင်းယှဉ်ပါ"
-
-msgid "Connect drives and shares"
-msgstr "ဒရိုက်များနှင့် မျှဝေမှုများကို ချိတ်ဆက်ပါ"
-
-msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"SMB၊ NFS၊ SFTP၊ WebDAV သို့မဟုတ် FTP share များနှင့် ချိတ်ဆက်ပြီး Network "
-"view မှ ပြန်လည်ချိတ်ဆက်ပါ။ USB drive များသည် unmount နှင့် eject "
-"ထိန်းချုပ်ခလုတ်များပါရှိသော sidebar တွင် ပေါ်လာပါသည်။"
-
-msgid "Start a private session"
-msgstr "သီးသန့်ဆက်စပ်မှုတစ်ခု စတင်ပါ"
-
-msgid "Start menu and pinned apps on the taskbar."
-msgstr "စတင်မီနူးနှင့် တာ့စ"
-
-msgid "See the desktop"
-msgstr "ဒက်စ်တော့ကို ကြည့်ပါ"
-
-msgid "See what the machine is doing"
-msgstr "စက်က ဘာလုပ်နေသလဲဆိုတာ ကြည့်ပါ"
-
-msgid "See where an app comes from"
-msgstr "အက်ပ်တစ်ခု ဘယ်ကလာသလဲဆိုတာ ကြည့်ပါ"
-
-msgid "Select the server type before entering the address."
-msgstr "လိပ်စာမထည"
-
-msgid "Match video formats to your hardware"
-msgstr "ဗီဒီယိုဖော်မတ်များကို သင့်ဟာ့ဒ်ဝဲနှင့် ကိုက်ညီအောင် ပြုလုပ်ပါ"
-
-msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
-msgstr ""
-"ဖိုင်မန်နေဂျာတွင် ခွဲထားသောမြင်ကွင်းများ၊ ကြိုကြည့်မှုများနှင့် "
-"အာကိုက်ဗ်ကိရိယာများဖြင့် ဒေသတွင်းဖိုလ်ဒါများ၊ USB"
-
-msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
-msgstr ""
-"စမ်းသပ်ရုပ်ပုံ။ SpacemiT K1 တွင် serial console ကို အသုံးပြုရန် စီစဉ်ထားသည်။"
-
-msgid ""
-"Experimental image. The current Dragon Q6A boot chain still needs physical "
-"validation."
-msgstr ""
-"စမ်းသပ်ရုပ်ပုံ။ လက်ရှိ Dragon Q6A boot chain သည် ရုပ်ပိုင်းဆိုင်ရာ "
-"အတည်ပြုမှု လိုအပ်နေဆဲဖြစ်သည်။"
-
-msgid ""
-"Find apps, pick an APK or Flatpak source where available, and see what will "
-"change before you update."
-msgstr ""
-"အက်ပ်များကို ရှာပါ၊ ရနိုင်ပါက APK သို့မဟုတ် Flatpak ရင်းမြစ်တစ်ခုကို ရွေးပါ၊"
-" ပြီးနော"
-
-msgid "System Information guide"
-msgstr "စနစ်အချက်အလက် လမ်းညွှန်"
-
-msgid "System Information shows an overview of the current machine."
-msgstr "စနစ်အချက်အလက်သည် လက်ရှိစက်၏ ခြုံငုံသုံးသပ်ချက်ကို ပြသသည်။"
-
-msgid "Take a screenshot without leaving the desktop"
-msgstr "ဒက်စ်တော့မှ မထွက်ဘဲ စခရင်ဓာတ်ပုံ ရိုက်ယူပါ"
-
-msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
-msgstr ""
-"UFLinux Software သည် ပြင်ဆင်ထားသော APK repository များနှင့် Flatpak remote "
-"များကို ကတ်တလောက်တစ်ခုတည်းအဖြစ် စုစည်းပေးသည်။ app စာမျက်နှာတွင် ရရှိနိုင်သော"
-" source တစ်ခုကို ရွေးချယ်ပြီး Manage အောက်တွင် အပ်ဒိတ်များအတွက် စစ်ဆေးပါ။"
-
-msgid "The UFLinux desktop"
-msgstr "UFLinux ဒက်စ်တော့"
-
-msgid ""
-"The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
-msgstr ""
-"codec filter သည် ရရှိနိုင်သော hardware decoding အပေါ် အခြေခံ၍ ဆိုက်များသို့ "
-"ကြော်ငြာထားသည့် video format များကို ကန့်သတ်သည်။ ပံ့ပိုးထားသော ဆိုက်များသည် "
-"စက်က hardware ဖြင့် decode လုပ်နိုင်သော format တစ်ခုကို ရွေးချယ်နိုင်သည်။"
-
-msgid ""
-"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
-msgstr ""
-"လက်ရှိ build matrix သည် BIOS နှင့် UEFI ရှိ x86_64 ISOs များကို စစ်ဆေးပြီး "
-"အခြား ISOs များအတွက် architecture-specific boot နှင့် installation "
-"စမ်းသပ်မှုများကို အသုံးပြုသည်။ device images များတွင် သီးခြား validation "
-"coverage ရှိသည်။"
-
-
-msgid "Browse the web Store"
-msgstr "ဝဘ်ဆိုဒ် စတိုးကို ကြည့်ရှုပါ"
-
-msgid "Browse published packages"
-msgstr "ထုတ်ဝေပြီးသော package များကို ကြည့်ရှုပါ"
-
-msgid "Learn about browser extensions"
-msgstr "ဘရောက်ဇာ တိုးချဲ့ပစ္စည်းများအကြောင်း လေ့လာပါ"
-
-msgid "Pick a prebuilt image"
-msgstr "ကြိုတည်ဆောက်ပြီးသား ပုံရိပ်တစ်ခုကို ရွေးချယ်ပါ"
-
-msgid "Read the Remote Desktop guide"
-msgstr "Remote Desktop လမ်းညွှန်ကို ဖတ်ပါ"
-
-msgid "Read the Files guide"
-msgstr "ဖိုင်များ ဖတ်ရန် လမ်းညွှန်"
-
-msgid "Choose your hardware to see available images."
-msgstr "ရရှိနိုင်သော ပုံများကို ကြည့်ရန် သင့်ဟာ့ဒ်ဝဲကို ရွေးချယ်ပါ။"
-
-msgid "Print Screen opens the capture overlay."
-msgstr "Print Screen သည် ဖမ်းယူမှု အပေါ်ထပ်မျက်နှာပြင်ကို ဖွင့်ပေးသည်။"
-
-msgid "Pila previews the window position before you drop it."
-msgstr "ပီလာသည် ဝင်းဒိုးကို ချမထားမီ ၎င်း၏တည်နေရာကို ကြိုတင်ကြည့်ရှုပြသသည်။"
-
-msgid "Start with fewer distractions"
-msgstr "အာရုံနှောင့်ယှက်မှု နည်းသည့်အရာများဖြင့် စတင်ပါ"
-
-msgid "Try the live desktop on a PC"
-msgstr "PC ပေါ်တွင် တိုက်ရိုက် ဒက်စတော့ကို စမ်းကြည့်ပါ"
-
-msgid "Use quick settings"
-msgstr "အမြန်ဆက်တင်များကို အသုံးပြုပါ"
-
-msgid "The Connect to Server dialog with address and login fields"
-msgstr ""
-"လိပ်စာနှင့် လော့ဂ်အင်အကွက်များပါသော ဆာဗာနှင့်ချိတ်ဆက်ရန် ဒိုင်ယာလော့ဂ်"
-
-msgid "UFLinux Files with the Home folder, sidebar, and view controls"
-msgstr ""
-"UFLinux Home ဖိုလ်ဒါ၊ ဘေးဘား နှင့် ကြည့်ရှုမှု ထိန်းချုပ်ခလုတ်များ ပါဝင်သော "
-"ဖိုင်များ"
-
-msgid ""
-"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
-"options, and Alpine Linux foundation."
-msgstr ""
-"UFLinux ဒက်စ်တော့၊ အက်ပ်များ၊ မျက်နှာပြင်ဓာတ်ပုံရိုက်ယူခြင်း၊ "
-"အဝေးထိန်းဒက်စ်တော့၊ ဟာ့ဒ်ဝဲရွေးချယ်စရာများ နှင့် Alpine Linux အခြေခံတို့ကို "
-"ကြည့်ပါ။"
-
-msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
-msgstr ""
-"ပန်နယ်မှ Open Network၊ Bluetooth၊ အသံ သို့မဟုတ် Power ကို ဖွင့်ပါ။ "
-"မော်နီတာများကို နေရာချထားပြီး Settings တွင် ၎င်းတို့၏ စကေးကို ချိန်ညှိပါ။ "
-"Appearance သည် အမှောင်နှင့် အလင်းစတိုင်များကို ထိန်းချုပ်ပြီး နောက်ခံကို "
-"ရွေးချယ်နိုင်စေပါသည်။"
+msgid "Your hardware. Your Linux."
+msgstr "သင့်ဟာ့ဒ်ဝဲ။ သင့်လင်းနပ်စ"
 
 msgid ""
 "uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
 "and prompts you before opening a site that only supports HTTP."
 msgstr ""
-"uBlock Origin ပါဝင်ပါသည်။ HTTPS-Only Mode သည် လုံခြုံသောချိတ်ဆက်မှုကို "
-"ဦးစွာစမ်းသပ်ပြီး HTTP ကိုသာ ပံ့ပိုးသော ဝဘ်ဆိုက်တစ်ခုကို မဖွင့်မီ သင့်အား "
-"အသိပေးမေးမြန်းပါသည်။"
+"uBlock Origin ပါဝင်ပါသည်။ HTTPS-Only Mode သည် လုံခြုံသောချိတ်ဆက်မှုကို ဦးစွာစမ်းသပ်ပြီး HTTP "
+"ကိုသာ ပံ့ပိုးသော ဝဘ်ဆိုက်တစ်ခုကို မဖွင့်မီ သင့်အား အသိပေးမေးမြန်းပါသည်။"
 
-msgid ""
-"Find processor, graphics, and storage details in System Information. Use "
-"Mission Center to see which apps are using CPU or memory in real time."
-msgstr ""
-"စနစ်အချက်အလက်တွင် ပရိုဆက်ဆာ၊ ဂရပ်ဖစ်နှင့် သိုလှောင်မှုဆိုင်ရာ "
-"အသေးစိတ်အချက်အလက်များကို ရှာပါ။ မည်သည့်အက်ပ်များက CPU သို့မဟုတ် မန်မိုရီကို "
-"အချိန်နှင့်တစ်ပြေးညီ အသုံးပြုနေသည်ကို ကြည့်ရန် Mission Center ကို "
-"အသုံးပြုပါ။"
+msgid "{count} languages"
+msgstr "ဘာသာစကား {count} ခု"
 
-msgid "Check for updates in the live session"
-msgstr "သက်တမ်းတိုးမှုအတွက် ဆန်းသစ်မှုရှိမရှိ စစ်ဆေးပါ"
+msgid "← Back"
+msgstr "← နောက်သို့"
 
-msgid "Choose a display language on first boot."
-msgstr "ပထမဆုံး စတင်ချိန်တွင် ဖော်ပြရန် ဘာသာစကားကို ရွေးပါ။"
-
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"လုပ်ဆောင်ချက်ဘောင် ထိန်းချုပ်မှု များကို ဖော်ပြရန်နှင့် အသွင်တူ desktop "
-"များကို စီမံရန် ရွေးချယ်ပါ"
-
-msgid "Get system packages and apps from one repository"
-msgstr ""
-"စနစ်ပက်ကေ့ချ်များနှင့် အက်ပလီကေးရှင်းများကို တစ်ခုတည်းသော သိုလှောင်မှုမှရယူပါ"
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"UFlinux ကိုစမ်းသပ်နေစဉ် Open Software "
-"ကိုနှင့်လက်ဖြင့်အရင်းအမြစ်များကိုစစ်ဆေးရန် Refresh ကိုရွေးချယ်ပါ. "
-"အလိုအလျောက်စစ်ဆေးမှုများကို ရွေးချယ်မှုများတွင် ခွင့်ပြုပါက "
-"တပ်ဆင်ထားသောစနစ်တွင် ဆက်လက်လုပ်ဆောင်ပါ"
-
-msgid "Read about software updates"
-msgstr "ဆော့ဖ်ဝဲလ်အသစ်များအကြောင်းဖတ်ပါ"
-
-msgid "Read the first-boot guide"
-msgstr "ပထမဦးဆုံး စတင်ရန်လမ်းညွှန်ကိုဖတ်ပါ"
-
-msgid "Read the upgrade guide"
-msgstr "အဆင့်မြှင့်တင်ရန်လမ်းညွှန်ကိုဖတ်ပါ"
-
-msgid "Search from the taskbar"
-msgstr "လုပ်ဆောင်ချက်ဘားတန်းမှ ရှာဖွေ"
-
-msgid "See more in the file list"
-msgstr "ဖိုင်စာရင်းတွင်ပိုမိုကြည့်ရှုပါ"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "ဖိုင်ကို ရွေးပြီး နမူနာကို ဖွင့်ဖို့ Space ကို နှိပ်ပါ။"
-
-msgid "Set up a preinstalled computer"
-msgstr "စက်ထဲသို့ ထည့်သွင်းထားသော ကွန်ပျူတာတစ်ခုကို တည်ဆောက်ပါ"
-
-msgid "Set your language and region"
-msgstr "ဘာသာစကားနှင့်ဒေသကိုသတ်မှတ်ပါ"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "ဘာသာစကားရွေးချယ်မှုနှင့်အတူ UFLinux တည်ဆောက်မှုကြိုဆိုခြင်းမျက်နှာပြင်"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"UFLinux ဖိုင်တွဲဘေးရှိ နမူနာပြခန်းတွင် ဓာတ်ပုံတစ်ခုကို ပြသနေသော ဖိုင်များ"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"UFlinux Setup ကို device ကိုပုံရိပ်များနှင့် OEM "
-"တပ်ဆင်ခြင်းနှင့်အတူပြင်ဆင်ထားသောကွန်ပျူတာများပေါ်တွင်ဖွင့်လှစ်သည်။ ပိုင်ရှင်က"
-" ဘာသာစကားကို ရွေး၊ ကီးဘုတ်ကို စမ်းသပ်၊ အကောင့်တစ်ခု ဖန်တီးသည်။ တပ်ဆင်မှုသည် "
-"အင်တာနက်မပါဘဲ ပြီးဆုံးနိုင်သည်။"
-
-msgid ""
-"Use View and sort to resize icons independently in the grid, list, and "
-"columns. Local files can show video frames, PDF first pages, or embedded "
-"album art. Press Space for a preview or right-click a local item to create a "
-"desktop shortcut."
-msgstr ""
-"အသုံးပြု View နှင့်ဂရစ်, စာရင်းနှင့်ကော်လံများတွင်သီးခြား icon "
-"များကိုအရွယ်အစားပြန်ချိန်ညှိရန်အဆင့်သတ်မှတ်ပါ။ အတွင်းပိုင်းဖိုင်များဗီဒီယို "
-"frame များပြသနိုင်သည်, PDF ပထမဦးဆုံးစာမျက်နှာများ, သို့မဟုတ် embedded "
-"အယ်လ်ဘမ်အနုပညာ. ရှေ့ဆက်သွားရန်အတွက် Space ကိုနှိပ်ပါ၊ ဒါမှမဟုတ် desktop "
-"shortcut တစ်ခုဖန်တီးရန် အတွင်းပိုင်း အရာတစ်ခုကို ညာကလစ်နှိပ်ပါ။"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"ဖိုင်များနှင့် သတ်မှတ်ချက်များကို desktop တစ်ခုနှင့် ၎င်း၏ဘေးတွင်ရှိသော "
-"desktop အလွတ်တွင်ပြသသည့် အကျဉ်းချုပ်"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"အကျဉ်းချုပ်တွင် ဖွင့်ထားသော ဝင်းဒိုးများနှင့် ဒစ်ဂျစ်တယ် ဓာတ်ပုံသေးငယ်များကို"
-" ပြသည်။ ရွှေ့ရန်အတွက် ဝင်းဒိုကို ဓာတ် ပုံသေးငယ်ပေါ်သို့ ဆွဲချပါ။"
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"ရှာဖွေမှုစာရင်းများအပေါ်ဖိုင်များနှင့်လိုက်ဖက်သော apps "
-"ကိုပြသနှင့်ရွေးချယ်ထားသောရလဒ်များအတွက်လုပ်ဆောင်ချက်များကိုပြသ."
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"ရှာဖွေရေးအကွက် သို့မဟုတ် သင်္ကေတကို ရွေးပါ။ ခြုံငုံမြင်ကွင်းကို ပြရန် "
-"သို့မဟုတ် ဖျောက်ရန် ရွေးပြီး လည်ပတ်နေသော အက်ပ်များထဲမှ လုပ်ဆောင်ချက်ဘားတွင် "
-"ပြမည့် အက်ပ်များကို ရွေးပါ။"
-
-msgid "Choose your desktop controls"
-msgstr "ဒက်စ်တော့ ထိန်းချုပ်မှုများကို ရွေးပါ"
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"ဆက်တင်များတွင် ဖော်ပြမည့် ဘာသာစကား၊ ဒေသဆိုင်ရာ ဖော်ပြပုံများနှင့် "
-"ကီးဘုတ်အပြင်အဆင်ကို ရွေးပါ။ ဘာသာပြန်ဆိုချက်ရှိပါက စတင်မီနူးတွင် ပါဝင်ပြီးသား "
-"အက်ပ်များ၏ အမည်နှင့် ဖော်ပြချက်များကို ရွေးထားသော ဘာသာစကားဖြင့် ပြသသည်။"
-
-msgid "Configure the desktop"
-msgstr "ဒက်စ်တော့ကို စီစဉ်သတ်မှတ်ပါ"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"လုပ်ဆောင်ချက်ဘား၊ ဖိုင်ရှာဖွေမှုနှင့် ပုံတူဒက်စ်တော့များအတွက် "
-"ထိန်းချုပ်မှုများပါသော ဒက်စ်တော့ဆက်တင်များ"
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Super+Tab ဖြင့် ခြုံငုံမြင်ကွင်းကို ဖွင့်ပြီး ဒက်စ်တော့များအကြား "
-"ဝင်းဒိုးများကို ဆွဲရွှေ့ပါ။ Pila သည် ဒက်စ်တော့အလွတ်တစ်ခု အဆင်သင့်ထားပေးသည်။ "
-"ဆက်တင်များ → ဒက်စ်တော့တွင် ဒက်စ်တော့တစ်ခုတည်း သုံးရန် ရွေးနိုင်ပြီး "
-"လုပ်ဆောင်ချက်ဘား အထိန်းများနှင့် လှုပ်ရှားမှု အထူးပြုလုပ်ချက်များကို "
-"ပြင်ဆင်နိုင်သည်။"
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"ဖိုင်များအက်ပ် အသုံးပြုသည့် အညွှန်းတွင် အက်ပ်နှင့် ဖိုင်များကို ရှာရန် "
-"Super+S နှိပ်ပါ သို့မဟုတ် ရှာရန်ကို နှိပ်ပါ။ ရလဒ်များကို အက်ပ် သို့မဟုတ် "
-"ဖိုင်အလိုက် စစ်ထုတ်နိုင်ပြီး ရလဒ်ကို မဖွင့်မီ မြားခလုတ်များဖြင့် "
-"အသေးစိတ်ကြည့်နိုင်သည်။"
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr ""
-"ကိုက်ညီသည့် အက်ပ်များနှင့် ဖိုင်တစ်ဖိုင်ကို ပြသနေသော လုပ်ဆောင်ချက်ဘား "
-"ရှာဖွေမှု"
-
-msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
-"one signed APKv3 repository. Check the upgrade guide before moving an "
-"existing installation to it."
-msgstr ""
-"UFlinux သည် အက်ပ်များ၊ စနစ်ပက်ကေ့ချ်များ၊ GPU ဒရိုင်ဘာများနှင့် ကာနယ်များကို "
-"ဒစ်ဂျစ်တယ်လက်မှတ်ထိုးထားသော APKv3 သိုလှောင်ရုံတစ်ခုတည်းတွင် ထုတ်ဝေသည်။ "
-"လက်ရှိတပ်ဆင်ထားသော စနစ်ကို ထိုသိုလှောင်ရုံသို့ မပြောင်းရွှေ့မီ "
-"အဆင့်မြှင့်တင်မှု လမ်းညွှန်ကို ဖတ်ပါ။"
-
-msgid "Use Start and taskbar Search"
-msgstr "စတင်မီနူးနှင့် လုပ်ဆောင်ချက်ဘား ရှာဖွေမှုကို အသုံးပြုပါ"
-
-msgid "Use the desktop in your language"
-msgstr "ဒက်စ်တော့ကို သင့်ဘာသာစကားဖြင့် အသုံးပြုပါ"
-
-msgid "Work across virtual desktops"
-msgstr "ပုံတူဒက်စ်တော့များအကြား ပြောင်းလဲအသုံးပြုပါ"
-
-msgid "Adjust the browser toolbar"
-msgstr "ဘရောက်ဇာ တိုဘားကို ချိန်ညှိပါ"
-
-msgid "Arrange and pin apps"
-msgstr "အက်ပ်များကို စီစဉ်ပြီး တွဲချပါ"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "ဒက်စ်တော့နှင့် တာ့စ်ဘားပေါ်ရှိ တိုက်ရိုက်လင့်များကို စီစဉပါ"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"တပ်ဆင်မှုနှင့် ပထမဆုံး စတင်သတ်မှတ်မှု နှစ်ခုစလုံးတွင် ဆက်တင်များရှိ "
-"ကွန်ရက်ထိန်းချုပ်မှုများကို သုံးနိုင်သည်။ ထိုထိန်းချုပ်မှုများတွင် "
-"ဖျောက်ထားသော Wi-Fi၊ လိပ်စာကို ကိုယ်တိုင်သတ်မှတ်ခြင်းနှင့် WireGuard ပါဝင်သည်။"
-" ကိုယ်ပိုင်တပ်ဆင်မှုတွင် သိမ်းထားသော ချိတ်ဆက်မှုများ ဆက်ရှိနေသည်။ OEM "
-"တပ်ဆင်မှုတွင် ပထမဆုံး စက်စတင်ချိန်၌ ပိုင်ရှင်က ကွန်ရက်ကို သတ်မှတ်သည်။"
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"တပ်ဆင်ပြီးသော အက်ပ်များကို ရှာဖွေပြီး ဖွင့်ရန် ဘေးဘားတွင် အက်ပ်များကို "
-"ရွေးချယ်ပါ။ အက်ပ်တစ်ခုကို ဒက်စ်တော့ သို့မဟုတ် တာ့စ်ဘားသို့ ဆွဲသွားပြီး "
-"အမြဲတမ်း ရရှိနိုင်အောင် ထားပါ။"
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr "တပ်ဆင်ထားသော အက်ပ်များကို ကြည့်ရန် ဘေးဘောင်ရှိ «အက်ပ်များ» ကို ရွေးပါ။"
-
-msgid "Connect during installation or first boot"
-msgstr "တပ်ဆင်နေစဉ် သို့မဟုတ် ပထမဆုံး စတင်မှုတွင် ဆက်သွယ်ပါ"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"ဒက်စတော့ဖြတ်လမ်းတစ်ခု ဖန်တီးရန် စတင်မီနူး သို့မဟုတ် ဖိုင်များမှ အက်ပ်ကို "
-"ဆွဲယူပါ။ ပင်တွဲရန် လုပ်ဆောင်စရာတန်းရှိ အက်ပ်ဖွင့်ကိရိယာများကြားတွင် ချထားပါ။ "
-"ဒက်စတော့အိုင်ကွန် အများအပြားကို ရွေးချယ်ပြီး အတူရွှေ့နိုင်သည်။"
-
-msgid "Open installed apps from Files"
-msgstr "ဖိုင်များမှ တပ်ဆင်ပြီးသော အက်ပ်များကို ဖွင့်ပါ"
-
-msgid "Select several desktop icons to move them together."
-msgstr "တစ်ပြိုင်နက် ရွှေ့ရန် ဒက်စ်တော့ အိုင်ကွန်များကို ရွေးချယ်ပါ။"
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"သတ်မှတ်ချက်များ → ဒက်စ်တော့ တွင် ဒက်စ်တော့တစ်ခုတည်းမှ ဒိုင်းနမစ် "
-"ဒက်စ်တော့များသို့ ပြောင်းပါ။ Super+Tab ဖြင့် ခြုံငုံမြင်ကွင်းကို ဖွင့်ပြီး "
-"ဒက်စ်တော့ကြားတွင် ဝင်းဒိုးများကို ဆွဲရွှေ့ပါ။ ဒိုင်းနမစ် မုဒ်တွင် Pila သည် "
-"ဒက်စ်တော့လွတ်တစ်ခုကို အဆင်သင့် ထားရှိသည်။"
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr "တပ်ဆင်ထားသော အက်ပ်များကို ပြသသည့် UFLinux ဖိုင်၏ «အက်ပ်များ» စာမျက်နှာ"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"မူလ အလျားလိုက်အစီအစဉ်တွင် ဘေးဘောင်ခလုတ်ကို ဖျောက်ထားသည်။ ၎င်းကို ပြရန် "
-"about:config တွင် browser.uflinux.showSidebarButton သတ်မှတ်ချက်ကို ဖွင့်ပါ။"
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "UFLinux ဒက်စ်တော့ရှိ ရွေးချယ်ထားသော အိုင်ကွန် သုံးခု"
-
-msgid "XFS on thin LVM"
-msgstr "thin LVM ပေါ်ရှိ XFS"
+# Matched against installed GNOME translation catalogs.

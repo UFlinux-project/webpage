@@ -10,14 +10,22 @@ python3 scripts/build.py
 python3 -m http.server 8000 --directory dist
 ```
 
-Production builds fetch the latest stable release. GitHub rate limits, server errors and connection failures use the maintained production snapshot in data/releases.json and log a warning. Invalid metadata still fails the build. For reproducible development without GitHub access:
+Production builds fetch the latest stable release from GitHub and fail when that call fails, so one commit publishes one version string. To publish the maintained production snapshot in data/releases.json instead, ask for it: `python3 scripts/build.py --snapshot-on-error` falls back on a rate limit, server error or connection failure and logs a warning. Invalid metadata always fails the build. For reproducible development without GitHub access:
 
 ```sh
 python3 scripts/build.py --offline
 python3 -m unittest discover -s tests -v
 ```
 
-The offline fixture is for tests/development only. It is never a production fallback.
+The offline fixture in `tests/release-fixture.json` is for tests and development only, and a test keeps it in step with the published release.
+
+The suites are `unittest`, not `pytest`: `python3 -m unittest discover -s tests` is the whole command, and nothing needs installing beyond `npm ci`. Almost all of what the suite costs is the one build of every page that its `setUpClass` makes and that nearly every test then only reads. While editing markup, point that build at the tree you already have and skip the three tests that rebuild the site themselves:
+
+```sh
+UFLINUX_MARKUP_ONLY=1 python3 -m unittest discover -s tests
+```
+
+That skips the build and the three tests that do one of their own: about 55 s against the 250 s the full suite takes, the rest of it being four walks over every page, which parse each one for headings, links, icons and Open Graph tags. It reads `dist/` as it stands, and says so plainly if there is nothing there to read yet. `rm -rf dist` is the clean; the build stages a site in a `.build-*` directory and swaps it in at the end, so an interrupted build leaves the last good site standing.
 
 ## Existing Cloudflare Pages project
 
@@ -37,7 +45,9 @@ The canonical origin defaults to https://uflinux.org. Change it through `SITE_OR
 
 The wizard only recommends recognized assets actually present in the latest stable release. Unknown ISO/disk images appear in the list without recommendation. Results are noindex and omitted from the sitemap. Language links use full navigation to update document language reliably. External image downloads never use HTMX or preloading.
 
-Edit English source strings in the generator, run `python3 scripts/extract-locales.py`, and update the Czech catalog. Images link directly to GitHub Releases. The guide and navbar link to the matching language route on docs.uflinux.org. The last navbar item links to the Czech storefront from Czech pages and to the root storefront from other pages. Review hardware status copy when project support changes.
+Write **UFLinux** in sentence text and **UFlinux** only where the wordmark itself is what is shown: the logo, the `.wordmark` spans, the ` · UFlinux` title suffix, `og:site_name`, the schema.org names and the repository names. Catalogues follow the same rule so a translated page cannot drift the other way.
+
+Edit English source strings in the generator and run `python3 scripts/extract-locales.py`. It scans every Python file under `scripts/`, rewrites `po/uflinux-webpage.pot`, and prunes entries the sources no longer contain from every catalogue; `tests/test_site.py` asserts the template, the sources and every catalogue still agree. Update the Czech catalog by hand. Images link directly to GitHub Releases. The guide and navbar link to the matching language route on docs.uflinux.org. The last navbar item links to the Czech storefront from Czech pages and to the root storefront from other pages. Review hardware status copy when project support changes.
 
 Artwork sources, adaptations, and licenses are credited on /credits/ and /cs/credits/. To recreate wallpaper assets, run `python3 scripts/prepare-assets.py` with Pillow and FFmpeg with libaom installed; production builds use the prepared assets. Preserve the original Ivy JPEG as the source for those derivatives.
 
@@ -58,7 +68,9 @@ Ubuntu uses a Google Fonts stylesheet link with display=swap, which Cloudflare F
 
 After deployment, inspect the custom-domain network requests to verify Cloudflare rewrites font delivery to same-origin URLs. Do not infer activation from a local preview. Documentation: https://developers.cloudflare.com/speed/optimization/content/fonts/
 
-Assets keep their original filenames without content hashes or cache-busting parameters. Browsers may cache assets but must revalidate them before reuse. The header links to a searchable language directory. Cards retain the current page when scripts run, and always link to localized homepages. English and native names and territory flags are in `po/language-cards.json`, mirrored in the docs.
+Every published `/assets/` URL carries a `?v=` digest of that file's own bytes, so the build serves the whole directory as `public, max-age=31536000, immutable` and a rebuilt file cannot be hidden behind a name a browser already holds. `dist/_headers` keeps the two blocks apart: Cloudflare Pages applies every matching rule and joins repeated headers with a comma, so the broad `/*` block sets only the security headers and lets Pages' own revalidate-by-default answer stand for documents and for the two generated JSON files at the site root, `/releases.json` and `/language-routes.json`. The header links to a searchable language directory. Cards retain the current page when scripts run, and always link to localized homepages. English and native names and territory flags are in `po/language-cards.json`, mirrored in the docs.
+
+Cloudflare Pages serves `dist/404.html` for every unmatched route, without a locale, so that one document stays source-language copy and offers the language directory as its way out; localising it means an `Accept-Language` decision at the edge, not a catalogue entry. Screenshots that the documentation site also publishes are compared byte for byte against `../docs/public/screenshots` during the build, so a re-encoded capture has to be copied across deliberately.
 
 The build writes the minified stylesheet to `dist/assets/style.css`. Every document links to this stylesheet in the head, and HTMX keeps the loaded copy during navigation. The Ubuntu stylesheet loads with print media and switches to screen after loading, with display=swap. JavaScript-disabled browsers keep the system-font fallback and all navigation still works. Verify Cloudflare Fonts rewriting on the deployed custom domain.
 

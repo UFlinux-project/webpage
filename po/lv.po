@@ -9,7 +9,11 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= 19 ? 0 : n % 10 == 1 && n % 100 != 11 ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
+"19 ? 0 : n % 10 == 1 && n % 100 != 11 ? 1 : 2);\n"
+
+msgid "1 language"
+msgstr "1 valoda"
 
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64-bitu Arm (ARM64), piemēram, Cortex-A53, A55, A72 un A76."
@@ -24,14 +28,8 @@ msgstr ""
 msgid "A LITTLE GUIDANCE"
 msgstr "NELIELA NORĀDE"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "Dators galda lietošanai ikdienas darbam"
 
 msgid "A good first boot."
 msgstr "Laba pirmā palaišana."
@@ -40,8 +38,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "Minimalais Alpine Linux dators galda lietošanai"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "Minimalais Alpine Linux dators galda lietošanai. No augšas pazīstams. No "
 "iekšpuses atsvaidzinoši vienkāršs."
@@ -49,22 +47,35 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Neliela sistēma. Vieta tavām idejām."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "Pielāgot pārlūkprogrammas rīkjoslu"
+
+msgid "All features"
+msgstr "Visas funkcijas"
 
 msgid "All images"
 msgstr "Visas attēlas"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC un APK"
+
 msgid "Another board / I’m not sure"
 msgstr "Vēl viena plate / Es neesmu pārliecināts"
 
-msgid "Appearance"
-msgstr "Izskats"
+msgid "Apps and software"
+msgstr "Lietotnes un programmatūra"
+
+msgid "Architecture and boot coverage"
+msgstr "Arhitektūra un palaišanas aptvere"
 
 msgid "Architecture help"
 msgstr "Arhitektūras palīdzība"
+
+msgid "Arrange and pin apps"
+msgstr "Ierindot un piespraust lietotnes"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "Ierindot saīsnes darbvirsmā un uzdevumu joslā"
 
 msgid "Artwork & licenses"
 msgstr "Mākslas darbi un licences"
@@ -72,11 +83,11 @@ msgstr "Mākslas darbi un licences"
 msgid "Artwork and licenses"
 msgstr "Mākslas darbi un licences"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "Mākslas darbu atribūcija un licences UFlinux tīmekļa vietnei."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "Mākslas darbu atribūcija un licences UFLinux tīmekļa vietnei."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "Atpakaļ uz lapu"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
@@ -97,19 +108,60 @@ msgstr ""
 "failiem nepieciešama saderīga programmatūras aparatūra. Pārskati izlaiduma "
 "dokumentāciju un pirms lietošanas pārbaudi checksum."
 
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Palaidi saderīgu ISO, lai pirms diska izvēles izmēģinātu darbvirsmu. "
+"Instalators ļauj iestatīt valodu, tastatūru, kontu un neobligātās "
+"programmatūras grupas pirms izmaiņu pārskatīšanas."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"Abi uzstādīšanas procesi izmanto Tīkla vadības elementus no Iestatījumiem, "
+"tostarp slēpto Wi-Fi, manuālo adresāciju un WireGuard. Personīgās "
+"uzstādīšanas saglabā saglabātos savienojumus, bet īpašnieks konfigurē tīklu "
+"pirmajā palaišanā pēc OEM uzstādīšanas."
+
 msgid "Browse all images"
 msgstr "Pārlūko visus atveidos"
+
+msgid "Browse and find files"
+msgstr "Pārlūko un meklē failus"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Pārlūko kešētos sarakstus, kad avots ir ārpus tīkla"
 
 msgid "Browse downloads"
 msgstr "Pārlūko lejupielādes"
 
-msgid "Built in the open."
-msgstr "Iebūvēts atvērtībā."
+msgid "Browse published packages"
+msgstr "Pārlūko publicētās paketes"
+
+msgid "Browse the web Store"
+msgstr "Pārlūko tīmekļa veikalu"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"Pārlūko ar Firefox ESR pamatu, uBlock Origin un privātuma iestatījumiem, kas "
+"konfigurēti no paša sākuma."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Pārlūko ar lodziņiem, sadalītām logu paneļiem vai Miller kolonnām. Atver "
+"lokālos diskus un pievienojies tīkla koplietojumam no Faili."
+
+msgid "Built in the open."
+msgstr "Iebūvēts atvērtībā."
 
 msgid "Built on shared work."
 msgstr "Izveidots uz kopīga darba."
@@ -118,13 +170,71 @@ msgid "CPU architecture examples"
 msgstr "CPU arhitektūras piemēri"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "PATEICĪBAS"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Iegūsti ekrāna, loga vai apgabala attēlu no darbvirsmas un ieraksti video uz "
+"aparātūras ar atbalstītu kodētāju."
+
+msgid "Change settings from the taskbar"
+msgstr "Maini iestatījumus no uzdevumu joslas"
 
 msgid "Check firmware requirements first"
 msgstr "Vispirms pārbaudi firmvara prasības"
 
+msgid "Check for updates in the live session"
+msgstr "Pārbaudīt atjauninājumus tiešās sesijas laikā"
+
+msgid "Check recording requirements"
+msgstr "Pārbaudi ieraksta prasības"
+
 msgid "Check the target architecture."
 msgstr "Pārbaudi mērķa arhitektūru."
+
+msgid "Check versions and download sizes"
+msgstr "Pārbaudi versijas un lejupielādes lielumus"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"Izvēlieties Lietotnes sānjoslā, lai pārlūkotu un palaistu instalētās "
+"lietotnes. Velciet lietotni uz darbvirsmu vai uzdevumu joslu, lai tā vienmēr "
+"būtu pieejama."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "Izvēlieties Lietotnes sānjoslā, lai pārlūkotu instalētās lietotnes."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Pārklājumā izvēlieties Ekrānu, Logu vai Laukumu. Iestatiet aizkavi, ja "
+"vispirms ir jāatver menis. Rīks var saglabāt mapē un kopēt ekrānattēlu "
+"klipbordā."
+
+msgid "Choose a display language on first boot."
+msgstr "Izvēlieties displeja valodu pirmajā palaišanā."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"Izvēlieties meklēšanas lodziņu vai ikonu, rādiet vai slēpiet Pārskatu un "
+"izvēlieties, kuras darbojošās lietotnes tiek rādītas uzdevumu joslā."
+
+msgid "Choose a source on the app page"
+msgstr "Izvēlieties avotu lietotnes lapā"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"Izvēlieties attēlu PC, virtuālajai mašīnai vai vienam no uzskaitītajiem "
+"plāksnēm."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
@@ -133,31 +243,102 @@ msgstr ""
 "Izvēlieties rūpīgi. Pārbaudiet savu lejupielādi. Sekojiet dokumentācijai "
 "sava ierīces gadījumā."
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "Izvēlieties aparatūru, uz kuras jūs palaistīsiet UFlinux."
+msgid "Choose screenshot options"
+msgstr "Izvēlieties ekrānattēla opcijas"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "Izvēlieties aparatūru, uz kuras jūs palaistīsiet UFLinux."
 
 msgid "Choose the right image"
 msgstr "Izvēlieties pareizo attēlu"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"Izvēlieties, kuras uzdevumu joslas vadīklas rādīt un kā tiek pārvaldītas "
+"virtuālās darbvirsmas."
+
+msgid "Choose who can connect"
+msgstr "Izvēlieties, kas var pievienoties"
+
+msgid "Choose your desktop controls"
+msgstr "Izvēlieties darbvirsmas vadīklas"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"Iestatījumos izvēlieties displeja valodu, reģionālos formātus un tastatūras "
+"izkārtojumu. Sākt izvēlne rāda iekļauto lietotņu tulkojumus un aprakstus, ja "
+"tie ir pieejami."
+
+msgid "Choose your hardware to see available images."
+msgstr "Izvēlieties savu aparatūru, lai redzētu pieejamos attēlus."
+
 msgid "Choose your image"
 msgstr "Izvēlieties savu attēlu"
+
+msgid "Compare device images"
+msgstr "Salīdzini ierīču attēlus"
+
+msgid "Configure the desktop"
+msgstr "Konfigurēt darbvirsmu"
+
+msgid "Connect drives and shares"
+msgstr "Pievieno diskus un koplietošanas resursus"
+
+msgid "Connect during installation or first boot"
+msgstr "Savienoties uzstādīšanas vai pirmās palaišanas laikā"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Pievienojies SMB, NFS, SFTP, WebDAV vai FTP koplietošanas resursiem un "
+"atkārtoti pievienojies no Tīkla skata. USB diski parādās sānu panelī ar "
+"atvienošanas un izvilkšanas vadības elementiem."
+
+msgid "Connect to a session"
+msgstr "Pievienojies sesijai"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Pievienojies savam UFLinux datoram no RDP klienta vai pārlūkprogrammas. "
+"Katram ielogotajam lietotājam ir privāta darbstacijas sesija."
+
+msgid "Current language"
+msgstr "Pašreizējā valoda"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "LEJUPIELAIDI UFLINUX"
 
-msgid "Dark"
-msgstr ""
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "Tumšās aivju tapetes: tumšas lapas ar ūdens pilieniem"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"Darbvirsmas iestatījumi ar uzdevumu joslu, datņu meklēšanu un virtuālo "
+"darbvirsmu vadīklām"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"Atpaziņo UFLinux — minimālu Alpine Linux darbstaciju. Lejupielādi attēlus "
+"PC, virtuālajām mašīnām un izvēlētajām platformām."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"Atpaziņo UFLinux programmatūrā. Kataloga pieejamība ir atkarīga no taviem "
+"avotiem un arhitektūras."
 
 msgid "Documentation"
 msgstr "Dokumentācija"
@@ -167,330 +348,34 @@ msgstr "Lejupielādēt"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"Lejupielādi SHA256SUMS ISO failiem vai .sha256 sidecar failu disku attēliem "
+"no tās pašas izlaiduma versijas. Pārbaudi ierakstu par savu lejupielādi un "
+"pārbaudi tā GitHub artefakta apliecinājumu."
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
-"Lejupielādē UFlinux ISO un diska attēlus. Izvēlies pēc arhitektūras un "
+"Lejupielādē UFLinux ISO un diska attēlus. Izvēlies pēc arhitektūras un "
 "ierīces, ar checksum saitēm un attēla izvēles vadītāju."
 
 msgid "Downloads"
 msgstr "Lejupielādes"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"Velciet lietotni no Sākt vai Datnes, lai izveidotu darbvirsmas saīsni, vai "
+"nolaidiet to starp uzdevumu joslas palaišanas pogām, lai to piesprāgtu. "
+"Atlasiet vairākas darbvirsmas ikonas, lai pārvietotu tās kopā."
 
 msgid "Experimental"
 msgstr "Eksperimentāls"
-
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "Atrodiet manu attēlu"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "Atrodiet pareizo attēlu vai dodieties tieši uz pilno sarakstu."
-
-msgid "Find your image"
-msgstr "Atrodiet savu attēlu"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "SĀCIET"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "Universāls ISO · nepieciešams saderīgs firmvārs"
-
-msgid "Get started"
-msgstr "Sāciet"
-
-msgid "Getting started"
-msgstr "Sākšana"
-
-msgid "Hard drives and SSDs"
-msgstr "Cietie diski un SSD"
-
-msgid "How to check your architecture"
-msgstr "Kā pārbaudīt savu arhitektūru"
-
-msgid "How would you like to start?"
-msgstr "Kā vēlaties sākt?"
-
-msgid "IMAGE SELECTOR"
-msgstr "ATTĒLA SELECTORS"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"ISO instalēšana un pirmā palaišana ar board-image notiek atbilstoši dažādām "
-"procedūrām. Izlasiet dokumentāciju par partīciju prasībām, piekļuves "
-"detaļām, konta iestatīšanu un atjauninājumiem."
-
-msgid "Install and make it yours"
-msgstr "Instalējiet un padariet to par savu"
-
-msgid "Installed PC, board & VM images"
-msgstr "Instalēti PC, board un VM attēli"
-
-msgid "Installed disk · F2FS"
-msgstr "Instalēts disks · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "Instalēts disks · XFS"
-
-msgid "Installed virtual disk"
-msgstr "Instalētais virtuālais disks"
-
-msgid "I’m not sure"
-msgstr "Es neesmu pārliecināts"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr ""
-"Lapu un stublu apvienots vienā nepārtrauktā vektora siluetā; saglabāts "
-"sākotnējais apaļais emblēma."
-
-msgid "Less noise.<br>More Linux."
-msgstr "Mazāk trokšņa.<br>Vairāk Linux."
-
-msgid "Live / installer ISOs"
-msgstr "Live / instalētāja ISO faili"
-
-msgid "Live desktop / installer"
-msgstr "Live darbstacija / instalētājs"
-
-msgid "Made to feel at home."
-msgstr "Radīts, lai justos kā mājās."
-
-msgid "Main navigation"
-msgstr "Galvenā navigācija"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "Saskaņojiet viesa konfigurāciju, nevis pārlūkprogrammu"
-
-msgid "Most modern PCs and laptops"
-msgstr "Lielākā daļa mūsdienu datoru un planšetdatoru"
-
-msgid "Not sure where to start?"
-msgstr "Neviet nezināt, no kura sākt?"
-
-msgid "Older releases"
-msgstr "Vecāki izlaidumi"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"Linux sistēmā <code>uname -m</code> ziņo par darbojošās kodola arhitektūru. "
-"Arm plates gadījumā pārbaudiet palaišanas firmwaru un, ja pieejams, "
-"izmantojiet platei specifisku attēlu."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"Linux sistēmā izpildiet uname -m. Windows sistēmā atveriet Iestatījumi → "
-"Sistēma → Par → Sistēmas tips. ARM un RISC-V plates prasa saderīgu firmwaru;"
-" atbilstošs CPU nav pietiekams. Ja neesat pārliecināts, pirms lejupielādes "
-"pārbaudiet projekta aparatūras rokasgrāmatu."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "Oriģinālais avots"
-
-msgid "Other hardware / I’m not sure"
-msgstr "Cita aparatūra / Es neesmu pārliecināts"
-
-msgid "Overview"
-msgstr "Pārskats"
-
-msgid "PC or laptop"
-msgstr "Dators vai klēpjdators"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "Sagatavojiet savus medijus"
-
-msgid "Read documentation"
-msgstr "Izlasiet dokumentāciju"
-
-msgid "Read the setup guide"
-msgstr "Izlasiet konfigurēšanas rokasgrāmatu"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "Ieteicamais attēls"
-
-msgid "Release information from GitHub"
-msgstr "Informācija par izlaidumiem no GitHub"
-
-msgid "Release notes"
-msgstr "Izlaiduma piezīmes"
-
-msgid "Report an issue"
-msgstr "Ziņot par problēmu"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "Saglabātā informācija par izlaidumu"
-
-msgid "Select language"
-msgstr "Izvēlieties valodu"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "Vienplāksnes dators"
-
-msgid "Skip to content"
-msgstr "Pārejiet uz saturu"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "Avots un atsauces"
-
-msgid "Start again"
-msgstr "Sākt no jauna"
-
-msgid "Store"
-msgstr "Veikals"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr ""
-"Paldies cilvēkiem, kas stāv aiz projekta un tā mākslinieciskā dizaina."
-
-msgid "This image matches your selected device and architecture."
-msgstr "Šis attēls atbilst jūsu izvēlētajam ierīcei un arhitektūrai."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux līdzdalībnieki"
-
-msgid "USB drives and SD cards"
-msgstr "USB diski un SD kartes"
-
-msgid "Unavailable in this release"
-msgstr "Nav pieejams šajā izlaidumā"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"Izmantojiet live ISO saderīgam datoram vai instalētāja VM. Izmantojiet īpašo"
-" instalētā diska attēlu norādītajai platformai vai UEFI VM."
-
-msgid "Verification & installation guide"
-msgstr "Pārbaudes un instalēšanas rokasgrāmata"
-
-msgid "Verify before writing"
-msgstr "Pārbaudi pirms rakstīšanas"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"Pārbaudi savu UFlinux lejupielādi un ievēro instalēšanas instrukcijas sava "
-"ierīces un izlaiduma versijai."
-
-msgid "Virtual machine"
-msgstr "Virtuālā mašīna"
-
-msgid "Where will you run it?"
-msgstr "Kur tu to palaidīsi?"
-
-msgid "Which board do you have?"
-msgstr "Kuru platiņu tu izmanto?"
-
-msgid "Which guest architecture?"
-msgstr "Kura viesa arhitektūra?"
-
-msgid "Which processor does it use?"
-msgstr "Kuru procesoru tas izmanto?"
-
-msgid "YOUR MATCH"
-msgstr "TAVS ATBILSTĪBAS PAIRS"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "Tavs aparatūra. Tavs Linux."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← Atpakaļ"
-
-msgid "Remote Desktop"
-msgstr "Attālā darbvirsma"
-
-msgid "1 language"
-msgstr "1 valoda"
-
-msgid "Back to the page"
-msgstr "Atpakaļ uz lapu"
-
-msgid "Current language"
-msgstr "Pašreizējā valoda"
-
-msgid "No languages found."
-msgstr "Valodas netika atrastas."
-
-msgid "Search languages"
-msgstr "Meklēt valodas"
-
-msgid "{count} languages"
-msgstr "{count} valodas"
-
-
-msgid "A desktop for everyday work"
-msgstr "Dators galda lietošanai ikdienas darbam"
-
-msgid "All features"
-msgstr "Visas funkcijas"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC un APK"
 
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr "Eksperimentāls attēls. Plāno izmantot seriālo konzoli SpacemiT K1."
@@ -526,89 +411,6 @@ msgstr "Faili padara mapes, diskus un meklēšanu pieejamu."
 msgid "Find and install an app"
 msgstr "Atrod un instalē lietotni"
 
-msgid "Browse published packages"
-msgstr "Pārlūko publicētās paketes"
-
-msgid "Browse the web Store"
-msgstr "Pārlūko tīmekļa veikalu"
-
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr ""
-"Pārlūko ar Firefox ESR pamatu, uBlock Origin un privātuma iestatījumiem, kas"
-" konfigurēti no paša sākuma."
-
-msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
-msgstr ""
-"Pārlūko ar lodziņiem, sadalītām logu paneļiem vai Miller kolonnām. Atver "
-"lokālos diskus un pievienojies tīkla koplietojumam no Faili."
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr ""
-"Iegūsti ekrāna, loga vai apgabala attēlu no darbvirsmas un ieraksti video uz"
-" aparātūras ar atbalstītu kodētāju."
-
-msgid "Change settings from the taskbar"
-msgstr "Maini iestatījumus no uzdevumu joslas"
-
-msgid "Check recording requirements"
-msgstr "Pārbaudi ieraksta prasības"
-
-msgid "Keep source and destination side by side"
-msgstr "Tur sākotnējo un galamērķa pusi blakus"
-
-msgid "Keep two windows in view"
-msgstr "Tur abas logus redzamībā"
-
-msgid "Learn about browser extensions"
-msgstr "Iepazīsties ar pārlūka paplašinājumiem"
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"Meklē iepriekš sagatavotas tēmas datoriem, UEFI virtuālajām mašīnām un "
-"Raspberry Pi 3–5 izlaiduma lejupielādēs. Dragon Q6A klases un SpacemiT K1 "
-"plates tēmas ir eksperimentālas. Pārbaudi ierīces rokasgrāmatu un pieejamos "
-"resursus savam izlaidumam."
-
-msgid "Check versions and download sizes"
-msgstr "Pārbaudi versijas un lejupielādes lielumus"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"Pārklājumā izvēlieties Ekrānu, Logu vai Laukumu. Iestatiet aizkavi, ja "
-"vispirms ir jāatver menis. Rīks var saglabāt mapē un kopēt ekrānattēlu "
-"klipbordā."
-
-msgid "Choose a source on the app page"
-msgstr "Izvēlieties avotu lietotnes lapā"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr ""
-"Izvēlieties attēlu PC, virtuālajai mašīnai vai vienam no uzskaitītajiem "
-"plāksnēm."
-
-msgid "Choose screenshot options"
-msgstr "Izvēlieties ekrānattēla opcijas"
-
-msgid "Choose who can connect"
-msgstr "Izvēlieties, kas var pievienoties"
-
-msgid "Choose your hardware to see available images."
-msgstr "Izvēlieties savu aparatūru, lai redzētu pieejamos attēlus."
-
 msgid "Find and preview open apps"
 msgstr "Atrodiet un pārskatiet atvērtās lietotnes"
 
@@ -616,8 +418,8 @@ msgid ""
 "Find apps and files from the taskbar, arrange windows side by side, and get "
 "to Wi-Fi or sound without leaving your work."
 msgstr ""
-"Atrodiet lietotnes un failus no uzdevumu joslas, izvietojiet logus blakus un"
-" piekļūstiet Wi-Fi vai skaņai, nepamežot savu darbu."
+"Atrodiet lietotnes un failus no uzdevumu joslas, izvietojiet logus blakus un "
+"piekļūstiet Wi-Fi vai skaņai, nepamežot savu darbu."
 
 msgid ""
 "Find apps, manage windows, and change everyday settings from a familiar "
@@ -633,6 +435,9 @@ msgstr ""
 "Atrodiet lietotnes, izvēlieties APK vai Flatpak avotu, ja tas ir pieejams, "
 "un redziet, kas mainīsies pirms atjaunināšanas."
 
+msgid "Find my image"
+msgstr "Atrodiet manu attēlu"
+
 msgid ""
 "Find processor, graphics, and storage details in System Information. Use "
 "Mission Center to see which apps are using CPU or memory in real time."
@@ -641,8 +446,47 @@ msgstr ""
 "Izmantojiet Misiju centru, lai reāllaikā redzētu, kuras lietotnes izmanto "
 "CPU vai atmiņu."
 
+msgid "Find the right image, or go straight to the complete list."
+msgstr "Atrodiet pareizo attēlu vai dodieties tieši uz pilno sarakstu."
+
+msgid "Find your image"
+msgstr "Atrodiet savu attēlu"
+
+msgid "GET STARTED"
+msgstr "SĀCIET"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "Universāls ISO · nepieciešams saderīgs firmvārs"
+
+msgid "Get started"
+msgstr "Sāciet"
+
+msgid "Get system packages and apps from one repository"
+msgstr "Sistēmas pakotnes un lietotnes no viena repozitorija"
+
 msgid "Get to know your computer"
 msgstr "Iepazīstieties ar savu datoru"
+
+msgid "Getting started"
+msgstr "Sākšana"
+
+msgid "How to check your architecture"
+msgstr "Kā pārbaudīt savu arhitektūru"
+
+msgid "How would you like to start?"
+msgstr "Kā vēlaties sākt?"
+
+msgid "IMAGE SELECTOR"
+msgstr "ATTĒLA SELECTORS"
+
+msgid ""
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
+msgstr ""
+"ISO instalēšana un pirmā palaišana ar board-image notiek atbilstoši dažādām "
+"procedūrām. Izlasiet dokumentāciju par partīciju prasībām, piekļuves "
+"detaļām, konta iestatīšanu un atjauninājumiem."
 
 msgid ""
 "In Settings, choose which users or groups can sign in. Set session limits, "
@@ -651,6 +495,15 @@ msgstr ""
 "Iestatījumos izvēlieties, kuri lietotāji vai grupas var piekļūt sistēmai. "
 "Iestatiet sesijas ierobežojumus, ieslēdziet vai izslēdziet pārlūka klientu "
 "un izvēlieties kodekus savai konfigurācijai."
+
+msgid "Install and make it yours"
+msgstr "Instalējiet un padariet to par savu"
+
+msgid "Installed PC, board & VM images"
+msgstr "Instalēti PC, board un VM attēli"
+
+msgid "Installed disk · XFS"
+msgstr "Instalēts disks · XFS"
 
 msgid ""
 "Installed systems use compressed swap based on available RAM. Supported "
@@ -661,13 +514,209 @@ msgstr ""
 "Atbalstītās mašīnas piedāvā jaudas profiļus klusākai darbībai, līdzsvarotai "
 "lietošanai vai veiktspējai."
 
+msgid "Installed virtual disk"
+msgstr "Instalētais virtuālais disks"
+
+msgid "I’m not sure"
+msgstr "Es neesmu pārliecināts"
+
+msgid "Keep source and destination side by side"
+msgstr "Tur sākotnējo un galamērķa pusi blakus"
+
+msgid "Keep two windows in view"
+msgstr "Tur abas logus redzamībā"
+
+msgid ""
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
+msgstr ""
+"Lapu un stublu apvienots vienā nepārtrauktā vektora siluetā; saglabāts "
+"sākotnējais apaļais emblēma."
+
+msgid "Learn about browser extensions"
+msgstr "Iepazīsties ar pārlūka paplašinājumiem"
+
+msgid "Less noise.<br>More Linux."
+msgstr "Mazāk trokšņa.<br>Vairāk Linux."
+
+msgid "Live / installer ISOs"
+msgstr "Live / instalētāja ISO faili"
+
+msgid "Live desktop / installer"
+msgstr "Live darbstacija / instalētājs"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"Meklē iepriekš sagatavotas tēmas datoriem, UEFI virtuālajām mašīnām un "
+"Raspberry Pi 3–5 izlaiduma lejupielādēs. Dragon Q6A klases un SpacemiT K1 "
+"plates tēmas ir eksperimentālas. Pārbaudi ierīces rokasgrāmatu un pieejamos "
+"resursus savam izlaidumam."
+
+msgid "Made to feel at home."
+msgstr "Radīts, lai justos kā mājās."
+
+msgid "Main navigation"
+msgstr "Galvenā navigācija"
+
+msgid "Manage memory and power"
+msgstr "Pārvaldiet atmiņu un enerģiju"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr ""
+"Pārvaldiet šovus, parādot pašreizējās un pieejamās versijas kopā ar "
+"lejupielādes lielumiem."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"Pārvaldiet šovus, parādot instalēto programmatūru un pieejamos "
+"atjauninājumus. Pārskatiet versijas un lielumus, atjauniniet atsevišķi vai "
+"kopā un sekojiet gaitam uzdevumos."
+
+msgid "Manage updates"
+msgstr "Pārvaldiet atjauninājumus"
+
+msgid "Match the guest configuration, not the browser"
+msgstr "Saskaņojiet viesa konfigurāciju, nevis pārlūkprogrammu"
+
+msgid "Match video formats to your hardware"
+msgstr "Saskaņojiet video formātus ar jūsu aparatūru"
+
+msgid "Most modern PCs and laptops"
+msgstr "Lielākā daļa mūsdienu datoru un planšetdatoru"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
+msgstr ""
+"Pārvietojieties starp lokālajām mapēm, USB ierīcēm un tīkla koplietojumiem "
+"failu pārvaldniekā ar sadalītām skatījumu opcijām, priekšskatiem un arhīva "
+"rīkiem."
+
+msgid "No languages found."
+msgstr "Valodas netika atrastas."
+
+msgid "Not sure where to start?"
+msgstr "Neviet nezināt, no kura sākt?"
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"Tāda paša lietotnes piedāvājumi var parādīties kopā vienā lapā. Pārskatiet "
+"repozitoriju vai Flatpak attālo resursu, izvēlieties vēlamo piedāvājumu un "
+"saglabājiet vēlamo avotu šai lietotnei."
+
+msgid "Older releases"
+msgstr "Vecāki izlaidumi"
+
+msgid ""
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
+msgstr ""
+"Linux sistēmā <code>uname -m</code> ziņo par darbojošās kodola arhitektūru. "
+"Arm plates gadījumā pārbaudiet palaišanas firmwaru un, ja pieejams, "
+"izmantojiet platei specifisku attēlu."
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"Linux sistēmā izpildiet uname -m. Windows sistēmā atveriet Iestatījumi → "
+"Sistēma → Par → Sistēmas tips. ARM un RISC-V plates prasa saderīgu firmwaru; "
+"atbilstošs CPU nav pietiekams. Ja neesat pārliecināts, pirms lejupielādes "
+"pārbaudiet projekta aparatūras rokasgrāmatu."
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"No paneļa atveriet Tīkls, Bluetooth, skaņa vai barošana. Sakārtojiet "
+"monitorus un pielāgojiet to mērogu Iestatījumos. Izskats kontrolē tumšo un "
+"gaišo stilu un ļauj izvēlēties fonu."
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"Atveriet Programmatūra un izvēlieties Atsvaidzināt, lai manuāli pārbaudītu "
+"avotus, kamēr izmēģināt UFLinux. Automātiskā pārbaude turpināsies uz "
+"instalētas sistēmas, ja ir iespējota Preferencēs."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Atveriet Sistēmas informāciju, lai pārbaudītu procesoru, grafiku, atmiņu un "
+"operētājsistēmu. Mission Center parāda reāllaika resursu izmantošanu un "
+"darbojošos procesus."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr ""
+"Atveriet mapi citā tabulā, citā panelī vai terminālī no tās konteksta menūas."
+
+msgid "Open a shared folder from Files"
+msgstr "Atveriet koplietotu mapi no Faili"
+
+msgid "Open installed apps from Files"
+msgstr "Atvērt instalētās lietotnes no Datnes"
+
+msgid "Organize files in one window"
+msgstr "Sakārtojiet failus vienā logā"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"Sakārtojiet failus, instalējiet un atjauniniet programmatūru un pētiet "
+"UFLinux darbvirsmas lietotnes."
+
+msgid "Original source"
+msgstr "Oriģinālais avots"
+
+msgid "Other hardware / I’m not sure"
+msgstr "Cita aparatūra / Es neesmu pārliecināts"
+
+msgid "Overview"
+msgstr "Pārskats"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"Pārskats, kurā ir rādītas Datnes un Iestatījumi vienā darbvirsmā un tukša "
+"darbvirsma blakus"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"Pārskatā tiek rādīti atvērtie logi un darbvirsmu sīktēli. Velciet logu uz "
+"sīktēlu, lai to pārvietotu."
+
+msgid "PC or laptop"
+msgstr "Dators vai klēpjdators"
+
 msgid "PCs, virtual machines, and boards"
 msgstr "PC, virtuālās mašīnas un plates"
 
 msgid ""
 "Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
 msgstr ""
 "Ar F3 savieno divas tabulas, lai vienā logā sakārtotu fotogrāfijas, "
 "pārvietotu lejupielādējumus vai kopētu failus uz disku. Izmanto Miller "
@@ -678,6 +727,19 @@ msgstr "Izvēlieties iepriekš izveidoto attēlu"
 
 msgid "Pila previews the window position before you drop it."
 msgstr "Pila priekšskatā parāda loga pozīciju pirms tā novietošanas."
+
+msgid "Prepare your media"
+msgstr "Sagatavojiet savus medijus"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Nospiediet Super+S vai noklikšķiniet uz Meklēt, lai atrastu lietotnes un "
+"datnes tajā pašā indeksā, ko izmanto Datnes. Filtrējiet rezultātus pēc "
+"lietotnēm vai datnēm un izmantojiet bultiņu taustiņus, lai redzētu detaļas "
+"pirms rezultāta atvēršanas."
 
 msgid ""
 "Preview a selected file with Space, bookmark folders you visit often, and "
@@ -700,154 +762,14 @@ msgstr "Print Screen atver uztveršanas pārklājumu."
 msgid "Read about memory compression"
 msgstr "Izlasiet par atmiņas saspiešanu"
 
+msgid "Read about software updates"
+msgstr "Lasīt par programmatūras atjauninājumiem"
+
 msgid "Read about updates and packages"
 msgstr "Izlasiet par atjauninājumiem un pakotnēm"
 
-msgid "Apps and software"
-msgstr "Lietotnes un programmatūra"
-
-msgid "Architecture and boot coverage"
-msgstr "Arhitektūra un palaišanas aptvere"
-
-msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
-msgstr ""
-"Palaidi saderīgu ISO, lai pirms diska izvēles izmēģinātu darbvirsmu. "
-"Instalators ļauj iestatīt valodu, tastatūru, kontu un neobligātās "
-"programmatūras grupas pirms izmaiņu pārskatīšanas."
-
-msgid "Browse and find files"
-msgstr "Pārlūko un meklē failus"
-
-msgid "Browse cached listings when a source is offline"
-msgstr "Pārlūko kešētos sarakstus, kad avots ir ārpus tīkla"
-
-msgid "Compare device images"
-msgstr "Salīdzini ierīču attēlus"
-
-msgid "Connect drives and shares"
-msgstr "Pievieno diskus un koplietošanas resursus"
-
-msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"Pievienojies SMB, NFS, SFTP, WebDAV vai FTP koplietošanas resursiem un "
-"atkārtoti pievienojies no Tīkla skata. USB diski parādās sānu panelī ar "
-"atvienošanas un izvilkšanas vadības elementiem."
-
-msgid "Connect to a session"
-msgstr "Pievienojies sesijai"
-
-msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
-msgstr ""
-"Pievienojies savam UFLinux datoram no RDP klienta vai pārlūkprogrammas. "
-"Katram ielogotajam lietotājam ir privāta darbstacijas sesija."
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
-msgstr ""
-"Atpaziņo UFlinux — minimālu Alpine Linux darbstaciju. Lejupielādi attēlus "
-"PC, virtuālajām mašīnām un izvēlētajām platformām."
-
-msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
-msgstr ""
-"Atpaziņo UFLinux programmatūrā. Kataloga pieejamība ir atkarīga no taviem "
-"avotiem un arhitektūras."
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
-msgstr ""
-"Lejupielādi SHA256SUMS ISO failiem vai .sha256 sidecar failu disku attēliem "
-"no tās pašas izlaiduma versijas. Pārbaudi ierakstu par savu lejupielādi un "
-"pārbaudi tā GitHub artefakta apliecinājumu."
-
-msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
-msgstr ""
-"No paneļa atveriet Tīkls, Bluetooth, skaņa vai barošana. Sakārtojiet "
-"monitorus un pielāgojiet to mērogu Iestatījumos. Izskats kontrolē tumšo un "
-"gaišo stilu un ļauj izvēlēties fonu."
-
-msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
-msgstr ""
-"Atveriet Sistēmas informāciju, lai pārbaudītu procesoru, grafiku, atmiņu un "
-"operētājsistēmu. Mission Center parāda reāllaika resursu izmantošanu un "
-"darbojošos procesus."
-
-msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
-msgstr ""
-"Atveriet mapi citā tabulā, citā panelī vai terminālī no tās konteksta "
-"menūas."
-
-msgid "Open a shared folder from Files"
-msgstr "Atveriet koplietotu mapi no Faili"
-
-msgid "Organize files in one window"
-msgstr "Sakārtojiet failus vienā logā"
-
-msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
-msgstr ""
-"Sakārtojiet failus, instalējiet un atjauniniet programmatūru un pētiet "
-"UFLinux darbvirsmas lietotnes."
-
-msgid "Manage memory and power"
-msgstr "Pārvaldiet atmiņu un enerģiju"
-
-msgid "Manage shows current and available versions alongside download sizes."
-msgstr ""
-"Pārvaldiet šovus, parādot pašreizējās un pieejamās versijas kopā ar "
-"lejupielādes lielumiem."
-
-msgid ""
-"Manage shows installed software and available updates. Review versions and "
-"sizes, update individually or together, and follow progress in Tasks."
-msgstr ""
-"Pārvaldiet šovus, parādot instalēto programmatūru un pieejamos "
-"atjauninājumus. Pārskatiet versijas un lielumus, atjauniniet atsevišķi vai "
-"kopā un sekojiet gaitam uzdevumos."
-
-msgid "Manage updates"
-msgstr "Pārvaldiet atjauninājumus"
-
-msgid "Match video formats to your hardware"
-msgstr "Saskaņojiet video formātus ar jūsu aparatūru"
-
-msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
-msgstr ""
-"Pārvietojieties starp lokālajām mapēm, USB ierīcēm un tīkla koplietojumiem "
-"failu pārvaldniekā ar sadalītām skatījumu opcijām, priekšskatiem un arhīva "
-"rīkiem."
-
-msgid ""
-"Offers for the same app can appear together on one page. See the repository "
-"or Flatpak remote, select the offer you want, and keep a preferred source "
-"for that app."
-msgstr ""
-"Tāda paša lietotnes piedāvājumi var parādīties kopā vienā lapā. Pārskatiet "
-"repozitoriju vai Flatpak attālo resursu, izvēlieties vēlamo piedāvājumu un "
-"saglabājiet vēlamo avotu šai lietotnei."
+msgid "Read documentation"
+msgstr "Izlasiet dokumentāciju"
 
 msgid "Read the Files guide"
 msgstr "Izlasiet failu rokasgrāmatu"
@@ -864,21 +786,33 @@ msgstr "Izlasiet pārlūka rokasgrāmatu"
 msgid "Read the desktop guide"
 msgstr "Izlasiet darbvirsmas rokasgrāmatu"
 
+msgid "Read the first-boot guide"
+msgstr "Lasīt pirmās palaišanas ceļvedi"
+
 msgid "Read the installation guide"
 msgstr "Izlasiet instalēšanas rokasgrāmatu"
 
 msgid "Read the screen capture guide"
 msgstr "Izlasiet ekrāna attēla ieraksta rokasgrāmatu"
 
+msgid "Read the setup guide"
+msgstr "Izlasiet konfigurēšanas rokasgrāmatu"
+
+msgid "Read the upgrade guide"
+msgstr "Lasīt atjaunināšanas ceļvedi"
+
 msgid "Ready for browsing and email"
 msgstr "Gatavs pārlūkošanai un e-pastam"
+
+msgid "Recommended image"
+msgstr "Ieteicamais attēls"
 
 msgid "Record a walkthrough"
 msgstr "Ierakstiet soli pa solim vadību"
 
 msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
 "you choose audio and quality."
 msgstr ""
 "Ierakstiet displeju vai izvēlētu apgabalu, pēc tam izmantojiet uzdevumu "
@@ -887,6 +821,15 @@ msgstr ""
 
 msgid "Release downloads"
 msgstr "Izlaidumu lejupielādes"
+
+msgid "Release information from GitHub"
+msgstr "Informācija par izlaidumiem no GitHub"
+
+msgid "Release notes"
+msgstr "Izlaiduma piezīmes"
+
+msgid "Remote Desktop"
+msgstr "Attālā darbvirsma"
 
 msgid "Remote Desktop configuration in UFLinux Settings"
 msgstr "Tālvadības darbvirsmas konfigurēšana UFLinux Iestatījumos"
@@ -897,8 +840,14 @@ msgstr ""
 "Tālvadības darbvirsma ir izslēgta jaunā instalācijā un to var ieslēgt "
 "Iestatījumos."
 
+msgid "Report an issue"
+msgstr "Ziņot par problēmu"
+
 msgid "Review the configuration"
 msgstr "Pārskatīt konfigurāciju"
+
+msgid "Saved release information"
+msgstr "Saglabātā informācija par izlaidumu"
 
 msgid "Screenshots and screen recording"
 msgstr "Ekrānuzņēmumi un ekrāna ierakstīšana"
@@ -912,6 +861,19 @@ msgstr ""
 "pārvietojiet kursoru pār uzdevumu joslas pogu, lai iepriekš skatītu tās "
 "logus. Pulkstenis atver kalendāru un paziņojumu centru."
 
+msgid "Search from the taskbar"
+msgstr "Meklēt no uzdevumu joslas"
+
+msgid "Search languages"
+msgstr "Meklēt valodas"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"Meklēšanas sarakstā atbilstošās lietotnes tiek rādītas virs datnēm un tiek "
+"rādīti izvēlētā rezultāta darbības."
+
 msgid ""
 "See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
 "and power settings to your machine."
@@ -919,50 +881,11 @@ msgstr ""
 "Skatiet, kā UFLinux balstās uz Alpine Linux, pārvalda programmatūru un "
 "pielāgo atmiņas un barošanas iestatījumus jūsu datoram."
 
+msgid "See more in the file list"
+msgstr "Redzēt vairāk datņu sarakstā"
+
 msgid "See supported devices"
 msgstr "Skatiet atbalstītos ierīces"
-
-msgid "Start menu and pinned apps on the taskbar."
-msgstr "Sākuma menis un piepogotās lietotnes uz uzdevumu joslas."
-
-msgid "Start menu and taskbar"
-msgstr "Sākuma menis un uzdevumu josla"
-
-msgid "Start with fewer distractions"
-msgstr "Sākt ar mazāk novēršošu faktoru"
-
-msgid "System Information guide"
-msgstr "Sistēmas informācijas rokasgrāmata"
-
-msgid "System Information shows an overview of the current machine."
-msgstr "Sistēmas informācija parāda pašreizējās mašīnas pārskatu."
-
-msgid "Take a screenshot without leaving the desktop"
-msgstr "Veikt ekrānattēlu, nepamest galddatora darbvirsmu"
-
-msgid "The Connect to Server dialog with address and login fields"
-msgstr "Dialoglodziņš \"Pievienoties serverim\" ar adreses un ieejas datu laukiem"
-
-msgid "The Files context menu with actions for a selected folder"
-msgstr "Failu konteksta menis ar darbībām izvēlētajai mapēi"
-
-msgid "The Network menu shows connection controls and a shortcut to Settings."
-msgstr ""
-"Tīkla menis parāda savienojuma vadības elementus un īsceļu uz Iestatījumiem."
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "Pila flīzēšanas izvēlētājs ar izceltu loga pozīciju"
-
-msgid "Window tiling and displays"
-msgstr "Logu ieklāšana un displeji"
-
-msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
-msgstr ""
-"uBlock Origin ir iekļauts. HTTPS-Only režīms vispirms mēģina drošu "
-"savienojumu un pirms tīmekļa vietnes atvēršanas, kas atbalsta tikai HTTP, "
-"lūdz tavu apstiprinājumu."
 
 msgid ""
 "See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
@@ -980,13 +903,34 @@ msgstr "Skatiet, ko dara mašīna"
 msgid "See where an app comes from"
 msgstr "Skatiet, no kurienes nāk lietotne"
 
+msgid "Select a file and press Space to open the preview."
+msgstr "Atlasiet datni un nospiediet Atstarpi, lai atvērtu priekšskatījumu."
+
+msgid "Select language"
+msgstr "Izvēlieties valodu"
+
+msgid "Select several desktop icons to move them together."
+msgstr "Atlasiet vairākas darbvirsmas ikonas, lai pārvietotu tās kopā."
+
 msgid "Select the server type before entering the address."
 msgstr "Pirms adreses ievadīšanas izvēlieties servera tipu."
 
+msgid "Set up a preinstalled computer"
+msgstr "Iestatīt iepriekš instalētu datoru"
+
+msgid "Set your language and region"
+msgstr "Iestatiet savu valodu un reģionu"
+
+msgid "Single-board computer"
+msgstr "Vienplāksnes dators"
+
+msgid "Skip to content"
+msgstr "Pārejiet uz saturu"
+
 msgid ""
 "Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
 "Piestipriniet logu pie izkārtojuma, velkot to uz displeja augšdaļu vai "
 "nospiežot Super+Z. Izvēlieties iepriekš definētu variantu vai izveidojiet "
@@ -998,11 +942,133 @@ msgid ""
 "the refresh status."
 msgstr ""
 "Programmatūra saglabā pēdējo katalogu, ko tā ir lejupielādējusi no katra "
-"avota. Ja repositārijs nevar atjaunināties, joprojām var pārlūkot tā kešētos"
-" sarakstus un redzēt atjaunināšanas stāvokli."
+"avota. Ja repositārijs nevar atjaunināties, joprojām var pārlūkot tā kešētos "
+"sarakstus un redzēt atjaunināšanas stāvokli."
+
+msgid "Source and attribution"
+msgstr "Avots un atsauces"
 
 msgid "Start a private session"
 msgstr "Sāciet privātu sesiju"
+
+msgid "Start again"
+msgstr "Sākt no jauna"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Sākuma menis un piepogotās lietotnes uz uzdevumu joslas."
+
+msgid "Start menu and taskbar"
+msgstr "Sākuma menis un uzdevumu josla"
+
+msgid "Start with fewer distractions"
+msgstr "Sākt ar mazāk novēršošu faktoru"
+
+msgid "Store"
+msgstr "Veikals"
+
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
+msgstr ""
+"Pārslēdzieties no vienas darbvirsmas uz dinamiskām darbvirsmām Iestatījumi → "
+"Darbvirsma. Atveriet Pārskatu ar Super+Tab un velciet logus starp "
+"darbvirsmām. Pila dinamiskajā režīmā vienmēr saglabā vienu tukšu darbvirsmu "
+"gatavu lietošanai."
+
+msgid "System Information guide"
+msgstr "Sistēmas informācijas rokasgrāmata"
+
+msgid "System Information shows an overview of the current machine."
+msgstr "Sistēmas informācija parāda pašreizējās mašīnas pārskatu."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "Veikt ekrānattēlu, nepamest galddatora darbvirsmu"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr ""
+"Uzdevumu joslas meklēšana, kurā ir rādītas atbilstošās lietotnes un datne"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr "Paldies cilvēkiem, kas stāv aiz projekta un tā mākslinieciskā dizaina."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "Lietotņu lapa UFLinux Datnes, kurā redzamas instalētās lietotnes"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr ""
+"Dialoglodziņš \"Pievienoties serverim\" ar adreses un ieejas datu laukiem"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "Failu konteksta menis ar darbībām izvēlētajai mapēi"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr ""
+"Tīkla menis parāda savienojuma vadības elementus un īsceļu uz Iestatījumiem."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "Pila flīzēšanas izvēlētājs ar izceltu loga pozīciju"
+
+msgid ""
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
+"device."
+msgstr ""
+"Tālvadības darbvirsmas pakalpojums katram lietotājam sāk atsevišķu Pila "
+"sesiju. Lai to atvērtu no cita ierīces, izmantojiet natīvo RDP klientu vai "
+"neobligāto pārlūka klientu."
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "Sākuma menis un uzdevumu josla UFLinux darbvirsmā"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "UFLinux Iestatīšanas laipni lūgšanas ekrāns ar displeja valodas izvēli"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "UFLinux tīmekļa pārlūks savā noklusējuma tumšajā izskatā"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr ""
+"UFLinux tīmekļa pārlūks izmanto kompaktu rīku joslu un horizontālas tabulas."
+
+msgid "The UFLinux desktop"
+msgstr "UFLinux darbvirsma"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "UFLinux grafiskā instalatora labojuma ekrāns"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "UFLinux uzdevumu josla ar atvērtu Tīkls meni"
+
+msgid ""
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
+msgstr ""
+"Kodeka filtrs ierobežo vietnēm piedāvātos video formātus, pamatojoties uz "
+"pieejamo aparatūras dekodēšanu. Atbalstītās vietnes var izvēlēties formātu, "
+"ko mašīna spēj dekodēt ar aparatūru."
+
+msgid ""
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
+msgstr ""
+"Pašreizējā būves matrica pārbauda x86_64 ISO failus BIOS un UEFI, bet "
+"pārējiem ISO failiem izmanto arhitektūrai specifiskas palaišanas un "
+"instalēšanas pārbaudes. Ierīču attēliem ir atsevišķa validācijas aptvere."
+
+msgid ""
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
+msgstr ""
+"Noklusējuma horizontālā izkārtojuma gadījumā sānjoslas poga ir paslēpta. "
+"Iespējiet to, izmantojot about:config ar browser.uflinux.showSidebarButton "
+"preferenci."
+
+msgid "The graphical installer guides you through setup from the live session."
+msgstr ""
+"Grafiskais instalators no dzīvās sesijas vadīs jūs instalēšanas procesā."
 
 msgid "The system underneath"
 msgstr "Sistēma zemāk"
@@ -1014,8 +1080,14 @@ msgstr ""
 "Tapetes attēls parādās arī UFLinux darbvirsmas ekrānuzņēmumos. Tapetes "
 "atvasinājumi saglabā to pašu licenci."
 
+msgid "This image matches your selected device and architecture."
+msgstr "Šis attēls atbilst jūsu izvēlētajam ierīcei un arhitektūrai."
+
 msgid "This release has no image for your selection."
 msgstr "Šajā izlaidumā nav attēla jūsu izvēlei."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "Trīs atlasītas ikonas UFLinux darbvirsmā"
 
 msgid "Try UFLinux"
 msgstr "Mēģiniet UFLinux"
@@ -1033,6 +1105,10 @@ msgstr "Mēģiniet dzīvo darbvirsmu uz PC"
 msgid "UFLinux Files"
 msgstr "UFLinux Faili"
 
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr ""
+"UFLinux Datnes, kas rāda fotoattēlu priekšskatījuma panelī blakus tā mapes"
+
 msgid "UFLinux Files with the Home folder, sidebar, and view controls"
 msgstr ""
 "UFLinux Faili ar Home mapi, sānu paneli un skatīšanas vadības līdzekļiem"
@@ -1046,9 +1122,9 @@ msgid "UFLinux Software"
 msgstr "UFLinux Programmatūra"
 
 msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
 msgstr ""
 "UFLinux Programmatūra apvieno konfigurētās APK repozitorijas un Flatpak "
 "attālinātos resursus vienā katalogā. Atlasiet pieejamu avotu lietotnes lapā "
@@ -1078,76 +1154,37 @@ msgstr ""
 "aptver tekstu, PDF failus un attēlus."
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux izmanto Alpine Linux, OpenRC pakalpojumus un APK kā pamatsistēmu. "
 "Projekts publicē parakstītus sistēmas un lietotņu paketes, un grafiskie "
 "atjauninājumi ir pieejami ar UFLinux programmatūru."
 
-msgid "Use quick settings"
-msgstr "Izmantojiet ātrās iestatīšanas"
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"UFLinux Iestatīšana atveras ierīču attēlos un datoros, kas sagatavoti ar OEM "
+"instalāciju. Īpašnieks izvēlas savu valodu, pārbauda tastatūru un izveido "
+"kontu. Iestatīšana var pabeigt bezsaistē."
+
+msgid "UFLinux contributors"
+msgstr "UFLinux līdzdalībnieki"
 
 msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
-"device."
-msgstr ""
-"Tālvadības darbvirsmas pakalpojums katram lietotājam sāk atsevišķu Pila "
-"sesiju. Lai to atvērtu no cita ierīces, izmantojiet natīvo RDP klientu vai "
-"neobligāto pārlūka klientu."
-
-msgid "The Start menu and taskbar on the UFLinux desktop"
-msgstr "Sākuma menis un uzdevumu josla UFLinux darbvirsmā"
-
-msgid "The UFLinux Web Browser in its default dark appearance"
-msgstr "UFLinux tīmekļa pārlūks savā noklusējuma tumšajā izskatā"
-
-msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
-msgstr ""
-"UFLinux tīmekļa pārlūks izmanto kompaktu rīku joslu un horizontālas tabulas."
-
-msgid "The UFLinux desktop"
-msgstr "UFLinux darbvirsma"
-
-msgid "The UFLinux graphical installer welcome screen"
-msgstr "UFLinux grafiskā instalatora labojuma ekrāns"
-
-msgid "The UFLinux taskbar with the Network menu open"
-msgstr "UFLinux uzdevumu josla ar atvērtu Tīkls meni"
-
-msgid ""
-"The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
-msgstr ""
-"Kodeka filtrs ierobežo vietnēm piedāvātos video formātus, pamatojoties uz "
-"pieejamo aparatūras dekodēšanu. Atbalstītās vietnes var izvēlēties formātu, "
-"ko mašīna spēj dekodēt ar aparatūru."
-
-msgid ""
-"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
-msgstr ""
-"Pašreizējā būves matrica pārbauda x86_64 ISO failus BIOS un UEFI, bet "
-"pārējiem ISO failiem izmanto arhitektūrai specifiskas palaišanas un "
-"instalēšanas pārbaudes. Ierīču attēliem ir atsevišķa validācijas aptvere."
-
-msgid ""
-"The graphical installer guides you through setup from the live session."
-msgstr ""
-"Grafiskais instalators no dzīvās sesijas vadīs jūs instalēšanas procesā."
-
-msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"UFlinux publicē lietotnes, sistēmas pakotnes, GPU draiverus un kodolu vienā "
+"UFLinux publicē lietotnes, sistēmas pakotnes, GPU draiverus un kodolu vienā "
 "parakstītā APKv3 repozitorijā. Pirms esošās instalācijas pārnešanas uz to, "
 "izlasiet jauninājuma ceļvedi."
+
+msgid "Unavailable in this release"
+msgstr "Nav pieejams šajā izlaidumā"
 
 msgid "Use Start and taskbar Search"
 msgstr "Izmantojiet Sākt un uzdevumu joslas Meklēšanu"
@@ -1164,222 +1201,72 @@ msgstr ""
 "priekšskatījumu, vai ar peles labo pogu noklikšķiniet uz vietējā elementa, "
 "lai izveidotu darbvirsmas saīsni."
 
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"Izmantojiet live ISO saderīgam datoram vai instalētāja VM. Izmantojiet īpašo "
+"instalētā diska attēlu norādītajai platformai vai UEFI VM."
+
+msgid "Use quick settings"
+msgstr "Izmantojiet ātrās iestatīšanas"
+
 msgid "Use the desktop in your language"
 msgstr "Izmantojiet darbvirsmu savā valodā"
+
+msgid "Verification & installation guide"
+msgstr "Pārbaudes un instalēšanas rokasgrāmata"
+
+msgid "Verify before writing"
+msgstr "Pārbaudi pirms rakstīšanas"
+
+msgid ""
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr ""
+"Pārbaudi savu UFLinux lejupielādi un ievēro instalēšanas instrukcijas sava "
+"ierīces un izlaiduma versijai."
+
+msgid "Virtual machine"
+msgstr "Virtuālā mašīna"
+
+msgid "Where will you run it?"
+msgstr "Kur tu to palaidīsi?"
+
+msgid "Which board do you have?"
+msgstr "Kuru platiņu tu izmanto?"
+
+msgid "Which guest architecture?"
+msgstr "Kura viesa arhitektūra?"
+
+msgid "Which processor does it use?"
+msgstr "Kuru procesoru tas izmanto?"
+
+msgid "Window tiling and displays"
+msgstr "Logu ieklāšana un displeji"
 
 msgid "Work across virtual desktops"
 msgstr "Strādājiet ar virtuālām darbvirsmām"
 
-msgid "Check for updates in the live session"
-msgstr "Pārbaudīt atjauninājumus tiešās sesijas laikā"
-
-msgid "Choose a display language on first boot."
-msgstr "Izvēlieties displeja valodu pirmajā palaišanā."
-
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"Izvēlieties, kuras uzdevumu joslas vadīklas rādīt un kā tiek pārvaldītas "
-"virtuālās darbvirsmas."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"Iestatījumos izvēlieties displeja valodu, reģionālos formātus un tastatūras "
-"izkārtojumu. Sākt izvēlne rāda iekļauto lietotņu tulkojumus un aprakstus, ja "
-"tie ir pieejami."
-
-msgid "Configure the desktop"
-msgstr "Konfigurēt darbvirsmu"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"Darbvirsmas iestatījumi ar uzdevumu joslu, datņu meklēšanu un virtuālo "
-"darbvirsmu vadīklām"
-
-msgid "Get system packages and apps from one repository"
-msgstr "Sistēmas pakotnes un lietotnes no viena repozitorija"
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Atveriet Pārskatu ar Super+Tab un velciet logus starp darbvirsmām. Pila "
-"saglabā tukšu darbvirsmu gatavu. Iestatījumi → Darbvirsma ļauj izvēlēties "
-"vienu darbvirsmu, mainīt uzdevumu joslas vadīklas vai pielāgot kustības "
-"efektus."
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"Atveriet Programmatūra un izvēlieties Atsvaidzināt, lai manuāli pārbaudītu "
-"avotus, kamēr izmēģināt UFlinux. Automātiskā pārbaude turpināsies uz "
-"instalētas sistēmas, ja ir iespējota Preferencēs."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Nospiediet Super+S vai noklikšķiniet uz Meklēt, lai atrastu lietotnes un "
-"datnes tajā pašā indeksā, ko izmanto Datnes. Filtrējiet rezultātus pēc "
-"lietotnēm vai datnēm un izmantojiet bultiņu taustiņus, lai redzētu detaļas "
-"pirms rezultāta atvēršanas."
-
-msgid "Read about software updates"
-msgstr "Lasīt par programmatūras atjauninājumiem"
-
-msgid "Read the first-boot guide"
-msgstr "Lasīt pirmās palaišanas ceļvedi"
-
-msgid "Read the upgrade guide"
-msgstr "Lasīt atjaunināšanas ceļvedi"
-
-msgid "Search from the taskbar"
-msgstr "Meklēt no uzdevumu joslas"
-
-msgid "See more in the file list"
-msgstr "Redzēt vairāk datņu sarakstā"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "Atlasiet datni un nospiediet Atstarpi, lai atvērtu priekšskatījumu."
-
-msgid "Set up a preinstalled computer"
-msgstr "Iestatīt iepriekš instalētu datoru"
-
-msgid "Set your language and region"
-msgstr "Iestatiet savu valodu un reģionu"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "UFlinux Iestatīšanas laipni lūgšanas ekrāns ar displeja valodas izvēli"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"UFlinux Datnes, kas rāda fotoattēlu priekšskatījuma panelī blakus tā mapes"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"UFlinux Iestatīšana atveras ierīču attēlos un datoros, kas sagatavoti ar OEM "
-"instalāciju. Īpašnieks izvēlas savu valodu, pārbauda tastatūru un izveido "
-"kontu. Iestatīšana var pabeigt bezsaistē."
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"Izvēlieties meklēšanas lodziņu vai ikonu, rādiet vai slēpiet Pārskatu un "
-"izvēlieties, kuras darbojošās lietotnes tiek rādītas uzdevumu joslā."
-
-msgid "Choose your desktop controls"
-msgstr "Izvēlieties darbvirsmas vadīklas"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"Pārskats, kurā ir rādītas Datnes un Iestatījumi vienā darbvirsmā un tukša "
-"darbvirsma blakus"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"Pārskatā tiek rādīti atvērtie logi un darbvirsmu sīktēli. Velciet logu uz "
-"sīktēlu, lai to pārvietotu."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"Meklēšanas sarakstā atbilstošās lietotnes tiek rādītas virs datnēm un tiek "
-"rādīti izvēlētā rezultāta darbības."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr ""
-"Uzdevumu joslas meklēšana, kurā ir rādītas atbilstošās lietotnes un datne"
-
-msgid "Adjust the browser toolbar"
-msgstr "Pielāgot pārlūkprogrammas rīkjoslu"
-
-msgid "Arrange and pin apps"
-msgstr "Ierindot un piespraust lietotnes"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "Ierindot saīsnes darbvirsmā un uzdevumu joslā"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"Abi uzstādīšanas procesi izmanto Tīkla vadības elementus no Iestatījumiem, "
-"tostarp slēpto Wi-Fi, manuālo adresāciju un WireGuard. Personīgās "
-"uzstādīšanas saglabā saglabātos savienojumus, bet īpašnieks konfigurē tīklu "
-"pirmajā palaišanā pēc OEM uzstādīšanas."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"Izvēlieties Lietotnes sānjoslā, lai pārlūkotu un palaistu instalētās "
-"lietotnes. Velciet lietotni uz darbvirsmu vai uzdevumu joslu, lai tā vienmēr "
-"būtu pieejama."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr "Izvēlieties Lietotnes sānjoslā, lai pārlūkotu instalētās lietotnes."
-
-msgid "Connect during installation or first boot"
-msgstr "Savienoties uzstādīšanas vai pirmās palaišanas laikā"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"Velciet lietotni no Sākt vai Datnes, lai izveidotu darbvirsmas saīsni, vai "
-"nolaidiet to starp uzdevumu joslas palaišanas pogām, lai to piesprāgtu. "
-"Atlasiet vairākas darbvirsmas ikonas, lai pārvietotu tās kopā."
-
-msgid "Open installed apps from Files"
-msgstr "Atvērt instalētās lietotnes no Datnes"
-
-msgid "Select several desktop icons to move them together."
-msgstr "Atlasiet vairākas darbvirsmas ikonas, lai pārvietotu tās kopā."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"Pārslēdzieties no vienas darbvirsmas uz dinamiskām darbvirsmām Iestatījumi → "
-"Darbvirsma. Atveriet Pārskatu ar Super+Tab un velciet logus starp "
-"darbvirsmām. Pila dinamiskajā režīmā vienmēr saglabā vienu tukšu darbvirsmu "
-"gatavu lietošanai."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr "Lietotņu lapa UFLinux Datnes, kurā redzamas instalētās lietotnes"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"Noklusējuma horizontālā izkārtojuma gadījumā sānjoslas poga ir paslēpta. "
-"Iespējiet to, izmantojot about:config ar browser.uflinux.showSidebarButton "
-"preferenci."
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "Trīs atlasītas ikonas UFLinux darbvirsmā"
-
 msgid "XFS on thin LVM"
 msgstr "XFS uz plāna LVM"
+
+msgid "YOUR MATCH"
+msgstr "TAVS ATBILSTĪBAS PAIRS"
+
+msgid "Your hardware. Your Linux."
+msgstr "Tavs aparatūra. Tavs Linux."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin ir iekļauts. HTTPS-Only režīms vispirms mēģina drošu "
+"savienojumu un pirms tīmekļa vietnes atvēršanas, kas atbalsta tikai HTTP, "
+"lūdz tavu apstiprinājumu."
+
+msgid "{count} languages"
+msgstr "{count} valodas"
+
+msgid "← Back"
+msgstr "← Atpakaļ"

@@ -70,14 +70,20 @@ def load_snapshot(path):
         'html_url':saved['url'],'assets':[dict(a, browser_download_url=a['url'],
         updated_at=a.get('updated')) for a in saved['assets']]}, snapshot=True)
 
-def latest(snapshot):
-    """Return the catalog and its build-time source without changing catalog JSON."""
+def latest(snapshot, *, snapshot_on_error=False):
+    """Return the catalog and its build-time source without changing catalog JSON.
+
+    A failed API call fails the build unless the caller asked for the snapshot
+    fallback explicitly: publishing whatever the snapshot happened to hold makes
+    the same commit publish a different version string on every run.
+    """
     try:
         return normalize(fetch(API)), 'github'
     except urllib.error.HTTPError as error:
-        if error.code not in (403,429) and error.code < 500: raise
+        if error.code not in (403,429) and error.code < 500 or not snapshot_on_error: raise
         reason=f'GitHub HTTP {error.code}'
     except (urllib.error.URLError, TimeoutError) as error:
+        if not snapshot_on_error: raise
         reason=type(error).__name__
     saved=load_snapshot(snapshot)
     print(f'Warning: {reason}; using production release snapshot {saved["tag"]}.',file=sys.stderr)

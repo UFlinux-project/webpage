@@ -1,10 +1,17 @@
-"""Build complete static documents. Builds use live release metadata or a maintained production snapshot."""
-import html, json, os, shutil, subprocess, sys
+"""Build complete static documents. Builds use live release metadata or a maintained production snapshot.
+
+Naming rule for this site's own copy: write UFLinux in sentence text, and UFlinux only
+where the wordmark is what is shown — the logo, the `.wordmark` spans, the ` · UFlinux`
+title suffix, `og:site_name`, the schema.org names and the repository names. The
+catalogues follow the same rule, so a translated page cannot drift the other way.
+"""
+import hashlib, html, json, os, re, shutil, subprocess, sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from language_picker import button as language_button, picker as language_picker
+from parent_catalog import parent_of
 from releases import ARCHES, REPO, TARGETS, latest, load_snapshot
 from showcase import build_showcase, screenshot, showcase_messages
 ROOT=Path(__file__).resolve().parents[1]
@@ -14,7 +21,21 @@ if '--offline' in sys.argv:
     catalog=load_snapshot(ROOT/'tests/release-fixture.json')
     catalog_source='snapshot'
 else:
-    catalog,catalog_source=latest(ROOT/'data/releases.json')
+    # The fallback has to be asked for: a Pages build that cannot reach GitHub fails
+    # and keeps serving the last good deploy instead of an undeclared older release.
+    catalog,catalog_source=latest(ROOT/'data/releases.json',
+                                  snapshot_on_error='--snapshot-on-error' in sys.argv)
+
+def require_node_modules():
+    """The Python build still shells out to Node, so say so before ERR_MODULE_NOT_FOUND does."""
+    packages=json.loads((ROOT/'package.json').read_text()).get('devDependencies',{})
+    missing=sorted(name for name in packages if not (ROOT/'node_modules'/name/'package.json').is_file())
+    if missing:
+        sys.exit('Missing Node modules: '+', '.join(missing)
+                 +'\nRun npm ci in '+str(ROOT)+' first; scripts/read-catalogs.mjs and'
+                 ' scripts/minify.mjs need them.')
+require_node_modules()
+
 LOCALES = json.loads((ROOT / 'po/locales.json').read_text())
 LANGUAGE_CARDS = json.loads((ROOT / 'po/language-cards.json').read_text())
 MESSAGES = json.loads(subprocess.check_output(['node', str(ROOT / 'scripts/read-catalogs.mjs')]))
@@ -22,10 +43,7 @@ MESSAGES = json.loads(subprocess.check_output(['node', str(ROOT / 'scripts/read-
 def translation(lang, english):
     translated = MESSAGES.get(lang, {}).get(english)
     if not translated:
-        parent = {'ca@valencia': 'ca', 'sr@ije': 'sr', 'zh_HK': 'zh_TW'}.get(lang)
-        if not parent and '_' in lang and lang not in {'az_IR', 'zh_CN', 'zh_TW'}:
-            parent = lang.split('_')[0]
-        translated = MESSAGES.get(parent, {}).get(english)
+        translated = MESSAGES.get(parent_of(lang), {}).get(english)
     return translated
 
 def localized(lang, english):
@@ -50,10 +68,19 @@ def og_locale(lang):
 def prefix_for(lang):
     return '' if lang == 'en' else '/' + LOCALES[lang]['tag'].lower()
 
+def asset_urls(root):
+    """Published asset URLs carry a digest of their own bytes, so /assets/* can be immutable."""
+    urls={}
+    for file in sorted((root/'assets').rglob('*')):
+        if file.is_file():
+            url='/'+file.relative_to(root).as_posix()
+            urls[url]=f'{url}?v={hashlib.sha256(file.read_bytes()).hexdigest()[:12]}'
+    return urls
+
 def a(path):
     url='/assets/'+path
     if url not in asset: raise FileNotFoundError(path)
-    return url
+    return asset[url]
 def esc(s): return html.escape(str(s),quote=True)
 def icon(name,style='solid'):
     return f'<span class="site-icon site-icon-{name}" aria-hidden="true"><i class="fa-{style} fa-{name}"></i></span>'
@@ -95,6 +122,16 @@ def structured_data(lang, route, canonical, title, description):
                       separators=(',', ':')).replace('<', r'\u003c')
 
 sitemap=[]
+# Every page pulls a font stylesheet from Google and icon styles and htmx from cdnjs, so
+# the connection is opened while the parser still reads the head. Cloudflare Fonts rewrites
+# the Google link to same-origin when it is enabled for the zone, which leaves the two
+# Google hints unused but harmless.
+preconnect = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
+              '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+              '<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>'
+              '<link rel="dns-prefetch" href="https://fonts.googleapis.com">'
+              '<link rel="dns-prefetch" href="https://fonts.gstatic.com">'
+              '<link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">')
 def render(lang,route,title,description,body,index=True,*,alternate_locales=None,social=None):
     cs=lang=='cs'
     title, description = html.unescape(title), html.unescape(description)
@@ -110,6 +147,11 @@ def render(lang,route,title,description,body,index=True,*,alternate_locales=None
     tag = LOCALES[lang]['tag']
     direction = LOCALES[lang]['dir']
     label = esc(LOCALES[lang]['name'])
+    # A 404 has no canonical of its own: pointing it at the site root would have the page
+    # declare itself a duplicate of the home page, and it already says noindex,follow.
+    error = route == '/404/'
+    canonical_link = '' if error else f'<link rel="canonical" href="{canonical}">'
+    og_url = '' if error else f'<meta property="og:url" content="{canonical}">'
     seo_locales = LOCALES if alternate_locales is None else alternate_locales
     alternates = ''.join(
         f'<link rel="alternate" hreflang="{LOCALES[code]["tag"]}" href="{origin}{prefix_for(code)}{route}">'
@@ -132,11 +174,11 @@ def render(lang,route,title,description,body,index=True,*,alternate_locales=None
 <title>{esc(title)} · UFlinux</title><meta name="description" content="{esc(description)}">
 {json_ld}
 <meta name="theme-color" content="#191919"><meta name="color-scheme" content="dark">
-<link rel="canonical" href="{canonical}">
+{canonical_link}
 {alternates}
 {x_default}
 <meta property="og:title" content="{esc(title)} · UFlinux"><meta property="og:description" content="{esc(description)}">
-<meta property="og:type" content="website"><meta property="og:url" content="{canonical}">
+<meta property="og:type" content="website">{og_url}
 <meta property="og:site_name" content="UFlinux">
 <meta property="og:locale" content="{og_locale(lang)}"><meta property="og:locale:alternate" content="{'en_GB' if cs else 'cs_CZ'}">
 <meta property="og:image" content="{social_url}">
@@ -151,6 +193,7 @@ def render(lang,route,title,description,body,index=True,*,alternate_locales=None
 <link rel="stylesheet" href="{a('style.css')}" hx-preserve="true" id="site-styles">
 {picker_styles}
 <script defer src="{a('language-picker.js')}"></script>
+{preconnect}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&amp;display=swap" media="print" onload="&quot;use strict&quot;; this.onload=null; this.media='all';" hx-preserve="true" id="ubuntu-fonts">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/fontawesome.min.css" integrity="sha384-m8DKa0MtZAZlyNgF18TSkQRYTPDY0sEELpwK2YijfYnVFH8kxiaO6hvopM168nue" crossorigin="anonymous" media="print" onload="&quot;use strict&quot;; this.onload=null; this.media='all';" hx-preserve="true" id="fa-fontawesome">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/solid.min.css" integrity="sha384-p/nJzgOJxEnSeUkMQ0nk5oPsUT5x8eOWi6pxU2ls9qcO9B78dCvZk0JSAOXWXUQN" crossorigin="anonymous" media="print" onload="&quot;use strict&quot;; this.onload=null; this.media='all';" hx-preserve="true" id="fa-solid">
@@ -168,7 +211,7 @@ def render(lang,route,title,description,body,index=True,*,alternate_locales=None
 <main id="main" tabindex="-1">{body}</main>
 <footer><div><a class="brand" href="{prefix}/"><span class="wordmark">UFlinux.</span></a><p>{tr('A small system. Room for your ideas.')}</p></div>
 <div class="footer-links"><a href="{REPO}" hx-boost="false">GitHub ↗</a><a href="{REPO}/issues" hx-boost="false">{tr('Report an issue')} ↗</a>
-<a href="{prefix}/features/">{tr('Features')}</a><a href="{prefix}/credits/">{tr('Artwork & licenses')}</a></div><small>© {tr('UFlinux contributors')} · {tr('Built in the open.')}</small></footer>
+<a href="{prefix}/features/">{tr('Features')}</a><a href="{prefix}/credits/">{tr('Artwork & licenses')}</a></div><small>© {tr('UFLinux contributors')} · {tr('Built in the open.')}</small></footer>
 </div></body></html>"""
     # Keep source translations readable; replace decorative symbols at render time.
     document=document.replace(' ↓</a>',' '+icon('download')+'</a>')
@@ -200,13 +243,13 @@ def build_language(lang):
     def options(items):
         return '<div class="options">'+''.join(link(route,f'<span>{label}<small>{hint}</small></span><span aria-hidden="true">↗</span>','option') for route,label,hint in items)+'</div>'
     def step(route,title,items,back='/downloads/choose/'):
-        text=t('Choose the hardware you will run UFlinux on.')
+        text=t('Choose the hardware you will run UFLinux on.')
         body=intro(t('IMAGE SELECTOR'),title,text)+options(items)
         body+=f'<div class="step-footer">{link(back,t("← Back"),"text-link")}{link("/downloads/choose/",t("Start again"),"text-link")}{link("/downloads/#images",t("Browse all images"),"text-link")}</div>'
         page(route,title,text,body,False)
     release=esc(catalog['tag'])
     home=f"""<section class="hero">
-<picture><source srcset="{a('ivy-720.avif')} 720w, {a('ivy-1440.avif')} 1440w, {a('ivy-1920.avif')} 1920w" sizes="100vw" type="image/avif"><img class="hero-image" src="{a('ivy-1440.avif')}" alt="" width="1920" height="1200" fetchpriority="high"></picture>
+<picture><source srcset="{a('ivy-720.avif')} 720w, {a('ivy-1440.avif')} 1440w, {a('ivy-1920.avif')} 1920w" sizes="100vw" type="image/avif"><img class="hero-image" src="{a('ivy.jpg')}" alt="" width="2560" height="1600" loading="eager" fetchpriority="high" decoding="async"></picture>
 <div class="hero-content"><a class="release-pill" href="{pre}/downloads/"><span class="status-dot{' status-dot-github' if catalog_source=='github' else ''}" role="img" aria-label="{t('Release information from GitHub') if catalog_source=='github' else t('Saved release information')}" title="{t('Release information from GitHub') if catalog_source=='github' else t('Saved release information')}"></span>{release} <span> / </span>{t('Release downloads')} ↗</a>
 <h1>{t('Less noise.<br>More Linux.')}</h1>
 <p>{t('A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple underneath.')}</p>
@@ -219,29 +262,30 @@ def build_language(lang):
 </section>
 <section class="section showcase-home-links"><h2>{t('Try UFLinux')}</h2><p>{t('Choose an image for a PC, a virtual machine, or one of the listed boards.')}</p>
 <div class="actions">{link('/devices/', t('See supported devices'), 'button secondary')}{link('/downloads/choose/', t('Choose your image'))}</div></section>"""
-    page('/',t('A minimal Alpine Linux desktop'),t('Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, virtual machines and selected boards.'),home)
+    page('/',t('A minimal Alpine Linux desktop'),t('Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, virtual machines and selected boards.'),home)
     content_language = lang if lang in FEATURE_LOCALES else 'en'
     build_showcase(
         lambda en: localized(content_language, en),
         lambda en: translation(content_language, en), a, feature_page, pre,
         docs, lang, LOCALES[content_language],
     )
-    def asset_card(item):
+    def asset_card(item, heading='h3'):
         name=esc(item['name']); size=f"{item['size']/1024**3:.2f} GiB"
         key=item['key']; label=TARGETS[key][0] if key in TARGETS else (key or name)
         experimental=key in ('qcs6490','spacemit-k1')
         checksum=next((x for x in catalog['assets'] if x['name']==item['name']+'.sha256'),None)
         if name.endswith('.iso'): checksum=next((x for x in catalog['assets'] if x['name']=='SHA256SUMS'),None)
-        return f'<article class="download-row"><div><h3>{esc(label)}</h3><p class="filename">{name}</p><small>{size} · {"ISO" if name.endswith(".iso") else "IMG · Zstandard"}{(" · "+t("Experimental")) if experimental else ""}</small></div><div class="download-actions"><a class="button compact" href="{esc(item["url"])}" hx-boost="false">{t("Download")} ↓</a>'+ (f'<a href="{esc(checksum["url"])}" hx-boost="false">SHA-256 ↗</a>' if checksum else '')+'</div></article>'
+        return f'<article class="download-row"><div><{heading}>{esc(label)}</{heading}><p class="filename">{name}</p><small>{size} · {"ISO" if name.endswith(".iso") else "IMG · Zstandard"}{(" · "+t("Experimental")) if experimental else ""}</small></div><div class="download-actions"><a class="button compact" href="{esc(item["url"])}" hx-boost="false">{t("Download")} ↓</a>'+ (f'<a href="{esc(checksum["url"])}" hx-boost="false">SHA-256 ↗</a>' if checksum else '')+'</div></article>'
     images=[x for x in catalog['assets'] if x['name'].endswith(('.iso','.img.zst'))]
     images.sort(key=lambda item: item['key'] != 'x86_64')
     download=intro(t('DOWNLOAD UFLINUX'),t('Your hardware. Your Linux.'),t('Find the right image, or go straight to the complete list.'))
     download+=f'<div class="wizard-banner"><div><p class="eyebrow">{t("A LITTLE GUIDANCE")}</p><h2>{t("Not sure where to start?")}</h2><p>{t("Choose your hardware to see available images.")}</p></div>{link("/downloads/choose/",t("Find my image")+" ↗")}</div>'
     download+=f'<section class="section" id="images"><div class="list-heading"><h2>{t("All images")}</h2><a href="{esc(catalog["url"])}" hx-boost="false">{release} · {t("Release notes")} ↗</a></div>'
     for suffix,title in [('.iso',t('Live / installer ISOs')),('.img.zst',t('Installed PC, board & VM images'))]:
-        download+=f'<h3 class="group-title">{title}</h3>'+''.join(asset_card(x) for x in images if x['name'].endswith(suffix))
+        # Group titles are h2 so the h3 cards under them do not skip a level.
+        download+=f'<h2 class="group-title">{title}</h2>'+''.join(asset_card(x) for x in images if x['name'].endswith(suffix))
     download+=f'<p class="note">{t("The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses architecture-specific boot and installation tests for the other ISOs. Device images have separate validation coverage.")} <a href="{docs}reference/architectures/" hx-boost="false">{t("Architecture and boot coverage")} ↗</a></p><div class="actions">{link("/guide/",t("Verification & installation guide"),"text-link")}<a href="{REPO}/releases" hx-boost="false">{t("Older releases")} ↗</a></div></section>'
-    page('/downloads/',t('Downloads'),t('Download UFlinux ISO and disk images. Choose by architecture and device, with checksum links and an image selection wizard.'),download)
+    page('/downloads/',t('Downloads'),t('Download UFLinux ISO and disk images. Choose by architecture and device, with checksum links and an image selection wizard.'),download)
     step('/downloads/choose/',t('Where will you run it?'),[
         ('/downloads/choose/pc/',t('PC or laptop'),'Intel / AMD'),
         ('/downloads/choose/vm/',t('Virtual machine'),'QEMU / KVM / UEFI'),
@@ -271,7 +315,9 @@ def build_language(lang):
             continue
         text=t('This image matches your selected device and architecture.')
         body=intro(t('YOUR MATCH'),esc(label),text)
-        body+='<div class="result-panel">'+asset_card(item)+'</div>'
+        # The card sits directly under the page's h1 here, so its heading is the h2 the
+        # download list gives its group titles.
+        body+='<div class="result-panel">'+asset_card(item,'h2')+'</div>'
         body+=f'<p class="note">{t("Board images contain device-specific boot files. Generic ISOs require compatible firmware. Review the release documentation and verify the checksum before use.")}</p>'
         if key == 'qcs6490':
             body+=f'<p class="note">{t("Experimental image. The current Dragon Q6A boot chain still needs physical validation.")}</p>'
@@ -295,15 +341,75 @@ def build_language(lang):
         ('03',t('Prepare your media'),t('Back up the target drive. Writing an image replaces its contents. Disk images must be decompressed from Zstandard first. Confirm the exact device and follow the release guide; Secure Boot signatures are not supplied.'),docs+'devices/'),
         ('04',t('Install and make it yours'),t('ISO installation and board-image first boot follow different procedures. Read the documentation for partition requirements, login details, account setup and updates.'),docs+'installing/')]:
         guide+=f'<article class="guide-step"><span class="feature-number">{number} /</span><div><h2>{title}</h2><p>{text}</p>{cpu_guide if number=="01" else ""}<a href="{esc(url)}" hx-boost="false">{t("Read documentation")} ↗</a></div></article>'
-    page('/guide/',t('Getting started'),t('Verify your UFlinux download and follow the installation instructions for your device and release.'),guide)
+    page('/guide/',t('Getting started'),t('Verify your UFLinux download and follow the installation instructions for your device and release.'),guide)
     credits=intro(t('CREDITS'),t('Built on shared work.'),t('Thank you to the people behind the project and its artwork.'))
-    credits+=f'<div class="prose"><p>Dark Ivy — Garrett LeSage / GNOME, <a href="https://creativecommons.org/licenses/by-sa/3.0/" hx-boost="false">CC BY-SA 3.0</a>. {t("The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper derivatives retain the same license.")} <a href="https://github.com/GNOME/gnome-backgrounds/tree/3.38.0" hx-boost="false">{t("Original source")} ↗</a></p><p>UFlinux logo — UFlinux project, GPL-3.0-only. {t("Leaf and stem merged into one continuous vector silhouette; original circular badge retained.")} <a href="{a("LOGO-LICENSE.txt")}" hx-boost="false">GPL-3.0</a> · <a href="{docs}developer/artwork-and-licenses/" hx-boost="false">{t("Source and attribution")}</a></p><p>Ubuntu — Canonical Ltd., <a href="/assets/fonts/LICENSE.txt" hx-boost="false">Ubuntu Font Licence</a>.</p><p>Font Awesome Free 7.3.1 — <a href="https://fontawesome.com/license/free" hx-boost="false">SIL OFL 1.1 / MIT / CC BY 4.0</a>.</p><p>HTMX 4.0.1 — <a href="{a("vendor/LICENSE.txt")}" hx-boost="false">Zero-Clause BSD</a>.</p></div>'
-    page('/credits/',t('Artwork and licenses'),t('Artwork attribution and licenses for the UFlinux website.'),credits)
+    credits+=f'<div class="prose"><p>Dark Ivy — Garrett LeSage / GNOME, <a href="https://creativecommons.org/licenses/by-sa/3.0/" hx-boost="false">CC BY-SA 3.0</a>. {t("The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper derivatives retain the same license.")} <a href="https://github.com/GNOME/gnome-backgrounds/tree/3.38.0" hx-boost="false">{t("Original source")} ↗</a></p><p>UFLinux logo — UFLinux project, GPL-3.0-only. {t("Leaf and stem merged into one continuous vector silhouette; original circular badge retained.")} <a href="{a("LOGO-LICENSE.txt")}" hx-boost="false">GPL-3.0</a> · <a href="{docs}developer/artwork-and-licenses/" hx-boost="false">{t("Source and attribution")}</a></p><p>Ubuntu — Canonical Ltd., <a href="{a("fonts/LICENSE.txt")}" hx-boost="false">Ubuntu Font Licence</a>.</p><p>Font Awesome Free 7.3.1 — <a href="https://fontawesome.com/license/free" hx-boost="false">SIL OFL 1.1 / MIT / CC BY 4.0</a>.</p><p>HTMX 4.0.1 — <a href="{a("vendor/LICENSE.txt")}" hx-boost="false">Zero-Clause BSD</a>.</p></div>'
+    page('/credits/',t('Artwork and licenses'),t('Artwork attribution and licenses for the UFLinux website.'),credits)
 # Publish the completed build only after minification succeeds.
 dist=ROOT/'dist'
+# Screenshots shown by both this site and the documentation site are kept in step by hand;
+# compare the two copies so a re-encoded capture cannot leave one site showing the old one.
+DOCS_SCREENSHOTS=ROOT.parent/'docs/public/screenshots'
+
+def check_shared_screenshots():
+    """Fail the build when a screenshot the docs site also publishes differs."""
+    if not DOCS_SCREENSHOTS.is_dir(): return 0
+    drift=[]
+    checked=0
+    for file in sorted((ROOT/'assets/screenshots').glob('*.avif')):
+        shared=DOCS_SCREENSHOTS/file.name
+        if not shared.is_file(): continue
+        checked+=1
+        if shared.read_bytes()!=file.read_bytes(): drift.append(file.name)
+    if drift:
+        sys.exit('Screenshots differ from '+str(DOCS_SCREENSHOTS)+': '+', '.join(drift)
+                 +'\nThe two sites publish the same image; copy the new capture across.')
+    return checked
+
+def check_headings(root):
+    """No page may skip a heading level, and every page opens with one h1."""
+    bad=[]
+    for file in sorted(root.rglob('*.html')):
+        levels=[int(level) for level in re.findall(r'<h([1-6])[ >]', file.read_text())]
+        if not levels or levels[0] != 1 or any(below-above>1 for above,below in zip(levels,levels[1:])):
+            bad.append(f'{file.relative_to(root)} {levels[:4]}')
+    if bad:
+        sys.exit('Headings skip a level in '+str(len(bad))+' page(s): '+', '.join(bad[:6]))
+
+def check_headers(text, paths):
+    """Apply _headers the way Cloudflare Pages does and fail on a doubled Cache-Control.
+
+    Pages honours every matching block in file order, joins a header it sees twice with a
+    comma, and honours "! Header" as a detach of what earlier blocks added. Two max-age
+    directives in one value make caches fall back to the first, so an immutable asset would
+    quietly go back to revalidating on every view.
+    """
+    rules=[]
+    for path,body in re.findall(r'^(/\S*)\n((?:[ \t]+\S.*\n?)+)',text,re.M):
+        headers=[]
+        for line in body.split('\n'):
+            line=line.strip()
+            if not line: continue
+            if line.startswith('!'): headers.append(('detach',line[1:].strip()))
+            else:
+                name,value=line.split(':',1)
+                headers.append(('set',(name.strip(),value.strip())))
+        rules.append((path,headers))
+    for path in paths:
+        applied=[]
+        for rule,headers in rules:
+            if not re.fullmatch(re.escape(rule).replace('\\*','.*'), path): continue
+            for kind,payload in headers:
+                if kind=='detach': applied=[x for x in applied if x[0].lower()!=payload.lower()]
+                else: applied.append(payload)
+        values=[value for name,value in applied if name.lower()=='cache-control']
+        joined=' | '.join(values)
+        if len(values)!=1 or joined.count('max-age')!=1:
+            sys.exit(f'_headers gives {path} {len(values)} Cache-Control values: {joined!r}')
+
 with TemporaryDirectory(prefix='.build-',dir=ROOT) as directory:
     OUT=Path(directory)/'dist'
-    shutil.copytree(ROOT/'assets',OUT/'assets',ignore=shutil.ignore_patterns('ivy.jpg',*FALLBACK_ICONS))
+    shutil.copytree(ROOT/'assets',OUT/'assets',ignore=shutil.ignore_patterns(*FALLBACK_ICONS))
     for icon_file in FALLBACK_ICONS:
         shutil.copyfile(ROOT/'assets'/icon_file,OUT/icon_file)
     # Match the raster fallbacks' intrinsic dimensions for browser icon selection.
@@ -311,18 +417,48 @@ with TemporaryDirectory(prefix='.build-',dir=ROOT) as directory:
     favicon=ET.parse(ROOT/'assets/logo.svg')
     favicon.getroot().attrib.update(width='32',height='32')
     favicon.write(OUT/'favicon.svg',encoding='utf-8')
-    asset={'/'+file.relative_to(OUT).as_posix() for file in (OUT/'assets').rglob('*') if file.is_file()}
+    asset=asset_urls(OUT)
     for lang in LOCALES: build_language(lang)
     (OUT/'releases.json').write_text(json.dumps(catalog,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
     (OUT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+origin+p+'</loc></url>' for p in sitemap)+'</urlset>')
     (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+origin+'/sitemap.xml\n')
-    (OUT/'_headers').write_text('/assets/*\n  Cache-Control: public, max-age=0, must-revalidate\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n/releases.json\n  Cache-Control: public, max-age=0, must-revalidate\n')
-    render('en','/404/','Page not found','This page could not be found.','<section class="intro"><p class="eyebrow">404</p><h1>A path less travelled.</h1><p>Page not found. Stránka nebyla nalezena.</p><a class="button" href="/">Home</a> <a href="/cs/">Česky</a></section>',False)
+    # Every /assets/ URL carries a digest of its own bytes, so a rebuild cannot reuse a
+    # name for different data and the browser may hold each file for a year. Documents and
+    # the two generated JSON files at the site root keep the revalidate answer the broad
+    # block sets; the narrower asset block detaches it first, because Pages would otherwise
+    # join the two values and caches would read the first max-age.
+    headers='\n'.join((
+        '/*',
+        '  X-Content-Type-Options: nosniff',
+        '  Referrer-Policy: strict-origin-when-cross-origin',
+        '  Permissions-Policy: camera=(), microphone=(), geolocation=()',
+        '  Cache-Control: public, max-age=0, must-revalidate',
+        '/assets/*',
+        '  ! Cache-Control',
+        '  Cache-Control: public, max-age=31536000, immutable',
+        '',
+    ))
+    check_headers(headers,('/','/cs/downloads/','/404.html','/releases.json',
+                          '/language-routes.json','/assets/style.css',
+                          '/assets/screenshots/start-menu.avif'))
+    (OUT/'_headers').write_text(headers)
+    # nginx serves this one document for every missing path and without a locale, so choosing
+    # its language is an Accept-Language decision at the server rather than a catalogue edit:
+    # these strings stay out of po/ until that decision is taken. Until then the body is
+    # source-language copy and the way into another language is the picker link. The page
+    # carries noindex,follow and no canonical of its own.
+    render('en','/404/','Page not found','This page could not be found.',
+           '<section class="intro"><p class="eyebrow">404</p>'
+           '<h1>A path less travelled.</h1><p>Page not found</p>'
+           '<div class="actions"><a class="button" href="/">Home</a>'
+           '<a href="/languages/">Select language</a></div></section>',False)
     errorfile=OUT/'404/index.html'
-    errorfile.write_text(errorfile.read_text().replace('/404/','/'))
     shutil.move(errorfile,OUT/'404.html'); (OUT/'404').rmdir()
+    check_headings(OUT)
+    shared=check_shared_screenshots()
     subprocess.run(['node',str(ROOT/'scripts/language-routes.mjs'),str(OUT)],check=True)
     subprocess.run(['node',str(ROOT/'scripts/minify.mjs'),str(OUT)],check=True)
     if dist.exists(): shutil.rmtree(dist)
     OUT.rename(dist)
-print(f'Built {len(list(dist.rglob("*.html")))} pages in {dist}')
+print(f'Built {len(list(dist.rglob("*.html")))} pages in {dist}'
+      + (f' ({shared} screenshots checked against the docs site)' if shared else ''))

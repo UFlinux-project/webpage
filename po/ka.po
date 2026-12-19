@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "1 language"
+msgstr "1 ენა"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64-ბიტიან Arm (ARM64), მაგალითად Cortex-A53, A55, A72 და A76."
 
@@ -18,20 +21,14 @@ msgid ""
 "64-bit Intel and AMD PCs, such as Intel Core 2 Duo, Core i3/i5/i7/i9, AMD "
 "Athlon 64 and Ryzen."
 msgstr ""
-"64-ბიტიან Intel და AMD პერკები, მაგალითად Intel Core 2 Duo, Core "
-"i3/i5/i7/i9, AMD Athlon 64 და Ryzen."
+"64-ბიტიან Intel და AMD პერკები, მაგალითად Intel Core 2 Duo, Core i3/i5/i7/"
+"i9, AMD Athlon 64 და Ryzen."
 
 msgid "A LITTLE GUIDANCE"
 msgstr "ცოტა სახელმძღვანელო"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "დესკტოპი ყოველდღიური მუშაობისთვის"
 
 msgid "A good first boot."
 msgstr "კარგი პირველი გადატვირთვა."
@@ -40,8 +37,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "მინიმალური Alpine Linux დესკტოპი"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "მინიმალური Alpine Linux დესკტოპი. ზედაპირზე ნაცნობი. ქვეშ — გამაუხატავი "
 "მარტივი."
@@ -49,22 +46,35 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "მცირე სისტემა. ადგილი თქვენს იდეებისთვის."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "ბრაუზერის ხელსაწყოების ზოლის მორგება"
+
+msgid "All features"
+msgstr "ყველა ფუნქცია"
 
 msgid "All images"
 msgstr "ყველა გამოსახულება"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC და APK"
+
 msgid "Another board / I’m not sure"
 msgstr "კიდევ ერთი ბორბალი / არ ვამჩნევ"
 
-msgid "Appearance"
-msgstr "გარემოს იერსახე"
+msgid "Apps and software"
+msgstr "აპლიკაციები და პროგრამული უზრუნველყოფა"
+
+msgid "Architecture and boot coverage"
+msgstr "არქიტექტურა და გადაბოძვის ჩართვის სრულყოფილება"
 
 msgid "Architecture help"
 msgstr "არქიტექტურის დახმარება"
+
+msgid "Arrange and pin apps"
+msgstr "აპლიკაციების განლაგება და დაფიქსირება"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "მოკლე ბილიკების განლაგება თქვენს სამუშაო მაგიდაზე და დავალების ზოლზე"
 
 msgid "Artwork & licenses"
 msgstr "მხატვრობა და ლიცენზიები"
@@ -72,21 +82,21 @@ msgstr "მხატვრობა და ლიცენზიები"
 msgid "Artwork and licenses"
 msgstr "მხატვრობა და ლიცენზიები"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "მხატვრობის ავტორობა და ლიცენზიები UFlinux ვებსაიტისთვის."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "მხატვრობის ავტორობა და ლიცენზიები UFLinux ვებსაიტისთვის."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "უკან გვერდზე"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
 "images must be decompressed from Zstandard first. Confirm the exact device "
 "and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
-"უკანა შენახვა სამიზნე მთელი: გამოსახულების დაწერა ცვლის მის შიგთავსს. დისკის"
-" გამოსახულებები ჯერ Zstandard-იდან უნდა დეკომპრესირდეს. დარწმუნდით, რომ "
-"სწორი მოწყობილობაა, და მიჰყევით გამოშვების სახელმძღვანელოს; Secure Boot-ის "
-"ნიშნები არ არის მოწოდებული."
+"უკანა შენახვა სამიზნე მთელი: გამოსახულების დაწერა ცვლის მის შიგთავსს. დისკის "
+"გამოსახულებები ჯერ Zstandard-იდან უნდა დეკომპრესირდეს. დარწმუნდით, რომ სწორი "
+"მოწყობილობაა, და მიჰყევით გამოშვების სახელმძღვანელოს; Secure Boot-ის ნიშნები "
+"არ არის მოწოდებული."
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
@@ -97,19 +107,60 @@ msgstr ""
 "ფაილებს. ზოგადი ISO-ებს საჭიროებს თანახმა firmware. გადახედეთ გამოშვების "
 "დოკუმენტაციას და დაადასტურეთ checksum გამოყენებამდე."
 
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"გადაბოძეთ თანახმა ISO, რათა ექსპერიმენტი გაუკეთოთ დესკტოპს დისკის არჩევამდე. "
+"ინსტალატორი საშუალებას გაძლევთ დააწყვილოთ ენა, კლავიატურა, აქცია და "
+"არასავალდებულო პროგრამული ჯგუფები ცვლილებების გადახედვამდე."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"ორივე დაყენების პროცესი იყენებს ქსელის კონტროლებს მორგებიდან, მათ შორის "
+"დამალულ Wi-Fi-ს, ხელით მისამართების მინიჭებას და WireGuard-ს. პირადი "
+"დაყენებები ინარჩუნებს შენახულ შეერთებებს, ხოლო მფლობელი კონფიგურაციას "
+"აკეთებს ქსელს პირველ ჩართვისას OEM დაყენების შემდეგ."
+
 msgid "Browse all images"
 msgstr "მოძებნეთ ყველა გამოსახულება"
+
+msgid "Browse and find files"
+msgstr "მოძებნეთ და იპოვეთ ფაილები"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "მოძებნეთ კავშირის ქვეშ მყოფი სიები, როდესაც წყარო ო"
 
 msgid "Browse downloads"
 msgstr "ჩამოტვირთვების მიმოხილვა"
 
-msgid "Built in the open."
-msgstr "ჩაშენებულია open-ში."
+msgid "Browse published packages"
+msgstr "გამოქვეყნებული პაკეტების მიმოხილვა"
+
+msgid "Browse the web Store"
+msgstr "ვებ-საცალო ვაჭრობის მიმოხილვა"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"მიმოხილვა Firefox ESR-ის საფუძველზე, uBlock Origin-თან და კონფიდენციალურობის "
+"პარამეტრებით, რომლებიც უჯრედიდან გაკონფიგურირებულია."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"მიმოხილვა ეკრანებით, განზომილებათა გაყოფით ან მილერის სვეტებით. აქსესუარების "
+"ლოკალური მრუდების გახსნა და Files-იდან ქსელური საჯარო ფაილებზე შეერთება."
+
+msgid "Built in the open."
+msgstr "ჩაშენებულია open-ში."
 
 msgid "Built on shared work."
 msgstr "აგებულია გაერთიანებული მუშაობის საფუძველზე."
@@ -118,13 +169,72 @@ msgid "CPU architecture examples"
 msgstr "CPU არქიტექტურის მაგალითები"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "კრედიტები"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"ეკრანის, ფანჯრის ან რეგიონის ჩასმა დესკტოპიდან და ვიდეოს ჩაწერა "
+"ხელმძღვანელობით, მხარდაჭერილი ენკოდერით."
+
+msgid "Change settings from the taskbar"
+msgstr "პარამეტრების შეცვლა ამოცანის პანელიდან"
 
 msgid "Check firmware requirements first"
 msgstr "ჯერ ფარემუარის მოთხოვნების შემოწმება"
 
+msgid "Check for updates in the live session"
+msgstr "განახლებების შემოწმება ცოცხალი სესიის დროს"
+
+msgid "Check recording requirements"
+msgstr "ჩაწერის მოთხოვნების შემოწმება"
+
 msgid "Check the target architecture."
 msgstr "შეამოწმეთ სამიზნე არქიტექტურა."
+
+msgid "Check versions and download sizes"
+msgstr "შეამოწმეთ ვერსიები და ჩამოტვირთვის ზომები"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"აირჩიეთ აპლიკაციები გვერდით პანელში, რათა გადაიხედოთ და გაუშვათ დაყენებული "
+"აპლიკაციები. გადაიტანეთ აპლიკაცია სამუშაო მაგიდაზე ან დავალების ზოლზე, რათა "
+"ის ხელმისაწვდომი იყოს."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr ""
+"აირჩიეთ აპლიკაციები გვერდით პანელში, რომ დაათვალიეროთ დაყენებული აპები."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"აირჩიეთ ეკრანი, ფანჯარა ან არეა ექსოიდში. დააწესეთ დაყოვნება, თუ ჯერ მენიუს "
+"გასახსნელად საჭიროა. ხელსაწყო შეიძლება შეინახოს ფოლდერში და სკრინშოტის კადრი "
+"გადაიტანოს კლიპბორდში."
+
+msgid "Choose a display language on first boot."
+msgstr "აირჩიეთ ეკრანის ენა პირველი ჩატვირთვისას."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"აირჩიეთ ძიების ველი ან ხატულა, აჩვენეთ ან დამალეთ მიმოხილვა და აირჩიეთ, "
+"რომელი გაშვებული აპლიკაციები გამოჩნდება დავალების ზოლზე."
+
+msgid "Choose a source on the app page"
+msgstr "აირჩიეთ წყარო აპლიკაციის გვერდზე"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr ""
+"აირჩიეთ გამოსახულება პერსონალური კომპიუტერისთვის, ვირტუალურ მანქანისთვის ან "
+"ჩამოთვლილი ბორდებიდან ერთისთვის."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
@@ -133,32 +243,103 @@ msgstr ""
 "ფრთხილად აირჩიეთ. დაარეგულირეთ ჩამოტვირთვა. მიჰყევით დოკუმენტაციას თქვენი "
 "მოწყობილობისთვის."
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "აირჩიეთ ჰარდვერი, რომელზეც გააგრძელებთ UFlinux-ს გაშვებას."
+msgid "Choose screenshot options"
+msgstr "აირჩიეთ სკრინშოტის ოპციონები"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "აირჩიეთ ჰარდვერი, რომელზეც გააგრძელებთ UFLinux-ს გაშვებას."
 
 msgid "Choose the right image"
 msgstr "აირჩიეთ სწორი გამოსახულება"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"აირჩიეთ, რომელი კონტროლები გამოჩნდეს დავალების ზოლზე და როგორ მართულან "
+"ვირტუალური სამუშაო მაგიდები."
+
+msgid "Choose who can connect"
+msgstr "აირჩიეთ, ვის შეუძლია დაკავშირება"
+
+msgid "Choose your desktop controls"
+msgstr "აირჩიეთ სამუშაო მაგიდის მართვის ელემენტები"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"აირჩიეთ ეკრანის ენა, რეგიონული ფორმატები და კლავიატურის განლაგება მორგებაში. "
+"დაწყება აჩვენებს ჩაშენებული აპლიკაციების თარგმნილ სახელებსა და აღწერებს, თუ "
+"ისინი ხელმისაწვდომია."
+
+msgid "Choose your hardware to see available images."
+msgstr "აირჩიეთ თქვენი ჰარდვერი, რომ დაინახოთ ხელმისაწვდომი გამოსახულ"
+
 msgid "Choose your image"
 msgstr "აირჩიეთ თქვენი გამოსახულება"
+
+msgid "Compare device images"
+msgstr "შედარეთ მოწყობილობის გამოსახულებები"
+
+msgid "Configure the desktop"
+msgstr "სამუშაო მაგიდის კონფიგურაცია"
+
+msgid "Connect drives and shares"
+msgstr "დააკავშირეთ დრაივები და საერთო ფაილები"
+
+msgid "Connect during installation or first boot"
+msgstr "შეერთება დაყენების ან პირველი ჩართვის დროს"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"დააკავშირეთ SMB, NFS, SFTP, WebDAV ან FTP საერთო ფაილებზე და გადაკავშირეთ "
+"ქსელური ხედიდან. USB დრაივები გამოჩნდება პანელის მარცხენა ნაწილში — "
+"მოსაწყობად და გამოტანის კონტროლებით."
+
+msgid "Connect to a session"
+msgstr "დააკავშირეთ სესიაზე"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"დააკავშირეთ თქვენი UFLinux მოწყობილობა RDP კლიენტის ან ბრაუზერის მეშვეობით. "
+"ყოველ შესვლილ მომხმარებელს მიეცემა პირადი დესკტოპური სესია."
+
+msgid "Current language"
+msgstr "მიმდინარე ენა"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "დაურთეთ UFLINUX"
 
-# Matched against installed GNOME translation catalogs.
-msgid "Dark"
-msgstr "მუქი"
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "Dark Ivy ფანჯრის ქაღალდი: ბნელ ფოთლები წყლის წვეთებით"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"სამუშაო მაგიდასთან დაკავშირებული პარამეტრები: დავალების ზოლი, ფაილების ძიება "
+"და ვირტუალური სამუშაო მაგიდების კონტროლი"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"გამოიცნოთ UFLinux — მინიმალური Alpine Linux დესკტოპი. დააურთეთ "
+"გამოსახულებები პერსონალური კომპიუტერებისთვის, ვირტუალურ მანქანებისთვის და "
+"შერჩეული ბარათებისთვის."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"გამოიცნოთ UFLinux პროგრამულ უზრუნველყოფაში. კატალოგის ხელმისაწვდომობა "
+"დამოკიდებულია თქვენს წყაროებზე და არქიტექტურაზე."
 
 msgid "Documentation"
 msgstr "დოკუმენტაცია"
@@ -168,371 +349,35 @@ msgstr "ჩამოტვირთვა"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"დააურთეთ SHA256SUMS ISO-ებისთვის, ან .sha256 sidecar დისკის "
+"გამოსახულებებისთვის იმავე გამოშვებიდან. შეამოწმეთ ჩანაწერი თქვენი დასაურთი "
+"და დაადასტურეთ მისი GitHub artifact-ის ატესტაცია."
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
-"ჩამოტვირთეთ UFlinux ISO და დისკის გამოსახულებები. აირჩიეთ არქიტექტურისა და "
+"ჩამოტვირთეთ UFLinux ISO და დისკის გამოსახულებები. აირჩიეთ არქიტექტურისა და "
 "მოწყობილობის მიხედვით, შუქსკეიმ-ლინკებითა და გამოსახულების არჩევის ოსტატით."
 
 msgid "Downloads"
 msgstr "ჩამოტვირთვები"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"გადაიტანეთ აპლიკაცია დაწყებიდან ან ფაილებიდან სამუშაო მაგიდის მოკლე ბილიკის "
+"შესაქმნელად, ან დააყენეთ ის დავალების ზოლის გაშვების ხატულებს შორის, რათა "
+"დააფიქსიროთ ის. აირჩიეთ რამდენიმე სამუშაო მაგიდის ხატულა, რათა ერთად "
+"გადააადგილოთ ისინი."
 
 msgid "Experimental"
 msgstr "ექსპერიმენტული"
-
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "აიპონე ჩემი გამოსახულება"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "აიპონე სწორი გამოსახულება, ან უბრალოდ მიდი სრულ სიას."
-
-msgid "Find your image"
-msgstr "აიპონე შენი გამოსახულება"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "დაიწყე"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "საერთო ISO · თავსებადი firmware საჭიროა"
-
-msgid "Get started"
-msgstr "დაიწყე"
-
-msgid "Getting started"
-msgstr "დაიწყე"
-
-msgid "Hard drives and SSDs"
-msgstr "ხისტი დისקები და SSD-ები"
-
-msgid "How to check your architecture"
-msgstr "როგორ შეამოწმოთ თქვენი არქიტექტურა"
-
-msgid "How would you like to start?"
-msgstr "როგორ გსურთ დაწყება?"
-
-msgid "IMAGE SELECTOR"
-msgstr "გამოსახულების სელექტორი"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"ISO-ის დაყენება და ბორდის-სურათის პირველი ჩამოსვლა განსხვავებულ პროცედურებს "
-"მიჰყვება. წაიკითხეთ დოკუმენტაცია პარტიციონის მოთხოვნების, შესვლის "
-"მონაცემების, ანგარიშის დაყენებისა და განახლებების შესახებ."
-
-msgid "Install and make it yours"
-msgstr "დააყენეთ და გაუბმეთ თქვენს"
-
-msgid "Installed PC, board & VM images"
-msgstr "დაყენებული PC, ბორდისა და VM-სურათები"
-
-msgid "Installed disk · F2FS"
-msgstr "დაყენებული დისკი · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "დაყენებული დისკი · XFS"
-
-msgid "Installed virtual disk"
-msgstr "დაყენებული ვირტუალური დისკი"
-
-msgid "I’m not sure"
-msgstr "არ ვარ დარწმუნებული"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr ""
-"ფოთოლი და ძაფი შერწყმულია ერთ უწყვეტ ვექტორულ სილუეტად; ორიგინალური წრიული "
-"დამადასტურებელი ბარათი შენარჩუნებულია."
-
-msgid "Less noise.<br>More Linux."
-msgstr "ნაკლები ხმაური.<br>მეტი Linux."
-
-msgid "Live / installer ISOs"
-msgstr "Live / დაამონტაჟებელი ISO-ები"
-
-msgid "Live desktop / installer"
-msgstr "Live დესკტოპი / დაამონტაჟებელი"
-
-msgid "Made to feel at home."
-msgstr "შექმნილია ისე, რომ ჩანდეს საკუთარი სახლივით."
-
-msgid "Main navigation"
-msgstr "მთავარი ნავიგაცია"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "შეესაბამეთ სტუმრის კონფიგურაცია, არა ბრაუზერს"
-
-msgid "Most modern PCs and laptops"
-msgstr "ყველაზე თანამედროვე პერსონალური კომპიუტერები და ლეპტოპები"
-
-msgid "Not sure where to start?"
-msgstr "დარწმუნებული არ ხართ, სად დავიწყოთ?"
-
-msgid "Older releases"
-msgstr "უფრო ძველი გამოცემები"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"Linux-ზე <code>uname -m</code> აჩვენებს მუშაობის კერელის არქიტექტურას. Arm "
-"ბორდებისთვის, შეამოწმეთ გადატვირთვის ფ"
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"Linux-ზე გაუშვით uname -m. Windows-ზე გახსენით Settings → System → About → "
-"System type. ARM და RISC-V ბორდებს საჭიროებს თანატოლ firmware; CPU-ის "
-"შესაბამისობა არასაკმარისია. თუ გაურკვევლობაა, დაყენებამდე შეამოწმეთ პროექტის"
-" ჰარდვეის სახელმძღვანელო."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "ორიგინალური წყარო"
-
-msgid "Other hardware / I’m not sure"
-msgstr "სხვა ჰარდვე / არ ვარ დარწმუნებული"
-
-# Matched against installed GNOME translation catalogs.
-msgid "Overview"
-msgstr "მიმოხილვა"
-
-msgid "PC or laptop"
-msgstr "PC ან ლეპტოპი"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "მოამზადეთ თქვენი მედია"
-
-msgid "Read documentation"
-msgstr "იკითხეთ დოკუმენტაცია"
-
-msgid "Read the setup guide"
-msgstr "წაიკითხეთ setup გზამკვლევი"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "რეკომენდებული გამოსახულება"
-
-msgid "Release information from GitHub"
-msgstr "გამოშვების ინფორმაცია GitHub-იდან"
-
-msgid "Release notes"
-msgstr "გამოშვების შენიშვნები"
-
-msgid "Report an issue"
-msgstr "მიმართეთ პრობლემას"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "შენახული გამოშვების ინფორმაცია"
-
-msgid "Select language"
-msgstr "აირჩიეთ ენა"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "ერთდაფიანი კომპიუტერი"
-
-msgid "Skip to content"
-msgstr "გადაუსწრეთ კონტენტს"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "წყარო და წარმომადგენლობა"
-
-msgid "Start again"
-msgstr "დაიწყეთ ისევ"
-
-msgid "Store"
-msgstr "მაღაზია"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr "მადლობა პროექტისა და მისი ხელოვნების შემდეგ მყოფ ადამიანებს."
-
-msgid "This image matches your selected device and architecture."
-msgstr ""
-"ეს გამოსახულება შეესაბამება თქვენ მირჩევილი მოწყობილობასა და არქიტექტურას."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux წვლილმდებელი"
-
-msgid "USB drives and SD cards"
-msgstr "USB მბრუნავი დისკები და SD ბარათები"
-
-msgid "Unavailable in this release"
-msgstr "არ არის ხელმისაწვდომი ამ გამოშვებაში"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"გამოიყენეთ ლიტლ ISO თანასწორი კომპიუტერისთვის ან ამონტაჟის VM-ისთვის. "
-"გამოიყენეთ სპეციალური დაყენებული დისკის გამოსახულება ჩამოთვლილ "
-"მიკროსქემისთვის ან UEFI VM-ისთვის."
-
-msgid "Verification & installation guide"
-msgstr "ვერიფიკაციისა და ამონტაჟის სახელმძღვანელო"
-
-msgid "Verify before writing"
-msgstr "შეამოწმეთ წერამდე"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"შეამოწმეთ თქვენი UFlinux დაყენება და მიჰყევით ამონტაჟის ინსტრუქციებს თქვენი "
-"მოწყობილობისა და გამოშვებისთვის."
-
-msgid "Virtual machine"
-msgstr "ვირტუალური მანქანა"
-
-msgid "Where will you run it?"
-msgstr "სად გაუშვებთ?"
-
-msgid "Which board do you have?"
-msgstr "რომელ ბორდს გაქვთ?"
-
-msgid "Which guest architecture?"
-msgstr "რომელი გესტ არქიტექტურა?"
-
-msgid "Which processor does it use?"
-msgstr "რომელ პროცესორს იყენებს?"
-
-msgid "YOUR MATCH"
-msgstr "თქვენი მონაწილეობა"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "თქვენი ჰარმოდი. თქვენი Linux."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← უკან"
-
-msgid "Remote Desktop"
-msgstr "დაშორებული სამუშაო მაგიდა"
-
-msgid "1 language"
-msgstr "1 ენა"
-
-msgid "Back to the page"
-msgstr "უკან გვერდზე"
-
-msgid "Current language"
-msgstr "მიმდინარე ენა"
-
-msgid "No languages found."
-msgstr "ენები ვერ მოიძებნა."
-
-msgid "Search languages"
-msgstr "ენების ძიება"
-
-msgid "{count} languages"
-msgstr "{count} ენა"
-
-
-msgid "Features"
-msgstr "თვისებები"
-
-
-msgid "A desktop for everyday work"
-msgstr "დესკტოპი ყოველდღიური მუშაობისთვის"
-
-msgid "All features"
-msgstr "ყველა ფუნქცია"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC და APK"
-
-msgid "Read the Files guide"
-msgstr "წაიკითხეთ Files გზამკვლევი"
-
-msgid "Read the Remote Desktop guide"
-msgstr "წაიკითხეთ Remote Desktop გზამკვლევი"
-
-msgid "Read the Software centre guide"
-msgstr "წაიკითხეთ Software centre გზამკვლევი"
-
-msgid "Read the browser guide"
-msgstr "წაიკითხეთ browser გზამკვლევი"
-
-msgid "Read the desktop guide"
-msgstr "წაიკითხეთ desktop გზამკვლევი"
-
-msgid "Read the installation guide"
-msgstr "წაიკითხეთ installation გზამკვლევი"
-
-msgid "Read the screen capture guide"
-msgstr "წაიკითხეთ screen capture გზამკვლევი"
-
-msgid "Ready for browsing and email"
-msgstr "მზადაა ბრაუზინგისა და ელფოსტისთვის"
-
-msgid "Record a walkthrough"
-msgstr "დაწერეთ გადაღება"
-
-msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
-"you choose audio and quality."
-msgstr ""
-"დაწერეთ ეკრანის ან შერჩეული არეალის გადაღება, შემდეგ გამოიყენეთ taskbar-ის "
-"timerი შესაწყვეტად ან შეჩერებისთვის. Settings გვიჩვენებს, აქვს თუ არა "
-"გადაღების backendი და საშუალებას გაძლევთ აირჩიოთ აუდიო და ხარისხი."
 
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr ""
@@ -561,6 +406,9 @@ msgstr "გამოიკვლიო UFLinux თვისებები"
 msgid "Explore features"
 msgstr "გამოიკვლიო თვისებები"
 
+msgid "Features"
+msgstr "თვისებები"
+
 msgid "Files puts folders, drives, and search within reach."
 msgstr "ფაილები აწყობს ფოლდერებს, დრაივებს და ძიებას მხოლოდ შესაძლო ზონაში."
 
@@ -569,39 +417,6 @@ msgstr "იპოვეთ და დაამონტაჟეთ აპი"
 
 msgid "Find and preview open apps"
 msgstr "იპოვეთ და წინასწარ გადმოწერეთ ღია აპები"
-
-msgid "Browse published packages"
-msgstr "გამოქვეყნებული პაკეტების მიმოხილვა"
-
-msgid "Browse the web Store"
-msgstr "ვებ-საცალო ვაჭრობის მიმოხილვა"
-
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr ""
-"მიმოხილვა Firefox ESR-ის საფუძველზე, uBlock Origin-თან და კონფიდენციალურობის"
-" პარამეტრებით, რომლებიც უჯრედიდან გაკონფიგურირებულია."
-
-msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
-msgstr ""
-"მიმოხილვა ეკრანებით, განზომილებათა გაყოფით ან მილერის სვეტებით. აქსესუარების"
-" ლოკალური მრუდების გახსნა და Files-იდან ქსელური საჯარო ფაილებზე შეერთება."
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr ""
-"ეკრანის, ფანჯრის ან რეგიონის ჩასმა დესკტოპიდან და ვიდეოს ჩაწერა "
-"ხელმძღვანელობით, მხარდაჭერილი ენკოდერით."
-
-msgid "Change settings from the taskbar"
-msgstr "პარამეტრების შეცვლა ამოცანის პანელიდან"
-
-msgid "Check recording requirements"
-msgstr "ჩაწერის მოთხოვნების შემოწმება"
 
 msgid ""
 "Find apps and files from the taskbar, arrange windows side by side, and get "
@@ -624,6 +439,9 @@ msgstr ""
 "აიპონი აპლიკაციები, აირჩი APK ან Flatpak წყარო, თუ ხელმისაწვდომია, და ნახე, "
 "რა იცვლება განახლებამდე."
 
+msgid "Find my image"
+msgstr "აიპონე ჩემი გამოსახულება"
+
 msgid ""
 "Find processor, graphics, and storage details in System Information. Use "
 "Mission Center to see which apps are using CPU or memory in real time."
@@ -632,45 +450,79 @@ msgstr ""
 "გამოიყენე Mission Center, რათა ნახო, რომელ აპლიკაციებს CPU ან მეხსიერება "
 "სჭირდებათ რეალურ დროში."
 
+msgid "Find the right image, or go straight to the complete list."
+msgstr "აიპონე სწორი გამოსახულება, ან უბრალოდ მიდი სრულ სიას."
+
+msgid "Find your image"
+msgstr "აიპონე შენი გამოსახულება"
+
+msgid "GET STARTED"
+msgstr "დაიწყე"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "საერთო ISO · თავსებადი firmware საჭიროა"
+
+msgid "Get started"
+msgstr "დაიწყე"
+
+msgid "Get system packages and apps from one repository"
+msgstr "სისტემური პაკეტებისა და აპლიკაციების მიღება ერთი რეპოზიტორიიდან"
+
 msgid "Get to know your computer"
 msgstr "იცნე შენი კომპიუტერი"
 
-msgid "Release downloads"
-msgstr "გამოშვების ჩამოტვირთვები"
+msgid "Getting started"
+msgstr "დაიწყე"
 
-msgid "Remote Desktop configuration in UFLinux Settings"
-msgstr "დისტანციური ეკრანის კონფიგურაცია UFLinux პარამეტრებში"
+msgid "How to check your architecture"
+msgstr "როგორ შეამოწმოთ თქვენი არქიტექტურა"
 
-msgid ""
-"Remote Desktop is off on a fresh install and can be enabled in Settings."
-msgstr ""
-"დისტანციული ეკრანი გამორთულია ახალ დაყენებაზე და შეიძლება ჩართულ იქნას "
-"პარამეტრებში."
+msgid "How would you like to start?"
+msgstr "როგორ გსურთ დაწყება?"
 
-msgid "Review the configuration"
-msgstr "განიხილეთ კონფიგურაცია"
-
-msgid "Screenshots and screen recording"
-msgstr "სქრინშოტები და ეკრანის ჩანაწერები"
+msgid "IMAGE SELECTOR"
+msgstr "გამოსახულების სელექტორი"
 
 msgid ""
-"Search from Start, pin the apps you use most, and hover over a taskbar "
-"button to preview its windows. The clock opens a calendar and notification "
-"centre."
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
 msgstr ""
-"ძიება Start-იდან, ყველაზე ხშირად გამოყენებული აპლიკაციების ბეჭდვა და "
-"ობიექტის ნაჩვენებოს ღილაკზე მოგზაურობა, რათა წინასწარ ნახოთ მისი ფანჯრები. "
-"საათი გახსნის კალენდარს და შეტყობინებების ცენტრს."
+"ISO-ის დაყენება და ბორდის-სურათის პირველი ჩამოსვლა განსხვავებულ პროცედურებს "
+"მიჰყვება. წაიკითხეთ დოკუმენტაცია პარტიციონის მოთხოვნების, შესვლის "
+"მონაცემების, ანგარიშის დაყენებისა და განახლებების შესახებ."
 
 msgid ""
-"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
-"and power settings to your machine."
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
 msgstr ""
-"იხილეთ, როგორ ავითარებს UFLinux Alpine Linux-ს, მართავს სოფუროს და "
-"ადაპტირებს მეხსიერებისა და ენერგიის პარამეტრებს თქვენს მანქანაზე."
+"პარამეტრებში აირჩიეთ, რომელმა მომხმარებლებმა ან ჯგუფებმა შეიძლება შევიდნენ. "
+"დააყენეთ სესიის ზღვრები, გადაამოწიოთ ბრაუზერის კლიენტი ჩართულ/გამორთულ "
+"მდგომარეობაში და აირჩიეთ კოდექსები თქვენი სისტემისთვის."
 
-msgid "See supported devices"
-msgstr "იხილეთ მხარდაჭერილი მოწყობილობები"
+msgid "Install and make it yours"
+msgstr "დააყენეთ და გაუბმეთ თქვენს"
+
+msgid "Installed PC, board & VM images"
+msgstr "დაყენებული PC, ბორდისა და VM-სურათები"
+
+msgid "Installed disk · XFS"
+msgstr "დაყენებული დისკი · XFS"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"დაყენებული სისტემები იყენებენ შეკუმშულ swap-ს, რომელიც დამოკიდებულია "
+"ხელმისაწვდომ RAM-ზე. მხარდაჭერილი მანქანები გვთავაზობენ სიმძლავრის პროფილებს "
+"უფრო ჩუმი ფუნქციონირების, ბალანსირებული გამოყენების ან შესრულებისთვის."
+
+msgid "Installed virtual disk"
+msgstr "დაყენებული ვირტუალური დისკი"
+
+msgid "I’m not sure"
+msgstr "არ ვარ დარწმუნებული"
 
 msgid "Keep source and destination side by side"
 msgstr "დაინახე წყარო და მიმართულება ერთმანეთის გვერდიგვერდ"
@@ -678,100 +530,198 @@ msgstr "დაინახე წყარო და მიმართულე
 msgid "Keep two windows in view"
 msgstr "დაინახე ორი ფანჯარა ხედვაში"
 
+msgid ""
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
+msgstr ""
+"ფოთოლი და ძაფი შერწყმულია ერთ უწყვეტ ვექტორულ სილუეტად; ორიგინალური წრიული "
+"დამადასტურებელი ბარათი შენარჩუნებულია."
+
 msgid "Learn about browser extensions"
 msgstr "იცოდე ბრაუზერის გაფართოებების შესახებ"
 
+msgid "Less noise.<br>More Linux."
+msgstr "ნაკლები ხმაური.<br>მეტი Linux."
+
+msgid "Live / installer ISOs"
+msgstr "Live / დაამონტაჟებელი ISO-ები"
+
+msgid "Live desktop / installer"
+msgstr "Live დესკტოპი / დაამონტაჟებელი"
+
 msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
 "are experimental. Check the device guide and available assets for your "
 "release."
 msgstr ""
 "იპოვე წინასწარ შექმნილი გამოსახულებები პერკისთვის, UEFI ვირტუალურ "
-"მანქანებისთვის და Raspberry Pi 3–5 გამოშვების დასაწყობებში. Dragon "
-"Q6A-კლასის და SpacemiT K1 ბარათის გამოსახულებები ექსპერიმენტულია. შეამოწმე "
+"მანქანებისთვის და Raspberry Pi 3–5 გამოშვების დასაწყობებში. Dragon Q6A-"
+"კლასის და SpacemiT K1 ბარათის გამოსახულებები ექსპერიმენტულია. შეამოწმე "
 "მოწყობილობის სახელმძღვანელო და ხელმისაწვდომ აქტივები შენს გამოშვებისთვის."
+
+msgid "Made to feel at home."
+msgstr "შექმნილია ისე, რომ ჩანდეს საკუთარი სახლივით."
+
+msgid "Main navigation"
+msgstr "მთავარი ნავიგაცია"
 
 msgid "Manage memory and power"
 msgstr "მართე მეხსიერება და ენერგია"
 
-msgid ""
-"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
-"options, and Alpine Linux foundation."
+msgid "Manage shows current and available versions alongside download sizes."
 msgstr ""
-"ნახეთ UFLinux დესკტოპი, აპები, ეкранის ჩანაწერი, Remote Desktop, ჰარპვერის "
-"ვარიანტები და Alpine Linux-ის ფონდი."
-
-msgid "See the desktop"
-msgstr "ნახეთ დესკტოპი"
-
-msgid "See what the machine is doing"
-msgstr "ნახეთ, რა აკეთებს მანქანა"
-
-msgid "See where an app comes from"
-msgstr "ნახეთ, საიდან მოდის აპი"
-
-msgid "Select the server type before entering the address."
-msgstr "აირჩიეთ სერვერის ტიპი მისამართის შეყვანამდე."
+"მართეთ გადაცემები: მიმდინარე და ხელმისაწვდომ ვერსიები, აგრეთვე ჩამოტვირთვის "
+"ზომები."
 
 msgid ""
-"Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
 msgstr ""
-"დააჭირეთ ფანჯას განლაგებაზე, აწიეთ ის გამოსახულების ზედა ნაწილში ან დააჭირეთ"
-" Super+Z. აირჩიეთ წინასწარ განსაზღვრული განლაგება ან შეიმუშავეთ საკუთარი "
-"განლაგება, შემდეგ დაარეგულირეთ ფანჯოებს შორის არსებული უფსკრულები."
+"მართეთ დაყენებული პროგრამული უზრუნველყოფა და ხელმისაწვდომ განახლებები. "
+"გადახედეთ ვერსიებსა და ზომებს, განახლება ინდივიდუალურად ან ერთად, და "
+"მიჰყევით პროგრესს Task-ებში."
+
+msgid "Manage updates"
+msgstr "მართეთ განახლებები"
+
+msgid "Match the guest configuration, not the browser"
+msgstr "შეესაბამეთ სტუმრის კონფიგურაცია, არა ბრაუზერს"
+
+msgid "Match video formats to your hardware"
+msgstr "შეესაბამეთ ვიდეო ფორმატები თქვენს ჰარდვერს"
+
+msgid "Most modern PCs and laptops"
+msgstr "ყველაზე თანამედროვე პერსონალური კომპიუტერები და ლეპტოპები"
 
 msgid ""
-"Software keeps the last catalog it downloaded from each source. If a "
-"repository cannot refresh, you can still browse its cached listings and see "
-"the refresh status."
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
 msgstr ""
-"პროგრამული უზრუნველყოფა ინახავს ბოლო კატალოგს, რომელიც დაინახულა თითოეული "
-"წყაროდან. თუ რეპოზიტორი ვერ ახლდება, მაინც შეგიძლიათ მოძებნოთ მისი "
-"კავშირებული სიები და ნახოთ ახლად გასულის სტატუსი."
+"გადაადგილდით ადგილობრივ ფოლდებს, USB მბრძანებლებსა და ქსელურ საერთო ფაილებს "
+"ფაილის მენეჯერში, რომელიც გთავაზობს გაყოფილი ხედებს, წინასწარი ხედებს და "
+"არქივის ინსტრუმენტებს."
 
-msgid "Start a private session"
-msgstr "დაიწყეთ კერძო სესია"
+msgid "No languages found."
+msgstr "ენები ვერ მოიძებნა."
 
-msgid "Check versions and download sizes"
-msgstr "შეამოწმეთ ვერსიები და ჩამოტვირთვის ზომები"
+msgid "Not sure where to start?"
+msgstr "დარწმუნებული არ ხართ, სად დავიწყოთ?"
 
 msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
 msgstr ""
-"აირჩიეთ ეკრანი, ფანჯარა ან არეა ექსოიდში. დააწესეთ დაყოვნება, თუ ჯერ მენიუს "
-"გასახსნელად საჭიროა. ხელსაწყო შეიძლება შეინახოს ფოლდერში და სკრინშოტის კადრი"
-" გადაიტანოს კლიპბორდში."
+"ერთი პროგრამისთვის გაცემული შეთავაზებები შეიძლება ერთდროულად გამოჩნდეს ერთ "
+"ფეიჯში. იხილეთ რეპოზიტორი ან Flatpak remote, აირჩიეთ სასურველი შეთავაზება და "
+"შეინახეთ სასურველი წყარო ამ პროგრამისთვის."
 
-msgid "Choose a source on the app page"
-msgstr "აირჩიეთ წყარო აპლიკაციის გვერდზე"
+msgid "Older releases"
+msgstr "უფრო ძველი გამოცემები"
 
 msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
 msgstr ""
-"აირჩიეთ გამოსახულება პერსონალური კომპიუტერისთვის, ვირტუალურ მანქანისთვის ან "
-"ჩამოთვლილი ბორდებიდან ერთისთვის."
+"Linux-ზე <code>uname -m</code> აჩვენებს მუშაობის კერელის არქიტექტურას. Arm "
+"ბორდებისთვის, შეამოწმეთ გადატვირთვის ფ"
 
-msgid "Choose screenshot options"
-msgstr "აირჩიეთ სკრინშოტის ოპციონები"
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"Linux-ზე გაუშვით uname -m. Windows-ზე გახსენით Settings → System → About → "
+"System type. ARM და RISC-V ბორდებს საჭიროებს თანატოლ firmware; CPU-ის "
+"შესაბამისობა არასაკმარისია. თუ გაურკვევლობაა, დაყენებამდე შეამოწმეთ პროექტის "
+"ჰარდვეის სახელმძღვანელო."
 
-msgid "Choose who can connect"
-msgstr "აირჩიეთ, ვის შეუძლია დაკავშირება"
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"გახსენით Network, Bluetooth, Sound ან Power პანელიდან. მონიტორები განლაგეთ "
+"და მათი სკალა Settings-ში შეამცირეთ/დაამატეთ. Appearance აკონტროლებს ბნელ და "
+"ნათელ სტილებს და საშუალებას გაძლევთ აირჩიოთ ფონი."
 
-msgid "Choose your hardware to see available images."
-msgstr "აირჩიეთ თქვენი ჰარდვერი, რომ დაინახოთ ხელმისაწვდომი გამოსახულ"
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"გახსენით პროგრამული უზრუნველყოფა და აირჩიეთ განახლება, რათა ხელით შეამოწმოთ "
+"წყაროები UFLinux-ის ტესტირებისას. ავტომატური შემოწმება გაგრძელდება დაყენებულ "
+"სისტემაზე, როდესაც ის ჩართულია პარამეტრებში."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"გახსენით System Information, რათა შეამოწმოთ პროცესორი, გრაფიკა, შენახვა და "
+"ოპერაციული სისტემა. Mission Center გვიჩვენებს რეალურ რესურსების გამოყენებას "
+"და მოქმედ პროცესებს."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr ""
+"გახსენით ფოლდერი სხვა ტაბში, სხვა პანელში ან ტერმინალში მისი კონტექსტური "
+"მენიუდან."
+
+msgid "Open a shared folder from Files"
+msgstr "გახსენით გაზიარებული ფოლდერი Files-იდან"
+
+msgid "Open installed apps from Files"
+msgstr "გახსენით დაყენებული აპლიკაციები ფაილებიდან"
+
+msgid "Organize files in one window"
+msgstr "ორგანიზეთ ფაილები ერთ ფანჯაში"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"ორგანიზეთ ფაილები, დაამონტაჟდით და განახლეთ პროგრამული უზრუნველყოფა და "
+"შეისწავლეთ UFLinux დესკტოპ აპლიკაციები."
+
+msgid "Original source"
+msgstr "ორიგინალური წყარო"
+
+msgid "Other hardware / I’m not sure"
+msgstr "სხვა ჰარდვე / არ ვარ დარწმუნებული"
+
+# Matched against installed GNOME translation catalogs.
+msgid "Overview"
+msgstr "მიმოხილვა"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"მიმოხილვა, რომელიც აჩვენებს ფაილებსა და მორგებას ერთ სამუშაო მაგიდაზე და "
+"ცარიელ სამუშაო მაგიდას მის გვერდით"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"მიმოხილვა აჩვენებს გახსნილ ფანჯრებსა და სამუშაო მაგიდეების მინიატურებს. "
+"გადაიტანეთ ფანჯარა მინიატურაზე, რათა გადაადგილდეს."
+
+msgid "PC or laptop"
+msgstr "PC ან ლეპტოპი"
 
 msgid "PCs, virtual machines, and boards"
 msgstr "პერიფერები, ვირტუალური მანქანები და ბორდები"
 
 msgid ""
 "Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
 msgstr ""
 "ორ ჩანართს შეაერთეთ F3-ით, რათა ფოტოები განლაგოთ, ჩამოტვირთვები გადაადგილოთ "
 "ან ფაილები ერთ ფანჯარში დისკზე გადააქციოთ. გამოიყენეთ მილერის სვეტები, რათა "
@@ -782,6 +732,19 @@ msgstr "აირჩიეთ წინასწარ შექმნილი 
 
 msgid "Pila previews the window position before you drop it."
 msgstr "Pila აჩვენებს ფანჯრის მდებარეობას მანამ, სანამ იგი დაეცემა."
+
+msgid "Prepare your media"
+msgstr "მოამზადეთ თქვენი მედია"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"დააჭირეთ Super+S ან დააკლიკეთ ძიებას, რათა იპოვოთ აპლიკაციები და ფაილები "
+"იმავე ინდექსში, რომელსაც ფაილები იყენებს. შეაფილტრეთ შედეგები აპლიკაციებად "
+"ან ფაილებად და გამოიყენეთ ისრის ღილაკები დეტალების ნახვისთვის შედეგის "
+"გახსნამდე."
 
 msgid ""
 "Preview a selected file with Space, bookmark folders you visit often, and "
@@ -804,8 +767,197 @@ msgstr "Print Screen გახსნის ჩასმის ელემენ
 msgid "Read about memory compression"
 msgstr "იკითხეთ მეხსიერების კომპრესიის შესახებ"
 
+msgid "Read about software updates"
+msgstr "წაიკითხეთ პროგრამული უზრუნველყოფის განახლებების შესახებ"
+
 msgid "Read about updates and packages"
 msgstr "იკითხეთ განახლებებისა და პაკეტების შესახებ"
+
+msgid "Read documentation"
+msgstr "იკითხეთ დოკუმენტაცია"
+
+msgid "Read the Files guide"
+msgstr "წაიკითხეთ Files გზამკვლევი"
+
+msgid "Read the Remote Desktop guide"
+msgstr "წაიკითხეთ Remote Desktop გზამკვლევი"
+
+msgid "Read the Software centre guide"
+msgstr "წაიკითხეთ Software centre გზამკვლევი"
+
+msgid "Read the browser guide"
+msgstr "წაიკითხეთ browser გზამკვლევი"
+
+msgid "Read the desktop guide"
+msgstr "წაიკითხეთ desktop გზამკვლევი"
+
+msgid "Read the first-boot guide"
+msgstr "წაიკითხეთ პირველი ჩატვირთვის სახელმძღვანელო"
+
+msgid "Read the installation guide"
+msgstr "წაიკითხეთ installation გზამკვლევი"
+
+msgid "Read the screen capture guide"
+msgstr "წაიკითხეთ screen capture გზამკვლევი"
+
+msgid "Read the setup guide"
+msgstr "წაიკითხეთ setup გზამკვლევი"
+
+msgid "Read the upgrade guide"
+msgstr "წაიკითხეთ განახლების სახელმძღვალელო"
+
+msgid "Ready for browsing and email"
+msgstr "მზადაა ბრაუზინგისა და ელფოსტისთვის"
+
+msgid "Recommended image"
+msgstr "რეკომენდებული გამოსახულება"
+
+msgid "Record a walkthrough"
+msgstr "დაწერეთ გადაღება"
+
+msgid ""
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
+msgstr ""
+"დაწერეთ ეკრანის ან შერჩეული არეალის გადაღება, შემდეგ გამოიყენეთ taskbar-ის "
+"timerი შესაწყვეტად ან შეჩერებისთვის. Settings გვიჩვენებს, აქვს თუ არა "
+"გადაღების backendი და საშუალებას გაძლევთ აირჩიოთ აუდიო და ხარისხი."
+
+msgid "Release downloads"
+msgstr "გამოშვების ჩამოტვირთვები"
+
+msgid "Release information from GitHub"
+msgstr "გამოშვების ინფორმაცია GitHub-იდან"
+
+msgid "Release notes"
+msgstr "გამოშვების შენიშვნები"
+
+msgid "Remote Desktop"
+msgstr "დაშორებული სამუშაო მაგიდა"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "დისტანციური ეკრანის კონფიგურაცია UFLinux პარამეტრებში"
+
+msgid ""
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr ""
+"დისტანციული ეკრანი გამორთულია ახალ დაყენებაზე და შეიძლება ჩართულ იქნას "
+"პარამეტრებში."
+
+msgid "Report an issue"
+msgstr "მიმართეთ პრობლემას"
+
+msgid "Review the configuration"
+msgstr "განიხილეთ კონფიგურაცია"
+
+msgid "Saved release information"
+msgstr "შენახული გამოშვების ინფორმაცია"
+
+msgid "Screenshots and screen recording"
+msgstr "სქრინშოტები და ეკრანის ჩანაწერები"
+
+msgid ""
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
+msgstr ""
+"ძიება Start-იდან, ყველაზე ხშირად გამოყენებული აპლიკაციების ბეჭდვა და "
+"ობიექტის ნაჩვენებოს ღილაკზე მოგზაურობა, რათა წინასწარ ნახოთ მისი ფანჯრები. "
+"საათი გახსნის კალენდარს და შეტყობინებების ცენტრს."
+
+msgid "Search from the taskbar"
+msgstr "ძიება დავალების ზოლიდან"
+
+msgid "Search languages"
+msgstr "ენების ძიება"
+
+msgid ""
+"Search lists matching apps above files and shows actions for the selected "
+"result."
+msgstr ""
+"ძიება აჩვენებს შესაბამის აპლიკაციებს ფაილებზე ზემოთ და აჩვენებს მოქმედებებს "
+"შერჩეული შედეგისთვის."
+
+msgid ""
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
+msgstr ""
+"იხილეთ, როგორ ავითარებს UFLinux Alpine Linux-ს, მართავს სოფუროს და "
+"ადაპტირებს მეხსიერებისა და ენერგიის პარამეტრებს თქვენს მანქანაზე."
+
+msgid "See more in the file list"
+msgstr "ნახეთ მეტი ფაილების სიაში"
+
+msgid "See supported devices"
+msgstr "იხილეთ მხარდაჭერილი მოწყობილობები"
+
+msgid ""
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
+msgstr ""
+"ნახეთ UFLinux დესკტოპი, აპები, ეкранის ჩანაწერი, Remote Desktop, ჰარპვერის "
+"ვარიანტები და Alpine Linux-ის ფონდი."
+
+msgid "See the desktop"
+msgstr "ნახეთ დესკტოპი"
+
+msgid "See what the machine is doing"
+msgstr "ნახეთ, რა აკეთებს მანქანა"
+
+msgid "See where an app comes from"
+msgstr "ნახეთ, საიდან მოდის აპი"
+
+msgid "Select a file and press Space to open the preview."
+msgstr "აირჩიეთ ფაილი და დააჭირეთ Space-ს გადახედვის გასახსნელად."
+
+msgid "Select language"
+msgstr "აირჩიეთ ენა"
+
+msgid "Select several desktop icons to move them together."
+msgstr "რამდენიმე სამუშაო მაგიდის ხატულის მონიშვნა ერთად გადასაადგილებლად."
+
+msgid "Select the server type before entering the address."
+msgstr "აირჩიეთ სერვერის ტიპი მისამართის შეყვანამდე."
+
+msgid "Set up a preinstalled computer"
+msgstr "წინასწარ დაყენებული კომპიუტერის კონფიგურაცია"
+
+msgid "Set your language and region"
+msgstr "აირჩიეთ თქვენი ენა და რეგიონი"
+
+msgid "Single-board computer"
+msgstr "ერთდაფიანი კომპიუტერი"
+
+msgid "Skip to content"
+msgstr "გადაუსწრეთ კონტენტს"
+
+msgid ""
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
+msgstr ""
+"დააჭირეთ ფანჯას განლაგებაზე, აწიეთ ის გამოსახულების ზედა ნაწილში ან დააჭირეთ "
+"Super+Z. აირჩიეთ წინასწარ განსაზღვრული განლაგება ან შეიმუშავეთ საკუთარი "
+"განლაგება, შემდეგ დაარეგულირეთ ფანჯოებს შორის არსებული უფსკრულები."
+
+msgid ""
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
+msgstr ""
+"პროგრამული უზრუნველყოფა ინახავს ბოლო კატალოგს, რომელიც დაინახულა თითოეული "
+"წყაროდან. თუ რეპოზიტორი ვერ ახლდება, მაინც შეგიძლიათ მოძებნოთ მისი "
+"კავშირებული სიები და ნახოთ ახლად გასულის სტატუსი."
+
+msgid "Source and attribution"
+msgstr "წყარო და წარმომადგენლობა"
+
+msgid "Start a private session"
+msgstr "დაიწყეთ კერძო სესია"
+
+msgid "Start again"
+msgstr "დაიწყეთ ისევ"
 
 msgid "Start menu and pinned apps on the taskbar."
 msgstr "საწყისი მენიუ და დაკერილი აპლიკაციები ნაბიჯების პანელზე."
@@ -816,6 +968,19 @@ msgstr "საწყისი მენიუ და ნაბიჯების
 msgid "Start with fewer distractions"
 msgstr "დაიწყე ნაკლები გართულებით"
 
+msgid "Store"
+msgstr "მაღაზია"
+
+msgid ""
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
+msgstr ""
+"გადადით ერთი სამუშაო მაგიდიდან დინამიკურ სამუშაო მაგიდებზე მორგებაში → "
+"სამუშაო მაგიდა. გახსენით მიმოხილვა Super+Tab-ით და გადაიტანეთ ფანჯრები "
+"სამუშაო მაგიდებას შორის. Pila ინარჩუნებს ერთ ცარიელ სამუშაო მაგიდას მზად "
+"დინამიკურ რეჟიმში."
+
 msgid "System Information guide"
 msgstr "სისტემის ინფორმაციის სახელმძღვანელო"
 
@@ -825,14 +990,24 @@ msgstr "სისტემის ინფორმაცია აჩვენ�
 msgid "Take a screenshot without leaving the desktop"
 msgstr "გადაიღე სკრინგი დასტერდან გასვლის გარეშე"
 
+msgid "Taskbar Search showing matching apps and a file"
+msgstr ""
+"დავალების ზოლის ძიება, რომელიც აჩვენებს შესაბამის აპლიკაციებსა და ფაილს"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr "მადლობა პროექტისა და მისი ხელოვნების შემდეგ მყოფ ადამიანებს."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr ""
+"აპლიკაციების გვერდი UFLinux ფაილებში, რომელიც აჩვენებს დაყენებულ აპლიკაციებს"
+
 msgid "The Connect to Server dialog with address and login fields"
 msgstr ""
 "„კავშირი სერვერთან“ დიალოგი, რომელშიც არის მისამართისა და შესვლის ველები"
 
 msgid "The Files context menu with actions for a selected folder"
 msgstr ""
-"„ფაილები“ კონტექსტური მენიუ, რომელიც გვაძლევს ქმედებებს შერჩეული "
-"ფოლდერისთვის"
+"„ფაილები“ კონტექსტური მენიუ, რომელიც გვაძლევს ქმედებებს შერჩეული ფოლდერისთვის"
 
 msgid "The Network menu shows connection controls and a shortcut to Settings."
 msgstr ""
@@ -843,188 +1018,86 @@ msgstr ""
 "„Pila tiling“-ის არჩევის მოწყობილობა, რომელშიც გამოკვეთილია ფანჯრის პოზიცია"
 
 msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
 "device."
 msgstr ""
 "„Remote Desktop“-ის სერვისი იწყებს ცალკეულ Pila სესიას თითოეული "
 "მომხმარებლისთვის. გამოიყენე ბუნებრივი RDP კლიენტი ან არასავალდებულო "
 "ბრაუზერის კლიენტი, რომ ის გახსნა სხვა მოწყობილობიდან."
 
-msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "დაწყების მენიუ და ამოცანების პანელი UFLinux დესკტოზე"
+
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "UFLinux Setup-ის მიმართვის ეკრანი ეკრანის ენის მონიშვნით"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "UFLinux ვებ ბრაუზერი ჩვეულებრივ ბნელ გარეგნობაში"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
 msgstr ""
-"გახსენით Network, Bluetooth, Sound ან Power პანელიდან. მონიტორები განლაგეთ "
-"და მათი სკალა Settings-ში შეამცირეთ/დაამატეთ. Appearance აკონტროლებს ბნელ და"
-" ნათელ სტილებს და საშუალებას გაძლევთ აირჩიოთ ფონი."
+"UFLinux ვებ ბრაუზერი იყენებს კომპაქტურ პლატფორმასა და ჰორიზონტალურ ჩანართებს."
 
-msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
-msgstr ""
-"გახსენით System Information, რათა შეამოწმოთ პროცესორი, გრაფიკა, შენახვა და "
-"ოპერაციული სისტემა. Mission Center გვიჩვენებს რეალურ რესურსების გამოყენებას "
-"და მოქმედ პროცესებს."
+msgid "The UFLinux desktop"
+msgstr "UFLinux დესკტო"
 
-msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
-msgstr ""
-"გახსენით ფოლდერი სხვა ტაბში, სხვა პანელში ან ტერმინალში მისი კონტექსტური "
-"მენიუდან."
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "UFLinux გრაფიკული ინსტალატორის მიერ შემოსვლის სახელმძღვანელო ეკრანი"
 
-msgid "Open a shared folder from Files"
-msgstr "გახსენით გაზიარებული ფოლდერი Files-იდან"
-
-msgid "Organize files in one window"
-msgstr "ორგანიზეთ ფაილები ერთ ფანჯაში"
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "UFLinux ამოცანების პანელი, რომელზეც ღიაა ქსელის მენიუ"
 
 msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
-"ორგანიზეთ ფაილები, დაამონტაჟდით და განახლეთ პროგრამული უზრუნველყოფა და "
-"შეისწავლეთ UFLinux დესკტოპ აპლიკაციები."
+"კოდექის ფილტრი ზღუდავს ვიდეო ფორმატებს, რომლებიც აღწერილია საიტებზე და "
+"მოცემულია ხელმისაწვდომ ჰარპურის გადამედიკაციის საფუძველზე. მხარდაჭერილი "
+"საიტები შეიძლება აირჩიონ ფორმატს, რომელსაც მანქანა შეუძლია გადაედიკაცია "
+"ჰარპურის საშუალებით."
 
 msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
 msgstr ""
-"პარამეტრებში აირჩიეთ, რომელმა მომხმარებლებმა ან ჯგუფებმა შეიძლება შევიდნენ. "
-"დააყენეთ სესიის ზღვრები, გადაამოწიოთ ბრაუზერის კლიენტი ჩართულ/გამორთულ "
-"მდგომარეობაში და აირჩიეთ კოდექსები თქვენი სისტემისთვის."
+"წინამდებარე შენარჩუნების მატრიცა შეამოწმებს x86_64 ISO-ებს BIOS და UEFI-ში "
+"და იყენებს არქიტექტურისთვის სპეციფიკურ ბაუტისა და ინსტალაციის ტესტებს მეორე "
+"ISO-ებისთვის. მოწყობილობის გამოსახულებებს აქვს ცალკე ვალიდაციის დაფარვა."
 
 msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
 msgstr ""
-"დაყენებული სისტემები იყენებენ შეკუმშულ swap-ს, რომელიც დამოკიდებულია "
-"ხელმისაწვდომ RAM-ზე. მხარდაჭერილი მანქანები გვთავაზობენ სიმძლავრის პროფილებს"
-" უფრო ჩუმი ფუნქციონირების, ბალანსირებული გამოყენების ან შესრულებისთვის."
+"ნაგულისხმევი ჰორიზონტალური განლაგება გვერდითი ზოლის ღილაკს დამალულს ტოვებს. "
+"ჩართეთ ის about:config-ში browser.uflinux.showSidebarButton პარამეტრის "
+"მეშვეობით."
 
-msgid "Compare device images"
-msgstr "შედარეთ მოწყობილობის გამოსახულებები"
+msgid "The graphical installer guides you through setup from the live session."
+msgstr ""
+"გრაფიკული ინსტალატორი გთავაზობთ სერვისის დაყენების მიმდევრობას ლიდ სესიიდან."
 
-msgid "Connect drives and shares"
-msgstr "დააკავშირეთ დრაივები და საერთო ფაილები"
+msgid "The system underneath"
+msgstr "სისტემა ქვეშ"
 
 msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
+"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
+"derivatives retain the same license."
 msgstr ""
-"დააკავშირეთ SMB, NFS, SFTP, WebDAV ან FTP საერთო ფაილებზე და გადაკავშირეთ "
-"ქსელური ხედიდან. USB დრაივები გამოჩნდება პანელის მარცხენა ნაწილში — "
-"მოსაწყობად და გამოტანის კონტროლებით."
+"ფანჯრის ფონი ასევე გამოიყენება UFLinux დესკტოს სკრინშოტებში. ფანჯრის ფონის "
+"ვარიანტებს აქვთ იგივე ლიცენზია."
 
-msgid "Connect to a session"
-msgstr "დააკავშირეთ სესიაზე"
-
-msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
+msgid "This image matches your selected device and architecture."
 msgstr ""
-"დააკავშირეთ თქვენი UFLinux მოწყობილობა RDP კლიენტის ან ბრაუზერის მეშვეობით. "
-"ყოველ შესვლილ მომხმარებელს მიეცემა პირადი დესკტოპური სესია."
-
-msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
-msgstr ""
-"გამოიცნოთ UFlinux — მინიმალური Alpine Linux დესკტოპი. დააურთეთ "
-"გამოსახულებები პერსონალური კომპიუტერებისთვის, ვირტუალურ მანქანებისთვის და "
-"შერჩეული ბარათებისთვის."
-
-msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
-msgstr ""
-"გამოიცნოთ UFLinux პროგრამულ უზრუნველყოფაში. კატალოგის ხელმისაწვდომობა "
-"დამოკიდებულია თქვენს წყაროებზე და არქიტექტურაზე."
-
-msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
-msgstr ""
-"დააურთეთ SHA256SUMS ISO-ებისთვის, ან .sha256 sidecar დისკის "
-"გამოსახულებებისთვის იმავე გამოშვებიდან. შეამოწმეთ ჩანაწერი თქვენი დასაურთი "
-"და დაადასტურეთ მისი GitHub artifact-ის ატესტაცია."
-
-msgid "Apps and software"
-msgstr "აპლიკაციები და პროგრამული უზრუნველყოფა"
-
-msgid "Architecture and boot coverage"
-msgstr "არქიტექტურა და გადაბოძვის ჩართვის სრულყოფილება"
-
-msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
-msgstr ""
-"გადაბოძეთ თანახმა ISO, რათა ექსპერიმენტი გაუკეთოთ დესკტოპს დისკის არჩევამდე."
-" ინსტალატორი საშუალებას გაძლევთ დააწყვილოთ ენა, კლავიატურა, აქცია და "
-"არასავალდებულო პროგრამული ჯგუფები ცვლილებების გადახედვამდე."
-
-msgid "Browse and find files"
-msgstr "მოძებნეთ და იპოვეთ ფაილები"
-
-msgid "Browse cached listings when a source is offline"
-msgstr "მოძებნეთ კავშირის ქვეშ მყოფი სიები, როდესაც წყარო ო"
-
-msgid "Manage shows current and available versions alongside download sizes."
-msgstr ""
-"მართეთ გადაცემები: მიმდინარე და ხელმისაწვდომ ვერსიები, აგრეთვე ჩამოტვირთვის "
-"ზომები."
-
-msgid ""
-"Manage shows installed software and available updates. Review versions and "
-"sizes, update individually or together, and follow progress in Tasks."
-msgstr ""
-"მართეთ დაყენებული პროგრამული უზრუნველყოფა და ხელმისაწვდომ განახლებები. "
-"გადახედეთ ვერსიებსა და ზომებს, განახლება ინდივიდუალურად ან ერთად, და "
-"მიჰყევით პროგრესს Task-ებში."
-
-msgid "Manage updates"
-msgstr "მართეთ განახლებები"
-
-msgid "Match video formats to your hardware"
-msgstr "შეესაბამეთ ვიდეო ფორმატები თქვენს ჰარდვერს"
-
-msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
-msgstr ""
-"გადაადგილდით ადგილობრივ ფოლდებს, USB მბრძანებლებსა და ქსელურ საერთო ფაილებს "
-"ფაილის მენეჯერში, რომელიც გთავაზობს გაყოფილი ხედებს, წინასწარი ხედებს და "
-"არქივის ინსტრუმენტებს."
-
-msgid ""
-"Offers for the same app can appear together on one page. See the repository "
-"or Flatpak remote, select the offer you want, and keep a preferred source "
-"for that app."
-msgstr ""
-"ერთი პროგრამისთვის გაცემული შეთავაზებები შეიძლება ერთდროულად გამოჩნდეს ერთ "
-"ფეიჯში. იხილეთ რეპოზიტორი ან Flatpak remote, აირჩიეთ სასურველი შეთავაზება და"
-" შეინახეთ სასურველი წყარო ამ პროგრამისთვის."
-
-msgid "Window tiling and displays"
-msgstr "ფანჯრების დაგება და დისპლეები"
-
-msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
-msgstr ""
-"uBlock Origin შეტანილია. HTTPS-მხოლოდ რეჟიმი პირველად ცდის უსაფრთხო კავშირს "
-"და გთავაზობს შეკითხვას მანამ, სანამ გახსნიდე საიტს, რომელიც მხოლოდ HTTP-ს "
-"მხარს უჭერს."
+"ეს გამოსახულება შეესაბამება თქვენ მირჩევილი მოწყობილობასა და არქიტექტურას."
 
 msgid "This release has no image for your selection."
 msgstr "ამ გამოშვებაში არ არის გამოსახულება თქვენი არჩევანისთვის."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "სამი არჩეული ხატულა UFLinux-ის სამუშაო მაგიდზე"
 
 msgid "Try UFLinux"
 msgstr "ეცადეთ UFLinux"
@@ -1042,6 +1115,10 @@ msgstr "ეცადეთ ცოცხალი დესკტოპი PC-ზ
 msgid "UFLinux Files"
 msgstr "UFLinux ფაილები"
 
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr ""
+"UFLinux Files აჩვენებს ფოტოს გადახედვის პანელში მისი საქაღალდის გვერდით"
+
 msgid "UFLinux Files with the Home folder, sidebar, and view controls"
 msgstr ""
 "UFLinux ფაილები Home ფოლდერით, სანაგრადსუბიექტით და ხელმისაწვდომობის "
@@ -1055,9 +1132,9 @@ msgid "UFLinux Software"
 msgstr "UFLinux პროგრამული უზრუნველყოფა"
 
 msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
 msgstr ""
 "UFLinux პროგრამული უზრუნველყოფა აერთიანებს კონფიგურირებულ APK რესერტუარებს "
 "და Flatpak რემოტებს ერთ კატალოგში. აირჩიეთ ხელმისაწვდომ წყარო აპლიკაციის "
@@ -1070,60 +1147,6 @@ msgstr ""
 
 msgid "UFLinux Software showing two example application updates"
 msgstr "UFLinux პროგრამული უზრუნველყოფა, რომელიც აჩვენებს"
-
-msgid "The Start menu and taskbar on the UFLinux desktop"
-msgstr "დაწყების მენიუ და ამოცანების პანელი UFLinux დესკტოზე"
-
-msgid "The UFLinux Web Browser in its default dark appearance"
-msgstr "UFLinux ვებ ბრაუზერი ჩვეულებრივ ბნელ გარეგნობაში"
-
-msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
-msgstr ""
-"UFLinux ვებ ბრაუზერი იყენებს კომპაქტურ პლატფორმასა და ჰორიზონტალურ "
-"ჩანართებს."
-
-msgid "The UFLinux desktop"
-msgstr "UFLinux დესკტო"
-
-msgid "The UFLinux graphical installer welcome screen"
-msgstr "UFLinux გრაფიკული ინსტალატორის მიერ შემოსვლის სახელმძღვანელო ეკრანი"
-
-msgid "The UFLinux taskbar with the Network menu open"
-msgstr "UFLinux ამოცანების პანელი, რომელზეც ღიაა ქსელის მენიუ"
-
-msgid ""
-"The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
-msgstr ""
-"კოდექის ფილტრი ზღუდავს ვიდეო ფორმატებს, რომლებიც აღწერილია საიტებზე და "
-"მოცემულია ხელმისაწვდომ ჰარპურის გადამედიკაციის საფუძველზე. მხარდაჭერილი "
-"საიტები შეიძლება აირჩიონ ფორმატს, რომელსაც მანქანა შეუძლია გადაედიკაცია "
-"ჰარპურის საშუალებით."
-
-msgid ""
-"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
-msgstr ""
-"წინამდებარე შენარჩუნების მატრიცა შეამოწმებს x86_64 ISO-ებს BIOS და UEFI-ში "
-"და იყენებს არქიტექტურისთვის სპეციფიკურ ბაუტისა და ინსტალაციის ტესტებს მეორე "
-"ISO-ებისთვის. მოწყობილობის გამოსახულებებს აქვს ცალკე ვალიდაციის დაფარვა."
-
-msgid ""
-"The graphical installer guides you through setup from the live session."
-msgstr ""
-"გრაფიკული ინსტალატორი გთავაზობთ სერვისის დაყენების მიმდევრობას ლიდ სესიიდან."
-
-msgid "The system underneath"
-msgstr "სისტემა ქვეშ"
-
-msgid ""
-"The wallpaper also appears in screenshots of the UFLinux desktop. Wallpaper "
-"derivatives retain the same license."
-msgstr ""
-"ფანჯრის ფონი ასევე გამოიყენება UFLinux დესკტოს სკრინშოტებში. ფანჯრის ფონის "
-"ვარიანტებს აქვთ იგივე ლიცენზია."
 
 msgid "UFLinux System Information showing the hardware overview"
 msgstr "UFLinux სისტემის ინფორმაცია, რომელიც აჩვენებს ჰარპურის მიმოხილვას"
@@ -1141,118 +1164,37 @@ msgstr ""
 "აკმაყოფილებენ ტექსტის, PDF-ებისა და გამოსახულებების საჭიროებას."
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux იყენებს Alpine Linux-ს, OpenRC მომსახურებებს და APK-ს ძირითადი "
-"სისტემისთვის. პროექტი გამოსცემს ხელმოწერილ სისტემისა და აპლიკაციის პაკეტებს,"
-" ხოლო გრაფიკული ამონტაჟები ხელმისაწვდომია UFLinux სორტში."
-
-msgid "Use quick settings"
-msgstr "გამოიყენეთ სწრაფი პარამეტრები"
-
-msgid "Check for updates in the live session"
-msgstr "განახლებების შემოწმება ცოცხალი სესიის დროს"
-
-msgid "Choose a display language on first boot."
-msgstr "აირჩიეთ ეკრანის ენა პირველი ჩატვირთვისას."
+"სისტემისთვის. პროექტი გამოსცემს ხელმოწერილ სისტემისა და აპლიკაციის პაკეტებს, "
+"ხოლო გრაფიკული ამონტაჟები ხელმისაწვდომია UFLinux სორტში."
 
 msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"აირჩიეთ, რომელი კონტროლები გამოჩნდეს დავალების ზოლზე და როგორ მართულან "
-"ვირტუალური სამუშაო მაგიდები."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"აირჩიეთ ეკრანის ენა, რეგიონული ფორმატები და კლავიატურის განლაგება მორგებაში. "
-"დაწყება აჩვენებს ჩაშენებული აპლიკაციების თარგმნილ სახელებსა და აღწერებს, თუ "
-"ისინი ხელმისაწვდომია."
-
-msgid "Configure the desktop"
-msgstr "სამუშაო მაგიდის კონფიგურაცია"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"სამუშაო მაგიდასთან დაკავშირებული პარამეტრები: დავალების ზოლი, ფაილების ძიება "
-"და ვირტუალური სამუშაო მაგიდების კონტროლი"
-
-msgid "Get system packages and apps from one repository"
-msgstr "სისტემური პაკეტებისა და აპლიკაციების მიღება ერთი რეპოზიტორიიდან"
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"გახსენით პროგრამული უზრუნველყოფა და აირჩიეთ განახლება, რათა ხელით შეამოწმოთ "
-"წყაროები UFlinux-ის ტესტირებისას. ავტომატური შემოწმება გაგრძელდება დაყენებულ "
-"სისტემაზე, როდესაც ის ჩართულია პარამეტრებში."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"დააჭირეთ Super+S ან დააკლიკეთ ძიებას, რათა იპოვოთ აპლიკაციები და ფაილები "
-"იმავე ინდექსში, რომელსაც ფაილები იყენებს. შეაფილტრეთ შედეგები აპლიკაციებად ან"
-" ფაილებად და გამოიყენეთ ისრის ღილაკები დეტალების ნახვისთვის შედეგის "
-"გახსნამდე."
-
-msgid "Read about software updates"
-msgstr "წაიკითხეთ პროგრამული უზრუნველყოფის განახლებების შესახებ"
-
-msgid "Read the first-boot guide"
-msgstr "წაიკითხეთ პირველი ჩატვირთვის სახელმძღვანელო"
-
-msgid "Read the upgrade guide"
-msgstr "წაიკითხეთ განახლების სახელმძღვალელო"
-
-msgid "Search from the taskbar"
-msgstr "ძიება დავალების ზოლიდან"
-
-msgid "See more in the file list"
-msgstr "ნახეთ მეტი ფაილების სიაში"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "აირჩიეთ ფაილი და დააჭირეთ Space-ს გადახედვის გასახსნელად."
-
-msgid "Set up a preinstalled computer"
-msgstr "წინასწარ დაყენებული კომპიუტერის კონფიგურაცია"
-
-msgid "Set your language and region"
-msgstr "აირჩიეთ თქვენი ენა და რეგიონი"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "UFLinux Setup-ის მიმართვის ეკრანი ეკრანის ენის მონიშვნით"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"UFLinux Files აჩვენებს ფოტოს გადახედვის პანელში მისი საქაღალდის გვერდით"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
 msgstr ""
-"UFlinux Setup იხსნება მოწყობილობის გამოსახულებებზე და OEM დაყენებით "
-"მომზადებულ კომპიუტერებზე. მფლობელი ირჩევს ენას, ამოწმებს კლავიატურას და ქმნის"
-" ანგარიშს. Setup შეიძლება დასრულდეს ოფლაინ რეჟიმში."
+"UFLinux Setup იხსნება მოწყობილობის გამოსახულებებზე და OEM დაყენებით "
+"მომზადებულ კომპიუტერებზე. მფლობელი ირჩევს ენას, ამოწმებს კლავიატურას და "
+"ქმნის ანგარიშს. Setup შეიძლება დასრულდეს ოფლაინ რეჟიმში."
+
+msgid "UFLinux contributors"
+msgstr "UFLinux წვლილმდებელი"
 
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"UFlinux აქვეყნებს აპლიკაციებს, სისტემურ პაკეტებს, GPU დრაივერებსა და ბირთვებს"
-" ერთ გადამოწმებულ APKv3 რეპოზიტორიუმში. არსებული ინსტალაციის გადაყვანამდე "
-"გადაამოწმეთ განახლების გზამკვლევი."
+"UFLinux აქვეყნებს აპლიკაციებს, სისტემურ პაკეტებს, GPU დრაივერებსა და "
+"ბირთვებს ერთ გადამოწმებულ APKv3 რეპოზიტორიუმში. არსებული ინსტალაციის "
+"გადაყვანამდე გადაამოწმეთ განახლების გზამკვლევი."
+
+msgid "Unavailable in this release"
+msgstr "არ არის ხელმისაწვდომი ამ გამოშვებაში"
 
 msgid "Use Start and taskbar Search"
 msgstr "გამოიყენეთ დაწყება და დავალების ზოლის ძებნა"
@@ -1264,137 +1206,80 @@ msgid ""
 "desktop shortcut."
 msgstr ""
 "გამოიყენეთ ხედვა და დალაგება იმისთვის, რომ ხაფანგში, სიაში და სვეტებში "
-"იკონების ზომა დამოუკიდებლად შეცვალოთ. ადგილობრივი ფაილები შეიძლება აჩვენებდეს"
-" ვიდეო კადრებს, PDF-ის პირველ გვერდებს ან ჩაშენებულ ალბომის გრაფიკას. "
-"გადახედვისთვის დააჭირეთ Space-ს ან ადგილობრივ ელემენტზე მარჯვენა ღილაკით "
-"დააწკაპუნეთ სამუშაო მაგიდის მალსახმობის შესაქმნელად."
+"იკონების ზომა დამოუკიდებლად შეცვალოთ. ადგილობრივი ფაილები შეიძლება "
+"აჩვენებდეს ვიდეო კადრებს, PDF-ის პირველ გვერდებს ან ჩაშენებულ ალბომის "
+"გრაფიკას. გადახედვისთვის დააჭირეთ Space-ს ან ადგილობრივ ელემენტზე მარჯვენა "
+"ღილაკით დააწკაპუნეთ სამუშაო მაგიდის მალსახმობის შესაქმნელად."
+
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"გამოიყენეთ ლიტლ ISO თანასწორი კომპიუტერისთვის ან ამონტაჟის VM-ისთვის. "
+"გამოიყენეთ სპეციალური დაყენებული დისკის გამოსახულება ჩამოთვლილ "
+"მიკროსქემისთვის ან UEFI VM-ისთვის."
+
+msgid "Use quick settings"
+msgstr "გამოიყენეთ სწრაფი პარამეტრები"
 
 msgid "Use the desktop in your language"
 msgstr "გამოიყენეთ სამუშაო მაგიდა თქვენს ენაზე"
 
+msgid "Verification & installation guide"
+msgstr "ვერიფიკაციისა და ამონტაჟის სახელმძღვანელო"
+
+msgid "Verify before writing"
+msgstr "შეამოწმეთ წერამდე"
+
+msgid ""
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr ""
+"შეამოწმეთ თქვენი UFLinux დაყენება და მიჰყევით ამონტაჟის ინსტრუქციებს თქვენი "
+"მოწყობილობისა და გამოშვებისთვის."
+
+msgid "Virtual machine"
+msgstr "ვირტუალური მანქანა"
+
+msgid "Where will you run it?"
+msgstr "სად გაუშვებთ?"
+
+msgid "Which board do you have?"
+msgstr "რომელ ბორდს გაქვთ?"
+
+msgid "Which guest architecture?"
+msgstr "რომელი გესტ არქიტექტურა?"
+
+msgid "Which processor does it use?"
+msgstr "რომელ პროცესორს იყენებს?"
+
+msgid "Window tiling and displays"
+msgstr "ფანჯრების დაგება და დისპლეები"
+
 msgid "Work across virtual desktops"
 msgstr "მუშაობა ვირტუალურ სამუშაო მაგიდებზე"
 
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"გახსენით მიმოხილვა Super+Tab-ით და გადაიტანეთ ფანჯრები სამუშაო მაგიდებს "
-"შორის. Pila ყოველთვის ინარჩუნებს ცარიელ სამუშაო მაგიდას მზად. მორგება → "
-"სამუშაო მაგიдаში შეგიძლიათ აირჩიოთ ერთი სამუშაო მაგი达ა, შეცვალოთ დავალების "
-"ზოლის კონტროლები ან შეარეგულიროთ მოძრაობის ეფექტები."
-
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"აირჩიეთ ძიების ველი ან ხატულა, აჩვენეთ ან დამალეთ მიმოხილვა და აირჩიეთ, "
-"რომელი გაშვებული აპლიკაციები გამოჩნდება დავალების ზოლზე."
-
-msgid "Choose your desktop controls"
-msgstr "აირჩიეთ სამუშაო მაგიდის მართვის ელემენტები"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"მიმოხილვა, რომელიც აჩვენებს ფაილებსა და მორგებას ერთ სამუშაო მაგიდაზე და "
-"ცარიელ სამუშაო მაგიდას მის გვერდით"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"მიმოხილვა აჩვენებს გახსნილ ფანჯრებსა და სამუშაო მაგიდეების მინიატურებს. "
-"გადაიტანეთ ფანჯარა მინიატურაზე, რათა გადაადგილდეს."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"ძიება აჩვენებს შესაბამის აპლიკაციებს ფაილებზე ზემოთ და აჩვენებს მოქმედებებს "
-"შერჩეული შედეგისთვის."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr ""
-"დავალების ზოლის ძიება, რომელიც აჩვენებს შესაბამის აპლიკაციებსა და ფაილს"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"ნაგულისხმევი ჰორიზონტალური განლაგება გვერდითი ზოლის ღილაკს დამალულს ტოვებს. "
-"ჩართეთ ის about:config-ში browser.uflinux.showSidebarButton პარამეტრის "
-"მეშვეობით."
-
-msgid "Adjust the browser toolbar"
-msgstr "ბრაუზერის ხელსაწყოების ზოლის მორგება"
-
-msgid "Arrange and pin apps"
-msgstr "აპლიკაციების განლაგება და დაფიქსირება"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "მოკლე ბილიკების განლაგება თქვენს სამუშაო მაგიდაზე და დავალების ზოლზე"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"ორივე დაყენების პროცესი იყენებს ქსელის კონტროლებს მორგებიდან, მათ შორის "
-"დამალულ Wi-Fi-ს, ხელით მისამართების მინიჭებას და WireGuard-ს. პირადი "
-"დაყენებები ინარჩუნებს შენახულ შეერთებებს, ხოლო მფლობელი კონფიგურაციას აკეთებს"
-" ქსელს პირველ ჩართვისას OEM დაყენების შემდეგ."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"აირჩიეთ აპლიკაციები გვერდით პანელში, რათა გადაიხედოთ და გაუშვათ დაყენებული "
-"აპლიკაციები. გადაიტანეთ აპლიკაცია სამუშაო მაგიდაზე ან დავალების ზოლზე, რათა "
-"ის ხელმისაწვდომი იყოს."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr ""
-"აირჩიეთ აპლიკაციები გვერდით პანელში, რომ დაათვალიეროთ დაყენებული აპები."
-
-msgid "Connect during installation or first boot"
-msgstr "შეერთება დაყენების ან პირველი ჩართვის დროს"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"გადაიტანეთ აპლიკაცია დაწყებიდან ან ფაილებიდან სამუშაო მაგიდის მოკლე ბილიკის "
-"შესაქმნელად, ან დააყენეთ ის დავალების ზოლის გაშვების ხატულებს შორის, რათა "
-"დააფიქსიროთ ის. აირჩიეთ რამდენიმე სამუშაო მაგიდის ხატულა, რათა ერთად "
-"გადააადგილოთ ისინი."
-
-msgid "Open installed apps from Files"
-msgstr "გახსენით დაყენებული აპლიკაციები ფაილებიდან"
-
-msgid "Select several desktop icons to move them together."
-msgstr "რამდენიმე სამუშაო მაგიდის ხატულის მონიშვნა ერთად გადასაადგილებლად."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"გადადით ერთი სამუშაო მაგიდიდან დინამიკურ სამუშაო მაგიდებზე მორგებაში → "
-"სამუშაო მაგიდა. გახსენით მიმოხილვა Super+Tab-ით და გადაიტანეთ ფანჯრები "
-"სამუშაო მაგიდებას შორის. Pila ინარჩუნებს ერთ ცარიელ სამუშაო მაგიდას მზად "
-"დინამიკურ რეჟიმში."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr ""
-"აპლიკაციების გვერდი UFlinux ფაილებში, რომელიც აჩვენებს დაყენებულ აპლიკაციებს"
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "სამი არჩეული ხატულა UFlinux-ის სამუშაო მაგიდზე"
-
 msgid "XFS on thin LVM"
 msgstr "XFS თხელ LVM-ზე"
+
+msgid "YOUR MATCH"
+msgstr "თქვენი მონაწილეობა"
+
+msgid "Your hardware. Your Linux."
+msgstr "თქვენი ჰარმოდი. თქვენი Linux."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin შეტანილია. HTTPS-მხოლოდ რეჟიმი პირველად ცდის უსაფრთხო კავშირს "
+"და გთავაზობს შეკითხვას მანამ, სანამ გახსნიდე საიტს, რომელიც მხოლოდ HTTP-ს "
+"მხარს უჭერს."
+
+msgid "{count} languages"
+msgstr "{count} ენა"
+
+msgid "← Back"
+msgstr "← უკან"
+
+# Matched against installed GNOME translation catalogs.

@@ -11,6 +11,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "1 language"
+msgstr "1 ngôn ngữ"
+
 msgid "64-bit Arm (ARM64), such as Cortex-A53, A55, A72 and A76."
 msgstr "64-bit Arm (ARM64), như Cortex-A53, A55, A72 và A76."
 
@@ -24,14 +27,8 @@ msgstr ""
 msgid "A LITTLE GUIDANCE"
 msgstr "MỘT LƯU Ý NHỎ"
 
-msgid "A familiar rhythm"
-msgstr ""
-
-msgid "A few hardware questions. One matching image."
-msgstr ""
-
-msgid "A focused desktop with the tools you reach for every day."
-msgstr ""
+msgid "A desktop for everyday work"
+msgstr "Một màn hình desktop dùng cho công việc hằng ngày"
 
 msgid "A good first boot."
 msgstr "Một lần khởi động đầu tiên tốt."
@@ -40,8 +37,8 @@ msgid "A minimal Alpine Linux desktop"
 msgstr "Một màn hình desktop Alpine Linux tối giản"
 
 msgid ""
-"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple"
-" underneath."
+"A minimal Alpine Linux desktop. Familiar on the surface. Refreshingly simple "
+"underneath."
 msgstr ""
 "Một màn hình desktop Alpine Linux tối giản. Trông quen thuộc trên bề mặt. "
 "Dưới lòng thì đơn giản đến đáng kinh ngạc."
@@ -49,22 +46,35 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Một hệ thống nhỏ. Có chỗ cho những ý tưởng của bạn."
 
-msgid ""
-"A taskbar, an application menu, and window controls that get out of your "
-"way. Powered by the Pila Wayland compositor."
-msgstr ""
+msgid "Adjust the browser toolbar"
+msgstr "Điều chỉnh thanh công cụ trình duyệt"
+
+msgid "All features"
+msgstr "Tất cả các tính năng"
 
 msgid "All images"
 msgstr "Tất cả hình ảnh"
 
+msgid "Alpine Linux, OpenRC, and APK"
+msgstr "Alpine Linux, OpenRC và APK"
+
 msgid "Another board / I’m not sure"
 msgstr "Một bảng điều khiển khác / Tôi không chắc"
 
-msgid "Appearance"
-msgstr "Diện mạo"
+msgid "Apps and software"
+msgstr "Ứng dụng và phần mềm"
+
+msgid "Architecture and boot coverage"
+msgstr "Kiến trúc và phạm vi khởi động"
 
 msgid "Architecture help"
 msgstr "Trợ giúp về kiến trúc"
+
+msgid "Arrange and pin apps"
+msgstr "Sắp xếp và ghim ứng dụng"
+
+msgid "Arrange shortcuts on your desktop and taskbar"
+msgstr "Sắp xếp lối tắt trên màn hình nền và thanh tác vụ của bạn"
 
 msgid "Artwork & licenses"
 msgstr "Thiết kế đồ họa & giấy phép"
@@ -72,21 +82,21 @@ msgstr "Thiết kế đồ họa & giấy phép"
 msgid "Artwork and licenses"
 msgstr "Thiết kế đồ họa và giấy phép"
 
-msgid "Artwork attribution and licenses for the UFlinux website."
-msgstr "Ghi nhận tác giả và giấy phép cho trang web UFlinux."
+msgid "Artwork attribution and licenses for the UFLinux website."
+msgstr "Ghi nhận tác giả và giấy phép cho trang web UFLinux."
 
-msgid "Available now"
-msgstr ""
+msgid "Back to the page"
+msgstr "Quay lại trang"
 
 msgid ""
 "Back up the target drive. Writing an image replaces its contents. Disk "
 "images must be decompressed from Zstandard first. Confirm the exact device "
 "and follow the release guide; Secure Boot signatures are not supplied."
 msgstr ""
-"Lưu bản sao dự phòng trên ổ đích. Việc ghi hình ảnh sẽ thay thế nội dung của"
-" ổ đó. Các hình ảnh đĩa phải được giải nén từ Zstandard trước. Xác nhận "
-"thiết bị chính xác và làm theo hướng dẫn phát hành; chữ ký Secure Boot không"
-" được cung cấp."
+"Lưu bản sao dự phòng trên ổ đích. Việc ghi hình ảnh sẽ thay thế nội dung của "
+"ổ đó. Các hình ảnh đĩa phải được giải nén từ Zstandard trước. Xác nhận thiết "
+"bị chính xác và làm theo hướng dẫn phát hành; chữ ký Secure Boot không được "
+"cung cấp."
 
 msgid ""
 "Board images contain device-specific boot files. Generic ISOs require "
@@ -97,19 +107,60 @@ msgstr ""
 "yêu cầu firmware tương thích. Đọc tài liệu phát hành và kiểm tra tổng đếm "
 "trước khi sử dụng."
 
+msgid ""
+"Boot a compatible ISO to try the desktop before choosing a disk. The "
+"installer lets you set the language, keyboard, account, and optional "
+"software groups before reviewing the changes."
+msgstr ""
+"Khởi động ISO tương thích để thử màn hình desktop trước khi chọn ổ đĩa. "
+"Trình cài đặt cho phép bạn thiết lập ngôn ngữ, bàn phím, tài khoản và các "
+"nhóm phần mềm tùy chọn trước khi xem xét những thay đổi."
+
+msgid ""
+"Both setup flows use the Network controls from Settings, including hidden Wi-"
+"Fi, manual addressing, and WireGuard. Personal installations retain saved "
+"connections, while the owner configures networking on first boot after OEM "
+"installation."
+msgstr ""
+"Cả hai quy trình thiết lập đều sử dụng các điều khiển Mạng từ Cài đặt, bao "
+"gồm Wi-Fi ẩn, định địa chỉ thủ công và WireGuard. Các cài đặt cá nhân giữ "
+"lại các kết nối đã lưu, trong khi chủ sở hữu cấu hình mạng khi khởi động lần "
+"đầu sau khi cài đặt OEM."
+
 msgid "Browse all images"
 msgstr "Quan sát tất cả hình ảnh"
+
+msgid "Browse and find files"
+msgstr "Quan sát và tìm tệp"
+
+msgid "Browse cached listings when a source is offline"
+msgstr "Quan sát danh sách lưu trữ đã lưu khi nguồn không khả dụng"
 
 msgid "Browse downloads"
 msgstr "Quan sát tải xuống"
 
-msgid "Built in the open."
-msgstr "Được xây dựng trong môi trường mở."
+msgid "Browse published packages"
+msgstr "Quan sát các gói đã xuất bản"
+
+msgid "Browse the web Store"
+msgstr "Quan sát Cửa hàng web"
 
 msgid ""
-"Built on Alpine Linux 3.25 with OpenRC and APK package management. A "
-"straightforward foundation you can make your own."
+"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
+"configured out of the box."
 msgstr ""
+"Quan sát với nền tảng Firefox ESR, uBlock Origin và cài đặt quyền riêng tư "
+"được thiết lập sẵn."
+
+msgid ""
+"Browse with tabs, split panes, or Miller columns. Open local drives and "
+"connect to a network share from Files."
+msgstr ""
+"Quan sát bằng tab, thanh chia cột hoặc cột Miller. Mở ổ lưu trữ cục bộ và "
+"kết nối đến tài khoản chia sẻ mạng từ Files."
+
+msgid "Built in the open."
+msgstr "Được xây dựng trong môi trường mở."
 
 msgid "Built on shared work."
 msgstr "Được xây dựng trên công việc chung."
@@ -118,46 +169,171 @@ msgid "CPU architecture examples"
 msgstr "Ví dụ kiến trúc CPU"
 
 msgid "CREDITS"
-msgstr "CREDITS"
+msgstr "GHI CÔNG"
+
+msgid ""
+"Capture a screen, window, or region from the desktop and record video on "
+"hardware with a supported encoder."
+msgstr ""
+"Nhận diện màn hình, cửa sổ hoặc khu vực trên màn hình nền và ghi video bằng "
+"phần cứng có bộ mã hóa được hỗ trợ."
+
+msgid "Change settings from the taskbar"
+msgstr "Thay đổi thiết lập từ thanh tác vụ"
 
 msgid "Check firmware requirements first"
 msgstr "Kiểm tra yêu cầu firmware trước tiên"
 
+msgid "Check for updates in the live session"
+msgstr "Kiểm tra cập nhật trong phiên trực tiếp"
+
+msgid "Check recording requirements"
+msgstr "Kiểm tra yêu cầu ghi hình"
+
 msgid "Check the target architecture."
 msgstr "Kiểm tra kiến trúc mục tiêu."
+
+msgid "Check versions and download sizes"
+msgstr "Kiểm tra phiên bản và kích thước tải xuống"
+
+msgid ""
+"Choose Applications in the sidebar to browse and launch installed apps. Drag "
+"an app to the desktop or taskbar to keep it within reach."
+msgstr ""
+"Chọn Ứng dụng trong thanh bên để duyệt và khởi chạy các ứng dụng đã cài đặt. "
+"Kéo một ứng dụng ra màn hình nền hoặc thanh tác vụ để giữ nó trong tầm tay."
+
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr "Chọn Ứng dụng trong thanh bên để duyệt các ứng dụng đã cài đặt."
+
+msgid ""
+"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
+"open a menu first. The tool can save to a folder and copy the screenshot to "
+"the clipboard."
+msgstr ""
+"Chọn Màn hình, Cửa sổ hoặc Khu vực trong lớp phủ. Đặt thời gian chờ nếu bạn "
+"cần mở menu trước. Công cụ có thể lưu vào thư mục và sao chép ảnh chụp màn "
+"hình vào khay nhớ tạm."
+
+msgid "Choose a display language on first boot."
+msgstr "Chọn ngôn ngữ hiển thị khi khởi động lần đầu."
+
+msgid ""
+"Choose a search box or icon, show or hide Overview, and pick which running "
+"apps appear on the taskbar."
+msgstr ""
+"Chọn hộp hoặc biểu tượng tìm kiếm, bật hoặc ẩn Tổng quan, rồi chọn các ứng "
+"dụng đang chạy sẽ xuất hiện trên thanh tác vụ."
+
+msgid "Choose a source on the app page"
+msgstr "Chọn nguồn trên trang ứng dụng"
+
+msgid ""
+"Choose an image for a PC, a virtual machine, or one of the listed boards."
+msgstr "Chọn hình ảnh cho PC, máy ảo hoặc một trong các bo mạch được liệt kê."
 
 msgid ""
 "Choose carefully. Verify your download. Follow the documentation for your "
 "device."
 msgstr ""
-"Lựa chọn cẩn thận. Xác minh việc tải xuống của bạn. Tuân theo tài liệu hướng"
-" dẫn cho thiết bị của bạn."
+"Lựa chọn cẩn thận. Xác minh việc tải xuống của bạn. Tuân theo tài liệu hướng "
+"dẫn cho thiết bị của bạn."
 
-msgid "Choose the hardware you will run UFlinux on."
-msgstr "Chọn phần cứng mà bạn sẽ chạy UFlinux trên."
+msgid "Choose screenshot options"
+msgstr "Chọn tùy chọn chụp ảnh màn hình"
+
+msgid "Choose the hardware you will run UFLinux on."
+msgstr "Chọn phần cứng mà bạn sẽ chạy UFLinux trên."
 
 msgid "Choose the right image"
 msgstr "Chọn hình ảnh phù hợp"
 
+msgid ""
+"Choose which taskbar controls to display and how virtual desktops are "
+"managed."
+msgstr ""
+"Chọn các điều khiển thanh tác vụ cần hiển thị và cách quản lý các màn hình "
+"nền ảo."
+
+msgid "Choose who can connect"
+msgstr "Chọn ai có thể kết nối"
+
+msgid "Choose your desktop controls"
+msgstr "Chọn các nút điều khiển màn hình nền"
+
+msgid ""
+"Choose your display language, regional formats, and keyboard layout in "
+"Settings. Start shows the translated names and descriptions of bundled apps "
+"when available."
+msgstr ""
+"Chọn ngôn ngữ hiển thị, định dạng khu vực và bố trí bàn phím trong Cài đặt. "
+"Bắt đầu sẽ hiển thị tên và mô tả đã dịch của các ứng dụng đi kèm khi có sẵn."
+
+msgid "Choose your hardware to see available images."
+msgstr "Chọn phần cứng của bạn để xem các hình ảnh có sẵn."
+
 msgid "Choose your image"
 msgstr "Chọn hình ảnh của bạn"
+
+msgid "Compare device images"
+msgstr "So sánh hình ảnh thiết bị"
+
+msgid "Configure the desktop"
+msgstr "Cấu hình màn hình nền"
+
+msgid "Connect drives and shares"
+msgstr "Kết nối ổ đĩa và chia sẻ"
+
+msgid "Connect during installation or first boot"
+msgstr "Kết nối trong quá trình cài đặt hoặc khi khởi động lần đầu"
+
+msgid ""
+"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
+"Network view. USB drives appear in the sidebar with unmount and eject "
+"controls."
+msgstr ""
+"Kết nối đến các chia sẻ SMB, NFS, SFTP, WebDAV hoặc FTP và kết nối lại từ "
+"giao diện Mạng. Ổ USB xuất hiện trong thanh bên với các tùy chọn khóa và "
+"tháo ra."
+
+msgid "Connect to a session"
+msgstr "Kết nối đến một phiên làm việc"
+
+msgid ""
+"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
+"in user gets a private desktop session."
+msgstr ""
+"Kết nối đến máy UFLinux của bạn từ trình khách RDP hoặc trình duyệt. Mỗi "
+"người dùng đã đăng nhập sẽ có một phiên màn hình desktop riêng tư."
+
+msgid "Current language"
+msgstr "Ngôn ngữ hiện tại"
 
 msgid "DOWNLOAD UFLINUX"
 msgstr "TẢI UFLINUX"
 
-msgid "Dark"
-msgstr ""
-
 msgid "Dark Ivy wallpaper: dark leaves with water droplets"
 msgstr "Hình nền Dark Ivy: lá màu tối với giọt nước"
 
-msgid "Different hardware.<br>Same quiet confidence."
+msgid ""
+"Desktop settings with taskbar, file search, and virtual desktop controls"
 msgstr ""
+"Cài đặt màn hình nền với thanh tác vụ, tìm kiếm tệp và các điều khiển màn "
+"hình nền ảo"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop with Pila. Download images "
-"for PCs, virtual machines and selected boards."
+"Discover UFLinux, a minimal Alpine Linux desktop. Download images for PCs, "
+"virtual machines and selected boards."
 msgstr ""
+"Khám phá UFLinux, một màn hình desktop Alpine Linux tối giản. Tải hình ảnh "
+"cho PC, máy ảo và các bo mạch được chọn."
+
+msgid ""
+"Discover in UFLinux Software. Catalog availability depends on your sources "
+"and architecture."
+msgstr ""
+"Khám phá trong phần Phần mềm UFLinux. Danh mục có sẵn phụ thuộc vào các "
+"nguồn và kiến trúc của bạn."
 
 msgid "Documentation"
 msgstr "Tài liệu hướng dẫn"
@@ -167,320 +343,34 @@ msgstr "Tải xuống"
 
 msgid ""
 "Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Run sha256sum -c with the checksum file in the download "
-"directory. Review GitHub artifact attestations as well."
+"the same release. Check the entry for your download and verify its GitHub "
+"artifact attestation."
 msgstr ""
+"Tải SHA256SUMS cho các ISO, hoặc .sha256 sidecar cho hình ảnh đĩa, từ cùng "
+"bản phát hành. Kiểm tra mục tương ứng với lần tải của bạn và xác minh chứng "
+"nhận artifact GitHub của nó."
 
 msgid ""
-"Download UFlinux ISO and disk images. Choose by architecture and device, "
+"Download UFLinux ISO and disk images. Choose by architecture and device, "
 "with checksum links and an image selection wizard."
 msgstr ""
-"Tải xuống UFlinux ISO và hình ảnh đĩa. Chọn theo kiến trúc và thiết bị, với "
+"Tải xuống UFLinux ISO và hình ảnh đĩa. Chọn theo kiến trúc và thiết bị, với "
 "liên kết checksum và công cụ chọn hình ảnh."
 
 msgid "Downloads"
 msgstr "Tải xuống"
 
-msgid "Everything in its place."
+msgid ""
+"Drag an app from Start or Files to create a desktop shortcut, or drop it "
+"between taskbar launchers to pin it. Select several desktop icons to move "
+"them together."
 msgstr ""
+"Kéo một ứng dụng từ Bắt đầu hoặc Tập tin để tạo lối tắt trên màn hình nền, "
+"hoặc thả nó giữa các trình khởi chạy thanh tác vụ để ghim nó. Chọn nhiều "
+"biểu tượng trên màn hình nền để di chuyển chúng cùng nhau."
 
 msgid "Experimental"
 msgstr "Thử nghiệm"
-
-msgid ""
-"Experimental technology preview. Physical hardware and display support are "
-"limited; SpacemiT K1 may require a serial console."
-msgstr ""
-
-msgid "Find my image"
-msgstr "Tìm hình ảnh của tôi"
-
-msgid "Find the right image, or go straight to the complete list."
-msgstr "Tìm hình ảnh phù hợp, hoặc đi thẳng đến danh sách đầy đủ."
-
-msgid "Find your image"
-msgstr "Tìm hình ảnh của bạn"
-
-msgid ""
-"Firefox ESR, UFLinux Files and Software, media tools, and system settings. A"
-" consistent dark theme ties it all together."
-msgstr ""
-
-msgid "GET STARTED"
-msgstr "BẮT ĐẦU"
-
-msgid "Generic ISO · compatible firmware required"
-msgstr "Cần ISO chung · firmware tương thích"
-
-msgid "Get started"
-msgstr "Bắt đầu"
-
-msgid "Getting started"
-msgstr "Bắt đầu"
-
-msgid "Hard drives and SSDs"
-msgstr "Ổ cứng và SSD"
-
-msgid "How to check your architecture"
-msgstr "Cách kiểm tra kiến trúc của bạn"
-
-msgid "How would you like to start?"
-msgstr "Bạn muốn bắt đầu như thế nào?"
-
-msgid "IMAGE SELECTOR"
-msgstr "CHỌN HÌNH ẢNH"
-
-msgid ""
-"ISO installation and board-image first boot follow different procedures. "
-"Read the documentation for partition requirements, login details, account "
-"setup and updates."
-msgstr ""
-"Việc cài đặt ISO và khởi động lần đầu bằng hình ảnh bo mạch có các quy trình"
-" khác nhau. Hãy đọc tài liệu về yêu cầu phân vùng, thông tin đăng nhập, "
-"thiết lập tài khoản và cập nhật."
-
-msgid "Install and make it yours"
-msgstr "Cài đặt và sở hữu nó"
-
-msgid "Installed PC, board & VM images"
-msgstr "Hình ảnh PC đã cài đặt, bo mạch & VM"
-
-msgid "Installed disk · F2FS"
-msgstr "Ổ đĩa đã cài đặt · F2FS"
-
-msgid "Installed disk · XFS"
-msgstr "Ổ đĩa đã cài đặt · XFS"
-
-msgid "Installed virtual disk"
-msgstr "Ổ đĩa ảo đã cài đặt"
-
-msgid "I’m not sure"
-msgstr "Tôi không chắc"
-
-msgid ""
-"Leaf and stem merged into one continuous vector silhouette; original "
-"circular badge retained."
-msgstr ""
-"Lá và thân hợp nhất thành một hình bóng vector liên tục; biểu trưng tròn gốc"
-" được giữ nguyên."
-
-msgid "Less noise.<br>More Linux."
-msgstr "Ít tiếng ồn.<br>Nhiều Linux hơn."
-
-msgid "Live / installer ISOs"
-msgstr "ISO bản chạy / ISO cài đặt"
-
-msgid "Live desktop / installer"
-msgstr "Màn hình desktop chạy / cài đặt"
-
-msgid "Made to feel at home."
-msgstr "Được tạo ra để cảm giác như ở nhà."
-
-msgid "Main navigation"
-msgstr "Chỉ đạo điều hướng chính"
-
-msgid "Match the guest configuration, not the browser"
-msgstr "Tương thích cấu hình khách, không phải trình duyệt"
-
-msgid "Most modern PCs and laptops"
-msgstr "Hầu hết các PC và máy tính xách tay hiện đại"
-
-msgid "Not sure where to start?"
-msgstr "Không chắc nên bắt đầu từ đâu?"
-
-msgid "Older releases"
-msgstr "Các phiên bản cũ"
-
-msgid ""
-"On Linux, <code>uname -m</code> reports the architecture of the running "
-"kernel. For Arm boards, check the boot firmware and use a board-specific "
-"image when available."
-msgstr ""
-"Trên Linux, <code>uname -m</code> báo cáo kiến trúc của bộ vi xử lý đang "
-"chạy. Đối với các bo mạch Arm, kiểm tra firmware khởi động và sử dụng hình "
-"ảnh đặc thù của bo mạch khi có sẵn."
-
-msgid ""
-"On Linux, run uname -m. On Windows, open Settings → System → About → System "
-"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
-"enough. If uncertain, check the project hardware guide before downloading."
-msgstr ""
-"Trên Linux, chạy lệnh uname -m. Trên Windows, mở Cài đặt → Hệ thống → Thông "
-"tin → Loại hệ thống. Bảng mạch ARM và RISC-V cần firmware tương thích; chỉ "
-"có CPU tương ứng là không đủ. Nếu không chắc chắn, hãy kiểm tra hướng dẫn "
-"phần cứng của dự án trước khi tải xuống."
-
-msgid ""
-"Only the x86_64 ISO has configured BIOS and UEFI VM boot tests. Other "
-"architectures and board images have different validation coverage. CPU "
-"architecture alone does not guarantee device compatibility."
-msgstr ""
-
-msgid "Original source"
-msgstr "Nguồn gốc ban đầu"
-
-msgid "Other hardware / I’m not sure"
-msgstr "Thiết bị khác / Tôi không chắc"
-
-msgid "Overview"
-msgstr "Tổng quan"
-
-msgid "PC or laptop"
-msgstr "PC hoặc máy tính xách tay"
-
-msgid ""
-"PCs, virtual machines, and selected single-board computers. Let us help you "
-"choose the right starting point."
-msgstr ""
-
-msgid "Prepare your media"
-msgstr "Chuẩn bị phương tiện"
-
-msgid "Read documentation"
-msgstr "Đọc tài liệu hướng dẫn"
-
-msgid "Read the setup guide"
-msgstr "Đọc hướng dẫn thiết lập"
-
-msgid "Ready for the everyday"
-msgstr ""
-
-msgid "Recommended image"
-msgstr "Hình ảnh được khuyến nghị"
-
-msgid "Release information from GitHub"
-msgstr "Thông tin bản phát hành từ GitHub"
-
-msgid "Release notes"
-msgstr "Ghi chú bản phát hành"
-
-msgid "Report an issue"
-msgstr "Báo lỗi"
-
-msgid ""
-"Resized and converted to WebP for this site; derivatives retain the same "
-"license."
-msgstr ""
-
-msgid "Saved release information"
-msgstr "Thông tin bản phát hành đã lưu"
-
-msgid "Select language"
-msgstr "Chọn ngôn ngữ"
-
-msgid "Simple by design."
-msgstr ""
-
-msgid "Single-board computer"
-msgstr "Máy tính bo mạch đơn"
-
-msgid "Skip to content"
-msgstr "Tiếp tục đến nội dung"
-
-msgid "Small at the core"
-msgstr ""
-
-msgid "Source and attribution"
-msgstr "Nguồn và ghi nhận"
-
-msgid "Start again"
-msgstr "Bắt đầu lại"
-
-msgid "Store"
-msgstr "Cửa hàng"
-
-msgid "THE DESKTOP, RECONSIDERED"
-msgstr ""
-
-msgid "Thank you to the people behind the project and its artwork."
-msgstr "Cảm ơn những người đứng sau dự án và các tác phẩm nghệ thuật của nó."
-
-msgid "This image matches your selected device and architecture."
-msgstr "Hình ảnh này khớp với thiết bị và kiến trúc đã chọn của bạn."
-
-msgid "UFlinux contributors"
-msgstr "UFlinux những người đóng góp"
-
-msgid "USB drives and SD cards"
-msgstr "Ổ USB và thẻ SD"
-
-msgid "Unavailable in this release"
-msgstr "Không có trong bản phát hành này"
-
-msgid ""
-"Use a live ISO for a compatible computer or an installer VM. Use the "
-"dedicated installed disk image for a listed board or a UEFI VM."
-msgstr ""
-"Sử dụng ISO trực tiếp cho máy tính tương thích hoặc VM cài đặt. Sử dụng hình"
-" ảnh đĩa đã cài đặt chuyên dụng cho bo mạch được liệt kê hoặc VM UEFI."
-
-msgid "Verification & installation guide"
-msgstr "Hướng dẫn kiểm tra & cài đặt"
-
-msgid "Verify before writing"
-msgstr "Kiểm tra trước khi viết"
-
-msgid ""
-"Verify your UFlinux download and follow the installation instructions for "
-"your device and release."
-msgstr ""
-"Kiểm tra bản tải xuống UFlinux của bạn và làm theo hướng dẫn cài đặt cho "
-"thiết bị và phiên bản của bạn."
-
-msgid "Virtual machine"
-msgstr "Máy ảo"
-
-msgid "Where will you run it?"
-msgstr "Bạn sẽ chạy nó ở đâu?"
-
-msgid "Which board do you have?"
-msgstr "Bạn có bo mạch nào không?"
-
-msgid "Which guest architecture?"
-msgstr "Kiến trúc khách nào?"
-
-msgid "Which processor does it use?"
-msgstr "Nó sử dụng bộ xử lý nào?"
-
-msgid "YOUR MATCH"
-msgstr "ĐIỂM TRUNG CỘNG"
-
-msgid "YOUR NEXT BOOT"
-msgstr ""
-
-msgid "Your choice"
-msgstr ""
-
-msgid "Your hardware. Your Linux."
-msgstr "Thiết bị của bạn. Linux của bạn."
-
-msgid "Your system"
-msgstr ""
-
-msgid "← Back"
-msgstr "← Quay lại"
-
-msgid "Remote Desktop"
-msgstr "Điều khiển Desktop từ xa"
-
-msgid "1 language"
-msgstr "1 ngôn ngữ"
-
-msgid "Back to the page"
-msgstr "Quay lại trang"
-
-msgid "Current language"
-msgstr "Ngôn ngữ hiện tại"
-
-msgid "No languages found."
-msgstr "Không tìm thấy ngôn ngữ nào."
-
-msgid "Search languages"
-msgstr "Tìm kiếm ngôn ngữ"
-
-msgid "{count} languages"
-msgstr "{count} ngôn ngữ"
-
 
 msgid "Experimental image. Plan to use a serial console on SpacemiT K1."
 msgstr ""
@@ -518,237 +408,6 @@ msgstr "Files giúp đặt thư mục, ổ đĩa và tìm kiếm dễ tiếp c�
 msgid "Find and install an app"
 msgstr "Tìm và cài đặt ứng dụng"
 
-msgid "A desktop for everyday work"
-msgstr "Một màn hình desktop dùng cho công việc hằng ngày"
-
-msgid "All features"
-msgstr "Tất cả các tính năng"
-
-msgid "Alpine Linux, OpenRC, and APK"
-msgstr "Alpine Linux, OpenRC và APK"
-
-msgid "Read the Files guide"
-msgstr "Đọc hướng dẫn về Tệp"
-
-msgid "Read the Remote Desktop guide"
-msgstr "Đọc hướng dẫn về Máy tính từ xa"
-
-msgid "Read the Software centre guide"
-msgstr "Đọc hướng dẫn về Trung tâm Phần mềm"
-
-msgid "Read the browser guide"
-msgstr "Đọc hướng dẫn về trình duyệt"
-
-msgid "Read the desktop guide"
-msgstr "Đọc hướng dẫn về màn hình làm việc"
-
-msgid "Read the installation guide"
-msgstr "Đọc hướng dẫn cài đặt"
-
-msgid "Read the screen capture guide"
-msgstr "Đọc hướng dẫn chụp màn hình"
-
-msgid "Ready for browsing and email"
-msgstr "Sẵn sàng để duyệt web và gửi email"
-
-msgid "Record a walkthrough"
-msgstr "Ghi lại hướng dẫn từng bước"
-
-msgid ""
-"Record the display or a selected area, then use the taskbar timer to stop or"
-" pause. Settings shows whether the recording backend is available and lets "
-"you choose audio and quality."
-msgstr ""
-"Ghi lại màn hình hoặc một khu vực đã chọn, sau đó dùng đồng hồ trên thanh "
-"tác vụ để dừng hoặc tạm dừng. Cài đặt cho thấy liệu phần phía sau ghi âm có "
-"sẵn hay không và cho phép bạn chọn âm thanh và chất lượng."
-
-msgid "Release downloads"
-msgstr "Tải bản phát hành"
-
-msgid "Remote Desktop configuration in UFLinux Settings"
-msgstr "Cấu hình Remote Desktop trong UFLinux Cài đặt"
-
-msgid ""
-"Remote Desktop is off on a fresh install and can be enabled in Settings."
-msgstr "Remote Desktop bị tắt trong lần cài mới và có thể bật trong Cài đặt."
-
-msgid "Review the configuration"
-msgstr "Kiểm tra cấu hình"
-
-msgid "Screenshots and screen recording"
-msgstr "Chụp ảnh màn hình và ghi âm màn hình"
-
-msgid ""
-"Search from Start, pin the apps you use most, and hover over a taskbar "
-"button to preview its windows. The clock opens a calendar and notification "
-"centre."
-msgstr ""
-"Tìm kiếm từ Start, giữ chặt các ứng dụng bạn dùng nhiều nhất, và di chuột "
-"qua nút trên thanh tác vụ để xem trước cửa sổ của nó. Đồng hồ sẽ mở bảng "
-"lịch và trung tâm thông báo."
-
-msgid ""
-"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
-"and power settings to your machine."
-msgstr ""
-"Xem cách UFLinux phát triển dựa trên Alpine Linux, quản lý phần mềm, và điều"
-" chỉnh cài đặt bộ nhớ và điện năng cho máy của bạn."
-
-msgid "See supported devices"
-msgstr "Xem thiết bị được hỗ trợ"
-
-msgid "Start menu and pinned apps on the taskbar."
-msgstr "Mở menu bắt đầu và các ứng dụng được giữ cố định trên thanh tác vụ."
-
-msgid "Start menu and taskbar"
-msgstr "Mở menu bắt đầu và thanh tác vụ"
-
-msgid "Start with fewer distractions"
-msgstr "Bắt đầu với ít sự xao nhãng hơn"
-
-msgid "System Information guide"
-msgstr "Hướng dẫn thông tin hệ thống"
-
-msgid "System Information shows an overview of the current machine."
-msgstr "Thông tin hệ thống hiển thị tổng quan về máy hiện tại."
-
-msgid "Take a screenshot without leaving the desktop"
-msgstr "Chụp ảnh màn hình mà không rời khỏi màn hình chủ"
-
-msgid "The Connect to Server dialog with address and login fields"
-msgstr "Hộp thoại Kết nối với máy chủ với các trường địa chỉ và đăng nhập"
-
-msgid "The Files context menu with actions for a selected folder"
-msgstr "Menu ngữ cảnh Tệp với các thao tác cho thư mục đã chọn"
-
-msgid "The Network menu shows connection controls and a shortcut to Settings."
-msgstr "Men menu Mạng hiển thị các tùy chọn kết nối và phím tắt đến Cài đặt."
-
-msgid "The Pila tiling chooser with a highlighted window position"
-msgstr "Chọn vị trí cửa sổ được làm nổi bật trong bộ lựa chọn Pila tiling"
-
-msgid "Browse published packages"
-msgstr "Quan sát các gói đã xuất bản"
-
-msgid "Browse the web Store"
-msgstr "Quan sát Cửa hàng web"
-
-msgid ""
-"Browse with a Firefox ESR foundation, uBlock Origin, and privacy settings "
-"configured out of the box."
-msgstr ""
-"Quan sát với nền tảng Firefox ESR, uBlock Origin và cài đặt quyền riêng tư "
-"được thiết lập sẵn."
-
-msgid ""
-"Browse with tabs, split panes, or Miller columns. Open local drives and "
-"connect to a network share from Files."
-msgstr ""
-"Quan sát bằng tab, thanh chia cột hoặc cột Miller. Mở ổ lưu trữ cục bộ và "
-"kết nối đến tài khoản chia sẻ mạng từ Files."
-
-msgid ""
-"Capture a screen, window, or region from the desktop and record video on "
-"hardware with a supported encoder."
-msgstr ""
-"Nhận diện màn hình, cửa sổ hoặc khu vực trên màn hình nền và ghi video bằng "
-"phần cứng có bộ mã hóa được hỗ trợ."
-
-msgid "Change settings from the taskbar"
-msgstr "Thay đổi thiết lập từ thanh tác vụ"
-
-msgid "Check recording requirements"
-msgstr "Kiểm tra yêu cầu ghi hình"
-
-msgid "Check versions and download sizes"
-msgstr "Kiểm tra phiên bản và kích thước tải xuống"
-
-msgid ""
-"Choose Screen, Window, or Area in the overlay. Set a delay if you need to "
-"open a menu first. The tool can save to a folder and copy the screenshot to "
-"the clipboard."
-msgstr ""
-"Chọn Màn hình, Cửa sổ hoặc Khu vực trong lớp phủ. Đặt thời gian chờ nếu bạn "
-"cần mở menu trước. Công cụ có thể lưu vào thư mục và sao chép ảnh chụp màn "
-"hình vào khay nhớ tạm."
-
-msgid "Choose a source on the app page"
-msgstr "Chọn nguồn trên trang ứng dụng"
-
-msgid ""
-"Choose an image for a PC, a virtual machine, or one of the listed boards."
-msgstr "Chọn hình ảnh cho PC, máy ảo hoặc một trong các bo mạch được liệt kê."
-
-msgid "Choose screenshot options"
-msgstr "Chọn tùy chọn chụp ảnh màn hình"
-
-msgid "Choose who can connect"
-msgstr "Chọn ai có thể kết nối"
-
-msgid "Choose your hardware to see available images."
-msgstr "Chọn phần cứng của bạn để xem các hình ảnh có sẵn."
-
-msgid "Keep source and destination side by side"
-msgstr "Giữ nguồn và đích cùng nhau"
-
-msgid "Keep two windows in view"
-msgstr "Giữ hai cửa sổ trong tầm nhìn"
-
-msgid "Learn about browser extensions"
-msgstr "Tìm hiểu về tiện ích trình duyệt"
-
-msgid ""
-"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi "
-"3–5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
-"are experimental. Check the device guide and available assets for your "
-"release."
-msgstr ""
-"Tìm các hình ảnh đã chuẩn bị sẵn cho PC, UEFI máy ảo và Raspberry Pi 3–5 "
-"trong tệp tải xuống bản phát hành. Hình ảnh bo mạch Dragon Q6A-class và "
-"SpacemiT K1 là thử nghiệm. Kiểm tra hướng dẫn thiết bị và tài nguyên có sẵn "
-"cho bản phát hành của bạn."
-
-msgid ""
-"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
-"options, and Alpine Linux foundation."
-msgstr ""
-"Xem UFLinux màn hình desktop, ứng dụng, chụp màn hình, Remote Desktop, tùy "
-"chọn phần cứng và tổ chức Alpine Linux."
-
-msgid "See the desktop"
-msgstr "Xem màn hình desktop"
-
-msgid "See what the machine is doing"
-msgstr "Xem máy đang làm gì"
-
-msgid "See where an app comes from"
-msgstr "Xem ứng dụng đến từ đâu"
-
-msgid "Select the server type before entering the address."
-msgstr "Chọn loại máy chủ trước khi nhập địa chỉ."
-
-msgid ""
-"Snap a window to a layout by dragging it to the top of the display or "
-"pressing Super+Z. Choose a preset or design your own layout, then adjust the"
-" gaps between windows."
-msgstr ""
-"Gắn cửa sổ vào bố cục bằng cách kéo nó lên trên màn hình hoặc nhấn Super+Z. "
-"Chọn bố cục có sẵn hoặc thiết kế bố cục của riêng bạn, sau đó điều chỉnh "
-"khoảng cách giữa các cửa sổ."
-
-msgid ""
-"Software keeps the last catalog it downloaded from each source. If a "
-"repository cannot refresh, you can still browse its cached listings and see "
-"the refresh status."
-msgstr ""
-"Phần mềm lưu cuốn danh mục cuối cùng đã tải từ mỗi nguồn. Nếu một kho lưu "
-"trữ không thể làm mới, bạn vẫn có thể duyệt danh sách lưu trữ và xem trạng "
-"thái làm mới."
-
-msgid "Start a private session"
-msgstr "Bắt đầu phiên riêng"
-
 msgid "Find and preview open apps"
 msgstr "Tìm và xem trước các ứng dụng đang mở"
 
@@ -773,6 +432,9 @@ msgstr ""
 "Tìm ứng dụng, chọn APK hoặc nguồn Flatpak khi có sẵn, và xem những gì sẽ "
 "thay đổi trước khi cập nhật."
 
+msgid "Find my image"
+msgstr "Tìm hình ảnh của tôi"
+
 msgid ""
 "Find processor, graphics, and storage details in System Information. Use "
 "Mission Center to see which apps are using CPU or memory in real time."
@@ -781,16 +443,274 @@ msgstr ""
 "dụng Mission Center để xem các ứng dụng nào đang sử dụng CPU hoặc bộ nhớ "
 "theo thời gian thực."
 
+msgid "Find the right image, or go straight to the complete list."
+msgstr "Tìm hình ảnh phù hợp, hoặc đi thẳng đến danh sách đầy đủ."
+
+msgid "Find your image"
+msgstr "Tìm hình ảnh của bạn"
+
+msgid "GET STARTED"
+msgstr "BẮT ĐẦU"
+
+msgid "Generic ISO · compatible firmware required"
+msgstr "Cần ISO chung · firmware tương thích"
+
+msgid "Get started"
+msgstr "Bắt đầu"
+
+msgid "Get system packages and apps from one repository"
+msgstr "Nhận gói hệ thống và ứng dụng từ một kho duy nhất"
+
 msgid "Get to know your computer"
 msgstr "Hiểu về máy tính của bạn"
+
+msgid "Getting started"
+msgstr "Bắt đầu"
+
+msgid "How to check your architecture"
+msgstr "Cách kiểm tra kiến trúc của bạn"
+
+msgid "How would you like to start?"
+msgstr "Bạn muốn bắt đầu như thế nào?"
+
+msgid "IMAGE SELECTOR"
+msgstr "CHỌN HÌNH ẢNH"
+
+msgid ""
+"ISO installation and board-image first boot follow different procedures. "
+"Read the documentation for partition requirements, login details, account "
+"setup and updates."
+msgstr ""
+"Việc cài đặt ISO và khởi động lần đầu bằng hình ảnh bo mạch có các quy trình "
+"khác nhau. Hãy đọc tài liệu về yêu cầu phân vùng, thông tin đăng nhập, thiết "
+"lập tài khoản và cập nhật."
+
+msgid ""
+"In Settings, choose which users or groups can sign in. Set session limits, "
+"switch the browser client on or off, and choose codecs for your setup."
+msgstr ""
+"Trong Cài đặt, chọn những người dùng hoặc nhóm nào được phép đăng nhập. Đặt "
+"giới hạn phiên, bật hoặc tắt trình duyệt client, và chọn codec cho cấu hình "
+"của bạn."
+
+msgid "Install and make it yours"
+msgstr "Cài đặt và sở hữu nó"
+
+msgid "Installed PC, board & VM images"
+msgstr "Hình ảnh PC đã cài đặt, bo mạch & VM"
+
+msgid "Installed disk · XFS"
+msgstr "Ổ đĩa đã cài đặt · XFS"
+
+msgid ""
+"Installed systems use compressed swap based on available RAM. Supported "
+"machines offer power profiles for quieter operation, balanced use, or "
+"performance."
+msgstr ""
+"Các hệ thống đã cài đặt sử dụng bộ nhớ đệm nén dựa trên RAM có sẵn. Các máy "
+"hỗ trợ cung cấp các mức tiêu thụ điện năng để hoạt động êm ái hơn, sử dụng "
+"cân bằng hơn hoặc hiệu suất cao hơn."
+
+msgid "Installed virtual disk"
+msgstr "Ổ đĩa ảo đã cài đặt"
+
+msgid "I’m not sure"
+msgstr "Tôi không chắc"
+
+msgid "Keep source and destination side by side"
+msgstr "Giữ nguồn và đích cùng nhau"
+
+msgid "Keep two windows in view"
+msgstr "Giữ hai cửa sổ trong tầm nhìn"
+
+msgid ""
+"Leaf and stem merged into one continuous vector silhouette; original "
+"circular badge retained."
+msgstr ""
+"Lá và thân hợp nhất thành một hình bóng vector liên tục; biểu trưng tròn gốc "
+"được giữ nguyên."
+
+msgid "Learn about browser extensions"
+msgstr "Tìm hiểu về tiện ích trình duyệt"
+
+msgid "Less noise.<br>More Linux."
+msgstr "Ít tiếng ồn.<br>Nhiều Linux hơn."
+
+msgid "Live / installer ISOs"
+msgstr "ISO bản chạy / ISO cài đặt"
+
+msgid "Live desktop / installer"
+msgstr "Màn hình desktop chạy / cài đặt"
+
+msgid ""
+"Look for prebuilt images for PCs, UEFI virtual machines, and Raspberry Pi 3–"
+"5 in the release downloads. Dragon Q6A-class and SpacemiT K1 board images "
+"are experimental. Check the device guide and available assets for your "
+"release."
+msgstr ""
+"Tìm các hình ảnh đã chuẩn bị sẵn cho PC, UEFI máy ảo và Raspberry Pi 3–5 "
+"trong tệp tải xuống bản phát hành. Hình ảnh bo mạch Dragon Q6A-class và "
+"SpacemiT K1 là thử nghiệm. Kiểm tra hướng dẫn thiết bị và tài nguyên có sẵn "
+"cho bản phát hành của bạn."
+
+msgid "Made to feel at home."
+msgstr "Được tạo ra để cảm giác như ở nhà."
+
+msgid "Main navigation"
+msgstr "Chỉ đạo điều hướng chính"
+
+msgid "Manage memory and power"
+msgstr "Quản lý bộ nhớ và năng lượng"
+
+msgid "Manage shows current and available versions alongside download sizes."
+msgstr "Quản lý các phiên bản hiện tại và có sẵn cùng dung lượng tải xuống."
+
+msgid ""
+"Manage shows installed software and available updates. Review versions and "
+"sizes, update individually or together, and follow progress in Tasks."
+msgstr ""
+"Quản lý phần mềm đã cài đặt và các bản cập nhật có sẵn. Kiểm tra các phiên "
+"bản và dung lượng, cập nhật riêng lẻ hoặc cùng lúc, theo dõi tiến độ trong "
+"Công việc."
+
+msgid "Manage updates"
+msgstr "Quản lý bản cập nhật"
+
+msgid "Match the guest configuration, not the browser"
+msgstr "Tương thích cấu hình khách, không phải trình duyệt"
+
+msgid "Match video formats to your hardware"
+msgstr "Tương thích định dạng video với thiết bị của bạn"
+
+msgid "Most modern PCs and laptops"
+msgstr "Hầu hết các PC và máy tính xách tay hiện đại"
+
+msgid ""
+"Move between local folders, USB drives, and network shares in a file manager "
+"with split views, previews, and archive tools."
+msgstr ""
+"Di chuyển giữa các thư mục trên máy, ổ USB và chia sẻ mạng trong trình quản "
+"lý tệp với giao diện phân tách, xem trước và công cụ lưu trữ."
+
+msgid "No languages found."
+msgstr "Không tìm thấy ngôn ngữ nào."
+
+msgid "Not sure where to start?"
+msgstr "Không chắc nên bắt đầu từ đâu?"
+
+msgid ""
+"Offers for the same app can appear together on one page. See the repository "
+"or Flatpak remote, select the offer you want, and keep a preferred source "
+"for that app."
+msgstr ""
+"Các ưu đãi cho cùng ứng dụng có thể xuất hiện cùng nhau trên một trang. Xem "
+"kho lưu trữ hoặc Flatpak từ xa, chọn ưu đãi mà bạn muốn, và giữ một nguồn ưu "
+"tiên cho ứng dụng đó."
+
+msgid "Older releases"
+msgstr "Các phiên bản cũ"
+
+msgid ""
+"On Linux, <code>uname -m</code> reports the architecture of the running "
+"kernel. For Arm boards, check the boot firmware and use a board-specific "
+"image when available."
+msgstr ""
+"Trên Linux, <code>uname -m</code> báo cáo kiến trúc của bộ vi xử lý đang "
+"chạy. Đối với các bo mạch Arm, kiểm tra firmware khởi động và sử dụng hình "
+"ảnh đặc thù của bo mạch khi có sẵn."
+
+msgid ""
+"On Linux, run uname -m. On Windows, open Settings → System → About → System "
+"type. ARM and RISC-V boards need compatible firmware; a matching CPU is not "
+"enough. If uncertain, check the project hardware guide before downloading."
+msgstr ""
+"Trên Linux, chạy lệnh uname -m. Trên Windows, mở Cài đặt → Hệ thống → Thông "
+"tin → Loại hệ thống. Bảng mạch ARM và RISC-V cần firmware tương thích; chỉ "
+"có CPU tương ứng là không đủ. Nếu không chắc chắn, hãy kiểm tra hướng dẫn "
+"phần cứng của dự án trước khi tải xuống."
+
+msgid ""
+"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
+"and adjust their scale in Settings. Appearance controls the dark and light "
+"styles and lets you choose a background."
+msgstr ""
+"Mở Network, Bluetooth, Sound hoặc Power từ bảng điều khiển. Sắp xếp màn hình "
+"và điều chỉnh tỷ lệ hiển thị trong Cài đặt. Trình điều khiển Hiệu ứng kiểm "
+"soát các phong cách tối và sáng và cho phép bạn chọn nền."
+
+msgid ""
+"Open Software and choose Refresh to check the sources manually while you are "
+"trying UFLinux. Automatic checks resume on an installed system when enabled "
+"in Preferences."
+msgstr ""
+"Mở Phần mềm và chọn Làm mới để kiểm tra nguồn thủ công trong khi bạn đang "
+"dùng thử UFLinux. Kiểm tra tự động sẽ tiếp tục trên hệ thống đã cài đặt khi "
+"được bật trong Tùy chọn."
+
+msgid ""
+"Open System Information to inspect the processor, graphics, storage, and "
+"operating system. Mission Center shows live resource use and running "
+"processes."
+msgstr ""
+"Mở Thông tin Hệ thống để kiểm tra bộ xử lý, đồ họa, bộ nhớ và hệ điều hành. "
+"Trung tâm nhiệm vụ hiển thị việc sử dụng tài nguyên và các tiến trình đang "
+"chạy theo thời gian thực."
+
+msgid ""
+"Open a folder in another tab, the other pane, or a terminal from its context "
+"menu."
+msgstr ""
+"Mở một thư mục trong tab khác, cửa sổ khác, hoặc terminal từ menu con của nó."
+
+msgid "Open a shared folder from Files"
+msgstr "Mở một thư mục chia sẻ từ Files"
+
+msgid "Open installed apps from Files"
+msgstr "Mở các ứng dụng đã cài đặt từ Tập tin"
+
+msgid "Organize files in one window"
+msgstr "Tổ chức tập tin trong một cửa sổ duy nhất"
+
+msgid ""
+"Organize files, install and update software, and explore the UFLinux desktop "
+"apps."
+msgstr ""
+"Tổ chức tập tin, cài đặt và cập nhật phần mềm, đồng thời khám phá các ứng "
+"dụng màn hình UFLinux."
+
+msgid "Original source"
+msgstr "Nguồn gốc ban đầu"
+
+msgid "Other hardware / I’m not sure"
+msgstr "Thiết bị khác / Tôi không chắc"
+
+msgid "Overview"
+msgstr "Tổng quan"
+
+msgid ""
+"Overview showing Files and Settings on one desktop and an empty desktop "
+"beside it"
+msgstr ""
+"Tổng quan hiển thị Tệp và Cài đặt trên một màn hình nền, với một màn hình "
+"nền trống ở bên cạnh"
+
+msgid ""
+"Overview shows open windows and desktop thumbnails. Drag a window onto a "
+"thumbnail to move it."
+msgstr ""
+"Tổng quan hiển thị các cửa sổ đang mở và hình thu nhỏ của các màn hình nền. "
+"Kéo cửa sổ vào một hình thu nhỏ để di chuyển cửa sổ đó."
+
+msgid "PC or laptop"
+msgstr "PC hoặc máy tính xách tay"
 
 msgid "PCs, virtual machines, and boards"
 msgstr "PC, máy ảo và bo mạch"
 
 msgid ""
 "Pair two tabs with F3 to sort photos, move downloads, or copy files to a "
-"drive in one window. Use Miller columns to follow a folder hierarchy without"
-" losing sight of its parent."
+"drive in one window. Use Miller columns to follow a folder hierarchy without "
+"losing sight of its parent."
 msgstr ""
 "Kết hợp hai tab bằng F3 để sắp xếp ảnh, di chuyển tải xuống hoặc sao chép "
 "tệp sang đĩa trong một cửa sổ. Sử dụng các cột Miller để theo dõi cấp bậc "
@@ -801,6 +721,18 @@ msgstr "Chọn hình ảnh đã được xây dựng sẵn"
 
 msgid "Pila previews the window position before you drop it."
 msgstr "Pila hiển thị vị trí cửa sổ trước khi bạn đặt nó xuống."
+
+msgid "Prepare your media"
+msgstr "Chuẩn bị phương tiện"
+
+msgid ""
+"Press Super+S or click Search to find apps and files in the same index used "
+"by Files. Filter results to apps or files, and use the arrow keys to see "
+"details before opening a result."
+msgstr ""
+"Nhấn Super+S hoặc nhấp vào Tìm kiếm để tìm ứng dụng và tệp trong cùng chỉ "
+"mục được Tập tin sử dụng. Lọc kết quả theo ứng dụng hoặc tệp, và dùng các "
+"phím mũi tên để xem chi tiết trước khi mở kết quả."
 
 msgid ""
 "Preview a selected file with Space, bookmark folders you visit often, and "
@@ -823,178 +755,309 @@ msgstr "Print Screen mở lớp hiển thị chụp lại."
 msgid "Read about memory compression"
 msgstr "Đọc về nén bộ nhớ"
 
+msgid "Read about software updates"
+msgstr "Đọc về cập nhật phần mềm"
+
 msgid "Read about updates and packages"
 msgstr "Đọc về cập nhật và gói phần mềm"
 
-msgid ""
-"In Settings, choose which users or groups can sign in. Set session limits, "
-"switch the browser client on or off, and choose codecs for your setup."
-msgstr ""
-"Trong Cài đặt, chọn những người dùng hoặc nhóm nào được phép đăng nhập. Đặt "
-"giới hạn phiên, bật hoặc tắt trình duyệt client, và chọn codec cho cấu hình "
-"của bạn."
+msgid "Read documentation"
+msgstr "Đọc tài liệu hướng dẫn"
+
+msgid "Read the Files guide"
+msgstr "Đọc hướng dẫn về Tệp"
+
+msgid "Read the Remote Desktop guide"
+msgstr "Đọc hướng dẫn về Máy tính từ xa"
+
+msgid "Read the Software centre guide"
+msgstr "Đọc hướng dẫn về Trung tâm Phần mềm"
+
+msgid "Read the browser guide"
+msgstr "Đọc hướng dẫn về trình duyệt"
+
+msgid "Read the desktop guide"
+msgstr "Đọc hướng dẫn về màn hình làm việc"
+
+msgid "Read the first-boot guide"
+msgstr "Đọc hướng dẫn khởi động lần đầu"
+
+msgid "Read the installation guide"
+msgstr "Đọc hướng dẫn cài đặt"
+
+msgid "Read the screen capture guide"
+msgstr "Đọc hướng dẫn chụp màn hình"
+
+msgid "Read the setup guide"
+msgstr "Đọc hướng dẫn thiết lập"
+
+msgid "Read the upgrade guide"
+msgstr "Đọc hướng dẫn nâng cấp"
+
+msgid "Ready for browsing and email"
+msgstr "Sẵn sàng để duyệt web và gửi email"
+
+msgid "Recommended image"
+msgstr "Hình ảnh được khuyến nghị"
+
+msgid "Record a walkthrough"
+msgstr "Ghi lại hướng dẫn từng bước"
 
 msgid ""
-"Installed systems use compressed swap based on available RAM. Supported "
-"machines offer power profiles for quieter operation, balanced use, or "
-"performance."
+"Record the display or a selected area, then use the taskbar timer to stop or "
+"pause. Settings shows whether the recording backend is available and lets "
+"you choose audio and quality."
 msgstr ""
-"Các hệ thống đã cài đặt sử dụng bộ nhớ đệm nén dựa trên RAM có sẵn. Các máy "
-"hỗ trợ cung cấp các mức tiêu thụ điện năng để hoạt động êm ái hơn, sử dụng "
-"cân bằng hơn hoặc hiệu suất cao hơn."
+"Ghi lại màn hình hoặc một khu vực đã chọn, sau đó dùng đồng hồ trên thanh "
+"tác vụ để dừng hoặc tạm dừng. Cài đặt cho thấy liệu phần phía sau ghi âm có "
+"sẵn hay không và cho phép bạn chọn âm thanh và chất lượng."
 
-msgid "Compare device images"
-msgstr "So sánh hình ảnh thiết bị"
+msgid "Release downloads"
+msgstr "Tải bản phát hành"
 
-msgid "Connect drives and shares"
-msgstr "Kết nối ổ đĩa và chia sẻ"
+msgid "Release information from GitHub"
+msgstr "Thông tin bản phát hành từ GitHub"
+
+msgid "Release notes"
+msgstr "Ghi chú bản phát hành"
+
+msgid "Remote Desktop"
+msgstr "Điều khiển Desktop từ xa"
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "Cấu hình Remote Desktop trong UFLinux Cài đặt"
 
 msgid ""
-"Connect to SMB, NFS, SFTP, WebDAV, or FTP shares and reconnect from the "
-"Network view. USB drives appear in the sidebar with unmount and eject "
-"controls."
-msgstr ""
-"Kết nối đến các chia sẻ SMB, NFS, SFTP, WebDAV hoặc FTP và kết nối lại từ "
-"giao diện Mạng. Ổ USB xuất hiện trong thanh bên với các tùy chọn khóa và "
-"tháo ra."
+"Remote Desktop is off on a fresh install and can be enabled in Settings."
+msgstr "Remote Desktop bị tắt trong lần cài mới và có thể bật trong Cài đặt."
 
-msgid "Connect to a session"
-msgstr "Kết nối đến một phiên làm việc"
+msgid "Report an issue"
+msgstr "Báo lỗi"
 
-msgid ""
-"Connect to your UFLinux machine from an RDP client or browser. Each signed-"
-"in user gets a private desktop session."
-msgstr ""
-"Kết nối đến máy UFLinux của bạn từ trình khách RDP hoặc trình duyệt. Mỗi "
-"người dùng đã đăng nhập sẽ có một phiên màn hình desktop riêng tư."
+msgid "Review the configuration"
+msgstr "Kiểm tra cấu hình"
+
+msgid "Saved release information"
+msgstr "Thông tin bản phát hành đã lưu"
+
+msgid "Screenshots and screen recording"
+msgstr "Chụp ảnh màn hình và ghi âm màn hình"
 
 msgid ""
-"Discover UFlinux, a minimal Alpine Linux desktop. Download images for PCs, "
-"virtual machines and selected boards."
+"Search from Start, pin the apps you use most, and hover over a taskbar "
+"button to preview its windows. The clock opens a calendar and notification "
+"centre."
 msgstr ""
-"Khám phá UFlinux, một màn hình desktop Alpine Linux tối giản. Tải hình ảnh "
-"cho PC, máy ảo và các bo mạch được chọn."
+"Tìm kiếm từ Start, giữ chặt các ứng dụng bạn dùng nhiều nhất, và di chuột "
+"qua nút trên thanh tác vụ để xem trước cửa sổ của nó. Đồng hồ sẽ mở bảng "
+"lịch và trung tâm thông báo."
+
+msgid "Search from the taskbar"
+msgstr "Tìm kiếm từ thanh tác vụ"
+
+msgid "Search languages"
+msgstr "Tìm kiếm ngôn ngữ"
 
 msgid ""
-"Discover in UFLinux Software. Catalog availability depends on your sources "
-"and architecture."
+"Search lists matching apps above files and shows actions for the selected "
+"result."
 msgstr ""
-"Khám phá trong phần Phần mềm UFLinux. Danh mục có sẵn phụ thuộc vào các "
-"nguồn và kiến trúc của bạn."
+"Kết quả tìm kiếm liệt kê các ứng dụng phù hợp phía trên các tệp, đồng thời "
+"hiển thị các thao tác cho kết quả đang chọn."
 
 msgid ""
-"Download SHA256SUMS for ISOs, or the .sha256 sidecar for disk images, from "
-"the same release. Check the entry for your download and verify its GitHub "
-"artifact attestation."
+"See how UFLinux builds on Alpine Linux, manages software, and adapts memory "
+"and power settings to your machine."
 msgstr ""
-"Tải SHA256SUMS cho các ISO, hoặc .sha256 sidecar cho hình ảnh đĩa, từ cùng "
-"bản phát hành. Kiểm tra mục tương ứng với lần tải của bạn và xác minh chứng "
-"nhận artifact GitHub của nó."
+"Xem cách UFLinux phát triển dựa trên Alpine Linux, quản lý phần mềm, và điều "
+"chỉnh cài đặt bộ nhớ và điện năng cho máy của bạn."
 
-msgid "Apps and software"
-msgstr "Ứng dụng và phần mềm"
+msgid "See more in the file list"
+msgstr "Xem thêm trong danh sách tệp"
 
-msgid "Architecture and boot coverage"
-msgstr "Kiến trúc và phạm vi khởi động"
+msgid "See supported devices"
+msgstr "Xem thiết bị được hỗ trợ"
 
 msgid ""
-"Boot a compatible ISO to try the desktop before choosing a disk. The "
-"installer lets you set the language, keyboard, account, and optional "
-"software groups before reviewing the changes."
+"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
+"options, and Alpine Linux foundation."
 msgstr ""
-"Khởi động ISO tương thích để thử màn hình desktop trước khi chọn ổ đĩa. "
-"Trình cài đặt cho phép bạn thiết lập ngôn ngữ, bàn phím, tài khoản và các "
-"nhóm phần mềm tùy chọn trước khi xem xét những thay đổi."
+"Xem UFLinux màn hình desktop, ứng dụng, chụp màn hình, Remote Desktop, tùy "
+"chọn phần cứng và tổ chức Alpine Linux."
 
-msgid "Browse and find files"
-msgstr "Quan sát và tìm tệp"
+msgid "See the desktop"
+msgstr "Xem màn hình desktop"
 
-msgid "Browse cached listings when a source is offline"
-msgstr "Quan sát danh sách lưu trữ đã lưu khi nguồn không khả dụng"
+msgid "See what the machine is doing"
+msgstr "Xem máy đang làm gì"
+
+msgid "See where an app comes from"
+msgstr "Xem ứng dụng đến từ đâu"
+
+msgid "Select a file and press Space to open the preview."
+msgstr "Chọn một tệp và nhấn Space để mở xem trước."
+
+msgid "Select language"
+msgstr "Chọn ngôn ngữ"
+
+msgid "Select several desktop icons to move them together."
+msgstr "Chọn nhiều biểu tượng trên màn hình nền để di chuyển chúng cùng nhau."
+
+msgid "Select the server type before entering the address."
+msgstr "Chọn loại máy chủ trước khi nhập địa chỉ."
+
+msgid "Set up a preinstalled computer"
+msgstr "Thiết lập máy tính đã cài đặt sẵn"
+
+msgid "Set your language and region"
+msgstr "Đặt ngôn ngữ và khu vực của bạn"
+
+msgid "Single-board computer"
+msgstr "Máy tính bo mạch đơn"
+
+msgid "Skip to content"
+msgstr "Tiếp tục đến nội dung"
 
 msgid ""
-"Open Network, Bluetooth, Sound, or Power from the panel. Arrange monitors "
-"and adjust their scale in Settings. Appearance controls the dark and light "
-"styles and lets you choose a background."
+"Snap a window to a layout by dragging it to the top of the display or "
+"pressing Super+Z. Choose a preset or design your own layout, then adjust the "
+"gaps between windows."
 msgstr ""
-"Mở Network, Bluetooth, Sound hoặc Power từ bảng điều khiển. Sắp xếp màn hình"
-" và điều chỉnh tỷ lệ hiển thị trong Cài đặt. Trình điều khiển Hiệu ứng kiểm "
-"soát các phong cách tối và sáng và cho phép bạn chọn nền."
+"Gắn cửa sổ vào bố cục bằng cách kéo nó lên trên màn hình hoặc nhấn Super+Z. "
+"Chọn bố cục có sẵn hoặc thiết kế bố cục của riêng bạn, sau đó điều chỉnh "
+"khoảng cách giữa các cửa sổ."
 
 msgid ""
-"Open System Information to inspect the processor, graphics, storage, and "
-"operating system. Mission Center shows live resource use and running "
-"processes."
+"Software keeps the last catalog it downloaded from each source. If a "
+"repository cannot refresh, you can still browse its cached listings and see "
+"the refresh status."
 msgstr ""
-"Mở Thông tin Hệ thống để kiểm tra bộ xử lý, đồ họa, bộ nhớ và hệ điều hành. "
-"Trung tâm nhiệm vụ hiển thị việc sử dụng tài nguyên và các tiến trình đang "
-"chạy theo thời gian thực."
+"Phần mềm lưu cuốn danh mục cuối cùng đã tải từ mỗi nguồn. Nếu một kho lưu "
+"trữ không thể làm mới, bạn vẫn có thể duyệt danh sách lưu trữ và xem trạng "
+"thái làm mới."
+
+msgid "Source and attribution"
+msgstr "Nguồn và ghi nhận"
+
+msgid "Start a private session"
+msgstr "Bắt đầu phiên riêng"
+
+msgid "Start again"
+msgstr "Bắt đầu lại"
+
+msgid "Start menu and pinned apps on the taskbar."
+msgstr "Mở menu bắt đầu và các ứng dụng được giữ cố định trên thanh tác vụ."
+
+msgid "Start menu and taskbar"
+msgstr "Mở menu bắt đầu và thanh tác vụ"
+
+msgid "Start with fewer distractions"
+msgstr "Bắt đầu với ít sự xao nhãng hơn"
+
+msgid "Store"
+msgstr "Cửa hàng"
 
 msgid ""
-"Open a folder in another tab, the other pane, or a terminal from its context"
-" menu."
+"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
+"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
+"empty desktop ready in dynamic mode."
 msgstr ""
-"Mở một thư mục trong tab khác, cửa sổ khác, hoặc terminal từ menu con của "
-"nó."
+"Chuyển từ một màn hình nền đơn sang các màn hình nền động trong Cài đặt → "
+"Màn hình nền. Mở Tổng quan với Super+Tab và kéo cửa sổ giữa các màn hình "
+"nền. Pila giữ một màn hình nền trống sẵn sàng ở chế độ động."
 
-msgid "Open a shared folder from Files"
-msgstr "Mở một thư mục chia sẻ từ Files"
+msgid "System Information guide"
+msgstr "Hướng dẫn thông tin hệ thống"
 
-msgid "Organize files in one window"
-msgstr "Tổ chức tập tin trong một cửa sổ duy nhất"
+msgid "System Information shows an overview of the current machine."
+msgstr "Thông tin hệ thống hiển thị tổng quan về máy hiện tại."
+
+msgid "Take a screenshot without leaving the desktop"
+msgstr "Chụp ảnh màn hình mà không rời khỏi màn hình chủ"
+
+msgid "Taskbar Search showing matching apps and a file"
+msgstr ""
+"Tìm kiếm trên thanh tác vụ hiển thị các ứng dụng và một tệp khớp với truy vấn"
+
+msgid "Thank you to the people behind the project and its artwork."
+msgstr "Cảm ơn những người đứng sau dự án và các tác phẩm nghệ thuật của nó."
+
+msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "Trang Ứng dụng trong Tập tin UFLinux hiển thị các ứng dụng đã cài đặt"
+
+msgid "The Connect to Server dialog with address and login fields"
+msgstr "Hộp thoại Kết nối với máy chủ với các trường địa chỉ và đăng nhập"
+
+msgid "The Files context menu with actions for a selected folder"
+msgstr "Menu ngữ cảnh Tệp với các thao tác cho thư mục đã chọn"
+
+msgid "The Network menu shows connection controls and a shortcut to Settings."
+msgstr "Men menu Mạng hiển thị các tùy chọn kết nối và phím tắt đến Cài đặt."
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "Chọn vị trí cửa sổ được làm nổi bật trong bộ lựa chọn Pila tiling"
 
 msgid ""
-"Organize files, install and update software, and explore the UFLinux desktop"
-" apps."
+"The Remote Desktop service starts a separate Pila session for each user. Use "
+"a native RDP client or the optional browser client to open it from another "
+"device."
 msgstr ""
-"Tổ chức tập tin, cài đặt và cập nhật phần mềm, đồng thời khám phá các ứng "
-"dụng màn hình UFLinux."
+"Dịch vụ Remote Desktop khởi tạo một phiên Pila riêng cho từng người dùng. "
+"Hãy sử dụng trình khách RDP gốc hoặc trình khách trình duyệt tùy chọn để mở "
+"nó từ thiết bị khác."
 
-msgid "Manage memory and power"
-msgstr "Quản lý bộ nhớ và năng lượng"
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "Menu Start và thanh tác vụ trên màn hình UFLinux"
 
-msgid "Manage shows current and available versions alongside download sizes."
-msgstr "Quản lý các phiên bản hiện tại và có sẵn cùng dung lượng tải xuống."
+msgid "The UFLinux Setup welcome screen with the display language selector"
+msgstr "Màn hình chào mừng của UFLinux Setup với bộ chọn ngôn ngữ hiển thị"
+
+msgid "The UFLinux Web Browser in its default dark appearance"
+msgstr "Trình duyệt Web UFLinux với giao diện tối mặc định"
+
+msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
+msgstr ""
+"Trình duyệt Web UFLinux sử dụng thanh công cụ thu gọn và các tab ngang."
+
+msgid "The UFLinux desktop"
+msgstr "Màn hình desktop UFLinux"
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "Màn hình chào mừng trình cài đặt đồ họa UFLinux"
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "Thanh tác vụ UFLinux với menu Mạng đang mở"
 
 msgid ""
-"Manage shows installed software and available updates. Review versions and "
-"sizes, update individually or together, and follow progress in Tasks."
+"The codec filter limits the video formats advertised to sites based on "
+"available hardware decoding. Supported sites can select a format the machine "
+"can decode in hardware."
 msgstr ""
-"Quản lý phần mềm đã cài đặt và các bản cập nhật có sẵn. Kiểm tra các phiên "
-"bản và dung lượng, cập nhật riêng lẻ hoặc cùng lúc, theo dõi tiến độ trong "
-"Công việc."
-
-msgid "Manage updates"
-msgstr "Quản lý bản cập nhật"
-
-msgid "Match video formats to your hardware"
-msgstr "Tương thích định dạng video với thiết bị của bạn"
+"bộ lọc codec giới hạn các định dạng video được quảng bá đến các trang dựa "
+"trên khả năng giải mã phần cứng hiện có. Các trang được hỗ trợ có thể chọn "
+"định dạng mà máy có thể giải mã bằng phần cứng."
 
 msgid ""
-"Move between local folders, USB drives, and network shares in a file manager"
-" with split views, previews, and archive tools."
+"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
+"architecture-specific boot and installation tests for the other ISOs. Device "
+"images have separate validation coverage."
 msgstr ""
-"Di chuyển giữa các thư mục trên máy, ổ USB và chia sẻ mạng trong trình quản "
-"lý tệp với giao diện phân tách, xem trước và công cụ lưu trữ."
+"Ma trận bản cập nhật hiện tại kiểm tra các ISO x86_64 trong BIOS và UEFI, "
+"đồng thời sử dụng các bài kiểm tra khởi động và cài đặt đặc thù cho kiến "
+"trúc đối với các ISO còn lại. Hình ảnh thiết bị có phạm vi xác thực riêng "
+"biệt."
 
 msgid ""
-"Offers for the same app can appear together on one page. See the repository "
-"or Flatpak remote, select the offer you want, and keep a preferred source "
-"for that app."
+"The default horizontal layout keeps the sidebar button hidden. Enable it "
+"from about:config with the browser.uflinux.showSidebarButton preference."
 msgstr ""
-"Các ưu đãi cho cùng ứng dụng có thể xuất hiện cùng nhau trên một trang. Xem "
-"kho lưu trữ hoặc Flatpak từ xa, chọn ưu đãi mà bạn muốn, và giữ một nguồn ưu"
-" tiên cho ứng dụng đó."
+"Bố cục ngang mặc định giữ cho nút thanh bên bị ẩn. Bật nó từ about:config "
+"với tùy chọn browser.uflinux.showSidebarButton."
 
-msgid "Window tiling and displays"
-msgstr "Tạo bố cục cửa sổ và màn hình hiển thị"
-
-msgid ""
-"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
-"and prompts you before opening a site that only supports HTTP."
+msgid "The graphical installer guides you through setup from the live session."
 msgstr ""
-"uBlock Origin được tích hợp. Chế độ chỉ HTTPS thử kết nối an toàn trước tiên"
-" và nhắc bạn trước khi mở trang chỉ hỗ trợ HTTP."
+"Trình cài đặt đồ họa hướng dẫn bạn qua quá trình thiết lập từ phiên chạy "
+"trực tiếp."
 
 msgid "The system underneath"
 msgstr "Hệ thống nền"
@@ -1006,8 +1069,14 @@ msgstr ""
 "Bản đồ màn hình cũng xuất hiện trong ảnh chụp màn hình của bảng làm việc "
 "UFLinux. Các phiên bản bản đồ màn hình vẫn giữ cùng giấy phép."
 
+msgid "This image matches your selected device and architecture."
+msgstr "Hình ảnh này khớp với thiết bị và kiến trúc đã chọn của bạn."
+
 msgid "This release has no image for your selection."
 msgstr "Phiên bản này không có hình ảnh cho lựa chọn của bạn."
+
+msgid "Three selected icons on the UFLinux desktop"
+msgstr "Ba biểu tượng được chọn trên màn hình nền UFLinux"
 
 msgid "Try UFLinux"
 msgstr "Thử UFLinux"
@@ -1025,6 +1094,11 @@ msgstr "Thử bảng làm việc trực tiếp trên PC"
 msgid "UFLinux Files"
 msgstr "UFLinux Tệp"
 
+msgid "UFLinux Files showing a photo in the preview pane beside its folder"
+msgstr ""
+"UFLinux Files hiển thị một bức ảnh trong ngăn xem trước bên cạnh thư mục của "
+"nó"
+
 msgid "UFLinux Files with the Home folder, sidebar, and view controls"
 msgstr "UFLinux Tệp với thư mục Home, thanh bên và các tùy chọn xem"
 
@@ -1036,13 +1110,13 @@ msgid "UFLinux Software"
 msgstr "UFLinux Phần mềm"
 
 msgid ""
-"UFLinux Software brings configured APK repositories and Flatpak remotes into"
-" one catalog. Select an available source on an app page and check for "
-"updates under Manage."
+"UFLinux Software brings configured APK repositories and Flatpak remotes into "
+"one catalog. Select an available source on an app page and check for updates "
+"under Manage."
 msgstr ""
 "UFLinux Phần mềm kết hợp các kho lưu trữ APK đã được cấu hình và Flatpak "
-"thiết bị từ xa thành một danh mục duy nhất. Chọn nguồn có sẵn trên trang ứng"
-" dụng và kiểm tra bản cập nhật trong phần Quản lý."
+"thiết bị từ xa thành một danh mục duy nhất. Chọn nguồn có sẵn trên trang ứng "
+"dụng và kiểm tra bản cập nhật trong phần Quản lý."
 
 msgid "UFLinux Software showing the Discover page and application categories"
 msgstr "UFLinux Phần mềm hiển thị trang Khám phá và các danh mục ứng dụng"
@@ -1066,180 +1140,37 @@ msgstr ""
 "bản, PDF và hình ảnh."
 
 msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The"
-" project publishes signed system and application packages, with graphical "
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
 "updates available through UFLinux Software."
 msgstr ""
 "UFLinux sử dụng Alpine Linux, dịch vụ OpenRC và APK làm hệ thống cơ sở. Dự "
 "án phát hành các gói hệ thống và ứng dụng đã ký, với các cập nhật đồ họa có "
 "sẵn thông qua phần mềm UFLinux."
 
-msgid "Use quick settings"
-msgstr "Sử dụng thiết lập nhanh"
-
 msgid ""
-"The Remote Desktop service starts a separate Pila session for each user. Use"
-" a native RDP client or the optional browser client to open it from another "
-"device."
-msgstr ""
-"Dịch vụ Remote Desktop khởi tạo một phiên Pila riêng cho từng người dùng. "
-"Hãy sử dụng trình khách RDP gốc hoặc trình khách trình duyệt tùy chọn để mở "
-"nó từ thiết bị khác."
-
-msgid "The Start menu and taskbar on the UFLinux desktop"
-msgstr "Menu Start và thanh tác vụ trên màn hình UFLinux"
-
-msgid "The UFLinux Web Browser in its default dark appearance"
-msgstr "Trình duyệt Web UFLinux với giao diện tối mặc định"
-
-msgid "The UFLinux Web Browser uses a compact toolbar and horizontal tabs."
-msgstr ""
-"Trình duyệt Web UFLinux sử dụng thanh công cụ thu gọn và các tab ngang."
-
-msgid "The UFLinux desktop"
-msgstr "Màn hình desktop UFLinux"
-
-msgid "The UFLinux graphical installer welcome screen"
-msgstr "Màn hình chào mừng trình cài đặt đồ họa UFLinux"
-
-msgid "The UFLinux taskbar with the Network menu open"
-msgstr "Thanh tác vụ UFLinux với menu Mạng đang mở"
-
-msgid ""
-"The codec filter limits the video formats advertised to sites based on "
-"available hardware decoding. Supported sites can select a format the machine"
-" can decode in hardware."
-msgstr ""
-"bộ lọc codec giới hạn các định dạng video được quảng bá đến các trang dựa "
-"trên khả năng giải mã phần cứng hiện có. Các trang được hỗ trợ có thể chọn "
-"định dạng mà máy có thể giải mã bằng phần cứng."
-
-msgid ""
-"The current build matrix checks x86_64 ISOs in BIOS and UEFI and uses "
-"architecture-specific boot and installation tests for the other ISOs. Device"
-" images have separate validation coverage."
-msgstr ""
-"Ma trận bản cập nhật hiện tại kiểm tra các ISO x86_64 trong BIOS và UEFI, "
-"đồng thời sử dụng các bài kiểm tra khởi động và cài đặt đặc thù cho kiến "
-"trúc đối với các ISO còn lại. Hình ảnh thiết bị có phạm vi xác thực riêng "
-"biệt."
-
-msgid ""
-"The graphical installer guides you through setup from the live session."
-msgstr ""
-"Trình cài đặt đồ họa hướng dẫn bạn qua quá trình thiết lập từ phiên chạy "
-"trực tiếp."
-
-msgid "Check for updates in the live session"
-msgstr "Kiểm tra cập nhật trong phiên trực tiếp"
-
-msgid "Choose a display language on first boot."
-msgstr "Chọn ngôn ngữ hiển thị khi khởi động lần đầu."
-
-msgid ""
-"Choose which taskbar controls to display and how virtual desktops are "
-"managed."
-msgstr ""
-"Chọn các điều khiển thanh tác vụ cần hiển thị và cách quản lý các màn hình "
-"nền ảo."
-
-msgid ""
-"Choose your display language, regional formats, and keyboard layout in "
-"Settings. Start shows the translated names and descriptions of bundled apps "
-"when available."
-msgstr ""
-"Chọn ngôn ngữ hiển thị, định dạng khu vực và bố trí bàn phím trong Cài đặt. "
-"Bắt đầu sẽ hiển thị tên và mô tả đã dịch của các ứng dụng đi kèm khi có sẵn."
-
-msgid "Configure the desktop"
-msgstr "Cấu hình màn hình nền"
-
-msgid ""
-"Desktop settings with taskbar, file search, and virtual desktop controls"
-msgstr ""
-"Cài đặt màn hình nền với thanh tác vụ, tìm kiếm tệp và các điều khiển màn "
-"hình nền ảo"
-
-msgid "Get system packages and apps from one repository"
-msgstr "Nhận gói hệ thống và ứng dụng từ một kho duy nhất"
-
-msgid ""
-"Open Overview with Super+Tab and drag windows between desktops. Pila keeps an"
-" empty desktop ready. In Settings → Desktop, you can choose a single desktop,"
-" change the taskbar controls, or adjust motion effects."
-msgstr ""
-"Mở Tổng quan với Super+Tab và kéo cửa sổ giữa các màn hình nền. Pila luôn giữ"
-" một màn hình nền trống sẵn sàng. Trong Cài đặt → Màn hình nền, bạn có thể "
-"chọn một màn hình nền đơn, thay đổi các điều khiển thanh tác vụ hoặc điều "
-"chỉnh hiệu ứng chuyển động."
-
-msgid ""
-"Open Software and choose Refresh to check the sources manually while you are "
-"trying UFlinux. Automatic checks resume on an installed system when enabled "
-"in Preferences."
-msgstr ""
-"Mở Phần mềm và chọn Làm mới để kiểm tra nguồn thủ công trong khi bạn đang "
-"dùng thử UFlinux. Kiểm tra tự động sẽ tiếp tục trên hệ thống đã cài đặt khi "
-"được bật trong Tùy chọn."
-
-msgid ""
-"Press Super+S or click Search to find apps and files in the same index used "
-"by Files. Filter results to apps or files, and use the arrow keys to see "
-"details before opening a result."
-msgstr ""
-"Nhấn Super+S hoặc nhấp vào Tìm kiếm để tìm ứng dụng và tệp trong cùng chỉ mục"
-" được Tập tin sử dụng. Lọc kết quả theo ứng dụng hoặc tệp, và dùng các phím "
-"mũi tên để xem chi tiết trước khi mở kết quả."
-
-msgid "Read about software updates"
-msgstr "Đọc về cập nhật phần mềm"
-
-msgid "Read the first-boot guide"
-msgstr "Đọc hướng dẫn khởi động lần đầu"
-
-msgid "Read the upgrade guide"
-msgstr "Đọc hướng dẫn nâng cấp"
-
-msgid "Search from the taskbar"
-msgstr "Tìm kiếm từ thanh tác vụ"
-
-msgid "See more in the file list"
-msgstr "Xem thêm trong danh sách tệp"
-
-msgid "Select a file and press Space to open the preview."
-msgstr "Chọn một tệp và nhấn Space để mở xem trước."
-
-msgid "Set up a preinstalled computer"
-msgstr "Thiết lập máy tính đã cài đặt sẵn"
-
-msgid "Set your language and region"
-msgstr "Đặt ngôn ngữ và khu vực của bạn"
-
-msgid "The UFLinux Setup welcome screen with the display language selector"
-msgstr "Màn hình chào mừng của UFlinux Setup với bộ chọn ngôn ngữ hiển thị"
-
-msgid "UFLinux Files showing a photo in the preview pane beside its folder"
-msgstr ""
-"UFlinux Files hiển thị một bức ảnh trong ngăn xem trước bên cạnh thư mục của "
-"nó"
-
-msgid ""
-"UFlinux Setup opens on device images and computers prepared with OEM "
+"UFLinux Setup opens on device images and computers prepared with OEM "
 "installation. The owner chooses their language, tests the keyboard, and "
 "creates an account. Setup can finish offline."
 msgstr ""
-"UFlinux Setup mở trên hình ảnh thiết bị và máy tính được chuẩn bị với cài đặt"
-" OEM. Chủ sở hữu chọn ngôn ngữ của họ, kiểm tra bàn phím và tạo tài khoản. "
-"Setup có thể hoàn tất ngoại tuyến."
+"UFLinux Setup mở trên hình ảnh thiết bị và máy tính được chuẩn bị với cài "
+"đặt OEM. Chủ sở hữu chọn ngôn ngữ của họ, kiểm tra bàn phím và tạo tài "
+"khoản. Setup có thể hoàn tất ngoại tuyến."
+
+msgid "UFLinux contributors"
+msgstr "UFLinux những người đóng góp"
 
 msgid ""
-"UFlinux publishes applications, system packages, GPU drivers, and kernels in "
+"UFLinux publishes applications, system packages, GPU drivers, and kernels in "
 "one signed APKv3 repository. Check the upgrade guide before moving an "
 "existing installation to it."
 msgstr ""
-"UFlinux phát hành các ứng dụng, gói hệ thống, trình điều khiển GPU và nhân "
+"UFLinux phát hành các ứng dụng, gói hệ thống, trình điều khiển GPU và nhân "
 "trong một kho APKv3 đã ký. Kiểm tra hướng dẫn nâng cấp trước khi chuyển cài "
 "đặt hiện có sang kho này."
+
+msgid "Unavailable in this release"
+msgstr "Không có trong bản phát hành này"
 
 msgid "Use Start and taskbar Search"
 msgstr "Sử dụng Bắt đầu và Tìm kiếm trên thanh tác vụ"
@@ -1255,116 +1186,71 @@ msgstr ""
 "PDF hoặc bìa album nhúng. Nhấn Space để xem trước hoặc nhấp chuột phải vào "
 "mục cục bộ để tạo lối tắt trên màn hình nền."
 
+msgid ""
+"Use a live ISO for a compatible computer or an installer VM. Use the "
+"dedicated installed disk image for a listed board or a UEFI VM."
+msgstr ""
+"Sử dụng ISO trực tiếp cho máy tính tương thích hoặc VM cài đặt. Sử dụng hình "
+"ảnh đĩa đã cài đặt chuyên dụng cho bo mạch được liệt kê hoặc VM UEFI."
+
+msgid "Use quick settings"
+msgstr "Sử dụng thiết lập nhanh"
+
 msgid "Use the desktop in your language"
 msgstr "Sử dụng màn hình nền bằng ngôn ngữ của bạn"
+
+msgid "Verification & installation guide"
+msgstr "Hướng dẫn kiểm tra & cài đặt"
+
+msgid "Verify before writing"
+msgstr "Kiểm tra trước khi viết"
+
+msgid ""
+"Verify your UFLinux download and follow the installation instructions for "
+"your device and release."
+msgstr ""
+"Kiểm tra bản tải xuống UFLinux của bạn và làm theo hướng dẫn cài đặt cho "
+"thiết bị và phiên bản của bạn."
+
+msgid "Virtual machine"
+msgstr "Máy ảo"
+
+msgid "Where will you run it?"
+msgstr "Bạn sẽ chạy nó ở đâu?"
+
+msgid "Which board do you have?"
+msgstr "Bạn có bo mạch nào không?"
+
+msgid "Which guest architecture?"
+msgstr "Kiến trúc khách nào?"
+
+msgid "Which processor does it use?"
+msgstr "Nó sử dụng bộ xử lý nào?"
+
+msgid "Window tiling and displays"
+msgstr "Tạo bố cục cửa sổ và màn hình hiển thị"
 
 msgid "Work across virtual desktops"
 msgstr "Làm việc trên nhiều màn hình nền ảo"
 
-msgid ""
-"Choose a search box or icon, show or hide Overview, and pick which running "
-"apps appear on the taskbar."
-msgstr ""
-"Chọn hộp hoặc biểu tượng tìm kiếm, bật hoặc ẩn Tổng quan, rồi chọn các ứng "
-"dụng đang chạy sẽ xuất hiện trên thanh tác vụ."
-
-msgid "Choose your desktop controls"
-msgstr "Chọn các nút điều khiển màn hình nền"
-
-msgid ""
-"Overview showing Files and Settings on one desktop and an empty desktop "
-"beside it"
-msgstr ""
-"Tổng quan hiển thị Tệp và Cài đặt trên một màn hình nền, với một màn hình nền"
-" trống ở bên cạnh"
-
-msgid ""
-"Overview shows open windows and desktop thumbnails. Drag a window onto a "
-"thumbnail to move it."
-msgstr ""
-"Tổng quan hiển thị các cửa sổ đang mở và hình thu nhỏ của các màn hình nền. "
-"Kéo cửa sổ vào một hình thu nhỏ để di chuyển cửa sổ đó."
-
-msgid ""
-"Search lists matching apps above files and shows actions for the selected "
-"result."
-msgstr ""
-"Kết quả tìm kiếm liệt kê các ứng dụng phù hợp phía trên các tệp, đồng thời "
-"hiển thị các thao tác cho kết quả đang chọn."
-
-msgid "Taskbar Search showing matching apps and a file"
-msgstr ""
-"Tìm kiếm trên thanh tác vụ hiển thị các ứng dụng và một tệp khớp với truy vấn"
-
-msgid "Adjust the browser toolbar"
-msgstr "Điều chỉnh thanh công cụ trình duyệt"
-
-msgid "Arrange and pin apps"
-msgstr "Sắp xếp và ghim ứng dụng"
-
-msgid "Arrange shortcuts on your desktop and taskbar"
-msgstr "Sắp xếp lối tắt trên màn hình nền và thanh tác vụ của bạn"
-
-msgid ""
-"Both setup flows use the Network controls from Settings, including hidden Wi-"
-"Fi, manual addressing, and WireGuard. Personal installations retain saved "
-"connections, while the owner configures networking on first boot after OEM "
-"installation."
-msgstr ""
-"Cả hai quy trình thiết lập đều sử dụng các điều khiển Mạng từ Cài đặt, bao "
-"gồm Wi-Fi ẩn, định địa chỉ thủ công và WireGuard. Các cài đặt cá nhân giữ lại"
-" các kết nối đã lưu, trong khi chủ sở hữu cấu hình mạng khi khởi động lần đầu"
-" sau khi cài đặt OEM."
-
-msgid ""
-"Choose Applications in the sidebar to browse and launch installed apps. Drag "
-"an app to the desktop or taskbar to keep it within reach."
-msgstr ""
-"Chọn Ứng dụng trong thanh bên để duyệt và khởi chạy các ứng dụng đã cài đặt. "
-"Kéo một ứng dụng ra màn hình nền hoặc thanh tác vụ để giữ nó trong tầm tay."
-
-msgid "Choose Applications in the sidebar to browse installed apps."
-msgstr "Chọn Ứng dụng trong thanh bên để duyệt các ứng dụng đã cài đặt."
-
-msgid "Connect during installation or first boot"
-msgstr "Kết nối trong quá trình cài đặt hoặc khi khởi động lần đầu"
-
-msgid ""
-"Drag an app from Start or Files to create a desktop shortcut, or drop it "
-"between taskbar launchers to pin it. Select several desktop icons to move "
-"them together."
-msgstr ""
-"Kéo một ứng dụng từ Bắt đầu hoặc Tập tin để tạo lối tắt trên màn hình nền, "
-"hoặc thả nó giữa các trình khởi chạy thanh tác vụ để ghim nó. Chọn nhiều biểu"
-" tượng trên màn hình nền để di chuyển chúng cùng nhau."
-
-msgid "Open installed apps from Files"
-msgstr "Mở các ứng dụng đã cài đặt từ Tập tin"
-
-msgid "Select several desktop icons to move them together."
-msgstr "Chọn nhiều biểu tượng trên màn hình nền để di chuyển chúng cùng nhau."
-
-msgid ""
-"Switch from a single desktop to dynamic desktops in Settings → Desktop. Open "
-"Overview with Super+Tab and drag windows between desktops. Pila keeps one "
-"empty desktop ready in dynamic mode."
-msgstr ""
-"Chuyển từ một màn hình nền đơn sang các màn hình nền động trong Cài đặt → Màn"
-" hình nền. Mở Tổng quan với Super+Tab và kéo cửa sổ giữa các màn hình nền. "
-"Pila giữ một màn hình nền trống sẵn sàng ở chế độ động."
-
-msgid "The Applications page in UFLinux Files showing installed apps"
-msgstr "Trang Ứng dụng trong Tập tin UFLinux hiển thị các ứng dụng đã cài đặt"
-
-msgid ""
-"The default horizontal layout keeps the sidebar button hidden. Enable it from"
-" about:config with the browser.uflinux.showSidebarButton preference."
-msgstr ""
-"Bố cục ngang mặc định giữ cho nút thanh bên bị ẩn. Bật nó từ about:config với"
-" tùy chọn browser.uflinux.showSidebarButton."
-
-msgid "Three selected icons on the UFLinux desktop"
-msgstr "Ba biểu tượng được chọn trên màn hình nền UFLinux"
-
 msgid "XFS on thin LVM"
 msgstr "XFS trên LVM mỏng"
+
+msgid "YOUR MATCH"
+msgstr "ĐIỂM TRUNG CỘNG"
+
+msgid "Your hardware. Your Linux."
+msgstr "Thiết bị của bạn. Linux của bạn."
+
+msgid ""
+"uBlock Origin is included. HTTPS-Only Mode tries a secure connection first "
+"and prompts you before opening a site that only supports HTTP."
+msgstr ""
+"uBlock Origin được tích hợp. Chế độ chỉ HTTPS thử kết nối an toàn trước tiên "
+"và nhắc bạn trước khi mở trang chỉ hỗ trợ HTTP."
+
+msgid "{count} languages"
+msgstr "{count} ngôn ngữ"
+
+msgid "← Back"
+msgstr "← Quay lại"
