@@ -1117,6 +1117,16 @@ msgstr "UFLinux Файлы з папкай Home, бакавой панэллю �
 msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
 msgstr "UFLinux Наля ў скрыншоте экрана з кантроламі экрана, акна і участка"
 
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"Устаноўка UFLinux адкрываецца на вобразах прылад і камп'ютарах, "
+"падрыхтаваных з дапамогай OEM-устаноўкі. Уласнік абірае мову, правервае "
+"клавіятуру і стварае ўліковы запіс. Устаноўка можа завяршыцца без інтэрнэт-"
+"злучэння."
+
 msgid "UFLinux Software"
 msgstr "UFLinux Праграмнае забеспячэнне"
 
@@ -1148,25 +1158,6 @@ msgstr ""
 "рэжымам. Hylki абслугоўвае электронную пошту, тады як Text Editor, Papers і "
 "Loupe абслугоўваюць тэкст, PDF-файлы і выявы."
 
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
-"project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux выкарыстоўвае Alpine Linux, сервісы OpenRC і APK для базавай "
-"сістэмы. Праект публікуе падпісаныя сістэмныя і праграмныя пакеты, а "
-"графічныя абнаўленні даступныя праз UFLinux Праграму."
-
-msgid ""
-"UFLinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"Устаноўка UFLinux адкрываецца на вобразах прылад і камп'ютарах, "
-"падрыхтаваных з дапамогай OEM-устаноўкі. Уласнік абірае мову, правервае "
-"клавіятуру і стварае ўліковы запіс. Устаноўка можа завяршыцца без інтэрнэт-"
-"злучэння."
-
 msgid "UFLinux contributors"
 msgstr "UFLinux ўдзельнікі"
 
@@ -1178,6 +1169,15 @@ msgstr ""
 "UFLinux публікуе праграмы, сістэмныя пакеты, драйверы GPU і ядра ў адным "
 "падпісаным рэпазіторыі APKv3. Перад пераходам існуючай устаноўкі на яго, "
 "прачытайце кіраўніцтва па абнаўленні."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux выкарыстоўвае Alpine Linux, сервісы OpenRC і APK для базавай "
+"сістэмы. Праект публікуе падпісаныя сістэмныя і праграмныя пакеты, а "
+"графічныя абнаўленні даступныя праз UFLinux Праграму."
 
 msgid "Unavailable in this release"
 msgstr "Недаступна ў гэтым выпуску"
@@ -1266,5 +1266,3 @@ msgstr "{count} мовы"
 
 msgid "← Back"
 msgstr "← Назад"
-
-# Matched against installed GNOME translation catalogs.

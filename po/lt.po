@@ -1127,6 +1127,15 @@ msgstr ""
 "UFLinux Ekrano nuotraukos viršelis su ekrano, langų ir srities valdymo "
 "elementais"
 
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"UFLinux Diegimas atsidaro įrenginių vaizduose ir kompiuteriuose, paruoštuose "
+"OEM diegimui. Savininkas pasirenka savo kalbą, išbando klaviatūrą ir sukuria "
+"paskyrą. Diegimas gali būti baigtas neprisijungus."
+
 msgid "UFLinux Software"
 msgstr "UFLinux Programinė įranga"
 
@@ -1158,24 +1167,6 @@ msgstr ""
 "režimas. Hylki tvarko el. paštą, o Text Editor, Papers ir Loupe apdoroja "
 "tekstą, PDF failus ir vaizdus."
 
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
-"project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux naudoja Alpine Linux, OpenRC paslaugas ir APK kaip pagrindinę "
-"sistemą. Projektas publikuoja paženklintus sistemos ir programų paketus, o "
-"grafinius atnaujinimus galima gauti per UFLinux Programinę įrangą."
-
-msgid ""
-"UFLinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"UFLinux Diegimas atsidaro įrenginių vaizduose ir kompiuteriuose, paruoštuose "
-"OEM diegimui. Savininkas pasirenka savo kalbą, išbando klaviatūrą ir sukuria "
-"paskyrą. Diegimas gali būti baigtas neprisijungus."
-
 msgid "UFLinux contributors"
 msgstr "UFLinux prisidedėjai"
 
@@ -1187,6 +1178,15 @@ msgstr ""
 "UFLinux skelbia programas, sistemos paketus, GPU tvarkykles ir branduolius "
 "viename pasirašytame APKv3 saugykloje. Prieš perkeldami esamą diegimą į ją, "
 "peržiūrėkite atnaujinimo vadovą."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux naudoja Alpine Linux, OpenRC paslaugas ir APK kaip pagrindinę "
+"sistemą. Projektas publikuoja paženklintus sistemos ir programų paketus, o "
+"grafinius atnaujinimus galima gauti per UFLinux Programinę įrangą."
 
 msgid "Unavailable in this release"
 msgstr "Neskeliamas šioje versijoje"
@@ -1275,5 +1275,3 @@ msgstr "{count} kalbos"
 
 msgid "← Back"
 msgstr "← Grįžti"
-
-# Matched against installed GNOME translation catalogs.

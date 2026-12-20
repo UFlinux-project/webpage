@@ -1057,6 +1057,15 @@ msgstr "UFLinux קבצים עם תיקייה Home, צד שמאל ובקרי הצ
 msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
 msgstr "UFLinux סמראפקט של סריקת מסך עם בקרי מסך, חלון ואזור"
 
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"הגדרות UFLinux נפתחות על תמונות מכשירים ומחשבים שהוכנו עם התקנת OEM. הבעלים "
+"בוחר את השפה שלו, בודק את המקלדת ויוצר חשבון. ההגדרה יכולה להסתיים במצב לא "
+"מקוון."
+
 msgid "UFLinux Software"
 msgstr "UFLinux תוכנה"
 
@@ -1086,24 +1095,6 @@ msgstr ""
 "Hylki מטפלת בדואר אלקטרוני, בעוד Text Editor, Papers ו-Loupe עוסקים בטקסט, "
 "PDFs ותמונות."
 
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
-"project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux משתמשת ב-Alpine Linux, שירותי OpenRC ו-APK כמערכת הבסיסית. הפרויקט "
-"מפרסם חבילות מערכת ואפליקציות חתומות, עם עדכונים גרפיים זמינים דרך UFLinux "
-"תוכנה."
-
-msgid ""
-"UFLinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"הגדרות UFLinux נפתחות על תמונות מכשירים ומחשבים שהוכנו עם התקנת OEM. הבעלים "
-"בוחר את השפה שלו, בודק את המקלדת ויוצר חשבון. ההגדרה יכולה להסתיים במצב לא "
-"מקוון."
-
 msgid "UFLinux contributors"
 msgstr "UFLinux תורמים"
 
@@ -1114,6 +1105,15 @@ msgid ""
 msgstr ""
 "UFLinux מפרסמת יישומים, חבילות מערכת, דרייבי GPU וגרעינים במאגר APKv3 חתום "
 "אחד. בדוק את מדריך השדרוג לפני העברת התקנה קיימת אליו."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux משתמשת ב-Alpine Linux, שירותי OpenRC ו-APK כמערכת הבסיסית. הפרויקט "
+"מפרסם חבילות מערכת ואפליקציות חתומות, עם עדכונים גרפיים זמינים דרך UFLinux "
+"תוכנה."
 
 msgid "Unavailable in this release"
 msgstr "לא זמין בגרסה זו"
@@ -1199,5 +1199,3 @@ msgstr "{count} שפות"
 
 msgid "← Back"
 msgstr "← חזרה"
-
-# Matched against installed GNOME translation catalogs.

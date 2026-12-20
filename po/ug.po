@@ -1118,6 +1118,15 @@ msgstr ""
 "UFLinux ئېكران، دېرىزە ۋە رايون كونتروللىرى بار ئېكران سۈرەتكىسى ئۈستى "
 "قاتلامى"
 
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"UFLinux تەڭشەش ئۈسكۈنە رەسىملىرى ۋە OEM ئورنىتىش بىلەن تەييارلانغان "
+"كومپيۇتېرلاردا ئېچىلىدۇ. ئىگە تىلىنى تاللايدۇ، كۇنۇپكا تاختىسىنى سىنايدۇ ۋە "
+"ھېسابات قۇرىدۇ. تەڭشەش تورسىز تاماملىنىشى مۇمكىن."
+
 msgid "UFLinux Software"
 msgstr "UFLinux يۇمشاق دېتال"
 
@@ -1149,24 +1158,6 @@ msgstr ""
 "بىرلەشتۈرىدۇ. Hylki ئېلخەتنى باشقۇرىدۇ، Text Editor، Papers ۋە Loupe بولسا "
 "تېكىست، PDF ۋە رەسىملەرنى قامدايدۇ."
 
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
-"project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux ئاساسىي سىستېما ئۈچۈن Alpine Linux، OpenRC مۇلازىمەتلىرى ۋە APK نى "
-"ئىشلىتىدۇ. تۈر ئىمزالانغان سىستېما ۋە ئەپ پاكېتلىرىنى ئېلان قىلىدۇ، "
-"گرافىكلىق يېڭىلاشلار UFLinux Software ئارقىلىق ئېرىشكىلى بولىدۇ."
-
-msgid ""
-"UFLinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"UFLinux تەڭشەش ئۈسكۈنە رەسىملىرى ۋە OEM ئورنىتىش بىلەن تەييارلانغان "
-"كومپيۇتېرلاردا ئېچىلىدۇ. ئىگە تىلىنى تاللايدۇ، كۇنۇپكا تاختىسىنى سىنايدۇ ۋە "
-"ھېسابات قۇرىدۇ. تەڭشەش تورسىز تاماملىنىشى مۇمكىن."
-
 msgid "UFLinux contributors"
 msgstr "UFLinux تۆھپەكارلار"
 
@@ -1178,6 +1169,15 @@ msgstr ""
 "UFLinux دېتاللارنى، سىستېما باغلارنى، GPU ھەيدەشچانلىرىنى ۋە يادرونى بىر "
 "ئىمزالانغان APKv3 باغ مەخزىنىدە ئېلان قىلىدۇ. مەۋجۇت ئورنىتىلغان سىستېمىنى "
 "بۇ يەرگە يۆتكەشتىن بۇرۇن يېڭىلاش قوللانمىسىنى تەكشۈرۈڭ."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux ئاساسىي سىستېما ئۈچۈن Alpine Linux، OpenRC مۇلازىمەتلىرى ۋە APK نى "
+"ئىشلىتىدۇ. تۈر ئىمزالانغان سىستېما ۋە ئەپ پاكېتلىرىنى ئېلان قىلىدۇ، "
+"گرافىكلىق يېڭىلاشلار UFLinux Software ئارقىلىق ئېرىشكىلى بولىدۇ."
 
 msgid "Unavailable in this release"
 msgstr "بۇ نەشردە ئېرىشكىلى بولمايدۇ"
@@ -1266,5 +1266,3 @@ msgstr "{count} تىل"
 
 msgid "← Back"
 msgstr "← ئارقىغا"
-
-# Matched against installed GNOME translation catalogs.

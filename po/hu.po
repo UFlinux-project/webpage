@@ -1135,6 +1135,15 @@ msgstr ""
 "UFLinux Képernyőfelvételi felülvilágítás képpel, ablakkal és területtel "
 "vezérlőkkel"
 
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"Az UFLinux telepítése eszközképeken és az OEM telepítéssel előkészített "
+"számítógépeken indul el. A tulajdonos kiválasztja a nyelvét, teszteli a "
+"billentyűzetet, és létrehoz egy fiókot. A telepítés offline is befejezhető."
+
 msgid "UFLinux Software"
 msgstr "UFLinux Szoftver"
 
@@ -1166,24 +1175,6 @@ msgstr ""
 "HTTPS-csak módban. A Hylki kezeli az e-maileket, míg a Text Editor, Papers "
 "és Loupe a szöveget, PDF-ket és képeket fedik le."
 
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
-"project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux alaprendszerként Alpine Linux-et, OpenRC-szolgáltatásokat és APK-t "
-"használ. A projekt aláírt rendszer- és alkalmazáscsomagokat publikál; "
-"grafikus frissítések a UFLinux Software révén érhetők el."
-
-msgid ""
-"UFLinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"Az UFLinux telepítése eszközképeken és az OEM telepítéssel előkészített "
-"számítógépeken indul el. A tulajdonos kiválasztja a nyelvét, teszteli a "
-"billentyűzetet, és létrehoz egy fiókot. A telepítés offline is befejezhető."
-
 msgid "UFLinux contributors"
 msgstr "UFLinux hozzájárulók"
 
@@ -1195,6 +1186,15 @@ msgstr ""
 "Az UFLinux alkalmazásokat, rendszer csomagokat, GPU-illesztőprogramokat és "
 "magokat egyetlen aláírt APKv3-tárolóban tesz közzé. Az áttérés előtt olvassa "
 "el a frissítési útmutatót."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux alaprendszerként Alpine Linux-et, OpenRC-szolgáltatásokat és APK-t "
+"használ. A projekt aláírt rendszer- és alkalmazáscsomagokat publikál; "
+"grafikus frissítések a UFLinux Software révén érhetők el."
 
 msgid "Unavailable in this release"
 msgstr "Nem elérhető e kiadásban"
@@ -1284,5 +1284,3 @@ msgstr "{count} nyelv"
 
 msgid "← Back"
 msgstr "← Vissza"
-
-# Matched against installed GNOME translation catalogs.

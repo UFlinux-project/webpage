@@ -1030,6 +1030,14 @@ msgstr "UFLinux 文件，包含主文件夹、侧边栏和视图控件"
 msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
 msgstr "UFLinux 屏幕截图覆盖层，包含屏幕、窗口和区域控件"
 
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"UFLinux 安装程序会在设备镜像和通过 OEM 安装准备的计算机上打开。用户选择语言、"
+"测试键盘并创建账户。安装程序可以离线完成。"
+
 msgid "UFLinux Software"
 msgstr "UFLinux 软件商店"
 
@@ -1059,22 +1067,6 @@ msgstr ""
 "Hylki 用于处理邮件，Text Editor、Papers 和 Loupe 分别用于处理文本、PDF 和图"
 "像。"
 
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
-"project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux 的基础系统使用 Alpine Linux、OpenRC 服务和 APK。项目提供经签名的系统"
-"及应用软件包，可通过 UFLinux 软件商店的图形界面更新。"
-
-msgid ""
-"UFLinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"UFLinux 安装程序会在设备镜像和通过 OEM 安装准备的计算机上打开。用户选择语言、"
-"测试键盘并创建账户。安装程序可以离线完成。"
-
 msgid "UFLinux contributors"
 msgstr "UFLinux 位贡献者"
 
@@ -1085,6 +1077,14 @@ msgid ""
 msgstr ""
 "UFLinux 在一个已签名的 APKv3 软件源中发布应用程序、系统包、GPU 驱动和内核。在"
 "将现有安装迁移到该源之前，请查阅升级指南。"
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux 的基础系统使用 Alpine Linux、OpenRC 服务和 APK。项目提供经签名的系统"
+"及应用软件包，可通过 UFLinux 软件商店的图形界面更新。"
 
 msgid "Unavailable in this release"
 msgstr "此版本中不可用"
@@ -1168,5 +1168,3 @@ msgstr "{count} 种语言"
 
 msgid "← Back"
 msgstr "← 返回"
-
-# Matched against installed GNOME translation catalogs.

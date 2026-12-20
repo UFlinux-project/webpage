@@ -1133,6 +1133,15 @@ msgstr ""
 "UFLinux Suprapunere de captură de ecran cu controale pentru ecran, fereastră "
 "și zonă"
 
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"Setup-ul UFLinux se deschide pe imaginile de dispozitiv și computerele "
+"pregătite cu instalare OEM. Proprietarul își alege limba, testează tastatura "
+"și creează un cont. Setup-ul se poate finaliza offline."
+
 msgid "UFLinux Software"
 msgstr "Software UFLinux"
 
@@ -1165,24 +1174,6 @@ msgstr ""
 "Only. Hylki gestionează e-mailul, în timp ce Editorul de text, Papers și "
 "Loupe acoperă textul, PDF-urile și imaginile."
 
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
-"project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux utilizează Alpine Linux, servicii OpenRC și APK pentru sistemul de "
-"bază. Proiectul publică pachete semnate pentru sistem și aplicații, cu "
-"actualizări grafice disponibile prin UFLinux Software."
-
-msgid ""
-"UFLinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"Setup-ul UFLinux se deschide pe imaginile de dispozitiv și computerele "
-"pregătite cu instalare OEM. Proprietarul își alege limba, testează tastatura "
-"și creează un cont. Setup-ul se poate finaliza offline."
-
 msgid "UFLinux contributors"
 msgstr "UFLinux contribuitori"
 
@@ -1194,6 +1185,15 @@ msgstr ""
 "UFLinux publică aplicații, pachete de sistem, drivere GPU și nuclee într-un "
 "singur depozit APKv3 semnat. Verificați ghidul de actualizare înainte de a "
 "muta o instalare existentă în acesta."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux utilizează Alpine Linux, servicii OpenRC și APK pentru sistemul de "
+"bază. Proiectul publică pachete semnate pentru sistem și aplicații, cu "
+"actualizări grafice disponibile prin UFLinux Software."
 
 msgid "Unavailable in this release"
 msgstr "Necorespunzător în această versiune"
@@ -1283,5 +1283,3 @@ msgstr "{count} limbi"
 
 msgid "← Back"
 msgstr "← Înapoi"
-
-# Matched against installed GNOME translation catalogs.

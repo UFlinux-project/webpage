@@ -1076,6 +1076,15 @@ msgstr "UFLinux 홈 폴더, 사이드바 및 보기 컨트롤이 포함된 파�
 msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
 msgstr "UFLinux 화면 캡처 오버레이로 화면, 창 및 영역 컨트롤을 제공"
 
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"UFLinux 설정은 OEM 설치를 준비한 디바이스 이미지 및 컴퓨터에서 열립니다. 소유"
+"자는 언어를 선택하고 키보드를 테스트한 후 계정을 만듭니다. 설정은 오프라인에"
+"서도 완료할 수 있습니다."
+
 msgid "UFLinux Software"
 msgstr "UFLinux 소프트웨어"
 
@@ -1106,24 +1115,6 @@ msgstr ""
 "다. Hylki는 이메일을 처리하고, 텍스트 편집기, Papers, Loupe는 텍스트, PDF, 이"
 "미지를 담당합니다."
 
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
-"project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux은 기본 시스템에 Alpine Linux, OpenRC 서비스 및 APK를 사용합니다. 이 "
-"프로젝트는 서명된 시스템 및 애플리케이션 패키지를 공개하며, 그래픽 업데이트"
-"는 UFLinux Software를 통해 이용할 수 있습니다."
-
-msgid ""
-"UFLinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"UFLinux 설정은 OEM 설치를 준비한 디바이스 이미지 및 컴퓨터에서 열립니다. 소유"
-"자는 언어를 선택하고 키보드를 테스트한 후 계정을 만듭니다. 설정은 오프라인에"
-"서도 완료할 수 있습니다."
-
 msgid "UFLinux contributors"
 msgstr "UFLinux 기여자"
 
@@ -1135,6 +1126,15 @@ msgstr ""
 "UFLinux는 하나의 서명된 APKv3 저장소에서 애플리케이션, 시스템 패키지, GPU 드"
 "라이버 및 커널을 게시합니다. 기존 설치를 туда로 이동하기 전에 업그레이드 가이"
 "드를 확인하세요."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux은 기본 시스템에 Alpine Linux, OpenRC 서비스 및 APK를 사용합니다. 이 "
+"프로젝트는 서명된 시스템 및 애플리케이션 패키지를 공개하며, 그래픽 업데이트"
+"는 UFLinux Software를 통해 이용할 수 있습니다."
 
 msgid "Unavailable in this release"
 msgstr "이 릴리스에서는 사용할 수 없음"
@@ -1221,5 +1221,3 @@ msgstr "{count}개 언어"
 
 msgid "← Back"
 msgstr "← 뒤로"
-
-# Matched against installed GNOME translation catalogs.

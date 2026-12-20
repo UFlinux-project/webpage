@@ -1143,6 +1143,15 @@ msgstr ""
 "UFLinux Superposició de captura d'ecran amb controls d'ecran, de finestra e "
 "d'àrea"
 
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"La Configuracion UFLinux s'obris sus las imatges de dispositiu e los "
+"ordenadors preparats amb l'installacion OEM. Lo proprietari causís sa lenga, "
+"testa lo clavièr e crea un compte. La configuracion pòt acabar en linha."
+
 msgid "UFLinux Software"
 msgstr "UFLinux Software"
 
@@ -1176,24 +1185,6 @@ msgstr ""
 "HTTPS-Only. Hylki gestiona els correus electrònics, mentre que l'Editor de "
 "text, Papers i Loupe cobreixen text, PDFs e imatges."
 
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
-"project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux utilitza Alpine Linux, serveis OpenRC e APK per al sistema base. El "
-"projecte publica paquets de sistema i d'aplicacions signats, amb "
-"actualizacions gràfiques disponibles a través del UFLinux software."
-
-msgid ""
-"UFLinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"La Configuracion UFLinux s'obris sus las imatges de dispositiu e los "
-"ordenadors preparats amb l'installacion OEM. Lo proprietari causís sa lenga, "
-"testa lo clavièr e crea un compte. La configuracion pòt acabar en linha."
-
 msgid "UFLinux contributors"
 msgstr "UFLinux contribuents"
 
@@ -1205,6 +1196,15 @@ msgstr ""
 "UFLinux publica aplicacions, paquets del sistèma, pilòtas GPU e nuclèus dins "
 "un sol depaus APKv3 signat. Consultatz lo guida de mesa a jorn abans de "
 "migrar una installacion existenta cap a el."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux utilitza Alpine Linux, serveis OpenRC e APK per al sistema base. El "
+"projecte publica paquets de sistema i d'aplicacions signats, amb "
+"actualizacions gràfiques disponibles a través del UFLinux software."
 
 msgid "Unavailable in this release"
 msgstr "No disponible en aquesta versió"
@@ -1293,5 +1293,3 @@ msgstr "{count} lengas"
 
 msgid "← Back"
 msgstr "← Atrás"
-
-# Matched against installed GNOME translation catalogs.

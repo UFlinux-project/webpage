@@ -1048,6 +1048,14 @@ msgstr "UFLinux ไฟล์พร้อมโฟลเดอร์ Home แถ�
 msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
 msgstr "UFLinux โอเวอร์เลย์การจับภาพหน้าจอพร้อมตัวควบคุมหน้าจอ หน้าต่าง และพื้นที่"
 
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"การตั้งค่า UFLinux เปิดขึ้นบนภาพอุปกรณ์และคอมพิวเตอร์ที่เตรียมไว้สำหรับการติดตั้ง OEM "
+"เจ้าของเลือกภาษา ทดสอบคีย์บอร์ด และสร้างบัญชี การตั้งค่าสามารถเสร็จสิ้นแบบออฟไลน์ได้"
+
 msgid "UFLinux Software"
 msgstr "UFLinux ซอฟต์แวร์"
 
@@ -1076,23 +1084,6 @@ msgstr ""
 "UFLinux เว็บเบราว์เซอร์จับคู่ Firefox ESR กับ uBlock Origin และโหมด HTTPS-Only "
 "Hylki จัดการอีเมล ขณะที่ Text Editor, Papers และ Loupe ครอบคลุมข้อความ PDF และรูปภาพ"
 
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
-"project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux ใช้ Alpine Linux บริการ OpenRC และ APK สำหรับระบบพื้นฐาน "
-"โครงการเผยแพร่แพ็กเกจระบบและแอปพลิเคชันที่ลงนามแล้ว "
-"โดยมีการอัปเดตแบบกราฟิกให้ใช้ผ่านซอฟต์แวร์ UFLinux"
-
-msgid ""
-"UFLinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"การตั้งค่า UFLinux เปิดขึ้นบนภาพอุปกรณ์และคอมพิวเตอร์ที่เตรียมไว้สำหรับการติดตั้ง OEM "
-"เจ้าของเลือกภาษา ทดสอบคีย์บอร์ด และสร้างบัญชี การตั้งค่าสามารถเสร็จสิ้นแบบออฟไลน์ได้"
-
 msgid "UFLinux contributors"
 msgstr "UFLinux ผู้มีส่วนร่วม"
 
@@ -1103,6 +1094,15 @@ msgid ""
 msgstr ""
 "UFLinux เผยแพร่แอปพลิเคชัน แพ็กเกจระบบ ไดรเวอร์ GPU และเคอร์เนลในหนึ่งเดียวที่ลงนามใน "
 "APKv3 repository โปรดตรวจสอบคู่มือการอัปเกรดก่อนย้ายการติดตั้งที่มีอยู่ไปยังที่นั่น"
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux ใช้ Alpine Linux บริการ OpenRC และ APK สำหรับระบบพื้นฐาน "
+"โครงการเผยแพร่แพ็กเกจระบบและแอปพลิเคชันที่ลงนามแล้ว "
+"โดยมีการอัปเดตแบบกราฟิกให้ใช้ผ่านซอฟต์แวร์ UFLinux"
 
 msgid "Unavailable in this release"
 msgstr "ไม่พร้อมใช้งานในเวอร์ชันนี้"
@@ -1188,5 +1188,3 @@ msgstr "ภาษา {count}"
 
 msgid "← Back"
 msgstr "← ย้อนกลับ"
-
-# Matched against installed GNOME translation catalogs.

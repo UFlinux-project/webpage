@@ -1128,6 +1128,15 @@ msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
 msgstr ""
 "UFLinux ეკრანის ჩამოსხმის ოვლეიდი ეკრანის, ფანჯრისა და არეში კონტროლებით"
 
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"UFLinux Setup იხსნება მოწყობილობის გამოსახულებებზე და OEM დაყენებით "
+"მომზადებულ კომპიუტერებზე. მფლობელი ირჩევს ენას, ამოწმებს კლავიატურას და "
+"ქმნის ანგარიშს. Setup შეიძლება დასრულდეს ოფლაინ რეჟიმში."
+
 msgid "UFLinux Software"
 msgstr "UFLinux პროგრამული უზრუნველყოფა"
 
@@ -1160,24 +1169,6 @@ msgstr ""
 "მხოლოდ რეჟიმთან. Hylki აღიქვამს ელფოსტას, ხოლო Text Editor, Papers და Loupe "
 "აკმაყოფილებენ ტექსტის, PDF-ებისა და გამოსახულებების საჭიროებას."
 
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
-"project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux იყენებს Alpine Linux-ს, OpenRC მომსახურებებს და APK-ს ძირითადი "
-"სისტემისთვის. პროექტი გამოსცემს ხელმოწერილ სისტემისა და აპლიკაციის პაკეტებს, "
-"ხოლო გრაფიკული ამონტაჟები ხელმისაწვდომია UFLinux სორტში."
-
-msgid ""
-"UFLinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"UFLinux Setup იხსნება მოწყობილობის გამოსახულებებზე და OEM დაყენებით "
-"მომზადებულ კომპიუტერებზე. მფლობელი ირჩევს ენას, ამოწმებს კლავიატურას და "
-"ქმნის ანგარიშს. Setup შეიძლება დასრულდეს ოფლაინ რეჟიმში."
-
 msgid "UFLinux contributors"
 msgstr "UFLinux წვლილმდებელი"
 
@@ -1189,6 +1180,15 @@ msgstr ""
 "UFLinux აქვეყნებს აპლიკაციებს, სისტემურ პაკეტებს, GPU დრაივერებსა და "
 "ბირთვებს ერთ გადამოწმებულ APKv3 რეპოზიტორიუმში. არსებული ინსტალაციის "
 "გადაყვანამდე გადაამოწმეთ განახლების გზამკვლევი."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux იყენებს Alpine Linux-ს, OpenRC მომსახურებებს და APK-ს ძირითადი "
+"სისტემისთვის. პროექტი გამოსცემს ხელმოწერილ სისტემისა და აპლიკაციის პაკეტებს, "
+"ხოლო გრაფიკული ამონტაჟები ხელმისაწვდომია UFLinux სორტში."
 
 msgid "Unavailable in this release"
 msgstr "არ არის ხელმისაწვდომი ამ გამოშვებაში"
@@ -1278,5 +1278,3 @@ msgstr "{count} ენა"
 
 msgid "← Back"
 msgstr "← უკან"
-
-# Matched against installed GNOME translation catalogs.

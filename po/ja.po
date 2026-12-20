@@ -1111,6 +1111,15 @@ msgstr ""
 "画面、ウィンドウ、領域のコントロール付きの UFLinux スクリーンキャプチャオー"
 "バーレイ"
 
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"UFLinuxセットアップは、OEMインストールで準備されたデバイスイメージとコン"
+"ピュータで開きます。所有者は言語を選択し、キーボードをテストし、アカウントを"
+"作成します。セットアップはオフラインで完了できます。"
+
 msgid "UFLinux Software"
 msgstr "UFLinux ソフトウェア"
 
@@ -1142,24 +1151,6 @@ msgstr ""
 "みモードを備えています。メールには Hylki、テキスト、PDF、画像にはそれぞれ "
 "Text Editor、Papers、Loupe が利用できます。"
 
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
-"project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux は、ベースシステムとして Alpine Linux、OpenRC サービス、APK を使用し"
-"ています。プロジェクトは署名済みのシステムおよびアプリケーションパッケージを"
-"公開しており、UFLinux Software を通じてグラフィカルな更新が利用可能です。"
-
-msgid ""
-"UFLinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"UFLinuxセットアップは、OEMインストールで準備されたデバイスイメージとコン"
-"ピュータで開きます。所有者は言語を選択し、キーボードをテストし、アカウントを"
-"作成します。セットアップはオフラインで完了できます。"
-
 msgid "UFLinux contributors"
 msgstr "UFLinux 人の貢献者"
 
@@ -1171,6 +1162,15 @@ msgstr ""
 "UFLinuxは、1つの署名付きAPKv3リポジトリにアプリケーション、システムパッケー"
 "ジ、GPUドライバー、カーネルを公開しています。既存のインストールをそこに移動す"
 "る前に、アップグレードガイドを確認してください。"
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux は、ベースシステムとして Alpine Linux、OpenRC サービス、APK を使用し"
+"ています。プロジェクトは署名済みのシステムおよびアプリケーションパッケージを"
+"公開しており、UFLinux Software を通じてグラフィカルな更新が利用可能です。"
 
 msgid "Unavailable in this release"
 msgstr "このリリースでは利用できません"
@@ -1258,5 +1258,3 @@ msgstr "{count} 言語"
 
 msgid "← Back"
 msgstr "← 戻る"
-
-# Matched against installed GNOME translation catalogs.

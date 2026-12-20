@@ -1125,6 +1125,15 @@ msgstr "UFLinux Файлове с папката Home, бокс за борд и
 msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
 msgstr "UFLinux Наляво на снимка с контроли за екрана, прозорец и област"
 
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"Настройката на UFLinux се отваря на образи на устройства и компютри, "
+"подготвени с OEM инсталация. Собственикът избира езика си, тества "
+"клавиатурата и създава акаунт. Настройката може да завърши офлайн."
+
 msgid "UFLinux Software"
 msgstr "UFLinux Програми"
 
@@ -1158,24 +1167,6 @@ msgstr ""
 "Hylki обработва имейли, докато Text Editor, Papers и Loupe покриват текст, "
 "PDF-файлове и изображения."
 
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
-"project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux използва Alpine Linux, услуги от OpenRC и APK като основна система. "
-"Проектът публикува подписани системни и приложни пакети, с графични "
-"актуализации достъпни чрез UFLinux Програма."
-
-msgid ""
-"UFLinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"Настройката на UFLinux се отваря на образи на устройства и компютри, "
-"подготвени с OEM инсталация. Собственикът избира езика си, тества "
-"клавиатурата и създава акаунт. Настройката може да завърши офлайн."
-
 msgid "UFLinux contributors"
 msgstr "UFLinux участници"
 
@@ -1187,6 +1178,15 @@ msgstr ""
 "UFLinux публикува приложения, системни пакети, графични драйвери и ядра в "
 "едно подписано APKv3 хранилища. Проверете ръководството за надстройка, преди "
 "да преместите съществуваща инсталация в него."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux използва Alpine Linux, услуги от OpenRC и APK като основна система. "
+"Проектът публикува подписани системни и приложни пакети, с графични "
+"актуализации достъпни чрез UFLinux Програма."
 
 msgid "Unavailable in this release"
 msgstr "Недостъпно в това издание"
@@ -1275,5 +1275,3 @@ msgstr "{count} езика"
 
 msgid "← Back"
 msgstr "← Назад"
-
-# Matched against installed GNOME translation catalogs.

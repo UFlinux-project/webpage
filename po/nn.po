@@ -1111,6 +1111,15 @@ msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
 msgstr ""
 "UFLinux Skjermbilete-overlay med kontrollar for skjerm, vindauge og område"
 
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"UFLinux Setup opnar på einingsbilete og datamaskinar forberedde med OEM-"
+"installasjon. Eigar vel språk, testar tastatur og lagar ein konto. Setup kan "
+"fullførast offline."
+
 msgid "UFLinux Software"
 msgstr "UFLinux Programvare"
 
@@ -1141,24 +1150,6 @@ msgstr ""
 "Hylki handterer e-post, medan Text Editor, Papers og Loupe dekkjer tekst, "
 "PDF-ar og bilete."
 
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
-"project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux nyttar Alpine Linux, OpenRC-tenester og APK for grunnlagssystemet. "
-"Prosjektet publiserer signerte system- og applikasjonspakkar, med grafiske "
-"oppdateringar tilgjengelege gjennom UFLinux Programvare."
-
-msgid ""
-"UFLinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"UFLinux Setup opnar på einingsbilete og datamaskinar forberedde med OEM-"
-"installasjon. Eigar vel språk, testar tastatur og lagar ein konto. Setup kan "
-"fullførast offline."
-
 msgid "UFLinux contributors"
 msgstr "UFLinux bidragsytarar"
 
@@ -1170,6 +1161,15 @@ msgstr ""
 "UFLinux publiserer program, systempakkar, GPU-drivarar og kjerner i eit "
 "signert APKv3-lager. Sjå oppgraderingsveiledninga før du flyttar ei "
 "eksisterande installasjon til dette."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux nyttar Alpine Linux, OpenRC-tenester og APK for grunnlagssystemet. "
+"Prosjektet publiserer signerte system- og applikasjonspakkar, med grafiske "
+"oppdateringar tilgjengelege gjennom UFLinux Programvare."
 
 msgid "Unavailable in this release"
 msgstr "Ikke tilgjengeleg i denne utgåva"
@@ -1257,5 +1257,3 @@ msgstr "{count} språk"
 
 msgid "← Back"
 msgstr "← Tilbake"
-
-# Matched against installed GNOME translation catalogs.

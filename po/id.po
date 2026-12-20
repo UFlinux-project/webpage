@@ -1107,6 +1107,15 @@ msgstr ""
 "UFLinux Tumpang tindih tangkapan layar dengan kontrol layar, jendela, dan "
 "area"
 
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"Pengaturan UFLinux terbuka pada gambar perangkat dan komputer yang disiapkan "
+"dengan instalasi OEM. Pemilik memilih bahasa mereka, menguji keyboard, dan "
+"membuat akun. Pengaturan dapat diselesaikan secara offline."
+
 msgid "UFLinux Software"
 msgstr "UFLinux Perangkat Lunak"
 
@@ -1139,24 +1148,6 @@ msgstr ""
 "HTTPS-Only. Hylki menangani email, sedangkan Editor Teks, Papers, dan Loupe "
 "mencakup teks, PDF, dan gambar."
 
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
-"project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux menggunakan Alpine Linux, layanan OpenRC, dan APK untuk sistem "
-"dasar. Proyek ini menerbitkan paket sistem dan aplikasi yang ditandatangani, "
-"dengan pembaruan grafis tersedia melalui Perangkat Lunak UFLinux."
-
-msgid ""
-"UFLinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"Pengaturan UFLinux terbuka pada gambar perangkat dan komputer yang disiapkan "
-"dengan instalasi OEM. Pemilik memilih bahasa mereka, menguji keyboard, dan "
-"membuat akun. Pengaturan dapat diselesaikan secara offline."
-
 msgid "UFLinux contributors"
 msgstr "UFLinux kontributor"
 
@@ -1168,6 +1159,15 @@ msgstr ""
 "UFLinux menerbitkan aplikasi, paket sistem, driver GPU, dan kernel dalam "
 "satu repositori APKv3 yang ditandatangani. Periksa panduan peningkatan "
 "sebelum memindahkan instalasi yang ada ke repositori tersebut."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux menggunakan Alpine Linux, layanan OpenRC, dan APK untuk sistem "
+"dasar. Proyek ini menerbitkan paket sistem dan aplikasi yang ditandatangani, "
+"dengan pembaruan grafis tersedia melalui Perangkat Lunak UFLinux."
 
 msgid "Unavailable in this release"
 msgstr "Tidak tersedia dalam rilis ini"
@@ -1255,5 +1255,3 @@ msgstr "Bahasa {count}"
 
 msgid "← Back"
 msgstr "← Kembali"
-
-# Matched against installed GNOME translation catalogs.

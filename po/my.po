@@ -1082,6 +1082,15 @@ msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
 msgstr ""
 "UFLinux screen၊ window နှင့် area controls များပါဝင်သော Screen Capture overlay"
 
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"UFLinux Setup ကို device ကိုပုံရိပ်များနှင့် OEM "
+"တပ်ဆင်ခြင်းနှင့်အတူပြင်ဆင်ထားသောကွန်ပျူတာများပေါ်တွင်ဖွင့်လှစ်သည်။ ပိုင်ရှင်က ဘာသာစကားကို ရွေး၊ ကီးဘုတ်ကို "
+"စမ်းသပ်၊ အကောင့်တစ်ခု ဖန်တီးသည်။ တပ်ဆင်မှုသည် အင်တာနက်မပါဘဲ ပြီးဆုံးနိုင်သည်။"
+
 msgid "UFLinux Software"
 msgstr "UFLinux ဆော့ဖ်ဝဲ"
 
@@ -1112,24 +1121,6 @@ msgstr ""
 "တွဲစပ်ထားသည်။ Hylki သည် အီးမေးလ်ကို ကိုင်တွယ်ပြီး၊ Text Editor၊ Papers နှင့် Loupe တို့သည် စာသား၊ "
 "PDF များနှင့် ပုံများကို ကိုင်တွယ်သည်။"
 
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
-"project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux သည် အခြေခံစနစ်အတွက် Alpine Linux၊ OpenRC ဝန်ဆောင်မှုများနှင့် APK ကို အသုံးပြုသည်။ "
-"ပရောဂျက်သည် လက်မှတ်ရေးထိုးထားသော စနစ်နှင့် အပလီကေးရှင်း ပက်ကေ့ချ်များကို ထုတ်ဝေပြီး၊ ဂရပ်ဖစ် "
-"အပ်ဒိတ်များကို UFLinux ဆော့ဖ်ဝဲမှတစ်ဆင့် ရယူနိုင်သည်။"
-
-msgid ""
-"UFLinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"UFLinux Setup ကို device ကိုပုံရိပ်များနှင့် OEM "
-"တပ်ဆင်ခြင်းနှင့်အတူပြင်ဆင်ထားသောကွန်ပျူတာများပေါ်တွင်ဖွင့်လှစ်သည်။ ပိုင်ရှင်က ဘာသာစကားကို ရွေး၊ ကီးဘုတ်ကို "
-"စမ်းသပ်၊ အကောင့်တစ်ခု ဖန်တီးသည်။ တပ်ဆင်မှုသည် အင်တာနက်မပါဘဲ ပြီးဆုံးနိုင်သည်။"
-
 msgid "UFLinux contributors"
 msgstr "UFLinux ပံ့ပိုးကူ"
 
@@ -1141,6 +1132,15 @@ msgstr ""
 "UFLinux သည် အက်ပ်များ၊ စနစ်ပက်ကေ့ချ်များ၊ GPU ဒရိုင်ဘာများနှင့် ကာနယ်များကို "
 "ဒစ်ဂျစ်တယ်လက်မှတ်ထိုးထားသော APKv3 သိုလှောင်ရုံတစ်ခုတည်းတွင် ထုတ်ဝေသည်။ လက်ရှိတပ်ဆင်ထားသော စနစ်ကို ထိုသိုလှောင်ရုံသို့ "
 "မပြောင်းရွှေ့မီ အဆင့်မြှင့်တင်မှု လမ်းညွှန်ကို ဖတ်ပါ။"
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux သည် အခြေခံစနစ်အတွက် Alpine Linux၊ OpenRC ဝန်ဆောင်မှုများနှင့် APK ကို အသုံးပြုသည်။ "
+"ပရောဂျက်သည် လက်မှတ်ရေးထိုးထားသော စနစ်နှင့် အပလီကေးရှင်း ပက်ကေ့ချ်များကို ထုတ်ဝေပြီး၊ ဂရပ်ဖစ် "
+"အပ်ဒိတ်များကို UFLinux ဆော့ဖ်ဝဲမှတစ်ဆင့် ရယူနိုင်သည်။"
 
 msgid "Unavailable in this release"
 msgstr "ဤ release တွင်"
@@ -1226,5 +1226,3 @@ msgstr "ဘာသာစကား {count} ခု"
 
 msgid "← Back"
 msgstr "← နောက်သို့"
-
-# Matched against installed GNOME translation catalogs.

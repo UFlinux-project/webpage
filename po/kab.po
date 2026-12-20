@@ -1111,6 +1111,15 @@ msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
 msgstr ""
 "UFLinux Screenshot overlay ma' kontrolli tal-iskrin, tat-tieqa u taż-żona"
 
+msgid ""
+"UFLinux Setup opens on device images and computers prepared with OEM "
+"installation. The owner chooses their language, tests the keyboard, and "
+"creates an account. Setup can finish offline."
+msgstr ""
+"UFLinux Setup i-d-yeffɣen s imaẓen n yidis d iɣerbazen i d-yeffɣen s tɣawsa "
+"n OEM. Afus-is yekka-d tamurt-is, yeḥbes tamurt-nnes, yeḥres tamurt-ines, "
+"yeḥseb tamurt-nneγ. Tamurt n Yiqbayliyen d tamurt n tmussni."
+
 msgid "UFLinux Software"
 msgstr "Software UFLinux"
 
@@ -1143,24 +1152,6 @@ msgstr ""
 "Mode. Hylki jieħu ħsieb l-email, filwaqt li Text Editor, Papers, u Loupe "
 "jkopru test, PDFs, u immaġini."
 
-msgid ""
-"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
-"project publishes signed system and application packages, with graphical "
-"updates available through UFLinux Software."
-msgstr ""
-"UFLinux juża Alpine Linux, servizzi OpenRC, u APK għas-sistema bażi. Il-"
-"proġett jippubblika pakketti tas-sistema u tal-applikazzjonijiet iffirmati, "
-"b'aġġornamenti grafici disponibbli permezz ta' UFLinux Is-softwarey."
-
-msgid ""
-"UFLinux Setup opens on device images and computers prepared with OEM "
-"installation. The owner chooses their language, tests the keyboard, and "
-"creates an account. Setup can finish offline."
-msgstr ""
-"UFLinux Setup i-d-yeffɣen s imaẓen n yidis d iɣerbazen i d-yeffɣen s tɣawsa "
-"n OEM. Afus-is yekka-d tamurt-is, yeḥbes tamurt-nnes, yeḥres tamurt-ines, "
-"yeḥseb tamurt-nneγ. Tamurt n Yiqbayliyen d tamurt n tmussni."
-
 msgid "UFLinux contributors"
 msgstr "UFLinux kontributuri"
 
@@ -1172,6 +1163,15 @@ msgstr ""
 "UFLinux iɛedda-d iḍrisen, tiɣriwin n sistem, tiɣrin n GPU, d kernels deg "
 "wakal n APKv3. Aḥerfeḍ talɣa n tesfiwt i wakken ad tesfiḍ s uḍris i d-"
 "iteddun."
+
+msgid ""
+"UFLinux uses Alpine Linux, OpenRC services, and APK for the base system. The "
+"project publishes signed system and application packages, with graphical "
+"updates available through UFLinux Software."
+msgstr ""
+"UFLinux juża Alpine Linux, servizzi OpenRC, u APK għas-sistema bażi. Il-"
+"proġett jippubblika pakketti tas-sistema u tal-applikazzjonijiet iffirmati, "
+"b'aġġornamenti grafici disponibbli permezz ta' UFLinux Is-softwarey."
 
 msgid "Unavailable in this release"
 msgstr "Mhux disponibbli f'din ir-rilaxx"
@@ -1258,5 +1258,3 @@ msgstr "Tutlayin {count}"
 
 msgid "← Back"
 msgstr "← Lura"
-
-# Matched against installed GNOME translation catalogs.
