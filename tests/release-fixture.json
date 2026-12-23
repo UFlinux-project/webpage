@@ -1,143 +1,199 @@
 {
-  "tag": "v0.3.3",
-  "published": "2026-12-20T06:44:02Z",
-  "url": "https://github.com/UFlinux-project/uflinux/releases/tag/v0.3.3",
+  "tag": "v0.3.4",
+  "published": "2026-12-22T03:31:20Z",
+  "url": "https://github.com/UFlinux-project/uflinux/releases/tag/v0.3.4",
   "assets": [
     {
       "name": "SHA256SUMS",
-      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.3/SHA256SUMS",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/SHA256SUMS",
       "size": 367,
       "key": null,
-      "updated": "2026-12-20T04:54:31Z",
-      "digest": "sha256:224a8fc8fb4096cf6fbbc22e07666f24c72af4b1a401901f888f99fe457b70e0"
+      "updated": "2026-12-22T02:18:55Z",
+      "digest": "sha256:8e7a1b2ba96662d72b7e16ce805897ae5c485a213fd4688d34fe340fa81251ac"
     },
     {
-      "name": "uflinux-0.3.3-aarch64.iso",
-      "url": "https://download.uflinux.org/v0.3.3/uflinux-0.3.3-aarch64.iso",
-      "size": 3360563200,
+      "name": "apk-tools.SHA256SUMS",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/apk-tools.SHA256SUMS",
+      "size": 428,
+      "key": null,
+      "updated": "2026-12-22T02:19:05Z",
+      "digest": "sha256:f74655869d2f55f09094bcab4932a52829504dfe115d697b48c1b1632670a23a"
+    },
+    {
+      "name": "apk-tools.SHA256SUMS.sig",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/apk-tools.SHA256SUMS.sig",
+      "size": 103,
+      "key": null,
+      "updated": "2026-12-22T02:19:06Z",
+      "digest": "sha256:631b70303fcdaddc1f2d865bcf78e5413baaf0c65dce5bf5c03ed560da5ff3fc"
+    },
+    {
+      "name": "apk.static-aarch64",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/apk.static-aarch64",
+      "size": 5728776,
+      "key": null,
+      "updated": "2026-12-22T02:18:58Z",
+      "digest": "sha256:4937ccba819082baed662dcaca8fce7fec1b280b2989700d1516685a83e6a4da"
+    },
+    {
+      "name": "apk.static-ppc64le",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/apk.static-ppc64le",
+      "size": 5972824,
+      "key": null,
+      "updated": "2026-12-22T02:19:01Z",
+      "digest": "sha256:aa102e2ebfd4bd5add254d214ccce441fa6f1440969ceaab3674e41eddc461cc"
+    },
+    {
+      "name": "apk.static-riscv64",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/apk.static-riscv64",
+      "size": 4427928,
+      "key": null,
+      "updated": "2026-12-22T02:19:02Z",
+      "digest": "sha256:00b348b9af63b3e31fb125a53c6e8cb3d335765900e77d471e8bb982fe6eed87"
+    },
+    {
+      "name": "apk.static-x86_64",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/apk.static-x86_64",
+      "size": 6271888,
+      "key": null,
+      "updated": "2026-12-22T02:19:04Z",
+      "digest": "sha256:ffa0b03cf39b9c2435d75046a645c724284026072ca81d023ca8d4fb58d5030e"
+    },
+    {
+      "name": "uflinux-0.3.4-aarch64.iso",
+      "url": "https://download.uflinux.org/v0.3.4/uflinux-0.3.4-aarch64.iso",
+      "size": 3318036480,
       "key": "aarch64",
       "updated": null,
-      "digest": "sha256:9862fe967e7d7dcdd3a6d6c83579cc00f73a6bb6a18bf54538277a8e85bb29d0"
+      "digest": "sha256:59c3f5740496d048d5853febe949010a974bbf3b1efc02e62c39b78c9acc053c"
     },
     {
-      "name": "uflinux-0.3.3-pc-xfs-x86_64.img.zst",
-      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.3/uflinux-0.3.3-pc-xfs-x86_64.img.zst",
-      "size": 1741195807,
+      "name": "uflinux-0.3.4-pc-xfs-x86_64.img.zst",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/uflinux-0.3.4-pc-xfs-x86_64.img.zst",
+      "size": 1745478059,
       "key": "pc-xfs",
-      "updated": "2026-12-20T06:50:13Z",
-      "digest": "sha256:53d0bddc1504fbced91aa9c2f405e9305ac998c07f0b3ca3d2ae6447fa953ee2"
+      "updated": "2026-12-22T03:38:41Z",
+      "digest": "sha256:e55381e1611fd7fe7c9d86b6264e29a0c65aa95e2a74bd2db5ce34c01ca0a59e"
     },
     {
-      "name": "uflinux-0.3.3-pc-xfs-x86_64.img.zst.sha256",
-      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.3/uflinux-0.3.3-pc-xfs-x86_64.img.zst.sha256",
+      "name": "uflinux-0.3.4-pc-xfs-x86_64.img.zst.sha256",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/uflinux-0.3.4-pc-xfs-x86_64.img.zst.sha256",
       "size": 102,
       "key": null,
-      "updated": "2026-12-20T06:49:04Z",
-      "digest": "sha256:b94c1e45bbc431f6156e2752ce9314acac3f5cafcb2906db383c7bd8fe736925"
+      "updated": "2026-12-22T03:36:07Z",
+      "digest": "sha256:e426a11ff4ea1ecaddfa784367da31b3374132efbafcaf9bc13fde5182bbdb8e"
     },
     {
-      "name": "uflinux-0.3.3-ppc64le.iso",
-      "url": "https://download.uflinux.org/v0.3.3/uflinux-0.3.3-ppc64le.iso",
-      "size": 3119542272,
+      "name": "uflinux-0.3.4-ppc64le.iso",
+      "url": "https://download.uflinux.org/v0.3.4/uflinux-0.3.4-ppc64le.iso",
+      "size": 3063537664,
       "key": "ppc64le",
       "updated": null,
-      "digest": "sha256:85cc6ca7f8a2fd59d65ad52e83213d41190bcf88c1415150c27655188af5a8fb"
+      "digest": "sha256:810d1692d1745fdb8b977ef60f3bc82ad5ca0ebf049538888a92545858774b4e"
     },
     {
-      "name": "uflinux-0.3.3-qcs6490-aarch64.img.zst",
-      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.3/uflinux-0.3.3-qcs6490-aarch64.img.zst",
-      "size": 1846042775,
+      "name": "uflinux-0.3.4-qcs6490-aarch64.img.zst",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/uflinux-0.3.4-qcs6490-aarch64.img.zst",
+      "size": 1846958210,
       "key": "qcs6490",
-      "updated": "2026-12-20T06:46:09Z",
-      "digest": "sha256:ba2c389fb5bfd4afd22f573f1a384ec60a0318ed3b0d7fb7b0303198e636133f"
+      "updated": "2026-12-22T03:33:32Z",
+      "digest": "sha256:a8c4f8bf8c1df98098f8f4e14eb159dd3cc57a94264f2d53f4b1808785e73db6"
     },
     {
-      "name": "uflinux-0.3.3-qcs6490-aarch64.img.zst.sha256",
-      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.3/uflinux-0.3.3-qcs6490-aarch64.img.zst.sha256",
+      "name": "uflinux-0.3.4-qcs6490-aarch64.img.zst.sha256",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/uflinux-0.3.4-qcs6490-aarch64.img.zst.sha256",
       "size": 104,
       "key": null,
-      "updated": "2026-12-20T06:45:17Z",
-      "digest": "sha256:dd92b80d30f87ed6ce9779db0f66943675dcb423f6ac6179cb21cf753b7e947f"
+      "updated": "2026-12-22T03:32:35Z",
+      "digest": "sha256:3410a591ae4a7cc02059086977320573279c330437738c5ca0398034e669eea6"
     },
     {
-      "name": "uflinux-0.3.3-riscv64.iso",
-      "url": "https://download.uflinux.org/v0.3.3/uflinux-0.3.3-riscv64.iso",
-      "size": 3083634688,
+      "name": "uflinux-0.3.4-riscv64.iso",
+      "url": "https://download.uflinux.org/v0.3.4/uflinux-0.3.4-riscv64.iso",
+      "size": 3040393216,
       "key": "riscv64",
       "updated": null,
-      "digest": "sha256:b3f2c2120ddbe7df3d4236442f3893beea799b4e2c389eb3a2fd3542eb891069"
+      "digest": "sha256:408f8569b83e60a3296abf85910e496a034b356e515414d5ee38b1ef1d60fca3"
     },
     {
-      "name": "uflinux-0.3.3-rpi-aarch64.img.zst",
-      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.3/uflinux-0.3.3-rpi-aarch64.img.zst",
-      "size": 1601779402,
+      "name": "uflinux-0.3.4-rpi-aarch64.img.zst",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/uflinux-0.3.4-rpi-aarch64.img.zst",
+      "size": 1601556185,
       "key": "rpi",
-      "updated": "2026-12-20T06:47:30Z",
-      "digest": "sha256:a34022cf3aa931362c3d5549e13efa8133b4b8f76272bf5802ff8f75e1b41ee7"
+      "updated": "2026-12-22T03:34:24Z",
+      "digest": "sha256:0962ac0ee1854048c50649880d466db3966c0a6827265375086703c4e77843b1"
     },
     {
-      "name": "uflinux-0.3.3-rpi-aarch64.img.zst.sha256",
-      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.3/uflinux-0.3.3-rpi-aarch64.img.zst.sha256",
+      "name": "uflinux-0.3.4-rpi-aarch64.img.zst.sha256",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/uflinux-0.3.4-rpi-aarch64.img.zst.sha256",
       "size": 100,
       "key": null,
-      "updated": "2026-12-20T06:46:11Z",
-      "digest": "sha256:92036ffa8b73df079f59b31cac5cd17cb54913b6433a78b7808a22bf00fcc2a1"
+      "updated": "2026-12-22T03:33:34Z",
+      "digest": "sha256:dbd7d36099d1905e12ffa8dc3f3ae0f341e077b172188fc98018dfe5242d9138"
     },
     {
-      "name": "uflinux-0.3.3-spacemit-k1-riscv64.img.zst",
-      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.3/uflinux-0.3.3-spacemit-k1-riscv64.img.zst",
-      "size": 1482654275,
+      "name": "uflinux-0.3.4-spacemit-k1-riscv64.img.zst",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/uflinux-0.3.4-spacemit-k1-riscv64.img.zst",
+      "size": 1486401551,
       "key": "spacemit-k1",
-      "updated": "2026-12-20T06:49:02Z",
-      "digest": "sha256:95df82c79f994eac8cfff752ba0ffd4757d166ab6ec15a8f9f69028cba09bdf3"
+      "updated": "2026-12-22T03:36:04Z",
+      "digest": "sha256:6fc0f77b4c1c6577eaf4720d3dfa6ce868355f0cd84db98a1f61bc00836fd913"
     },
     {
-      "name": "uflinux-0.3.3-spacemit-k1-riscv64.img.zst.sha256",
-      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.3/uflinux-0.3.3-spacemit-k1-riscv64.img.zst.sha256",
+      "name": "uflinux-0.3.4-spacemit-k1-riscv64.img.zst.sha256",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/uflinux-0.3.4-spacemit-k1-riscv64.img.zst.sha256",
       "size": 108,
       "key": null,
-      "updated": "2026-12-20T06:48:18Z",
-      "digest": "sha256:135d40dcd05670a25a4614fd35d2c2f5eed8788d7ad32c07ada41f9ef718655f"
+      "updated": "2026-12-22T03:35:14Z",
+      "digest": "sha256:c622c3455238f806d34f2328fdbbcb6af0b95ce5c7bfd31365e6456337c4d488"
     },
     {
-      "name": "uflinux-0.3.3-vm-aarch64.img.zst",
-      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.3/uflinux-0.3.3-vm-aarch64.img.zst",
-      "size": 1526625596,
+      "name": "uflinux-0.3.4-vm-aarch64.img.zst",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/uflinux-0.3.4-vm-aarch64.img.zst",
+      "size": 1527864227,
       "key": "vm-aarch64",
-      "updated": "2026-12-20T06:48:15Z",
-      "digest": "sha256:34559f4e9de6f7b78b076312c2214d4d7d869568ed0ffb0bdd9d067550362794"
+      "updated": "2026-12-22T03:35:11Z",
+      "digest": "sha256:cc7b9f65a5adc9ca6e27abede8ae17e087d116ce451bfb318bbb3b3fa196611b"
     },
     {
-      "name": "uflinux-0.3.3-vm-aarch64.img.zst.sha256",
-      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.3/uflinux-0.3.3-vm-aarch64.img.zst.sha256",
+      "name": "uflinux-0.3.4-vm-aarch64.img.zst.sha256",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/uflinux-0.3.4-vm-aarch64.img.zst.sha256",
       "size": 99,
       "key": null,
-      "updated": "2026-12-20T06:47:33Z",
-      "digest": "sha256:cd74d88cffa9fc4aac17541289384cd65c7862db9a70105b214731b767db2772"
+      "updated": "2026-12-22T03:34:26Z",
+      "digest": "sha256:a6ef7af1e6454a2740de819d68721b15ef15d8adbdb1620a1d94e20950ecf7c0"
     },
     {
-      "name": "uflinux-0.3.3-vm-x86_64.img.zst",
-      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.3/uflinux-0.3.3-vm-x86_64.img.zst",
-      "size": 1565066555,
+      "name": "uflinux-0.3.4-vm-x86_64.img.zst",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/uflinux-0.3.4-vm-x86_64.img.zst",
+      "size": 1568506937,
       "key": "vm-x86_64",
-      "updated": "2026-12-20T06:51:06Z",
-      "digest": "sha256:7b6852a20484f83e65299e1a032bf97b98b445ac92808b31ebe3a499e602eb07"
+      "updated": "2026-12-22T03:39:40Z",
+      "digest": "sha256:4cb0a919129902feedc1e67043b8abf9fac4bb1fd451bdc55e557db57dd0a40e"
     },
     {
-      "name": "uflinux-0.3.3-vm-x86_64.img.zst.sha256",
-      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.3/uflinux-0.3.3-vm-x86_64.img.zst.sha256",
+      "name": "uflinux-0.3.4-vm-x86_64.img.zst.sha256",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/uflinux-0.3.4-vm-x86_64.img.zst.sha256",
       "size": 98,
       "key": null,
-      "updated": "2026-12-20T06:50:15Z",
-      "digest": "sha256:d470bb233af2259441463e760931568ce291220277d3f9e744bfbb3f5908664a"
+      "updated": "2026-12-22T03:38:44Z",
+      "digest": "sha256:53dcaf234bed24ba50783a99dabff98b1e53fb5fae29118b2822ea0149bfa650"
     },
     {
-      "name": "uflinux-0.3.3-x86_64.iso",
-      "url": "https://download2.uflinux.org/v0.3.3/uflinux-0.3.3-x86_64.iso",
-      "size": 3386302464,
+      "name": "uflinux-0.3.4-x86_64.iso",
+      "url": "https://download2.uflinux.org/v0.3.4/uflinux-0.3.4-x86_64.iso",
+      "size": 3344601088,
       "key": "x86_64",
       "updated": null,
-      "digest": "sha256:4cb220efb057948d28dd5fd5efe69c2ba3212066ed4c1324c5507d98b1520c78"
+      "digest": "sha256:c740dbd60fe8252dae021e47653b55b722b3caae27e995c28c4022602ed59904"
+    },
+    {
+      "name": "uflinux-2026.ec384.pub",
+      "url": "https://github.com/UFlinux-project/uflinux/releases/download/v0.3.4/uflinux-2026.ec384.pub",
+      "size": 215,
+      "key": null,
+      "updated": "2026-12-22T02:18:56Z",
+      "digest": "sha256:c0889f8c7cf1fcc23effb93bf58eba4673334ffa8bf238fb42f8f647d42718c5"
     }
   ]
 }

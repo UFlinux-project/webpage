@@ -1245,3 +1245,24 @@ msgstr "Počet jazyků: {count}"
 
 msgid "← Back"
 msgstr "← Zpět"
+
+msgid "Check image compatibility"
+msgstr "Ověřit kompatibilitu obrazu"
+
+msgid "Development builds can record a window, display, or area through PipeWire. The software rendering path can encode H.264 in software."
+msgstr "Vývojová sestavení mohou zaznamenávat okno, obrazovku nebo oblast přes PipeWire. Při softwarovém vykreslování je k dispozici softwarové kódování H.264."
+
+msgid "Development builds use a Mutter-based compositor, with per-app GPU selection, HDR on supported displays, and editable desktop colour themes. The v0.3.4 images shown here use Pila."
+msgstr "Vývojová sestavení používají kompozitor založený na Mutteru, výběr GPU pro jednotlivé aplikace, HDR na podporovaných displejích a upravitelné barevné motivy. Zde zobrazené obrazy v0.3.4 používají Pilu."
+
+msgid "Graphics and themes in development builds"
+msgstr "Grafika a motivy ve vývojových sestaveních"
+
+msgid "Recording in development builds"
+msgstr "Nahrávání ve vývojových sestaveních"
+
+msgid "Remote sessions in development builds"
+msgstr "Vzdálené relace ve vývojových sestaveních"
+
+msgid "The Mutter-based desktop uses PipeWire for remote video and a private session for each sign-in. Moonlight is enabled separately and keeps a disconnected desktop available to the same paired client for five minutes."
+msgstr "Plocha založená na Mutteru posílá obraz přes PipeWire a pro každé přihlášení používá soukromou relaci. Moonlight se zapíná samostatně a odpojenou plochu ponechá pět minut dostupnou témuž spárovanému klientovi."

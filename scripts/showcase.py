@@ -207,6 +207,11 @@ def feature_details(t, docs):
     return {
         'desktop': (
             Section(
+                t('Graphics and themes in development builds'),
+                t('Development builds use a Mutter-based compositor, with per-app GPU selection, HDR on supported displays, and editable desktop colour themes. The v0.3.4 images shown here use Pila.'),
+                t('Check image compatibility'),
+                docs + 'reference/releases/'),
+            Section(
                 t('Search from the taskbar'),
                 t('Press Super+S or click Search to find apps and files in the same index used by Files. Filter results to apps or files, and use the arrow keys to see details before opening a result.'),
                 t('Use Start and taskbar Search'), docs + 'desktop/start-menu/',
@@ -235,6 +240,14 @@ def feature_details(t, docs):
                 Figure('desktop-icon-group', t('Three selected icons on the UFLinux desktop'),
                        t('Select several desktop icons to move them together.'))),
         ),
+        'screen-capture': (Section(
+            t('Recording in development builds'),
+            t('Development builds can record a window, display, or area through PipeWire. The software rendering path can encode H.264 in software.'),
+            t('Read the screen capture guide'), docs + 'desktop/screen-capture/'),),
+        'remote-desktop': (Section(
+            t('Remote sessions in development builds'),
+            t('The Mutter-based desktop uses PipeWire for remote video and a private session for each sign-in. Moonlight is enabled separately and keeps a disconnected desktop available to the same paired client for five minutes.'),
+            t('Read the Remote Desktop guide'), docs + 'desktop/remote-desktop/'),),
         'devices': (Section(
             t('Set up a preinstalled computer'),
             t('UFLinux Setup opens on device images and computers prepared with OEM installation. The owner chooses their language, tests the keyboard, and creates an account. Setup can finish offline.'),
@@ -270,6 +283,17 @@ def feature_details(t, docs):
             t('The default horizontal layout keeps the sidebar button hidden. Enable it from about:config with the browser.uflinux.showSidebarButton preference.'),
             t('Read the browser guide'), docs + 'desktop/web-browser/'),),
     }
+
+
+def showcase_detail_messages():
+    messages = set()
+
+    def collect(message):
+        messages.add(message)
+        return message
+
+    feature_details(collect, '')
+    return messages
 
 
 def showcase_messages():
