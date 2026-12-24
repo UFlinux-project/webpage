@@ -892,12 +892,8 @@ msgstr "ნახეთ მეტი ფაილების სიაში"
 msgid "See supported devices"
 msgstr "იხილეთ მხარდაჭერილი მოწყობილობები"
 
-msgid ""
-"See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware "
-"options, and Alpine Linux foundation."
-msgstr ""
-"ნახეთ UFLinux დესკტოპი, აპები, ეкранის ჩანაწერი, Remote Desktop, ჰარპვერის "
-"ვარიანტები და Alpine Linux-ის ფონდი."
+msgid "See the UFLinux desktop, apps, screen capture, Remote Desktop, hardware options, and Alpine Linux foundation."
+msgstr "ნახეთ UFLinux-ის სამუშაო მაგიდა, აპლიკაციები, ეკრანის დაჭერა, Remote Desktop, ჰარდვერის პარამეტრები და Alpine Linux-ის ფუნდამენტი."
 
 msgid "See the desktop"
 msgstr "ნახეთ დესკტოპი"
@@ -1280,22 +1276,22 @@ msgid "← Back"
 msgstr "← უკან"
 
 msgid "Check image compatibility"
-msgstr ""
+msgstr "გამოსახულების თავსებადობის შემოწმება"
 
 msgid "Development builds can record a window, display, or area through PipeWire. The software rendering path can encode H.264 in software."
-msgstr ""
+msgstr "დამუშავების აგებს შეუძლიათ ჩაიწერონ ფანჯარა, ეკრანი ან არე PipeWire-ის საშუალებით. პროგრამული გარდაქმნის გზას შეუძლია H.264-ის პროგრამულად კოდირება."
 
 msgid "Development builds use a Mutter-based compositor, with per-app GPU selection, HDR on supported displays, and editable desktop colour themes. The v0.3.4 images shown here use Pila."
-msgstr ""
+msgstr "დამუშავების აგები იყენებს Mutter-ზე დაფუძნებულ კომპოზიტორს, აპზე GPU-ს არჩევით, HDR-ს მხარდაჭერილ ეკრანებზე და რედაქტირებად სამუშაო მაგიდის ფერთა თემებით. აქ ნაჩვენები v0.3.4 გამოსახულებები იყენებს Pila-ს."
 
 msgid "Graphics and themes in development builds"
-msgstr ""
+msgstr "გრაფიკა და თემები დამუშავების აგებში"
 
 msgid "Recording in development builds"
-msgstr ""
+msgstr "ჩაწერა დამუშავების აგებში"
 
 msgid "Remote sessions in development builds"
-msgstr ""
+msgstr "დაშორებული სესიები დამუშავების აგებში"
 
 msgid "The Mutter-based desktop uses PipeWire for remote video and a private session for each sign-in. Moonlight is enabled separately and keeps a disconnected desktop available to the same paired client for five minutes."
-msgstr ""
+msgstr "Mutter-ზე დაფუძნებული სამუშაო მაგიდა იყენებს PipeWire-ს დაშორებული ვიდეოსთვის და ყოველი შესვლისთვის ქმნის პირად სესიას. Moonlight ჩაირთვება ცალკე და ხუთი წუთის განმავლობაში ინარჩუნებს გათიშულ სამუშაო მაგიდას იმავე დაწყვილებული კლიენტისთვის."
